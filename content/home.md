@@ -45,4 +45,4 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 ## From my question archive
 
-[Full question archive](https://app.notion.com/p/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Original ChatGPT dialogue](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)
+[Full question archive](https://app.notion.com/p/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)
