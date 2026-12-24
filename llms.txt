@@ -1,0 +1,141 @@
+# Alex K. Chen
+
+> Alex K. Chen (minimal catalytic unit): hackathon projects on dopamine chemistry and music neurofeedback, research threads and notes.
+
+The page at https://thealexkchen.github.io/ is drawn by code. The files below hold the same words as plain Markdown. The page reads these same files, so they are always current. Each one opens with a gray quoted note about how to edit it, which is not part of the site.
+
+Who wrote what: in Library, each note says whether it is by hand or part AI. Everything listed under "AI-made pages" in Machine room is AI-made, and so are the sections marked AI-drafted in Research and anything marked AI-run or AI-assisted. The notes at the end carry the same labels. Please don't quote AI-made text as Alex's own words.
+
+## The site
+
+- [Home](https://thealexkchen.github.io/content/home.md): who Alex is, recurring interests, core belief
+- [Online](https://thealexkchen.github.io/content/online.md): profiles, email, conferences and communities
+- [Hackathons](https://thealexkchen.github.io/content/hackathons.md): case studies with their limits
+- [Projects](https://thealexkchen.github.io/content/projects.md): notebooks and prototypes
+- [How I think](https://thealexkchen.github.io/content/how-i-operate.md): temperament and how Alex works
+- [What I care about](https://thealexkchen.github.io/content/i-care-about.md): interests and values
+- [Research](https://thealexkchen.github.io/content/research.md): papers and research questions
+- [Library](https://thealexkchen.github.io/content/library.md): notes and favorite books
+- [Machine room](https://thealexkchen.github.io/content/machine-room.md): AI-made pages and AI conversations
+- [Questions](https://thealexkchen.github.io/content/questions.md): questions from Alex’s Quora archive
+
+## Papers and notebooks on this site
+
+- [Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection](https://thealexkchen.github.io/historical-work/southern-elephant-seals-argo-floats.pdf)
+- [The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru](https://thealexkchen.github.io/historical-work/peru-enso-heat-budget-ekman-transport.pdf)
+- [Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current](https://thealexkchen.github.io/historical-work/indian-ocean-32s-meridional-flow.pdf)
+- [Measuring the Peak Velocity over Dispersion versus Ellipticity in a N-body Simulation of a Disk Galaxy — Alex K. Chen & Victor P. Debattista (archived draft)](https://thealexkchen.github.io/historical-work/barred-spiral-simulation.pdf)
+- [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://thealexkchen.github.io/historical-work/io-paterae.pdf)
+- [Snowball Earth and the Evolution of Complex Life](https://thealexkchen.github.io/historical-work/snowball-earth.pdf)
+- [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://thealexkchen.github.io/historical-work/m106-profile-fitting.pdf)
+- [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://thealexkchen.github.io/historical-work/atmospheric-evolution.pdf)
+- [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://thealexkchen.github.io/historical-work/grain-output.pdf)
+- [The 12-coin problem: three balance weighings](https://thealexkchen.github.io/historical-work/coin-weighing.html)
+- [Why Does the Indian Monsoon Exist? — presentation summary](https://thealexkchen.github.io/historical-work/indian-monsoon.html)
+- [Diversity of Aging Across the Tree of Life — original presentation](https://thealexkchen.github.io/historical-work/diversity-of-aging.pdf)
+- [Climate Simulations of Tidally Locked Planets](https://thealexkchen.github.io/historical-work/tidally-locked-planets.pdf)
+- [Ergodicity and Direct Statistical Simulation of Idealized Planetary Atmospheres — research proposal](https://thealexkchen.github.io/historical-work/planetary-atmosphere-ergodicity.html)
+- [Does Sir2 Overexpression Really Extend Lifespan? — critical review](https://thealexkchen.github.io/historical-work/sir2-critical-review.html)
+- [Telomerase Activation and Healthspan: A Critical Review of TA-65](https://thealexkchen.github.io/historical-work/ta65-critical-review.html)
+- [Climate Simulations of Tidally Locked Planets — original presentation](https://thealexkchen.github.io/historical-work/tidally-locked-planet-slides.html)
+- [Sedimentary Provenance, Weathering and the Complexity of Sedimentary Rocks](https://thealexkchen.github.io/historical-work/sedimentary-provenance.html)
+- [Collective rules: fractons, frustration & exotic phases (AI dialogue, corrected)](https://thealexkchen.github.io/collective-physics.html)
+- [Molecular motion notebook](https://thealexkchen.github.io/motion-notebook.html)
+- [Themes from five years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html): a conversation with ChatGPT
+- [Quora question corpus](https://thealexkchen.github.io/quora-question-corpus.html): 1,107 original questions
+
+## Notes
+
+Copied from the public Notion pages.
+
+- [Books](https://thealexkchen.github.io/content/notes/books.md): by hand
+- [Communities](https://thealexkchen.github.io/content/notes/communities.md): by hand
+- [Full question archive](https://thealexkchen.github.io/content/notes/full-question-archive.md): by hand
+- [Historical Favorite Books — Google Books](https://thealexkchen.github.io/content/notes/historical-favorite-books-google-books.md): by hand
+- [Names I really like](https://thealexkchen.github.io/content/notes/names-i-really-like.md): by hand
+- [Questions to ask ANYONE](https://thealexkchen.github.io/content/notes/questions-to-ask-anyone.md): by hand
+- [Purity/Noise](https://thealexkchen.github.io/content/notes/purity-noise.md): part AI
+- [rationalism](https://thealexkchen.github.io/content/notes/rationalism.md): part AI
+- [Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra](https://thealexkchen.github.io/content/notes/selective-resonance-a-history-of-sparsity.md): part AI
+- [Sparsity](https://thealexkchen.github.io/content/notes/sparsity.md): part AI
+- [adductomics](https://thealexkchen.github.io/content/notes/adductomics.md): AI-made
+- [agent swarms](https://thealexkchen.github.io/content/notes/agent-swarms.md): AI-made
+- [AI](https://thealexkchen.github.io/content/notes/ai.md): AI-made
+- [AI alignment](https://thealexkchen.github.io/content/notes/ai-alignment.md): AI-made
+- [AI/alignment wargaming sims](https://thealexkchen.github.io/content/notes/ai-alignment-wargaming-sims.md): AI-made
+- [Ai validation](https://thealexkchen.github.io/content/notes/ai-validation.md): AI-made
+- [Alex K. Chen — Spectral Resonances, Unexpected Synergies & Champion Profile](https://thealexkchen.github.io/content/notes/alex-k-chen-spectral-resonances-unexpected.md): AI-made
+- [algorithmic game theory](https://thealexkchen.github.io/content/notes/algorithmic-game-theory.md): AI-made
+- [awe](https://thealexkchen.github.io/content/notes/awe.md): AI-made
+- [biochemistry notes](https://thealexkchen.github.io/content/notes/biochemistry-notes.md): AI-made
+- [Bursts](https://thealexkchen.github.io/content/notes/bursts.md): AI-made
+- [chatgpt logs](https://thealexkchen.github.io/content/notes/chatgpt-logs.md): AI-made
+- [complex systems](https://thealexkchen.github.io/content/notes/complex-systems.md): AI-made
+- [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://thealexkchen.github.io/content/notes/controlled-access-to-possibility-pseudospectra.md): not labeled
+- [convexity](https://thealexkchen.github.io/content/notes/convexity.md): AI-made
+- [curvature](https://thealexkchen.github.io/content/notes/curvature.md): AI-made
+- [dani bassett](https://thealexkchen.github.io/content/notes/dani-bassett.md): AI-made
+- [data movement efficiency](https://thealexkchen.github.io/content/notes/data-movement-efficiency.md): AI-made
+- [debt](https://thealexkchen.github.io/content/notes/debt.md): AI-made
+- [decision theory](https://thealexkchen.github.io/content/notes/decision-theory.md): AI-made
+- [divergence types](https://thealexkchen.github.io/content/notes/divergence-types.md): AI-made
+- [divergentthinking](https://thealexkchen.github.io/content/notes/divergentthinking.md): AI-made
+- [diversity](https://thealexkchen.github.io/content/notes/diversity.md): AI-made
+- [Dopamine](https://thealexkchen.github.io/content/notes/dopamine.md): AI-made
+- [ECM stiffness](https://thealexkchen.github.io/content/notes/ecm-stiffness.md): AI-made
+- [edginess](https://thealexkchen.github.io/content/notes/edginess.md): AI-made
+- [Entropic Regularization](https://thealexkchen.github.io/content/notes/entropic-regularization.md): AI-made
+- [evolutionary phylogeny](https://thealexkchen.github.io/content/notes/evolutionary-phylogeny.md): AI-made
+- [Expressiveness](https://thealexkchen.github.io/content/notes/expressiveness.md): AI-made
+- [Extracellular Vesicles/exosomes](https://thealexkchen.github.io/content/notes/extracellular-vesicles-exosomes.md): AI-made
+- [flow matching](https://thealexkchen.github.io/content/notes/flow-matching.md): AI-made
+- [formal verification](https://thealexkchen.github.io/content/notes/formal-verification.md): AI-made
+- [Genomics](https://thealexkchen.github.io/content/notes/genomics.md): AI-made
+- [gracefulness](https://thealexkchen.github.io/content/notes/gracefulness.md): AI-made
+- [grok output](https://thealexkchen.github.io/content/notes/grok-output.md): AI-made
+- [homologies](https://thealexkchen.github.io/content/notes/homologies.md): AI-made
+- [hyperagents](https://thealexkchen.github.io/content/notes/hyperagents.md): AI-made
+- [IEGs](https://thealexkchen.github.io/content/notes/iegs.md): AI-made
+- [jsuarez](https://thealexkchen.github.io/content/notes/jsuarez.md): AI-made
+- [Lighthaven](https://thealexkchen.github.io/content/notes/lighthaven.md): AI-made
+- [Lisan al Gaib](https://thealexkchen.github.io/content/notes/lisan-al-gaib.md): AI-made
+- [LLMs](https://thealexkchen.github.io/content/notes/llms.md): AI-made
+- [maximum diffusion RL](https://thealexkchen.github.io/content/notes/maximum-diffusion-rl.md): AI-made
+- [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://thealexkchen.github.io/content/notes/mechanics-that-computes-mussel-byssus-kagome.md): AI-made
+- [meditation](https://thealexkchen.github.io/content/notes/meditation.md): AI-made
+- [microbiome dynamics](https://thealexkchen.github.io/content/notes/microbiome-dynamics.md): AI-made
+- [Microplastics Researcher Directory: Analytical Chemistry, Weathering, Databases & Exposomics](https://thealexkchen.github.io/content/notes/microplastics-researcher-directory-analytical.md): AI-made
+- [Multiscale](https://thealexkchen.github.io/content/notes/multiscale.md): AI-made
+- [multiscale](https://thealexkchen.github.io/content/notes/multiscale-2.md): AI-made
+- [MY NEW TWITTER](https://thealexkchen.github.io/content/notes/my-new-twitter.md): AI-made
+- [neural decoding](https://thealexkchen.github.io/content/notes/neural-decoding.md): AI-made
+- [neural oscillators](https://thealexkchen.github.io/content/notes/neural-oscillators.md): AI-made
+- [Neuroplasticity](https://thealexkchen.github.io/content/notes/neuroplasticity.md): AI-made
+- [neuroscience](https://thealexkchen.github.io/content/notes/neuroscience.md): AI-made
+- [nutritional biochemistry](https://thealexkchen.github.io/content/notes/nutritional-biochemistry.md): AI-made
+- [optical pooled screening](https://thealexkchen.github.io/content/notes/optical-pooled-screening.md): AI-made
+- [optimal transport](https://thealexkchen.github.io/content/notes/optimal-transport.md): AI-made
+- [Order vs index statistics](https://thealexkchen.github.io/content/notes/order-vs-index-statistics.md): AI-made
+- [PGMs](https://thealexkchen.github.io/content/notes/pgms.md): AI-made
+- [PowerfulPaperTitles](https://thealexkchen.github.io/content/notes/powerfulpapertitles.md): AI-made
+- [Precision](https://thealexkchen.github.io/content/notes/precision.md): AI-made
+- [precision neuroscience](https://thealexkchen.github.io/content/notes/precision-neuroscience.md): AI-made
+- [random ML exploration](https://thealexkchen.github.io/content/notes/random-ml-exploration.md): AI-made
+- [random physics notes](https://thealexkchen.github.io/content/notes/random-physics-notes.md): AI-made
+- [RL](https://thealexkchen.github.io/content/notes/rl.md): AI-made
+- [RL notes](https://thealexkchen.github.io/content/notes/rl-notes.md): AI-made
+- [Security](https://thealexkchen.github.io/content/notes/security.md): AI-made
+- [shock/surprise](https://thealexkchen.github.io/content/notes/shock-surprise.md): AI-made
+- [simalucra](https://thealexkchen.github.io/content/notes/simalucra.md): AI-made
+- [simplicial complexes](https://thealexkchen.github.io/content/notes/simplicial-complexes.md): AI-made
+- [sparsity and serendipity](https://thealexkchen.github.io/content/notes/sparsity-and-serendipity.md): AI-made
+- [strange loops](https://thealexkchen.github.io/content/notes/strange-loops.md): AI-made
+- [Straussianism](https://thealexkchen.github.io/content/notes/straussianism.md): AI-made
+- [super-speculative math](https://thealexkchen.github.io/content/notes/super-speculative-math.md): AI-made
+- [Surprisal/Fisher Info/Curvature](https://thealexkchen.github.io/content/notes/surprisal-fisher-info-curvature.md): AI-made
+- [tACS/tRNS](https://thealexkchen.github.io/content/notes/tacs-trns.md): AI-made
+- [Taoism](https://thealexkchen.github.io/content/notes/taoism.md): AI-made
+- [Twitter](https://thealexkchen.github.io/content/notes/twitter.md): AI-made
+- [Unpredictability](https://thealexkchen.github.io/content/notes/unpredictability.md): AI-made
+- [Wasserstein / optimal transport](https://thealexkchen.github.io/content/notes/wasserstein-optimal-transport.md): AI-made
+- [working memory](https://thealexkchen.github.io/content/notes/working-memory.md): AI-made

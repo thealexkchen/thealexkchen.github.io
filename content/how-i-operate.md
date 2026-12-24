@@ -47,7 +47,7 @@ I may be more prepared than most for [global weirdening](https://www.amazon.com/
 
 ## Sparsity and noise
 
-[Sparsity ](https://app.notion.com/p/24063368162580aaabb4e7d59ff06a31)and [Purity/Noise](https://app.notion.com/p/24063368162580c2a828d82df63c0bfc) are two concepts I’ve taken interest in as recurring relevances!
+[Sparsity ](https://www.alexkchen.com/24063368162580aaabb4e7d59ff06a31)and [Purity/Noise](https://www.alexkchen.com/24063368162580c2a828d82df63c0bfc) are two concepts I’ve taken interest in as recurring relevances!
 
 ## Ideal integrator
 
