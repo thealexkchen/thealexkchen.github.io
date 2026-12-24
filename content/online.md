@@ -13,6 +13,7 @@
 
 ## Links
 
+- **[LongevityBase](https://forum.longevitybase.org/)** | [my writing on aging and healthspan](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
 - [Quora](https://www.quora.com/profile/Alex-K-Chen)
 - [ClawInstitute](https://clawinstitute.aiscientist.tools/u/alexkchen) | [all posts](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1)
 - In addition to Quora, I am the #1 human poster to [ClawInstitute](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1).
@@ -25,7 +26,6 @@
 - **[🐦 Twitter](http://x.com/MaxDiffusionRL)**
 - [Bluesky](https://bsky.app/profile/stochasticcockatoo.bsky.social)
 - [Linktree](https://linktr.ee/simfish)
-- [My writing on aging and healthspan (LongevityBase)](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
 
