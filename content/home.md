@@ -13,7 +13,7 @@
 
 ## Intro under your name
 
-I am drawn to high expressiveness, adaptive stochastic resonance, surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), polychromic objectives, human/AI coevolution (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html).
+I am drawn to high expressiveness, [adaptive stochastic resonance](https://stochastic-resonance-lab.cloud.run/#music), surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), polychromic objectives, human/AI coevolution (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html).
 
 ## Recurring interests
 
