@@ -254,7 +254,7 @@ main .sky .lead a { color:#ffe08a; }
 .path span { padding:9px 9px; border-radius:3px; background:var(--foam); }
 .path .hot span { background:var(--sea); color:#fff; }
 .path small { display:block; font-size:13px; font-weight:400; }
-.path li:not(:last-child):after { content:"→"; }
+@media (min-width:600px) { .path li+li:before { content:"→"; } }
 @media (max-width:599px) { .path { flex-direction:column; align-items:flex-start; } .path li { flex-direction:column; align-items:flex-start; } .path li:not(:last-child):after { content:"↓"; margin-left:14px; } }
 
 /* Lists and folds */
@@ -583,6 +583,7 @@ main .band:has(>.fold):not(:has(+.band))>.fold>div { border-bottom:1px solid var
 .hack h3 { margin:-8px 0 2px; font-size:clamp(28px,3.1vw,46px); line-height:1.1; letter-spacing:-.02em; text-wrap:balance; }
 .hk-b { gap:20px; }
 .hk-b .acts { margin-top:6px; }
+@media (min-width:900px) and (max-width:1439px) { .hack .path { gap:6px; font-size:14px; } .hack .path li { gap:6px; } .hack .path span { padding:8px; } .hack .acts { gap:8px; } .hack .acts .btn { padding-inline:12px; } }
 .hack+.hack { border-top:0; padding-top:0; }
 @media (min-width:900px) { .hack { grid-template-columns:minmax(0,5fr) minmax(0,6fr); align-items:center; }
  .hack.lh { align-items:start; }
