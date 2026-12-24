@@ -11,7 +11,7 @@
 
 ## Line under the heading
 
-As I am inspired by “Why Diversity is All you Need”, I like multidimensional gradients/“polychromic objectives”/heterophilic graph nodes
+As I am inspired by “Why Diversity is All you Need”, I like multidimensional gradients/“[polychromic objectives](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ee63632d4c26ddc3d350c86ffca381c-Abstract-Conference.html)”/heterophilic graph nodes
 
 ## Novelty
 
