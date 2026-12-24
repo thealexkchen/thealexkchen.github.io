@@ -13,7 +13,7 @@
 
 ## Intro under your name
 
-I am drawn to high expressiveness, [adaptive stochastic resonance](https://stochastic-resonance-lab.cloud.run/#music), surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), [polychromic objectives](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ee63632d4c26ddc3d350c86ffca381c-Abstract-Conference.html), [human/AI coevolution](https://coevcon.com/) (eg [cyborgism](https://www.lesswrong.com/s/f2YA4eGskeztcJsqT/p/bxt7uCiHam4QXrQAA)), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html).
+I’m an Internet cartographer. I am drawn to high expressiveness, [adaptive stochastic resonance](https://stochastic-resonance-lab.cloud.run/#music), surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), [polychromic objectives](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ee63632d4c26ddc3d350c86ffca381c-Abstract-Conference.html), [human/AI coevolution](https://coevcon.com/) (eg [cyborgism](https://www.lesswrong.com/s/f2YA4eGskeztcJsqT/p/bxt7uCiHam4QXrQAA)), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html).
 
 ## Recurring interests
 
