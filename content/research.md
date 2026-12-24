@@ -15,11 +15,11 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 ## Controlled access to possibility
 
-[Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70)
+[Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://www.alexkchen.com/3fc633681625813790bfc2208e5fea70)
 
 ## Selective resonance
 
-[Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra](https://app.notion.com/p/3f863368162581feafa7d06e7d0f96b5)
+[Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra](https://www.alexkchen.com/3f863368162581feafa7d06e7d0f96b5)
 
 ## Selective plasticity
 
@@ -51,23 +51,23 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 ## AI-drafted: Mechanics that computes
 
-Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://app.notion.com/p/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
+Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://www.alexkchen.com/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
 
 ## Earlier research and writing
 
-- [Measuring the Peak Velocity over Dispersion versus Ellipticity in a N-body Simulation of a Disk Galaxy — Alex K. Chen & Victor P. Debattista (archived draft)](https://inquilinekea.github.io/alexkchen/historical-work/barred-spiral-simulation.pdf)
-- [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://inquilinekea.github.io/alexkchen/historical-work/io-paterae.pdf)
-- [Snowball Earth and the Evolution of Complex Life](https://inquilinekea.github.io/alexkchen/historical-work/snowball-earth.pdf)
-- [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://inquilinekea.github.io/alexkchen/historical-work/m106-profile-fitting.pdf)
-- [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://inquilinekea.github.io/alexkchen/historical-work/atmospheric-evolution.pdf)
-- [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://inquilinekea.github.io/alexkchen/historical-work/grain-output.pdf)
-- [The 12-coin problem: three balance weighings](https://inquilinekea.github.io/alexkchen/historical-work/coin-weighing.html)
-- [Why Does the Indian Monsoon Exist? — presentation summary](https://inquilinekea.github.io/alexkchen/historical-work/indian-monsoon.html)
-- [Diversity of Aging Across the Tree of Life — original presentation](https://inquilinekea.github.io/alexkchen/historical-work/diversity-of-aging.pdf)
-- [Climate Simulations of Tidally Locked Planets](https://inquilinekea.github.io/alexkchen/historical-work/tidally-locked-planets.pdf)
-- [Ergodicity and Direct Statistical Simulation of Idealized Planetary Atmospheres — research proposal](https://inquilinekea.github.io/alexkchen/historical-work/planetary-atmosphere-ergodicity.html)
-- [Does Sir2 Overexpression Really Extend Lifespan? — critical review](https://inquilinekea.github.io/alexkchen/historical-work/sir2-critical-review.html)
-- [Telomerase Activation and Healthspan: A Critical Review of TA-65](https://inquilinekea.github.io/alexkchen/historical-work/ta65-critical-review.html)
-- [Climate Simulations of Tidally Locked Planets — original presentation](https://inquilinekea.github.io/alexkchen/historical-work/tidally-locked-planet-slides.html)
-- [Sedimentary Provenance, Weathering and the Complexity of Sedimentary Rocks](https://inquilinekea.github.io/alexkchen/historical-work/sedimentary-provenance.html)
+- [Measuring the Peak Velocity over Dispersion versus Ellipticity in a N-body Simulation of a Disk Galaxy — Alex K. Chen & Victor P. Debattista (archived draft)](https://thealexkchen.github.io/historical-work/barred-spiral-simulation.pdf)
+- [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://thealexkchen.github.io/historical-work/io-paterae.pdf)
+- [Snowball Earth and the Evolution of Complex Life](https://thealexkchen.github.io/historical-work/snowball-earth.pdf)
+- [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://thealexkchen.github.io/historical-work/m106-profile-fitting.pdf)
+- [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://thealexkchen.github.io/historical-work/atmospheric-evolution.pdf)
+- [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://thealexkchen.github.io/historical-work/grain-output.pdf)
+- [The 12-coin problem: three balance weighings](https://thealexkchen.github.io/historical-work/coin-weighing.html)
+- [Why Does the Indian Monsoon Exist? — presentation summary](https://thealexkchen.github.io/historical-work/indian-monsoon.html)
+- [Diversity of Aging Across the Tree of Life — original presentation](https://thealexkchen.github.io/historical-work/diversity-of-aging.pdf)
+- [Climate Simulations of Tidally Locked Planets](https://thealexkchen.github.io/historical-work/tidally-locked-planets.pdf)
+- [Ergodicity and Direct Statistical Simulation of Idealized Planetary Atmospheres — research proposal](https://thealexkchen.github.io/historical-work/planetary-atmosphere-ergodicity.html)
+- [Does Sir2 Overexpression Really Extend Lifespan? — critical review](https://thealexkchen.github.io/historical-work/sir2-critical-review.html)
+- [Telomerase Activation and Healthspan: A Critical Review of TA-65](https://thealexkchen.github.io/historical-work/ta65-critical-review.html)
+- [Climate Simulations of Tidally Locked Planets — original presentation](https://thealexkchen.github.io/historical-work/tidally-locked-planet-slides.html)
+- [Sedimentary Provenance, Weathering and the Complexity of Sedimentary Rocks](https://thealexkchen.github.io/historical-work/sedimentary-provenance.html)
 - [Age, fluid intelligence, and intelligent posts (LessWrong)](https://www.lesswrong.com/posts/TwjKr4KayRm4JvoXi/age-fluid-intelligence-and-intelligent-posts)
