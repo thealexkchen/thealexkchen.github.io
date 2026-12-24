@@ -39,7 +39,7 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 
 ## Genomics and bioscience
 
-**Genomics and bioscience:** Genomes, Environments and Traits (GET) Conference; American Society of Human Genetics (ASHG); International Society for Stem Cell Research (ISSCR, one day); Boston Festival of Genomics & Biodata; CytoData; laboratory automation conference; Allen Institute Cell Types Workshop; CNRS–IRP Smolab Symposium (Kyoto).
+**Genomics and bioscience:** Genomes, Environments and Traits (GET) Conference; American Society of Human Genetics (ASHG); International Society for Stem Cell Research (ISSCR, one day); Boston Festival of Genomics & Biodata; CytoData; laboratory automation conference; Allen Institute Cell Types Workshop; CNRS–IRP Smolab Symposium (Kyoto); [Exposome Moonshot Forum](https://publichealth.jhu.edu/events/2025/05/12/exposome-moonshot-forum-may-12-15-2025) (Washington, D.C.).
 
 ## Neuroscience and human augmentation
 

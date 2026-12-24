@@ -20,11 +20,11 @@ Christmas Final Hack at Light House, Boston. December 19 and 20, 2026
 
 ## Light House: main text
 
-I got interested in this because NQO1 normally reduces aminochrome in a two-electron reaction, and I wanted to explore other ways to intercept dopamine’s oxidation products. I used density functional theory (DFT) to compare sulfur compounds and conventional antioxidants against aminochrome and its semiquinone.
+This AI-assisted computational chemistry project explores NQO1-independent ways to intercept dopamine oxidation products. It uses density functional theory (DFT) to compare sulfur compounds and conventional antioxidants reacting with aminochrome and its semiquinone.
 
 ## Light House: why low NQO1
 
-One thing that surprised me: some donors could transfer a hydrogen equivalent downhill to the cyclic semiquinone, yet the first equivalent into intact aminochrome was uphill at the same DFT level. That is why I became interested in alternative reaction pathways and in what happens to the products.
+At the same DFT level, some hydrogen-transfer reactions were energetically favorable for the cyclic semiquinone but unfavorable for intact aminochrome. The comparison highlights why alternative reaction pathways and product stability need to be evaluated separately.
 
 ## Light House: limits, on Home
 
