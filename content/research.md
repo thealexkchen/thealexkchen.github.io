@@ -27,15 +27,15 @@ I like to learn abstract terms in algebraic topology/higher order message passin
 
 ## Oceanography: Southern Elephant Seals
 
-[Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection](https://drive.google.com/file/d/1ztG8AGLIZmilkYKA8PUt31F-Q6E1evFL/view)
+[Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection](https://thealexkchen.github.io/historical-work/southern-elephant-seals-argo-floats.pdf)
 
 ## Oceanography: Peru ENSO & Ekman Transport
 
-[The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru](https://drive.google.com/file/d/1cig58rPw5dyh0Y5sQq3PnNUrNPuc3_mN/view?usp=sharing)
+[The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru](https://thealexkchen.github.io/historical-work/peru-enso-heat-budget-ekman-transport.pdf)
 
 ## Oceanography: Indian Ocean 32°S Flow
 
-[Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current](https://drive.google.com/file/d/1-OCbNGsry4ndlhM53-gvrnqBdaZUvxw_/view?usp=sharing)
+[Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current](https://thealexkchen.github.io/historical-work/indian-ocean-32s-meridional-flow.pdf)
 
 ## AI-drafted: ontology flows
 
