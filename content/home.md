@@ -13,7 +13,7 @@
 
 ## Intro under your name
 
-I am drawn to high expressiveness, adaptive stochastic resonance, surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), polychromic objectives, human/AI coevolution (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9).
+I am drawn to high expressiveness, adaptive stochastic resonance, surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), polychromic objectives, human/AI coevolution (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://thealexkchen.github.io/ai-epistemics-complexity.html).
 
 ## Recurring interests
 
@@ -45,4 +45,4 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 ## From my question archive
 
-[Full question archive](https://app.notion.com/p/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9)
+[Full question archive](https://app.notion.com/p/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Original ChatGPT dialogue](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)
