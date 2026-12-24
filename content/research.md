@@ -23,7 +23,7 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 ## Selective plasticity
 
-[Selective Plasticity Under Multiscale Invariants](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb) The broader framework: heterogeneous representations, susceptibility, permeability, higher-order and typed message passing, and selective adaptation.
+[Selective Plasticity Under Multiscale Invariants](https://thealexkchen.github.io/#read/selective-plasticity) The broader framework: heterogeneous representations, susceptibility, permeability, higher-order and typed message passing, and selective adaptation.
 
 ## Oceanography: Southern Elephant Seals
 
@@ -39,15 +39,15 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 ## AI-drafted: ontology flows
 
-[Ontology-diversity flows: from blind spot to discriminating test](https://app.notion.com/p/3fb6336816258109b572c314a6eb2413) The closest match: independent representations, what each reveals or misses, translation, discriminating tests and correction loops. Explicitly labeled a proposed workflow with an analytic toy example. AI-drafted: the page speaks to you as "your proposed role" and ends with "draft language for review".
+[Ontology-diversity flows: from blind spot to discriminating test](https://thealexkchen.github.io/#read/ontology-diversity-flows) The closest match: independent representations, what each reveals or misses, translation, discriminating tests and correction loops. Explicitly labeled a proposed workflow with an analytic toy example. AI-drafted: the page speaks to you as "your proposed role" and ends with "draft language for review".
 
 ## AI-drafted: decentralization
 
-[Why decentralization fits: compartmentalized modules and cross-platform computation](https://app.notion.com/p/3fb63368162581e08d1df4acbab93710) Protected exploratory branches, different organizational schemes, generator/categorizer/discriminator interactions, and selective exchange.
+[Why decentralization fits: compartmentalized modules and cross-platform computation](https://thealexkchen.github.io/#read/why-decentralization-fits) Protected exploratory branches, different organizational schemes, generator/categorizer/discriminator interactions, and selective exchange.
 
 ## AI-drafted: AI-scientist loops
 
-[AI-scientist loops: orchestration questions & QD readiness](https://app.notion.com/p/3fb6336816258148a702d0b9cc9f657e) Proposed discovery loops, orchestration questions and ways to test whether diversity contributes useful results.
+[AI-scientist loops: orchestration questions & QD readiness](https://thealexkchen.github.io/#read/ai-scientist-loops) Proposed discovery loops, orchestration questions and ways to test whether diversity contributes useful results.
 
 ## AI-drafted: Mechanics that computes
 

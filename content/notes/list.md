@@ -4,6 +4,8 @@
 >
 > - To change a note, open its file, edit it and press **Commit changes**
 > - To take a note off the site, delete its line here and its file. Its links go to Notion again
+> - A line with an `app.notion.com` address is a page that isn’t shared to the web. Visitors read the copy here and see no Notion link. Links to it from the other files look like `https://thealexkchen.github.io/#read/mathogenesis`, so take those off too if you take the note off
+> - A note that isn’t listed in Library or Machine room says who wrote it at the end of its line, as in `(AI-made; math)`
 > - Notion stays the original. A change made there does not show here until the file is changed too
 >
 > Nothing in this gray note shows on the page.
@@ -101,3 +103,12 @@
 - [Unpredictability](https://www.alexkchen.com/2a86336816258092b6bae96c9fda56ef): unpredictability.md
 - [Wasserstein / optimal transport](https://www.alexkchen.com/2a36336816258057b85cd5ac52f065c4): wasserstein-optimal-transport.md
 - [working memory](https://www.alexkchen.com/27163368162580fb98f8e6cba872f4cf): working-memory.md
+- [High-Expressiveness People Atlas](https://app.notion.com/p/440633681625814baed1fdd6f9183f78): high-expressiveness-people-atlas.md (AI-made; math)
+- [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb): selective-plasticity.md
+- [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://app.notion.com/p/43463368162581f49542e89da140c9cb): calculus-of-morphogenetic-possibility.md (AI-made; math)
+- [AI-scientist loops — orchestration questions & QD readiness](https://app.notion.com/p/3fb6336816258148a702d0b9cc9f657e): ai-scientist-loops.md
+- [Why decentralization fits — compartmentalized modules and cross-platform computation](https://app.notion.com/p/3fb63368162581e08d1df4acbab93710): why-decentralization-fits.md
+- [SAMPLE · Ontology-diversity flows: from blind spot to discriminating test](https://app.notion.com/p/3fb6336816258109b572c314a6eb2413): ontology-diversity-flows.md
+- [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://app.notion.com/p/429633681625819eb06bd80766f9a5bd): mathogenesis.md (AI-made; math)
+- [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://app.notion.com/p/42b63368162581188953f60026c22f05): open-ended-mathematics.md (AI-made; math)
+- [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://app.notion.com/p/43563368162581e6ab8ee5f33c72afba): gerolean.md (AI-made; body)
