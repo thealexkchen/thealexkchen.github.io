@@ -17,7 +17,7 @@ I am drawn to high expressiveness, [adaptive stochastic resonance](https://stoch
 
 ## Recurring interests
 
-While I am known for my uniquely high breadth/betweenness centrality, some of my more recurrent interests are in categorizing all forms of computational/agentic diversity, the dopaminergic system, brain health/“cognitive control”, seeing the unseen, ontologies for scientific/agent diversity, entropy, and pre-paradigmatic disciplines.
+While I am known for my uniquely high breadth/betweenness centrality, some of my more recurrent interests are in categorizing all forms of computational/agentic diversity, the dopaminergic system, brain health/“cognitive control”, [differential susceptibility hypothesis](https://en.wikipedia.org/wiki/Differential_susceptibility_theory), seeing the unseen, ontologies for scientific/agent diversity, entropy, and pre-paradigmatic disciplines.
 
 ## Catalytic cores
 
