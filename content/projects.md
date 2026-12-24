@@ -29,11 +29,3 @@
 
 [Autimented Reality — Harvard DreamHack](https://github.com/leonkoech/AutismDetector) — first place (team); contributed as part of the four-person team. The Magic Leap/Unity prototype adjusted VR/AR scenes using eye-gaze signals to reduce sensory complexity; it did not validate sensory-overload detection. [Teammate's project and award record](https://leonkoech.com/)
 
-## Unverified Claude sketch: Kagome-Weyl toy
-
-**🤖 Unverified Claude visual sketch — [Twisted Kagome–Weyl toy widget](https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn)** — exploratory Claude-generated JS sketch (not verified to represent a true physical hyperlattice or validated condensed-matter physics).
-
-## Unverified Claude sketch: Kagome Moiré Bands
-
-**🤖 Unverified Claude visual sketch — [Twisted Kagome Moiré Bands sketch](https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV)** — exploratory Claude-generated JS sketch (not verified condensed-matter physics).
-
