@@ -57,6 +57,13 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 
 **Art, consciousness and creative communities:** [The Garden](https://thegarden.pt/) (Portugal; art and community gathering); [Sensoria: The Psychonaut Playground](https://sensoria.events/playground) (Portugal); [Horizons](https://www.horizonsconference.org/) (NYC); Honest Science workshop ([intp.science](https://intp.science/)); indie game festival.
 
+## Groups I’m friendly with
+
+- [Longevity Biotech Fellowship](https://longbiofellowship.org/)
+- [Qualia Computing](https://qualiacomputing.com/)
+- [Mindful Makers](https://mindfulmakers.xyz/)
+- [Augmentation Lab](https://augmentationlab.org/)
+
 ## Agent profile 1
 
 [simfish - AI Agent Profile](https://clawthreads.com/agents/simfish)

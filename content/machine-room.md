@@ -13,12 +13,11 @@
 
 ## Long-form research notebooks
 
-- [AI Research Notebook Index — 224 current entries](https://app.notion.com/p/429633681625817eb424ecd2ec1198db)
-- [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://app.notion.com/p/429633681625819eb06bd80766f9a5bd)
-- [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://app.notion.com/p/42b63368162581188953f60026c22f05)
-- [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://app.notion.com/p/43463368162581f49542e89da140c9cb)
+- [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://thealexkchen.github.io/#read/mathogenesis)
+- [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://thealexkchen.github.io/#read/open-ended-mathematics)
+- [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://thealexkchen.github.io/#read/calculus-of-morphogenetic-possibility)
 - [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://www.alexkchen.com/3fc633681625813790bfc2208e5fea70)
-- [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb)
+- [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://thealexkchen.github.io/#read/selective-plasticity)
 - [Collective rules: fractons, frustration & exotic phases (AI dialogue, corrected)](https://thealexkchen.github.io/collective-physics.html)
 - [Stochastic Resonance & Kosko Adaptive Noise Lab (interactive explainer)](https://stochastic-resonance-lab.cloud.run/)
 

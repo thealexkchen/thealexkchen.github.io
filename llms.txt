@@ -9,7 +9,7 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 ## The site
 
 - [Home](https://thealexkchen.github.io/content/home.md): who Alex is, recurring interests, core belief
-- [Online](https://thealexkchen.github.io/content/online.md): profiles, email, conferences and communities
+- [Online](https://thealexkchen.github.io/content/online.md): profiles, email, conferences, communities and groups
 - [Hackathons](https://thealexkchen.github.io/content/hackathons.md): case studies with their limits
 - [Projects](https://thealexkchen.github.io/content/projects.md): notebooks and prototypes
 - [How I think](https://thealexkchen.github.io/content/how-i-operate.md): temperament and how Alex works
@@ -46,7 +46,7 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## Notes
 
-Copied from the public Notion pages.
+Copied from Notion.
 
 - [Books](https://thealexkchen.github.io/content/notes/books.md): by hand
 - [Communities](https://thealexkchen.github.io/content/notes/communities.md): by hand
@@ -139,3 +139,12 @@ Copied from the public Notion pages.
 - [Unpredictability](https://thealexkchen.github.io/content/notes/unpredictability.md): AI-made
 - [Wasserstein / optimal transport](https://thealexkchen.github.io/content/notes/wasserstein-optimal-transport.md): AI-made
 - [working memory](https://thealexkchen.github.io/content/notes/working-memory.md): AI-made
+- [High-Expressiveness People Atlas](https://thealexkchen.github.io/content/notes/high-expressiveness-people-atlas.md): AI-made
+- [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://thealexkchen.github.io/content/notes/selective-plasticity.md): not labeled
+- [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://thealexkchen.github.io/content/notes/calculus-of-morphogenetic-possibility.md): AI-made
+- [AI-scientist loops — orchestration questions & QD readiness](https://thealexkchen.github.io/content/notes/ai-scientist-loops.md): AI-made
+- [Why decentralization fits — compartmentalized modules and cross-platform computation](https://thealexkchen.github.io/content/notes/why-decentralization-fits.md): AI-made
+- [SAMPLE · Ontology-diversity flows: from blind spot to discriminating test](https://thealexkchen.github.io/content/notes/ontology-diversity-flows.md): AI-made
+- [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://thealexkchen.github.io/content/notes/mathogenesis.md): AI-made
+- [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://thealexkchen.github.io/content/notes/open-ended-mathematics.md): AI-made
+- [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/content/notes/gerolean.md): AI-made
