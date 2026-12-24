@@ -22,18 +22,6 @@ Christmas Final Hack at Light House, Boston. December 19 and 20, 2026
 
 This AI-assisted computational chemistry project explores NQO1-independent ways to intercept dopamine oxidation products. It uses density functional theory (DFT) to compare sulfur compounds and conventional antioxidants reacting with aminochrome and its semiquinone.
 
-## Light House: why low NQO1
-
-At the same DFT level, some hydrogen-transfer reactions were energetically favorable for the cyclic semiquinone but unfavorable for intact aminochrome. The comparison highlights why alternative reaction pathways and product stability need to be evaluated separately.
-
-## Light House: limits, on Home
-
-So far this is computational chemistry, not a validated drug lead. A favorable reaction energy does not establish its rate, product stability, or protection in neurons.
-
-## Light House: limits, on this tab
-
-So far this is computational chemistry, not a validated drug lead. A favorable reaction energy does not establish its rate, product stability, or protection in neurons.
-
 ## Light House: buttons
 
 - [See the project](https://inquilinekea.github.io/dopamine-redox-chemistry/)
