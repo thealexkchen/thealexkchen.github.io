@@ -16,6 +16,7 @@
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/#read/gerolean) (AI-made)
+- [The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points](https://rejuvenation-landscape.cloud.run/)
 
 ## Aurora demo
 
