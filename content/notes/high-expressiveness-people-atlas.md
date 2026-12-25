@@ -230,6 +230,17 @@ Creates measurable distinctions between collective information patterns that ord
 
 ### Geometry and learning
 
+#### Andrea J. Liu
+
+*Framework builder · Start here · User-identified exemplar*
+
+Connects collective rigidity, local structural predictors of rearrangement, and decentralized physical learning; shows how training changes the physical response landscape itself.
+
+- **Signature vocabulary:** Jamming; softness as a learned structural field; coupled learning; physical and cost Hessians; allosteric network design.
+- **Janusian counterpoint:** A learned response is not automatically a generalizable learning rule: compare task-trained networks with equally stiff and randomly tuned controls, and test whether learned modes predict new perturbations.
+- **Intellectual neighborhood:** Dani S. Bassett; Ginestra Bianconi; Michael Bronstein.
+- [Physical Networks Become What They Learn](https://doi.org/10.1103/PhysRevLett.134.147402) · [A structural approach to relaxation in glassy liquids](https://doi.org/10.1038/nphys3644) · [Experimental demonstration of coupled learning in elastic networks](https://doi.org/10.1103/PhysRevApplied.22.024053)
+
 #### Michael Bronstein
 
 *Bridge builder · Start here · Notion research connection*
