@@ -1,0 +1,11 @@
+/* What shows for a moment while the site loads: the note's title, set as the site will set it. */
+@font-face { font-family:NewsreaderDisplay; font-weight:200 800; font-display:swap; src:url(../fonts/newsreader-display.woff2) format("woff2"); }
+html { background:#fff; -webkit-text-size-adjust:100%; }
+body { margin:0; }
+.first { box-sizing:border-box; display:flex; align-items:flex-end; min-height:calc(56px + clamp(230px,27vw,400px)); padding:96px max(clamp(20px,5vw,72px),calc((100% - 1240px)/2)) clamp(22px,2.6vw,40px); background:linear-gradient(#06283f 56px,#0c2436 56px); color:#f1faf0; }
+.first :is(h1,p) { margin:0 0 0 -.03em; font:300 clamp(46px,7.2vw,108px)/.98 NewsreaderDisplay,Georgia,serif; letter-spacing:-.03em; max-width:11em; overflow-wrap:anywhere; text-wrap:balance; }
+.first h1.s { font-size:clamp(36px,5vw,74px); max-width:15em; line-height:1.02; letter-spacing:-.024em; } .first h1.xs { font-size:clamp(29px,3.4vw,50px); max-width:21em; line-height:1.08; letter-spacing:-.018em; }
+.first h1.t { margin:0 0 12px; font-size:clamp(21px,1.9vw,29px); line-height:1.2; letter-spacing:-.008em; max-width:32em; }
+.first p { margin-bottom:44px; font-size:clamp(35px,5vw,76px); line-height:1.04; letter-spacing:-.024em; max-width:17em; } .first p.s { font-size:clamp(30px,3.9vw,58px); line-height:1.08; letter-spacing:-.02em; max-width:21em; } .first p.xs { font-size:clamp(24px,2.7vw,41px); line-height:1.16; letter-spacing:-.014em; max-width:29em; }
+@media (max-width:699px) { .first p.s,.first p.xs { font-weight:400; } }
+.first a { display:none; margin-top:20px; color:#f1faf0; font:16px/1.5 system-ui,sans-serif; text-underline-offset:4px; } .plain .first a { display:inline-block; }

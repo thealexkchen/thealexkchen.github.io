@@ -3,9 +3,11 @@
 > These notes open on the site itself instead of on Notion. Each line says which Notion page a note was copied from and which file in this folder holds its words.
 >
 > - To change a note, open its file, edit it and press **Commit changes**
-> - To take a note off the site, delete its line here and its file. Its links go to Notion again
-> - A line with an `app.notion.com` address is a page that isn’t shared to the web. Visitors read the copy here and see no Notion link. Links to it from the other files look like `https://thealexkchen.github.io/#read/mathogenesis`, so take those off too if you take the note off
+> - To take a note off the site, delete its line here, its file in this folder, and the page with the same name in the [notes folder at the top](https://github.com/thealexkchen/thealexkchen.github.io/tree/main/notes). Its links go to Notion again
+> - Every note has its own address, like `https://thealexkchen.github.io/notes/awe`. Older links with `#read/` in them still work
+> - A line with an `app.notion.com` address is a page that isn’t shared to the web. Visitors read the copy here and see no Notion link. Links to it from the other files look like `https://thealexkchen.github.io/#read/mathogenesis` or `https://thealexkchen.github.io/notes/mathogenesis`, so take those off too if you take the note off
 > - A note that isn’t listed in Library or Machine room says who wrote it at the end of its line, as in `(AI-made; math)`
+> - Under **Questions above the notes**, each line puts one of your own questions in big type above the note that answers it. Delete a line to take that question off. A new line looks like `- awe.md: Your question?`
 > - Notion stays the original. A change made there does not show here until the file is changed too
 >
 > Nothing in this gray note shows on the page.
@@ -112,3 +114,22 @@
 - [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://app.notion.com/p/429633681625819eb06bd80766f9a5bd): mathogenesis.md (AI-made; math)
 - [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://app.notion.com/p/42b63368162581188953f60026c22f05): open-ended-mathematics.md (AI-made; math)
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://app.notion.com/p/43563368162581e6ab8ee5f33c72afba): gerolean.md (AI-made; body)
+
+## Questions above the notes
+
+- awe.md: Can awe be associated with magical thinking and psychosis?
+- iegs.md: To what extent are IEG genes and Arc protein responsible for therapeutic effects of ketamine, psychedelics, or SSRIs?
+- neural-decoding.md: Why are Kalman filters used for neural decoding? Do they increase the S/N ratio of EEG?
+- precision-neuroscience.md: How does one achieve precision when decoding neural signals for movement?
+- ecm-stiffness.md: How does the cell sense increased stiffness from ECM from aging? Is it through YAP?
+- multiscale-2.md: How much does the unpredictability of cells come from boundary layers/unpredictability of molecules/reactions between IMM, OMM, nucleus, cytosol, membrane, blood/interstitial fluid, and exposome?
+- llms.md: Does cross-checking all Claude Opus 4.6 output with ChatGPT5.4Thinking (and vice versa) make the output less accurate a non-trivial minority of the time?
+- rl-notes.md: Rank all the major RL methods by level of entropy (eg POET, diversity, PPO, DPO, supervised vs unsupervised, model-based vs model-free, on-policy vs off-policy)?
+- sparsity-and-serendipity.md: Why do extreme levels of sparsity increase serendipity?
+- expressiveness.md: What is most colorful hypergraph to express highest density concepts that can robustly used for transfer-learning of biology/cybernetics/intelligence? @gabrielpeyre/Taco Cohen/Frank Nielsen/Michael Bronstein/David Spivak/Geometric Information theory?
+- super-speculative-math.md: What are all the generalizations of convolutions (including graph transformer, multilinear algebra, and simplicial complex architectures)?
+- optimal-transport.md: Can energy-based / stochastic models like THRML + geodesic flows be used to implement or approximate optimal transport (in the Benamou–Brenier / Wasserstein sense, like the stuff people talk about on elonlit.com)?
+- wasserstein-optimal-transport.md: Can you use Wasserstein distance to compute the difference between two cell types (RNA velocity) in all different distributions (UMAP, tSNE) but in a more robust way?
+- chatgpt-logs.md: When did statistics get distracted with dumb artifacts like p-value rather than what actually matters (including OOD generalization, internal covariate shift, knightian uncertainty)?
+- straussianism.md: Is constitutional law Straussian?
+- lighthaven.md: Why does the Lighthaven Rationalist library contain "Statistical Consequences of Fat Tails" in it?

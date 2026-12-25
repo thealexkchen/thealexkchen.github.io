@@ -46,7 +46,7 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## Notes
 
-Copied from Notion.
+Copied from Notion. Each one also opens as a page: https://thealexkchen.github.io/content/notes/awe.md is https://thealexkchen.github.io/notes/awe.
 
 - [Books](https://thealexkchen.github.io/content/notes/books.md): by hand
 - [Communities](https://thealexkchen.github.io/content/notes/communities.md): by hand
