@@ -5,6 +5,7 @@
 > - Link: `[words](https://address)`
 > - Bold: `**words**`
 > - New item in a list: add a line like `- [words](https://address)`
+> - A project can also have a few words and its code: `- [name](https://address): what it is [Code](https://github.com/…)`. End the line with `(AI-made)` and it shows in the Machine room, under AI-made projects
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
 >
@@ -15,6 +16,8 @@
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)
+- [ProtistAquarium](https://inquilinekea.github.io/ProtistAquarium/): A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser. [Code](https://github.com/InquilineKea/ProtistAquarium) (AI-made)
+- [MicrobiomeSimulator](https://inquilinekea.github.io/MicrobiomeSimulator/): Follow bacterial families through a simulated colon and compare diets. Runs in your browser. Illustrative, not a clinical prediction. [Code](https://github.com/InquilineKea/MicrobiomeSimulator) (AI-made)
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/#read/gerolean) (AI-made)
 - [The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points](https://rejuvenation-landscape.cloud.run/) (AI-made)
 
