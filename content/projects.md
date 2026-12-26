@@ -18,6 +18,7 @@
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)
 - [ProtistAquarium](https://inquilinekea.github.io/ProtistAquarium/): A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser. [Code](https://github.com/InquilineKea/ProtistAquarium) (AI-made)
 - [MicrobiomeSimulator](https://inquilinekea.github.io/MicrobiomeSimulator/): Follow bacterial families through a simulated colon and compare diets. Runs in your browser. Illustrative, not a clinical prediction. [Code](https://github.com/InquilineKea/MicrobiomeSimulator) (AI-made)
+- [Twisted Kagome Moiré Bands](https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV): Twist two sheets of corner-sharing triangles and see where electrons almost stop moving. Works out the electron energies in your browser. A model, not a measured material. (AI-made)
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/#read/gerolean) (AI-made)
 - [The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points](https://rejuvenation-landscape.cloud.run/) (AI-made)
 
@@ -33,3 +34,6 @@
 
 [Autimented Reality — Harvard DreamHack](https://github.com/leonkoech/AutismDetector) — first place (team); contributed as part of the four-person team. The Magic Leap/Unity prototype adjusted VR/AR scenes using eye-gaze signals to reduce sensory complexity; it did not validate sensory-overload detection. [Teammate's project and award record](https://leonkoech.com/)
 
+## Unverified Claude sketch: Kagome-Weyl toy
+
+🤖 **Invented what-if:** **[Twisted Kagome–Weyl Hyperlattice](https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn)** (AI-made). It starts from real kagome magnets, then adds twists, many-body terms and a sheaf that are made up. No known material combines all its parts.
