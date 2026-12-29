@@ -34,7 +34,7 @@ const subject = f => { const all = tier('selected').filter(p => p.family === f.i
 const fold = (label, list) => list.length ? `<details class="shelf"><summary>${label}</summary><ul>${list.map(row).join('')}</ul></details>` : ''
 const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`Smaller studies, notes and source code`, rest)}</section>` }
 const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-kind="${esc(p.kind || 'Site notebook')}" data-search="${esc([p.title, p.summary,p.kind].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p><span class="page-kind">${esc(p.kind || 'Site notebook')}</span></li>`
-const atlasGroup = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.pages.map(atlasPage(b)).join('')}</ul></section>`
+const atlasGroup = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.id === "inside-mitochondria" ? "Interactive views of mitochondrial structure and dynamics. The literature-oriented atlas is in the separate reviews section." : b.intro)}</p><ul>${b.pages.map(atlasPage(b)).join('')}</ul></section>`
 const atlases = (data.atlases || []), pages = atlases.flatMap(b => b.pages).length, kinds = [...new Set([...P.map(p=>p.kind),...atlases.flatMap(b=>b.pages).map(p=>p.kind||'Site notebook')])].sort()
 const shown = [...tier('flagship'), ...tier('spotlight'), ...data.families.flatMap(f => { const { cards, rest } = subject(f); return [...cards, ...rest] }), ...tier('antigravity'), ...tier('hackathon'), ...tier('game')]
 if (shown.length !== N || new Set(shown).size !== N) throw new Error(`the page would show ${shown.length} of ${N} projects`)
@@ -56,9 +56,7 @@ a:hover{color:#953a0b}
 .site-nav a:hover{color:#ffbc86}
 .site-nav .signature{gap:11px;margin-right:auto;font:500 23px/1 var(--serif);letter-spacing:-.03em;color:#fff}
 .intro-area{padding:clamp(38px,4vw,66px) 0 clamp(38px,3.5vw,55px);position:relative;isolation:isolate}
-.intro-area:before,.intro-area:after{content:"";position:absolute;z-index:-1;pointer-events:none}
-.intro-area:before{width:520px;height:180px;right:-90px;top:36px;transform:rotate(-22deg);border:1px solid #ffdbb675;border-radius:50%;box-shadow:0 0 0 14px #143653,0 0 0 15px #97b5c5aa,0 0 0 48px #10334a,0 0 0 49px #b3d7e033,0 0 0 94px #103047,0 0 0 95px #b3d7e02b;mask-image:linear-gradient(85deg,transparent,#000 45%)}
-.intro-area:after{top:32%;right:12%;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#ffe8b1,#ff9567 44%,#a54542 65%,#132436 81%);box-shadow:0 0 40px #ffa95b3d,101px 66px 0 -23px #ffda9d,-149px 14px 0 -24px #91dddc,-83px 82px 0 -25px #ffe5bb,73px -45px 0 -25px #fff8e3}
+.intro-area:before{content:"";position:absolute;z-index:-1;pointer-events:none;width:min(46vw,520px);height:100%;right:-36px;top:0;background:url("img/catalytic-contours.svg") center right/contain no-repeat;opacity:.92;mask-image:linear-gradient(90deg,transparent,#000 25%)}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:450;line-height:1.1;letter-spacing:-.035em;overflow-wrap:anywhere}
 h1{font-size:clamp(3.12rem,5.9vw,5.45rem);font-weight:350;letter-spacing:-.046em}
 .lede{color:#d8e8ef;max-width:min(70%,44em);line-height:1.5}
@@ -151,8 +149,7 @@ h4{font-size:1.38rem}
   .ready #jump-picker{display:block;width:max-content;max-width:100%}
   .trails{margin:0;padding:0}
   .tools{margin-bottom:18px}
-  .intro-area:after{right:9%}
-  .intro-area:before{right:-158px}
+  .intro-area:before{right:-75px}
 }
 @media(max-width:760px){
   .signature img{width:28px;height:28px}
@@ -160,7 +157,7 @@ h4{font-size:1.38rem}
   .site-nav a{font-size:.84rem}
   .site-nav a:nth-child(3){display:none}
   .site-nav .signature{font-size:20px;gap:7px}
-  .intro-area:after,.intro-area:before{display:none}
+  .intro-area:before{display:none}
   .intro-area{padding:30px 0}
   h1{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.08;text-wrap:balance}
   .lede{max-width:none;font-size:.94rem;margin-top:9px}
@@ -268,6 +265,7 @@ const js = String.raw`(() => {
     highlight();
   }
   function reveal(){
+    const moved={"project-ev-atlas":"evs","project-genes-encoding-brain-proteins":"cognition","page-mnp-atlas":"microplastics","page-mnp-microscopy-gallery":"microplastics","page-mnp-quality":"microplastics","page-mnp-physiological-function":"microplastics","page-mnp-validation-lab":"microplastics","page-chemical-bias-atlas":"chemistry","page-exotic-chemistry":"chemistry","page-spiroligomers":"chemistry","page-mitochondrial-atlas":"mitochondria","page-mitochondrial-complexity":"mitochondria","page-mitochondrial-molecular-map":"mitochondria","page-dendrite-spine-atlas":"cognition","page-collective-physics":"discovery","page-open-endedness":"discovery","group-microplastics-evidence":"microplastics","group-chemistry-and-surroundings":"chemistry","group-molecular-architecture":"chemistry"};const destination=moved[location.hash.slice(1)];if(destination){location.replace("research-reviews.html#"+destination);return}
     let el;
     try{ el=document.getElementById(decodeURIComponent(location.hash.slice(1))) }catch{}
     if(!el)return;
@@ -346,13 +344,13 @@ ${css}
   <div class="frame">
     <nav aria-label="Site" class="site-nav">
       <a class="signature" href="./"><img src="favicon.svg" alt="" width="34" height="34">Alex K. Chen</a>
-      <a href="./#library">Library</a>
+      <a href="./#library">Library</a><a href="research-reviews.html">Research reviews &amp; writing</a>
       <a href="guided-experiments.html">Guided experiments</a>
       <a href="research-navigator.html">Research navigator ↗</a>
     </nav>
     <div class="intro-area">
       <h1>Scientific project index</h1>
-      <p class="lede">${N} projects and ${pages} illustrated pages, from microscopic life to planetary climates.</p>
+      <p><a href="research-reviews.html">Research reviews and source-linked writing are now in a separate index.</a></p><p class="lede">${N} projects and ${pages} illustrated pages, from microscopic life to planetary climates.</p>
     </div>
   </div>
 </header>
@@ -382,7 +380,7 @@ ${css}
       <a href="#neural">Brain &amp; cells</a>
       <a href="#systems">Math &amp; systems</a>
       <a href="#atlases">Atlases &amp; notebooks</a>
-      <a href="#group-microplastics-evidence">Microplastics evidence</a>
+
       <a href="#antigravity">Antigravity experiments</a>
       <a href="#hackathons">Hackathons</a>
       <a href="#more">Games</a>
@@ -397,7 +395,7 @@ ${tier('flagship').map((p, i) => picture(p, 'flagship', i < 2)).join('\n')}
 ${tier('spotlight').map(p => picture(p, 'spotlight')).join('\n')}
 </div></section>
 ${data.families.map(family).join('\n')}
-<section class="group" id="atlases"><h2>Atlases and notebooks</h2><p class="intro">Browse illustrated pages by topic.</p><div class="bundles">${atlases.map(atlasGroup).join('\n')}</div></section>
+<section class="group" id="atlases"><h2>Interactive atlases and notebooks</h2><p class="intro">Model and visualization pages by topic; literature reviews are listed under Interests and Overview.</p><div class="bundles">${atlases.map(atlasGroup).join('\n')}</div></section>
 <section class="group" id="antigravity"><details class="antigravity-fold"><summary><strong>Antigravity experiments</strong> · ${tier('antigravity').length} exploratory builds</summary><p class="intro">Aging, rejuvenation, noise and evolving patterns.</p><div class="fours">${tier('antigravity').map(antigravity).join('\n')}</div></details></section>
 <section class="group" id="hackathons"><h2>Hackathon builds</h2><p class="intro">Prototypes made in a weekend, for brains and bodies.</p><div class="grid">${tier('hackathon').map(plain).join('')}</div></section>
 <section class="group" id="more"><h2>Games and flights</h2><p class="intro">Playful experiments, still rough in places.</p>${fold(`Browse games and flights`, tier('game'))}</section>

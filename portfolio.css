@@ -182,3 +182,39 @@ main .folio .paths-band a:hover {color:var(--link);text-decoration:underline}
   main .folio .folio-heading a {font-size:12px}
 }
 @media(max-width:359px){.folio-heading{align-items:flex-start;flex-direction:column;gap:0}}
+
+/* Reading-first design alternative. Home's words and interactive controls remain intact.
+   The compact aurora is a real instrument; it no longer sets the size of the page. */
+.hero .sky .over{padding-top:calc(var(--top,69px) + clamp(30px,3.5vw,55px));padding-bottom:12px}
+.hero .sky .sky-copy{width:min(66%,760px);position:relative;z-index:1}
+.hero .sky h1 span{font-size:clamp(58px,6.8vw,102px)}
+.hero .sky .sky-deck{max-width:39em;font-size:clamp(18px,1.65vw,23px);line-height:1.58;text-shadow:0 1px 8px #080f23,0 0 16px #080f23}
+.hero .sky .gap{height:clamp(76px,7vw,112px)}
+.hero .sky-choices{margin-top:18px}
+main .home-context{padding:clamp(25px,3.5vw,48px) var(--pad);border-bottom:1px solid var(--line)}
+main .home-context-grid{max-width:1040px;margin:auto;gap:clamp(23px,4vw,50px)}
+main .home-context h3{font-size:clamp(26px,2.6vw,38px);margin-bottom:13px;line-height:1.12}
+main .home-context p{font-size:clamp(18px,1.4vw,21px);line-height:1.65}
+main #reviews.home-context{background:#f3f6f1;padding-top:32px;padding-bottom:34px}
+main #reviews.home-context h2{position:static;clip-path:none;width:auto;height:auto;overflow:visible;max-width:1040px;margin:0 auto 14px;font:400 clamp(29px,3vw,42px)/1.12 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+main #reviews.home-context .rows{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;max-width:1040px;margin:auto}
+main #reviews.home-context .rows li{padding:9px 0;border-bottom:1px solid var(--line);min-height:44px;display:flex;align-items:center}
+main #reviews.home-context .rows li a{text-underline-offset:.22em;line-height:1.45;font-weight:550}
+main #reviews.home-context .rows li:last-child{grid-column:1/-1;border:0}
+main #reviews.home-context .rows li:last-child a{font-weight:650}
+.boot .home-context{max-width:1040px;padding:24px 0;border:0;border-radius:0;background:transparent}
+.boot .home-context h2{font-family:var(--serif,Georgia,serif);font-size:clamp(24px,3vw,34px)}
+@media(max-width:779px){
+ .hero .sky .over{padding-top:calc(var(--top,59px) + 24px);padding-bottom:10px}
+ .hero .sky .sky-copy{width:100%;text-align:left}
+ .hero .sky h1 span{font-size:clamp(46px,13vw,82px)}
+ .hero .sky .sky-deck{max-width:42em;margin-inline:0;font-size:clamp(17px,4.6vw,21px)}
+ .hero .sky-choices{justify-content:flex-start;margin-top:16px}
+ .hero .sky .gap{height:clamp(135px,37vw,225px)}
+ .hero .sky-instruments{justify-content:flex-start}
+ .hero .sky .hzs{justify-content:flex-start}
+ main .home-context-grid{grid-template-columns:1fr;gap:25px}
+ main #reviews.home-context .rows{grid-template-columns:1fr}
+ main #reviews.home-context .rows li:last-child{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){.hero .sky .sky-copy *{transition:none!important}}
