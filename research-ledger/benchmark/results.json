@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "source_commit": "530e95bbc89c7d74492abf5b4bf74c162db0d5cf",
+  "source_blob_sha": "437ae3bbfce8ad5ae04abe1fd9d12244042d4579",
+  "execution": "Pure core.mjs functions executed in V8, 103 integrity/scoring checks passed. Node CLI file I/O not executed here. No agent or paid-model trial run, no prediction score.",
+  "scope": "12 queries (6 historical anchors + 6 intentionally hypothetical contrast cases), 36 available packets across 3 arms. Constitution-only unavailable. Budget 360 whitespace-delimited words, not model-token matching.",
+  "summary": [
+    {
+      "arm": "constitution",
+      "available": false,
+      "packets": 0,
+      "eligible_records_min": null,
+      "eligible_records_max": null,
+      "total_records": 0,
+      "total_words": 0,
+      "tagged_analogs": 0,
+      "zero_overlap_packets": 0,
+      "leakage_check": "Strict date/workstream/target/source path eligibility and budget checks passed for generated packets."
+    },
+    {
+      "arm": "keyword",
+      "available": true,
+      "packets": 12,
+      "eligible_records_min": 18,
+      "eligible_records_max": 53,
+      "total_records": 129,
+      "total_words": 4223,
+      "tagged_analogs": 102,
+      "zero_overlap_packets": 0,
+      "leakage_check": "Strict date/workstream/target/source path eligibility and budget checks passed for generated packets."
+    },
+    {
+      "arm": "raw",
+      "available": true,
+      "packets": 12,
+      "eligible_records_min": 18,
+      "eligible_records_max": 53,
+      "total_records": 130,
+      "total_words": 4270,
+      "tagged_analogs": 100,
+      "zero_overlap_packets": 0,
+      "leakage_check": "Strict date/workstream/target/source path eligibility and budget checks passed for generated packets."
+    },
+    {
+      "arm": "structural",
+      "available": true,
+      "packets": 12,
+      "eligible_records_min": 18,
+      "eligible_records_max": 53,
+      "total_records": 126,
+      "total_words": 4188,
+      "tagged_analogs": 126,
+      "zero_overlap_packets": 0,
+      "leakage_check": "Strict date/workstream/target/source path eligibility and budget checks passed for generated packets."
+    }
+  ],
+  "caveat": "Structural tag overlap is circular as a retrieval diagnostic because structural rank uses those tags. It neither establishes decision accuracy nor a statistically meaningful improvement. All historical direction records compiled retrospectively; dates support simulated ordering, not proof the corpus existed then. Public fixture can contaminate model pretraining; do not let agents fetch source/key."
+}

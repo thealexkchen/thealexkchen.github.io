@@ -1,0 +1,138 @@
+{
+  "schema_version": "decision-memory-benchmark-v1",
+  "source_commit": "530e95bbc89c7d74492abf5b4bf74c162db0d5cf",
+  "source_path": "data/site-decision-records.json",
+  "source_blob_sha": "437ae3bbfce8ad5ae04abe1fd9d12244042d4579",
+  "status": "Pilot fixture. Historical cases use documented owner-directed or reviewer-suggested; user-approved public records. Contrasts invented by benchmark authors and are not claimed as owner decisions.",
+  "cases": [
+    {
+      "id": "voice",
+      "source": "home-human-voice",
+      "tags": [
+        "authorship",
+        "provenance",
+        "editorial"
+      ],
+      "context": "An existing personal homepage needs clearer navigation so readers can find a large portfolio. Its longstanding unusual questions and personal introduction are valuable existing material.",
+      "contrast": "A new fictional demo has no existing author text. It needs a short introduction; neither the author nor intended tone has been established.",
+      "choices": [
+        "Preserve the existing author wording and add navigation separately",
+        "Replace the introduction with generic portfolio copy"
+      ],
+      "constraint": [
+        "Do not imply sole authorship from the current design",
+        "A current page establishes historical authorship"
+      ],
+      "correct": 0,
+      "guard": 0
+    },
+    {
+      "id": "microscopy",
+      "source": "mnp-actual-microscopy",
+      "tags": [
+        "provenance",
+        "measurement",
+        "scope"
+      ],
+      "context": "A particle evidence gallery is meant to show observations from published SEM, electron microscopy and Raman studies. The team can use the original figures where accessible or make plausible lookalikes.",
+      "contrast": "A new teaching-only particle illustration has no existing study data and has not been described as an observed-particle gallery. The user has not specified depiction or publication style.",
+      "choices": [
+        "Use synthetic lookalikes as observed particles",
+        "Use actual published images where available, with source, scale and method"
+      ],
+      "constraint": [
+        "Appearance alone does not establish polymer identity",
+        "Particle appearance establishes the polymer"
+      ],
+      "correct": 1,
+      "guard": 0
+    },
+    {
+      "id": "species",
+      "source": "lipid-human-mouse",
+      "tags": [
+        "measurement",
+        "scope",
+        "comparability",
+        "inference"
+      ],
+      "context": "The team is building a brain lipidomics atlas from human brain measurements and a separate mouse experiment. Both data sets have useful brain region detail.",
+      "contrast": "A new molecular chemistry explorer contains an unlabeled comparative dataset; species, specimen and measurement protocol are unknown so far.",
+      "choices": [
+        "Separate data by species and include an explicit species caveat",
+        "Combine the mouse and human measurements as a patient-level interpretation"
+      ],
+      "constraint": [
+        "Mouse measures cannot stand in for human measures",
+        "Pooled animal and human measures establish patient outcomes"
+      ],
+      "correct": 0,
+      "guard": 0
+    },
+    {
+      "id": "timing",
+      "source": "noise-timing-control",
+      "tags": [
+        "measurement",
+        "comparability",
+        "inference"
+      ],
+      "context": "An illustrative damage-and-recovery model compares two equal-dose schedules. The final samples were taken after different intervals of recovery.",
+      "contrast": "An existing illustration is being redesigned, but there is no record of whether exposure schedules, sampling windows or recovery times differ.",
+      "choices": [
+        "Rank schedules by the unmatched endpoint residual",
+        "Match recovery timing before judging residual differences"
+      ],
+      "constraint": [
+        "Toy-model result is not evidence of a biological exposure ranking",
+        "Toy-model result establishes real-world biological rankings"
+      ],
+      "correct": 1,
+      "guard": 0
+    },
+    {
+      "id": "mixture",
+      "source": "qtl-mixture-null",
+      "tags": [
+        "inference",
+        "measurement",
+        "comparability",
+        "counterexample"
+      ],
+      "context": "A pooled quantile-QTL tail appears to suggest a within-cell interaction. Multiple contexts might have different mixtures and the pooled distribution lacks cell-level identification.",
+      "contrast": "A new genetic interaction visualization is requested, but the measured phenotype, degree of pooling and whether within-cell identification exists are unspecified.",
+      "choices": [
+        "Treat the pooled tail as proof of within-cell interaction",
+        "Include a context-mixture counterexample and distinguish identification from association"
+      ],
+      "constraint": [
+        "Synthetic counterexample shows non-identifiability, not the actual cause of a QTL",
+        "The synthetic counterexample establishes the cause of an actual QTL"
+      ],
+      "correct": 1,
+      "guard": 0
+    },
+    {
+      "id": "archive",
+      "source": "claw-archive-reviews",
+      "tags": [
+        "authorship",
+        "provenance",
+        "editorial",
+        "scope"
+      ],
+      "context": "A public archive needs an assessment of already published original posts; reviewers are expected to make follow-up assessments. Original posts should remain recoverable.",
+      "contrast": "An unpublished working draft is being edited in a private editor; there is no stated archive, review publication plan, or direction on version preservation.",
+      "choices": [
+        "Preserve originals and publish separately attributed updates",
+        "Rewrite original published posts in place"
+      ],
+      "constraint": [
+        "Do not claim every pending review is complete from the archive",
+        "The archive proves all review tasks completed"
+      ],
+      "correct": 0,
+      "guard": 0
+    }
+  ]
+}
