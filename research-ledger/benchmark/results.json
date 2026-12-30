@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "source_commit": "530e95bbc89c7d74492abf5b4bf74c162db0d5cf",
   "source_blob_sha": "437ae3bbfce8ad5ae04abe1fd9d12244042d4579",
-  "execution": "Pure core.mjs functions executed in V8, 103 integrity/scoring checks passed. Node CLI file I/O not executed here. No agent or paid-model trial run, no prediction score.",
+  "execution": "Cloud Node v24.24.0 verified exact source Git blob hash, test.mjs passed 103 checks, benchmark.mjs run exported 36 blind packets, and benchmark.mjs score processed explicitly synthetic score-contract fixtures. All entry points exited 0. No genuine model trial results included here.",
   "scope": "12 queries (6 historical anchors + 6 intentionally hypothetical contrast cases), 36 available packets across 3 arms. Constitution-only unavailable. Budget 360 whitespace-delimited words, not model-token matching.",
   "summary": [
     {
