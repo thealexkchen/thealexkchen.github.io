@@ -1,0 +1,3133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yoneda’s Lemma &amp; Tissue Embedding Fields — Interactive Paper Explainer &amp; Synthesis | Alex K. Chen</title>
+  <meta name="description" content="Interactive paper explainer and mathematical synthesis connecting the Yoneda lemma ('knowing the inside is knowing the outside') to Laminar multiscale tissue embedding fields (arXiv:2612.12003), RNA velocity tangent jets, and Schrödinger bridges across destructive biological assays." />
+  <link rel="canonical" href="https://thealexkchen.github.io/yoneda-tissue-embedding-fields.html" />
+  <link rel="icon" href="favicon.svg" />
+  <style>
+
+    :root {
+      color-scheme: dark;
+      --background: #0b1317;
+      --content: #0e1920;
+      --card: #121f26;
+      --card-border: #21343e;
+      --border: #263c47;
+      --foreground: #ecf2f3;
+      --muted-foreground: #9ab0b6;
+      --code-foreground: #d7f3ea;
+      --primary: #2dd4bf;
+      --primary-foreground: #05201c;
+      --link: #7dd3fc;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --chart-1: #38bdf8;
+      --chart-4: #fb7185;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, p, ul, ol { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    button { background: transparent; border: 0; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.92em; }
+    h1, h2, .serif {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      letter-spacing: -0.025em;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .block { display: block; }
+    .inline-block { display: inline-block; }
+    .flex { display: flex; }
+    .inline-flex { display: inline-flex; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .flex-1 { flex: 1 1 0%; }
+    .shrink-0 { flex-shrink: 0; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .items-end { align-items: flex-end; }
+    .justify-between { justify-content: space-between; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .col-span-2 { grid-column: span 2 / span 2; }
+    .sticky { position: sticky; }
+    .top-0 { top: 0; }
+    .z-30 { z-index: 30; }
+    .backdrop-blur-sm { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .overflow-x-auto { overflow-x: auto; }
+    .overflow-hidden { overflow: hidden; }
+    .whitespace-nowrap { white-space: nowrap; }
+    .list-disc { list-style-type: disc; }
+    .underline { text-decoration: underline; text-underline-offset: 3px; }
+    .uppercase { text-transform: uppercase; }
+    .cursor-pointer { cursor: pointer; }
+    .cursor-crosshair { cursor: crosshair; }
+    .cursor-grab { cursor: grab; }
+    .cursor-grab:active { cursor: grabbing; }
+    .transition-all { transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 150ms; }
+    .duration-200 { transition-duration: 200ms; }
+
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .m-0 { margin: 0; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-2 { margin-top: 0.5rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+
+    .p-0 { padding: 0; }
+    .p-2 { padding: 0.5rem; }
+    .p-2\.5 { padding: 0.625rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pt-6 { padding-top: 1.5rem; }
+    .pt-10 { padding-top: 2.5rem; }
+    .pb-4 { padding-bottom: 1rem; }
+    .pb-10 { padding-bottom: 2.5rem; }
+    .pb-20 { padding-bottom: 5rem; }
+    .pl-5 { padding-left: 1.25rem; }
+
+    .w-full { width: 100%; }
+    .w-2\.5 { width: 0.625rem; }
+    .h-auto { height: auto; }
+    .h-full { height: 100%; }
+    .h-12 { height: 3rem; }
+    .h-2\.5 { height: 0.625rem; }
+    .h-3 { height: 0.75rem; }
+    .max-w-2xl { max-width: 42rem; }
+    .max-w-3xl { max-width: 48rem; }
+    .max-w-4xl { max-width: 56rem; }
+    .max-w-6xl { max-width: 72rem; }
+    .min-w-\[500px\] { min-width: 500px; }
+
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .gap-5 { gap: 1.25rem; }
+    .gap-8 { gap: 2rem; }
+
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.375rem; }
+    .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.625rem; }
+    .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+    .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+    .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.25rem; }
+    .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+    .space-y-8 > :not([hidden]) ~ :not([hidden]) { margin-top: 2rem; }
+    .space-y-16 > :not([hidden]) ~ :not([hidden]) { margin-top: 4rem; }
+
+    .rounded { border-radius: 0.25rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-full { border-radius: 9999px; }
+    .border { border-width: 1px; border-style: solid; }
+    .border-t { border-top-width: 1px; border-top-style: solid; }
+    .border-b { border-bottom-width: 1px; border-bottom-style: solid; }
+
+    .text-xs { font-size: 0.75rem; line-height: 1.4; }
+    .text-sm { font-size: 0.875rem; line-height: 1.55; }
+    .text-base { font-size: 1rem; line-height: 1.6; }
+    .text-lg { font-size: 1.125rem; line-height: 1.45; }
+    .text-xl { font-size: 1.25rem; line-height: 1.35; }
+    .text-2xl { font-size: 1.5rem; line-height: 1.25; }
+    .text-3xl { font-size: 1.875rem; line-height: 1.18; }
+    .text-4xl { font-size: 2.25rem; line-height: 1.12; }
+    .font-normal { font-weight: 400; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .leading-tight { line-height: 1.15; }
+    .leading-snug { line-height: 1.35; }
+    .leading-relaxed { line-height: 1.65; }
+    .tracking-wide { letter-spacing: 0.025em; }
+    .tracking-wider { letter-spacing: 0.05em; }
+    .tracking-widest { letter-spacing: 0.1em; }
+
+    .bg-\[var\(--background\,\#0b1317\)\] { background-color: var(--background); }
+    .bg-\[var\(--background\,\#0b1317\)\]\/95 { background-color: color-mix(in srgb, var(--background) 95%, transparent); }
+    .bg-\[var\(--content\,\#0e1920\)\] { background-color: var(--content); }
+    .border-\[var\(--border\,\#263c47\)\] { border-color: var(--border); }
+    .border-\[var\(--border\,\#2e4855\)\] { border-color: #2e4855; }
+    .border-\[var\(--card-border\,\#21343e\)\] { border-color: var(--card-border); }
+    .text-\[var\(--foreground\,\#ecf2f3\)\] { color: var(--foreground); }
+    .text-\[var\(--muted-foreground\,\#9ab0b6\)\] { color: var(--muted-foreground); }
+    .text-\[var\(--primary\,\#34d399\)\] { color: var(--success); }
+    .text-\[var\(--link\,\#7dd3fc\)\] { color: var(--link); }
+    .text-\[var\(--success\,\#6ee7b7\)\] { color: #6ee7b7; }
+    .text-\[var\(--warning\,\#fcd34d\)\] { color: #fcd34d; }
+    .text-\[var\(--chart-1\,\#7dd3fc\)\] { color: #7dd3fc; }
+    .text-\[var\(--chart-4\,\#fda4af\)\] { color: #fda4af; }
+    .hover\:text-\[var\(--foreground\,\#ecf2f3\)\]:hover { color: var(--foreground); }
+    .accent-\[var\(--chart-1\,\#38bdf8\)\] { accent-color: var(--chart-1); }
+    .accent-\[var\(--chart-4\,\#fb7185\)\] { accent-color: var(--chart-4); }
+    .accent-\[var\(--primary\,\#2dd4bf\)\] { accent-color: var(--primary); }
+    .accent-\[var\(--success\,\#34d399\)\] { accent-color: var(--success); }
+    .accent-\[var\(--warning\,\#fbbf24\)\] { accent-color: var(--warning); }
+
+    @media (min-width: 640px) {
+      .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .sm\:p-5 { padding: 1.25rem; }
+      .sm\:p-6 { padding: 1.5rem; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sm\:text-sm { font-size: 0.875rem; line-height: 1.55; }
+      .sm\:text-lg { font-size: 1.125rem; line-height: 1.55; }
+      .sm\:text-4xl { font-size: 2.25rem; line-height: 1.14; }
+      .sm\:text-5xl { font-size: 3rem; line-height: 1.08; }
+    }
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .md\:col-span-3 { grid-column: span 3 / span 3; }
+      .md\:col-span-4 { grid-column: span 4 / span 4; }
+      .md\:col-span-5 { grid-column: span 5 / span 5; }
+      .md\:col-span-8 { grid-column: span 8 / span 8; }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .lg\:col-span-1 { grid-column: span 1 / span 1; }
+      .lg\:col-span-5 { grid-column: span 5 / span 5; }
+      .lg\:col-span-7 { grid-column: span 7 / span 7; }
+      .lg\:text-6xl { font-size: 3.5rem; line-height: 1.06; }
+    }
+
+    .hidden { display: none !important; }
+    .nav-sep { color: var(--border); user-select: none; }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.62;
+    }
+    h1, h2, .serif {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      letter-spacing: -0.025em;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .math-block {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      overflow-x: auto;
+      background: var(--content, #0e1920);
+      border: 1px solid var(--border, #263c47);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .math-inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: max(12px, 0.9em);
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--content, #0e1920);
+      border: 1px solid var(--card-border, #21343e);
+      color: var(--code-foreground, var(--foreground, #ecf2f3));
+      white-space: nowrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .badge-theorem {
+      background: color-mix(in srgb, var(--chart-1, #38bdf8) 14%, transparent);
+      color: var(--chart-1, #7dd3fc);
+      border-color: color-mix(in srgb, var(--chart-1, #38bdf8) 40%, transparent);
+    }
+    .badge-paper {
+      background: color-mix(in srgb, var(--success, #34d399) 14%, transparent);
+      color: var(--success, #6ee7b7);
+      border-color: color-mix(in srgb, var(--success, #34d399) 40%, transparent);
+    }
+    .badge-biophys {
+      background: color-mix(in srgb, var(--warning, #fbbf24) 14%, transparent);
+      color: var(--warning, #fcd34d);
+      border-color: color-mix(in srgb, var(--warning, #fbbf24) 40%, transparent);
+    }
+    .badge-toy {
+      background: color-mix(in srgb, var(--chart-4, #fb7185) 14%, transparent);
+      color: var(--chart-4, #fda4af);
+      border-color: color-mix(in srgb, var(--chart-4, #fb7185) 40%, transparent);
+    }
+    .panel {
+      background: var(--card, #121f26);
+      border: 1px solid var(--border, #263c47);
+      border-radius: 14px;
+    }
+    .panel-soft {
+      background: var(--content, #0e1920);
+      border: 1px solid var(--card-border, #20333c);
+      border-radius: 10px;
+    }
+    .callout {
+      border-left: 3px solid var(--warning, #fbbf24);
+      background: color-mix(in srgb, var(--warning, #fbbf24) 9%, var(--card, #121f26));
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+    }
+    .callout-teal {
+      border-left: 3px solid var(--success, #34d399);
+      background: color-mix(in srgb, var(--success, #34d399) 9%, var(--card, #121f26));
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+    }
+    .nav-strip::-webkit-scrollbar { height: 4px; }
+    .nav-strip::-webkit-scrollbar-thumb { background: var(--border, #263c47); border-radius: 2px; }
+    .btn {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border, #2e4855);
+      background: var(--content, #0e1920);
+      color: var(--foreground, #ecf2f3);
+      cursor: pointer;
+      transition: background-color 120ms ease, border-color 120ms ease;
+    }
+    .btn:hover {
+      border-color: var(--primary, #34d399);
+      background: color-mix(in srgb, var(--primary, #34d399) 12%, var(--content, #0e1920));
+    }
+    .btn-active {
+      background: var(--primary, #2dd4bf);
+      color: var(--primary-foreground, #05201c);
+      border-color: var(--primary, #2dd4bf);
+    }
+    .btn-active:hover {
+      background: var(--primary, #2dd4bf);
+      opacity: 0.92;
+    }
+    .btn:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+      outline: 2px solid var(--warning, #fbbf24);
+      outline-offset: 2px;
+    }
+    input[type="range"] {
+      accent-color: var(--primary, #2dd4bf);
+      cursor: pointer;
+    }
+    canvas {
+      display: block;
+      max-width: 100%;
+      touch-action: none;
+    }
+    .section-anchor { scroll-margin-top: 72px; }
+    .tbl-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--card-border, #21343e);
+      text-align: left;
+      vertical-align: top;
+      font-size: 13px;
+    }
+    th {
+      font-weight: 700;
+      color: var(--muted-foreground, #9ab0b6);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .rank-1 {
+      background: color-mix(in srgb, var(--success, #34d399) 22%, transparent);
+      color: var(--foreground, #ecf2f3);
+      font-weight: 700;
+    }
+    .rank-2 {
+      background: color-mix(in srgb, var(--chart-1, #38bdf8) 18%, transparent);
+      font-weight: 600;
+    }
+    .rank-3 {
+      background: color-mix(in srgb, var(--warning, #fbbf24) 16%, transparent);
+    }
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 3px;
+      line-height: 1.15;
+    }
+    .frac > span:first-child {
+      border-bottom: 1px solid currentColor;
+      padding: 0 4px 1px;
+    }
+    .frac > span:last-child {
+      padding: 1px 4px 0;
+    }
+    .diagram-arrow {
+      cursor: pointer;
+      transition: opacity 140ms ease, stroke-width 140ms ease;
+    }
+    .diagram-arrow:hover {
+      opacity: 1 !important;
+    }
+    .row-highlight {
+      background: color-mix(in srgb, var(--primary, #2dd4bf) 10%, transparent);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background,#0b1317)] text-[var(--foreground,#ecf2f3)] antialiased m-0 p-0">
+
+  <!-- STICKY CHAPTER NAV -->
+  <nav aria-label="Explainer chapters" class="sticky top-0 z-30 border-b border-[var(--border,#263c47)] bg-[var(--background,#0b1317)]/95 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-12 flex items-center gap-4 overflow-x-auto whitespace-nowrap nav-strip text-xs font-semibold">
+      <a href="./" class="text-[var(--primary,#34d399)] shrink-0">← Alex K. Chen</a><a href="atlas-index.html" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">Atlas directory</a><a href="research-reviews.html" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">Reviews</a><span class="nav-sep shrink-0" aria-hidden="true">·</span><a href="#top" class="text-[var(--foreground,#ecf2f3)] shrink-0">Top</a>
+      <a href="#ch1-yoneda" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">1. Yoneda &amp; Identity</a>
+      <a href="#ch2-enriched" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">2. Metric Yoneda</a>
+      <a href="#ch3-laminar-field" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">3. Laminar Fields</a>
+      <a href="#ch4-jepa-duality" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">4. JEPA Duality</a>
+      <a href="#ch5-velocity" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">5. RNA Velocity</a>
+      <a href="#ch6-bridge" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">6. Schrödinger Bridges</a>
+      <a href="#ch7-synthesis" class="text-[var(--muted-foreground,#9ab0b6)] hover:text-[var(--foreground,#ecf2f3)] shrink-0">7. Rosetta Stone</a>
+    </div>
+  </nav>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-20 space-y-16">
+
+    <!-- HERO -->
+    <header class="space-y-8 border-b border-[var(--border,#263c47)] pb-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="text-xs font-bold uppercase tracking-widest text-[var(--primary,#34d399)]">
+            Interactive Visual Monograph · Category Theory × Spatial &amp; Dynamical Biology
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-normal leading-tight text-[var(--foreground,#ecf2f3)]">
+            Knowing the Inside Is Knowing the Outside
+          </h1>
+          <p class="text-base sm:text-lg text-[var(--muted-foreground,#9ab0b6)] leading-relaxed max-w-2xl">
+            Why a cryptic one-line tweet about the <strong>Yoneda Lemma</strong> secretly explains the exact geometry of
+            <strong>Laminar’s</strong> 22.2-billion-transcript tissue embedding fields, <strong>RNA velocity</strong> tangent jets,
+            and <strong>Schrödinger bridges</strong> across destructive biological snapshots — and precisely where that equivalence breaks.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="badge badge-theorem">Theorem</span>
+            <span class="badge badge-paper">Primary Paper · arXiv:2612.12003</span>
+            <span class="badge badge-biophys">Established Biophysics</span>
+            <span class="badge badge-toy">Synthesis &amp; Toy Simulation</span>
+          </div>
+        </div>
+
+        <!-- QUOTE DECODE CARD -->
+        <aside class="lg:col-span-5 panel p-5 space-y-4">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground,#9ab0b6)]">
+            Decoding the Thread in 30 Seconds
+          </div>
+          <div class="space-y-3 text-sm">
+            <div class="panel-soft p-3.5 space-y-1">
+              <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">@bvalosek · Dec 15</div>
+              <p class="serif text-lg leading-snug m-0 text-[var(--foreground,#ecf2f3)]">“knowing the inside of something is knowing the outside”</p>
+            </div>
+            <div class="panel-soft p-3.5 space-y-1">
+              <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">@syntacrobat · Dec 16</div>
+              <p class="mono text-base font-bold m-0 text-[var(--primary,#34d399)]">yoneda lemma</p>
+            </div>
+          </div>
+          <p class="text-sm text-[var(--muted-foreground,#9ab0b6)] m-0 leading-relaxed">
+            In biology, you almost never get to open a cell and inspect all of its internal state while keeping it alive.
+            You only observe <strong>arrows</strong>: which genes sit around it, which ligands perturb it, what it transcribes next,
+            and where a population flows between destructive snapshots. Yoneda’s lemma proves the exact mathematical condition under which
+            knowing <em>every</em> external relationship recovers the internal object up to unique isomorphism — no hidden essence left over.
+          </p>
+        </aside>
+      </div>
+
+      <!-- 4 KEY METRIC CARDS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="panel p-4 space-y-1">
+          <div class="text-xs font-semibold text-[var(--chart-1,#7dd3fc)] uppercase tracking-wide">Yoneda Bijection</div>
+          <div class="mono text-lg font-bold text-[var(--foreground,#ecf2f3)]">Nat(Hom(−,X), F) ≅ F(X)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">External probe transformations ⇄ internal state at <span class="math-inline">id<sub>X</sub></span></div>
+        </div>
+        <div class="panel p-4 space-y-1">
+          <div class="text-xs font-semibold text-[var(--success,#6ee7b7)] uppercase tracking-wide">Laminar v1 Corpus</div>
+          <div class="mono text-2xl font-bold text-[var(--foreground,#ecf2f3)]">22.2B RNA</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">632 iST sections · 96.8M cells · 13 organs · 76 public studies</div>
+        </div>
+        <div class="panel p-4 space-y-1">
+          <div class="text-xs font-semibold text-[var(--success,#6ee7b7)] uppercase tracking-wide">Frozen 7-Task Transfer</div>
+          <div class="mono text-2xl font-bold text-[var(--foreground,#ecf2f3)]">1.86 / 1674</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">Mean rank &amp; Elo (vs scGPT-spatial 5.43 / 1631); top 3 on all 7 tasks</div>
+        </div>
+        <div class="panel p-4 space-y-1">
+          <div class="text-xs font-semibold text-[var(--warning,#fcd34d)] uppercase tracking-wide">Doob’s Bridge Drift</div>
+          <div class="mono text-lg font-bold text-[var(--foreground,#ecf2f3)]">u*<sub>t</sub> = 2ε∇log φ<sub>t</sub>(x)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)]">Interior steering = gradient of future boundary expectations</div>
+        </div>
+      </div>
+
+      <div class="callout-teal text-sm">
+        <strong>Epistemic boundary note:</strong> Heidari et al. (<a href="https://arxiv.org/abs/2612.12003" target="_blank" rel="noopener" class="underline text-[var(--link,#7dd3fc)]">arXiv:2612.12003</a>, Dec 7, 2026) do <em>not</em> invoke category theory, RNA velocity, or Schrödinger bridges. Laminar v1 encodes static 2D imaging-based spatial transcriptomics (iST) point fields. The Yoneda lens unifying Laminar, velocity, and Schrödinger bridges is our mathematical synthesis, clearly separated from primary paper claims and theorem statements below.
+      </div>
+    </header>
+
+    <!-- CHAPTER 1: YONEDA LEMMA & IDENTITY TRICK -->
+    <section id="ch1-yoneda" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--chart-1,#7dd3fc)]">CHAPTER 01</span>
+          <span class="badge badge-theorem">Theorem</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">The Yoneda Lemma &amp; the Identity Trick</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Suppose you have a mathematical category <span class="math-inline">𝒞</span> (objects and composable arrows/probes) and an object
+          <span class="math-inline">X ∈ 𝒞</span>. Normally you think of <span class="math-inline">X</span> as a container with stuff inside it.
+          The <strong>Yoneda Lemma</strong> flips that: any functor <span class="math-inline">F : 𝒞<sup>op</sup> → Set</span> assigns to each probe object
+          <span class="math-inline">Y</span> a set of possible observations <span class="math-inline">F(Y)</span>.
+          A natural transformation <span class="math-inline">α : Hom(−, X) ⇒ F</span> is a <em>consistent rulebook</em> telling you what observation in
+          <span class="math-inline">F(Y)</span> results from every incoming arrow <span class="math-inline">f : Y → X</span>.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="math-block">
+          <div class="text-xs text-[var(--chart-1,#7dd3fc)] font-bold uppercase mb-1">The Yoneda Lemma (Covariant / Contravariant)</div>
+          <div>Nat(Hom<sub>𝒞</sub>(−, X), F) &nbsp;≅&nbsp; F(X)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            Forward map (evaluate at the identity arrow): &nbsp; α &nbsp;↦&nbsp; α<sub>X</sub>(id<sub>X</sub>) ∈ F(X)<br/>
+            Inverse map (propagate via naturality): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; x &nbsp;↦&nbsp; (f : Y → X &nbsp;↦&nbsp; F(f)(x))
+          </div>
+        </div>
+        <div class="math-block">
+          <div class="text-xs text-[var(--success,#6ee7b7)] font-bold uppercase mb-1">Corollary: The Yoneda Embedding (Set F = Hom(−, X′))</div>
+          <div>X ≅ X′ in 𝒞 &nbsp;⟺&nbsp; Hom<sub>𝒞</sub>(−, X) ≅ Hom<sub>𝒞</sub>(−, X′)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            The functor <strong>y</strong>(X) = Hom<sub>𝒞</sub>(−, X) is <em>fully faithful</em>.<br/>
+            Knowing all arrows into X (or out of X, by duality) determines X uniquely up to unique isomorphism — <em>zero internal loss</em>.
+          </div>
+        </div>
+      </div>
+
+      <p class="text-sm text-[var(--muted-foreground,#9ab0b6)] max-w-4xl">
+        <strong>Why is this the “identity trick”?</strong> Because the arrow <span class="math-inline">id<sub>X</sub> : X → X</span> does nothing — it simply asks “what is the canonical internal datum?”
+        Once you know <span class="math-inline">x = α<sub>X</sub>(id<sub>X</sub>)</span>, naturality forces every other probe <span class="math-inline">f : Y → X</span> to output <span class="math-inline">F(f)(x)</span>.
+        Equivalently, if someone hides <span class="math-inline">x</span> inside a black box (a living cell you cannot crack open without lysing it), observing <span class="math-inline">α<sub>Y</sub>(f)</span> across a <em>complete</em> family of probes <span class="math-inline">f</span> pins down <span class="math-inline">x</span> uniquely.
+        <strong>Drop too many probes</strong>, and two distinct internal states collapse to identical external readouts!
+      </p>
+
+      <!-- INTERACTIVE LAB 1 -->
+      <div class="panel p-4 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 1 · Interactive Yoneda Diagram &amp; Black-Box Probe</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Click any incoming probe arrow on the diagram to animate naturality <span class="math-inline">α<sub>Y</sub>(f) = F(f)(α<sub>X</sub>(id<sub>X</sub>))</span>, or switch to Black-Box mode and toggle incomplete probes.
+            </p>
+          </div>
+          <span class="badge badge-toy">Toy Simulation</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <div class="md:col-span-4 space-y-3">
+            <div>
+              <label for="yonedaLens" class="block text-xs font-semibold text-[var(--muted-foreground,#9ab0b6)] mb-1">Domain lens</label>
+              <select id="yonedaLens" class="w-full rounded-lg border border-[var(--border,#2e4855)] bg-[var(--content,#0e1920)] text-[var(--foreground,#ecf2f3)] px-3 py-2 text-sm">
+                <option value="category">Pure Category (Sets &amp; Arrows)</option>
+                <option value="signaling">Cell Signaling (Ligand Probes → State)</option>
+                <option value="spatial">Spatial Transcriptomics (Context Crops → Latent)</option>
+              </select>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-[var(--muted-foreground,#9ab0b6)]">Internal state x* = α<sub>X</sub>(id<sub>X</sub>) ∈ F(X)</div>
+              <div class="flex flex-wrap gap-2" id="yonedaStateBtns">
+                <button type="button" id="yonedaState0" class="btn btn-active" data-state="0">State 0</button>
+                <button type="button" id="yonedaState1" class="btn" data-state="1">State 1</button>
+                <button type="button" id="yonedaState2" class="btn" data-state="2">State 2</button>
+              </div>
+              <button type="button" id="yonedaMysteryBtn" class="btn w-full mt-1">Hide Inside (Mystery Black-Box Mode)</button>
+            </div>
+
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer text-xs">
+              <input id="yonedaPartialToggle" type="checkbox" class="mt-0.5 accent-[var(--warning,#fbbf24)]" />
+              <span>
+                <strong class="block text-[var(--warning,#fcd34d)]">Restrict Probes (Incomplete Assay)</strong>
+                <span class="text-[var(--muted-foreground,#9ab0b6)]">Disable discriminating probes B &amp; D. Two distinct internal states become indistinguishable from the outside!</span>
+              </span>
+            </label>
+
+            <div id="yonedaMysteryPanel" class="hidden panel-soft p-3 space-y-2 text-xs">
+              <div class="font-bold text-[var(--foreground,#ecf2f3)]">Deduce the hidden state from outside readouts:</div>
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" class="btn text-xs py-1 px-2" data-guess="0" id="yonedaGuess0">Guess 0</button>
+                <button type="button" class="btn text-xs py-1 px-2" data-guess="1" id="yonedaGuess1">Guess 1</button>
+                <button type="button" class="btn text-xs py-1 px-2" data-guess="2" id="yonedaGuess2">Guess 2</button>
+                <button type="button" class="btn text-xs py-1 px-2" id="yonedaRevealBtn">Reveal</button>
+              </div>
+              <div id="yonedaGuessFeedback" class="text-[var(--muted-foreground,#9ab0b6)]"></div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="panel-soft p-2.5">
+                <div class="text-[var(--muted-foreground,#9ab0b6)]">|F(X)| / |Nat|</div>
+                <div id="yonedaCardReadout" class="mono font-bold text-base text-[var(--foreground,#ecf2f3)]">3 / 3</div>
+              </div>
+              <div class="panel-soft p-2.5">
+                <div class="text-[var(--muted-foreground,#9ab0b6)]">α<sub>X</sub>(id<sub>X</sub>)</div>
+                <div id="yonedaIdReadout" class="mono font-bold text-sm text-[var(--primary,#34d399)]">s₀</div>
+              </div>
+              <div class="panel-soft p-2.5 col-span-2">
+                <div class="text-[var(--muted-foreground,#9ab0b6)]">Identifiability</div>
+                <div id="yonedaIdentReadout" class="mono font-bold text-sm text-[var(--success,#6ee7b7)]">Exact Bijection (Full Probes)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-8 space-y-3">
+            <div class="panel-soft p-2 overflow-x-auto">
+              <svg id="yonedaSvg" viewBox="0 0 680 340" class="w-full h-auto min-w-[500px]" role="img" aria-label="Interactive Yoneda commutative diagram with objects A, B, C, D probing X">
+                <defs>
+                  <marker id="yArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                  </marker>
+                </defs>
+                <!-- Background labels -->
+                <text x="20" y="26" fill="var(--muted-foreground,#9ab0b6)" font-size="12" font-weight="700">EXTERNAL PROBES (Category 𝒞)</text>
+                <text x="410" y="26" fill="var(--muted-foreground,#9ab0b6)" font-size="12" font-weight="700">OBSERVED READOUTS α_Y(f) ∈ F(Y)</text>
+                <line x1="390" y1="16" x2="390" y2="324" stroke="var(--card-border,#21343e)" stroke-dasharray="5 5" stroke-width="1.2" />
+
+                <!-- Arrows populated dynamically by JS -->
+                <g id="yonedaEdges"></g>
+                <g id="yonedaNodes"></g>
+                <g id="yonedaReadoutTable"></g>
+              </svg>
+            </div>
+            <div id="yonedaTraceBar" class="panel-soft p-3 text-xs mono text-[var(--muted-foreground,#9ab0b6)]">
+              Click any arrow f : Y → X (left) to trace α<sub>Y</sub>(f) = F(f)(α<sub>X</sub>(id<sub>X</sub>)).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: ENRICHED METRIC & HYPERSPHERICAL YONEDA -->
+    <section id="ch2-enriched" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--chart-1,#7dd3fc)]">CHAPTER 02</span>
+          <span class="badge badge-theorem">Theorem · Lawvere (1973)</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">Enriched Metric &amp; Hyperspherical Yoneda</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Biology doesn’t live in yes/no arrows — it lives in <strong>distances, probabilities, and cosine similarities</strong>.
+          In Lawvere’s <strong>[0, ∞]-enriched category theory</strong>, the “arrows” between two cell states are their non-negative distance
+          <span class="math-inline">C(x, y) = d(x, y)</span>, and composition is literally the triangle inequality
+          <span class="math-inline">d(x, y) + d(y, z) ≥ d(x, z)</span>.
+          The enriched Yoneda embedding maps each state to its <em>distance profile to every other state</em> — and it is an <strong>exact isometry</strong>.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="math-block">
+          <div class="text-xs text-[var(--chart-1,#7dd3fc)] font-bold uppercase mb-1">Lawvere [0, ∞]-Enriched Yoneda Embedding</div>
+          <div>x &nbsp;↦&nbsp; d(−, x) &nbsp;∈&nbsp; [0, ∞]<sup>𝒞<sup>op</sup></sup></div>
+          <div class="mt-1">d(x, x′) &nbsp;=&nbsp; sup<sub>z ∈ 𝒞</sub> | d(z, x) − d(z, x′) |</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            Every metric space embeds isometrically into its own space of relational distance functions (Kuratowski / metric Yoneda).
+          </div>
+        </div>
+        <div class="math-block">
+          <div class="text-xs text-[var(--success,#6ee7b7)] font-bold uppercase mb-1">Hyperspherical Inner-Product Yoneda (on 𝕊<sup>d−1</sup>)</div>
+          <div>z &nbsp;↦&nbsp; ( u ↦ u<sup>⊤</sup>z ) &nbsp;&nbsp;∀ u ∈ 𝕊<sup>d−1</sup></div>
+          <div class="mt-1">∀ u, u<sup>⊤</sup>z<sub>1</sub> = u<sup>⊤</sup>z<sub>2</sub> &nbsp;⟹&nbsp; z<sub>1</sub> = z<sub>2</sub></div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            A unit vector on the hypersphere (like Laminar’s <span class="math-inline">Φ(A) ∈ 𝕊<sup>1023</sup></span>) is unchanged in relational geometry under any orthogonal rotation <span class="math-inline">Q ∈ O(d)</span>, unlike 2D UMAP/t-SNE distortions.
+          </div>
+        </div>
+      </div>
+
+      <div class="panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 2 · Drag the Cell: Coordinate-Free Reconstruction from Anchor Relations</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Drag the emerald cell <strong>x</strong> on the left. Only its distances to the <strong>M</strong> anchor landmarks are given to the solver reconstructing <strong>x̂</strong>.
+              Try <strong>M = 1</strong> (circle ambiguity), <strong>M = 2</strong> (mirror twin), and <strong>M ≥ 3</strong> (unique lock-in).
+            </p>
+          </div>
+          <span class="badge badge-toy">Toy Simulation</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Anchor Landmarks (M)</span><output id="anchorCountOut" class="mono text-[var(--primary,#34d399)]">5</output></span>
+            <input id="anchorCount" type="range" min="1" max="10" step="1" value="5" class="w-full" />
+          </label>
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Assay Distance Noise (σ)</span><output id="anchorNoiseOut" class="mono text-[var(--warning,#fcd34d)]">0.00</output></span>
+            <input id="anchorNoise" type="range" min="0" max="0.25" step="0.01" value="0" class="w-full" />
+          </label>
+          <div class="flex items-end gap-2">
+            <button type="button" id="rotateBasisBtn" class="btn flex-1">Rotate / Warp Coordinates</button>
+            <button type="button" id="resetAnchorBtn" class="btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-7 panel-soft p-2">
+            <canvas id="metricCanvas" class="w-full rounded-lg" style="height:310px;"></canvas>
+          </div>
+          <div class="lg:col-span-5 panel-soft p-2">
+            <canvas id="metricProfileCanvas" class="w-full rounded-lg" style="height:310px;"></canvas>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Raw Coords (x₁, x₂)</div>
+            <div id="metricRawCoords" class="mono font-bold text-sm mt-0.5">(0.20, 0.15)</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Basis Rotation Angle</div>
+            <div id="metricRotAngle" class="mono font-bold text-sm mt-0.5">0°</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Profile Drift ||d − d<sub>rot</sub>||</div>
+            <div id="metricRotDrift" class="mono font-bold text-sm text-[var(--success,#6ee7b7)] mt-0.5">0.0000</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Reconstruction Status</div>
+            <div id="metricReconStatus" class="mono font-bold text-sm text-[var(--success,#6ee7b7)] mt-0.5">Locked (M ≥ 3)</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-xs text-[var(--muted-foreground,#9ab0b6)]">
+        <strong>Connection to single-cell geometry:</strong> This is why non-linear 2D projections (UMAP/t-SNE) break optimal transport and Wasserstein distances — they distort global <span class="math-inline">d(x, y)</span> — whereas PCA, k-NN graph geodesics, and normalized hyperspherical representations preserve the enriched Yoneda profile across visualizations. It also echoes the <em>Indra Representation Hypothesis</em> (NeurIPS 2025 / arXiv:2604.04496), which explicitly instantiates the V-enriched Yoneda embedding via angular distances to align foundation models without joint training.
+      </p>
+    </section>
+
+    <!-- CHAPTER 3: LAMINAR TISSUE EMBEDDING FIELDS -->
+    <section id="ch3-laminar-field" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--success,#6ee7b7)]">CHAPTER 03</span>
+          <span class="badge badge-paper">Primary Paper · arXiv:2612.12003</span>
+          <span class="badge badge-toy">Yoneda Synthesis</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">Laminar: Deferring “What Is Inside” to Query Time</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Imaging-based spatial transcriptomics (iST) measures up to a billion individual RNA molecules in a single tissue section — each with gene identity <span class="math-inline">g<sub>i</sub></span> and sub-micrometer position <span class="math-inline">p<sub>i</sub></span>.
+          Previous spatial foundation models pre-pool transcripts into <strong>fixed cells</strong> (scGPT-spatial, Nicheformer, UCE) or <strong>fixed cell neighborhoods</strong> (TERRA, Novae) before encoding — hard-coding the boundary between inside and outside.
+          <strong>Laminar</strong> (Heidari, Tinati, Jin, Balazadeh-Meresht, Calafato, Stegle &amp; Gerstung, Dec 2026) keeps every transcript separate, gives it a contextual unit vector <span class="math-inline">z<sub>i</sub> ∈ 𝕊<sup>1023</sup></span> shaped by its entire multiscale outside, and lets you sum-and-normalize <em>any</em> region at query time.
+        </p>
+      </div>
+
+      <!-- ARCHITECTURE PIPELINE (EQ 1-6) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="panel p-4 space-y-2">
+          <div class="mono text-xs font-bold text-[var(--chart-1,#7dd3fc)]">STAGE 1 · LOCAL INSIDE (Eq. 4)</div>
+          <h3 class="text-base font-bold m-0">Radius-Capped k-NN Molecular Graph</h3>
+          <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0">
+            Each transcript <span class="math-inline">(p<sub>i</sub>, g<sub>i</sub>)</span> connects to at most <span class="math-inline">k<sub>nn</sub></span> molecules within physical radius <span class="math-inline">r<sub>0</sub></span>. Residual GATv2 layers compute <span class="math-inline">h<sub>i</sub></span>, concatenated with the raw gene embedding <span class="math-inline">x<sub>i</sub></span>: <span class="math-inline">u<sub>i</sub> = [W<sub>h</sub>h<sub>i</sub> ∥ W<sub>x</sub>x<sub>i</sub>]</span>.
+          </p>
+        </div>
+        <div class="panel p-4 space-y-2">
+          <div class="mono text-xs font-bold text-[var(--warning,#fcd34d)]">STAGE 2 · MULTISCALE OUTSIDE (Eq. 5)</div>
+          <h3 class="text-base font-bold m-0">Bottom-Up Quadtree + 3×3 NAT</h3>
+          <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0">
+            Tiles double in width (<span class="math-inline">s<sub>ℓ</sub> = 2<sup>ℓ</sup>s<sub>0</sub></span>). Pooling by Multihead Attention (<span class="math-inline">PMA<sub>K</sub></span>) compresses each tile into <span class="math-inline">K</span> tokens, followed by lateral <strong>3×3 Neighborhood Attention (NAT)</strong> across rigid tile borders so context propagates smoothly at linear <span class="math-inline">O(N<sub>𝒳</sub>)</span> cost.
+          </p>
+        </div>
+        <div class="panel p-4 space-y-2">
+          <div class="mono text-xs font-bold text-[var(--success,#6ee7b7)]">STAGE 3 · COMPOSED FIELD (Eq. 3 &amp; 6)</div>
+          <h3 class="text-base font-bold m-0">Top-Down Readout &amp; Additive Field</h3>
+          <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0">
+            Cross-attention pulls multi-scale tokens <span class="math-inline">c<sub>i</sub></span> back down to transcript <span class="math-inline">i</span>:
+            <span class="math-inline">v<sub>i</sub> = W<sub>r</sub>u<sub>i</sub> + W<sub>o</sub>c<sub>i</sub></span>, <span class="math-inline">z<sub>i</sub> = v<sub>i</sub>/‖v<sub>i</sub>‖<sub>2</sub> ∈ 𝕊<sup>d−1</sup></span>.
+            No cell masks, no H&amp;E images, 95.1M params, 37,707 transcripts/s (11.1 GB median GPU RAM).
+          </p>
+        </div>
+      </div>
+
+      <div class="math-block">
+        <div class="text-xs text-[var(--success,#6ee7b7)] font-bold uppercase mb-1">Exact Compositional Hyperspherical Readout — Heidari et al. (2026), Eq. (3)</div>
+        <div>S<sub>𝒳</sub>(A) = ∑<sub>i : p<sub>i</sub> ∈ A</sub> z<sub>i</sub> , &nbsp;&nbsp; Φ<sub>𝒳</sub>(A) = S<sub>𝒳</sub>(A) / ‖S<sub>𝒳</sub>(A)‖<sub>2</sub> ∈ 𝕊<sup>d−1</sup> , &nbsp;&nbsp; R<sub>𝒳</sub>(A) = ‖S<sub>𝒳</sub>(A)‖<sub>2</sub> / n<sub>𝒳</sub>(A) ∈ [0, 1]</div>
+        <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+          <strong>Disjoint additivity (additive presheaf / vector measure):</strong> For disjoint regions A ∩ B = ∅, &nbsp;
+          <span class="text-[var(--foreground,#ecf2f3)] font-semibold">S<sub>𝒳</sub>(A ∪ B) = S<sub>𝒳</sub>(A) + S<sub>𝒳</sub>(B)</span> &amp;
+          <span class="text-[var(--foreground,#ecf2f3)] font-semibold">n<sub>𝒳</sub>(A ∪ B) = n<sub>𝒳</sub>(A) + n<sub>𝒳</sub>(B)</span>.
+          Reading a region purely by position matches segmented-cell readout to within <strong>0.006</strong> across the benchmark — zero re-encoding.
+        </div>
+      </div>
+
+      <!-- LAB 3A: QUERY-TIME TISSUE EMBEDDING FIELD -->
+      <div class="panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 3A · Query-Time Tissue Embedding Field &amp; Disjoint Union Verification</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Click or drag on the left synthetic tissue section (~1,200 transcripts, 4 compartments) to query <em>any</em> scale without re-encoding.
+              Toggle <strong>Disjoint Union A ∪ B</strong> to place a second disc B and verify <span class="math-inline">S(A∪B) = S(A) + S(B)</span> to floating-point precision.
+            </p>
+          </div>
+          <span class="badge badge-toy">Synthetic Illustrative Tissue Field</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end text-xs">
+          <label class="md:col-span-5 space-y-1">
+            <span class="flex justify-between font-semibold">
+              <span>Query Support Radius (r)</span>
+              <output id="queryRadiusOut" class="mono text-[var(--primary,#34d399)]">28 µm (cell pair / small niche)</output>
+            </span>
+            <input id="queryRadius" type="range" min="4" max="150" step="2" value="28" class="w-full" />
+          </label>
+          <div class="md:col-span-4 flex flex-wrap gap-2">
+            <button type="button" class="btn text-xs py-1.5 px-2.5" id="radSubBtn" data-rad="8">Subcell 8 µm</button>
+            <button type="button" class="btn text-xs py-1.5 px-2.5" id="radCellBtn" data-rad="16">Cell 16 µm</button>
+            <button type="button" class="btn text-xs py-1.5 px-2.5" id="radNicheBtn" data-rad="55">Niche 55 µm</button>
+            <button type="button" class="btn text-xs py-1.5 px-2.5" id="radCoreBtn" data-rad="130">Core 130 µm</button>
+          </div>
+          <label class="md:col-span-3 flex items-center gap-2 panel-soft p-2.5 cursor-pointer">
+            <input id="unionModeToggle" type="checkbox" class="accent-[var(--chart-1,#38bdf8)]" />
+            <span class="font-semibold text-[var(--chart-1,#7dd3fc)]">Disjoint Union A ∪ B</span>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="panel-soft p-2 space-y-1.5">
+            <div class="flex items-center justify-between px-1 text-xs">
+              <strong id="fieldLeftLabel">Transcript Field (RGB = contextual embedding dir.)</strong>
+              <span class="text-[var(--muted-foreground,#9ab0b6)]" id="fieldDragHint">Drag to move Region A</span>
+            </div>
+            <canvas id="laminarTissueCanvas" class="w-full rounded-lg cursor-crosshair" style="height:310px;"></canvas>
+            <div class="flex flex-wrap gap-3 px-1 text-xs text-[var(--muted-foreground,#9ab0b6)]">
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-full inline-block" style="background:#38bdf8;"></i>Tumor Core</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-full inline-block" style="background:#fb7185;"></i>Invasive Margin</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-full inline-block" style="background:#fbbf24;"></i>CAF Stroma</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-2.5 h-2.5 rounded-full inline-block" style="background:#34d399;"></i>Lymphoid Niche</span>
+            </div>
+          </div>
+          <div class="panel-soft p-2 space-y-1.5">
+            <div class="flex items-center justify-between px-1 text-xs">
+              <strong>Cosine Similarity to Query: Φ(bin)<sup>⊤</sup> Φ(query)</strong>
+              <span class="mono text-[var(--muted-foreground,#9ab0b6)]">20 µm bins · −1 to +1</span>
+            </div>
+            <canvas id="laminarCosCanvas" class="w-full rounded-lg" style="height:310px;"></canvas>
+            <div class="flex items-center gap-2 px-1 text-xs text-[var(--muted-foreground,#9ab0b6)]">
+              <span>−1.0</span>
+              <div class="h-2.5 flex-1 rounded" style="background:linear-gradient(90deg,#1e3a5f,#334155,#fbbf24,#34d399);"></div>
+              <span>+1.0 (aligned)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Transcripts n<sub>𝒳</sub>(query)</div>
+            <div id="lfCountOut" class="mono font-bold text-base mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Coherence R<sub>𝒳</sub>(query)</div>
+            <div id="lfCoherenceOut" class="mono font-bold text-base text-[var(--primary,#34d399)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Dominant Compartment</div>
+            <div id="lfDomOut" class="mono font-bold text-sm mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">‖(S(A)+S(B)) − S(A∪B)‖₂</div>
+            <div id="lfAddErrOut" class="mono font-bold text-base text-[var(--success,#6ee7b7)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5 col-span-2 lg:col-span-1">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Query Re-Encode Cost</div>
+            <div id="lfLatencyOut" class="mono font-bold text-sm text-[var(--chart-1,#7dd3fc)] mt-0.5">0 passes (sum only)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LAB 3B: VERIFIED TABLE 1 BENCHMARK EXPLORER -->
+      <div class="panel p-4 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 3B · Why Deferring the Unit Matters: Exact Table 1 Cross-Scale Benchmarks</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Exact median scores across held-out sections (single-hidden-layer probe, frozen encoders). Notice the Yoneda lesson:
+              <strong>models committed to one object scale collapse at other scales.</strong> Every comparator ranks 12th or lower on at least one task; Laminar is top 3 on all seven.
+            </p>
+          </div>
+          <span class="badge badge-paper">Heidari et al. (2026) · Table 1</span>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="benchFilterBar">
+          <button type="button" class="btn btn-active text-xs" data-group="all" id="bfAll">All 15 Methods</button>
+          <button type="button" class="btn text-xs" data-group="field" id="bfField">Transcript Field (Laminar)</button>
+          <button type="button" class="btn text-xs" data-group="cell" id="bfCell">Cell-Pretrained</button>
+          <button type="button" class="btn text-xs" data-group="niche" id="bfNiche">Neighborhood-Pretrained</button>
+          <button type="button" class="btn text-xs" data-group="baseline" id="bfBase">In-Domain / Baselines</button>
+        </div>
+
+        <!-- SCALE COLLAPSE SLOPE CHART (SVG) -->
+        <div class="panel-soft p-3 overflow-x-auto">
+          <div class="text-xs font-semibold text-[var(--muted-foreground,#9ab0b6)] mb-2">
+            Mean Rank by Physical Scale (1 = best, 15 = worst) — Pretraining on fixed units locks in a single scale
+          </div>
+          <svg id="benchSlopeSvg" viewBox="0 0 700 220" class="w-full h-auto min-w-[500px]" role="img" aria-label="Mean rank across cell, multicellular, and tissue-core scales from Laminar Table 1"></svg>
+        </div>
+
+        <div class="tbl-wrap">
+          <table id="benchTable">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Pretrain Unit</th>
+                <th>Cell Type</th>
+                <th>Gene Imp.</th>
+                <th>Path. Region</th>
+                <th>Region Comp.*</th>
+                <th>Breast Niche</th>
+                <th>WHO Grade</th>
+                <th>Meth. Sub.</th>
+                <th>Mean Rank ↓</th>
+                <th>Elo ↑</th>
+              </tr>
+            </thead>
+            <tbody id="benchTbody"></tbody>
+          </table>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0">
+          *<strong>Paper caveat:</strong> Heidari et al. note that <em>region composition</em> (200 µm tiles, cosine similarity) remains a diagnostic of spatial smoothness because copying the surrounding ring achieves <strong>.963</strong>. Laminar retains best mean rank even without region composition, in all <strong>64/64</strong> subsets of 4+ tasks, under linear and early-stopped MLP probes, and with donors held out.
+          On the cell, multicellular, and tissue-core scales, Laminar’s mean ranks are <strong>2.50 / 2.00 / 1.00</strong> vs scGPT-spatial’s <strong>1.00 / 5.67 / 9.50</strong>.
+          (BANKSY evaluated on 6 tasks; <code>–</code> on gene imputation. Shaded cells = 1st, 2nd, 3rd in column.)
+        </p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: JEPA + ABUNDANCE DUALITY -->
+    <section id="ch4-jepa-duality" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--success,#6ee7b7)]">CHAPTER 04</span>
+          <span class="badge badge-paper">Primary Paper · Eq. (7)–(8) &amp; Fig. 6</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">Multi-Scale JEPA + Abundance Heads: Bidirectional Inside ↔ Outside</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Look closely at Laminar’s loss function (Eq. 7). It literally enforces <strong>both directions of the Yoneda equivalence</strong> at once — plus an anti-collapse term so the embedding functor remains faithful instead of crushing every tissue onto one constant pole.
+        </p>
+      </div>
+
+      <div class="math-block">
+        <div class="text-xs text-[var(--success,#6ee7b7)] font-bold uppercase mb-1">Laminar Pretraining Objective — Heidari et al. (2026), Eq. (7) &amp; Eq. (8)</div>
+        <div>
+          ℒ &nbsp;=&nbsp;
+          <span class="text-[var(--chart-1,#7dd3fc)] font-bold">(ℒ<sub>pred</sub> + λ<sub>field</sub> ℒ<sub>field</sub>)</span>
+          &nbsp;+&nbsp;
+          <span class="text-[var(--chart-4,#fda4af)] font-bold">λ<sub>iso</sub> ℒ<sub>iso</sub></span>
+          &nbsp;+&nbsp;
+          <span class="text-[var(--warning,#fcd34d)] font-bold">(λ<sub>counts</sub> ℒ<sub>counts</sub> + λ<sub>ctx</sub> ℒ<sub>ctx</sub>)</span>
+          &nbsp;+&nbsp; ℒ<sub>aux</sub>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2 grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div>
+            <strong class="text-[var(--chart-1,#7dd3fc)]">Outside → Inside (JEPA)</strong><br/>
+            Mask rectangles or full genes. Online encoder <span class="math-inline">E<sub>θ</sub>(𝒳<sup>v</sup>)</span> + predictor <span class="math-inline">P<sub>ϕ</sub></span> recover EMA target directions <span class="math-inline">y<sub>A</sub> = sg(S<sub>A</sub><sup>ξ</sup>/‖S<sub>A</sub><sup>ξ</sup>‖)</span> across scales (<span class="math-inline">ℒ<sub>pred</sub></span>) and directly on deployed transcript sums (<span class="math-inline">ℒ<sub>field</sub></span>).
+          </div>
+          <div>
+            <strong class="text-[var(--chart-4,#fda4af)]">Faithfulness (Anti-Collapse)</strong><br/>
+            <span class="math-inline">ℒ<sub>iso</sub> = ∑<sub>v</sub> (‖φ̄<sub>v</sub>‖₂² + λ<sub>mom</sub> ‖M<sub>v</sub> − I<sub>d</sub>/d‖<sub>F</sub>²)</span><br/>
+            Prevents the degenerate constant functor (all vectors pointing to one pole). Forces full spread across 𝕊<sup>d−1</sup>.
+          </div>
+          <div>
+            <strong class="text-[var(--warning,#fcd34d)]">Inside → Outside (Abundance)</strong><br/>
+            From a finest tile’s mean embedding, normalized CE heads predict <em>local</em> pre-mask gene proportions (<span class="math-inline">ℒ<sub>counts</sub></span>) AND proportions of its <strong>enclosing coarser regions at two larger scales</strong> (<span class="math-inline">ℒ<sub>ctx</sub></span>).
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE LAB 4: JEPA ABLATION & HYPERSPHERE COLLAPSE -->
+      <div class="panel p-4 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 4 · Toggle Components: Hypersphere Collapse &amp; Exact Fig. 6 Ablations</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Left sphere simulates regional embeddings on 𝕊² reacting live as you disable loss terms. Right bars display the <strong>exact empirical drops</strong> measured by Heidari et al. at 10k steps (and 18k verification) against matched 95.1M-param controls.
+            </p>
+          </div>
+          <span class="badge badge-paper">Fig. 6 Data</span>
+          <span class="badge badge-toy">Sphere Toy</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 space-y-2.5 text-xs">
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer">
+              <input id="jepaIsoToggle" type="checkbox" checked class="mt-0.5 accent-[var(--chart-4,#fb7185)]" />
+              <span><strong class="text-[var(--chart-4,#fda4af)] block">ℒ<sub>iso</sub> · Isotropic Anti-Collapse</strong><span class="text-[var(--muted-foreground,#9ab0b6)]">Disable to watch pole collapse on 𝕊²: embeddings remain consistent yet become unfaithful (erank → 1).</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer">
+              <input id="jepaCountsToggle" type="checkbox" checked class="mt-0.5 accent-[var(--warning,#fbbf24)]" />
+              <span><strong class="text-[var(--warning,#fcd34d)] block">ℒ<sub>counts</sub> + ℒ<sub>ctx</sub> · Abundance Heads</strong><span class="text-[var(--muted-foreground,#9ab0b6)]">Removes inside→outside molecular grounding. WHO grade drops −.183 (10k); combined Z = −3.49, p = .002 (18k).</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer">
+              <input id="jepaPredToggle" type="checkbox" checked class="mt-0.5 accent-[var(--chart-1,#38bdf8)]" />
+              <span><strong class="text-[var(--chart-1,#7dd3fc)] block">ℒ<sub>pred</sub> + ℒ<sub>field</sub> · Multi-Scale JEPA</strong><span class="text-[var(--muted-foreground,#9ab0b6)]">Links corrupted outside context to target regional directions across hierarchy levels.</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer">
+              <input id="jepaHierToggle" type="checkbox" checked class="mt-0.5 accent-[var(--success,#34d399)]" />
+              <span><strong class="text-[var(--success,#6ee7b7)] block">Quadtree Hierarchy (vs Flat ViT / Graph-Only)</strong><span class="text-[var(--muted-foreground,#9ab0b6)]">Flat ViT drops WHO grade −.180; graph-only drops pathology region &amp; region comp. −.022 each.</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 panel-soft p-3 cursor-pointer">
+              <input id="jepaReadoutToggle" type="checkbox" checked class="mt-0.5 accent-[var(--primary,#2dd4bf)]" />
+              <span><strong class="text-[var(--primary,#34d399)] block">Transcript Readout (vs Tile Tokens)</strong><span class="text-[var(--muted-foreground,#9ab0b6)]">Replacing transcript-level vectors with tile tokens loses −.109 on cell type and −.116 on WHO grade.</span></span>
+            </label>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="panel-soft p-2 space-y-1">
+                <div class="text-xs font-semibold px-1">Simulated Regional Vectors on 𝕊²</div>
+                <canvas id="jepaSphereCanvas" class="w-full rounded-lg" style="height:245px;"></canvas>
+                <div class="grid grid-cols-2 gap-2 px-1 text-xs mono">
+                  <div>erank: <strong id="jepaErank" class="text-[var(--success,#6ee7b7)]">2.92 / 3.0</strong></div>
+                  <div>‖φ̄‖₂: <strong id="jepaMeanNorm" class="text-[var(--success,#6ee7b7)]">0.05</strong></div>
+                </div>
+              </div>
+              <div class="panel-soft p-3 flex flex-col justify-between space-y-2">
+                <div class="text-xs font-semibold">Exact Largest Significant Losses (Fig. 6b, 10k steps)</div>
+                <div id="jepaAblationBars" class="space-y-2.5 text-xs"></div>
+                <div id="jepaStatusNote" class="text-xs text-[var(--muted-foreground,#9ab0b6)] border-t border-[var(--card-border,#21343e)] pt-2"></div>
+              </div>
+            </div>
+            <div class="panel-soft p-3 text-xs text-[var(--muted-foreground,#9ab0b6)]">
+              <strong class="text-[var(--foreground,#ecf2f3)]">Architectural independence check (Fig. 7, 30k steps):</strong>
+              Holding the objectives, data, molecular graph, and transcript readout fixed and swapping Laminar’s NAT block for <strong>PTv3</strong>, <strong>OctFormer</strong>, or <strong>Erwin</strong> (within 3% parameter count) still produces tissue embedding fields that beat <em>every</em> published method by Elo — with Laminar’s local-to-global NAT highest.
+              Also note a subtle JEPA caveat in recent 2026 theory: pure self-predictive JEPA can discard fast task-relevant states when slow background structure dominates — which is partly why Laminar’s molecular abundance heads (<span class="math-inline">ℒ<sub>counts</sub>, ℒ<sub>ctx</sub></span>) and shuffling-gene drop (<span class="math-inline">Z = −2.98, p = .006</span>) are so crucial!
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: RNA VELOCITY AS INTERNAL 1-JETS -->
+    <section id="ch5-velocity" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--warning,#fcd34d)]">CHAPTER 05</span>
+          <span class="badge badge-biophys">Established Biophysics · La Manno 2018 / Bergen 2020</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">RNA Velocity: Reading an Internal 1-Jet Through Its Outgoing Arrows</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Laminar gives you a <em>static</em> snapshot of tissue space. What about <strong>infinitesimal time</strong>?
+          RNA velocity infers each cell’s instantaneous transcriptional derivative <span class="math-inline">v<sub>i</sub> = ds/dt</span> from the ratio of unspliced pre-mRNA (<span class="math-inline">u</span>) to spliced mature mRNA (<span class="math-inline">s</span>).
+          Geometrically, a tangent vector is a <strong>1-jet</strong> (<span class="math-inline">Spec ℝ[ε]/(ε²) → M</span>) living inside the cell.
+          Operationally, downstream tools turn that internal vector into <strong>outgoing relational arrows</strong> — transition probabilities <span class="math-inline">P<sub>ij</sub></span> and velocity-aware optimal transport costs.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="math-block">
+          <div class="text-xs text-[var(--warning,#fcd34d)] font-bold uppercase mb-1">Splicing Kinetics (Internal Tangent Vector)</div>
+          <div>du/dt = α(t) − βu , &nbsp;&nbsp; ds/dt = βu − γs = v<sub>i</sub></div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            Steady state (<span class="math-inline">v = 0</span>) lies on the line <span class="math-inline">u = (γ/β) s</span>.<br/>
+            Above the line → excess unspliced RNA → <strong>induction (v &gt; 0)</strong>.<br/>
+            Below the line → deficit of unspliced RNA → <strong>repression (v &lt; 0)</strong>.
+          </div>
+        </div>
+        <div class="math-block">
+          <div class="text-xs text-[var(--chart-1,#7dd3fc)] font-bold uppercase mb-1">Relational Kernel &amp; Velocity-Aware OT Cost</div>
+          <div>P<sub>ij</sub> ∝ exp( cos(x<sub>j</sub> − x<sub>i</sub>, v<sub>i</sub>) / σ )</div>
+          <div>c(x<sub>i</sub>, x<sub>j</sub>) = ‖x<sub>i</sub> − x<sub>j</sub>‖₂² + λ (1 − cos(v<sub>i</sub>, v<sub>j</sub>))</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            Instead of asking “what is v<sub>i</sub> in raw 20,000-gene coordinates?”, the kernel evaluates how v<sub>i</sub> aligns with every neighbor transition <span class="math-inline">x<sub>i</sub> → x<sub>j</sub></span>.
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE LAB 5 -->
+      <div class="panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 5 · Splicing Phase Portrait → Outgoing Relational Transition Kernel</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Drag the cell dot in the left <strong>(s, u)</strong> phase portrait to change its internal velocity <span class="math-inline">v<sub>i</sub></span> and watch the outgoing <span class="math-inline">P<sub>ij</sub></span> arrows update live on the manifold (right).
+            </p>
+          </div>
+          <span class="badge badge-toy">Toy Simulation</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Degradation / Splicing Ratio (γ/β)</span><output id="gammaBetaOut" class="mono text-[var(--warning,#fcd34d)]">0.85</output></span>
+            <input id="gammaBetaSlider" type="range" min="0.35" max="1.60" step="0.05" value="0.85" class="w-full" />
+          </label>
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Velocity Alignment Weight (λ)</span><output id="velLambdaOut" class="mono text-[var(--chart-1,#7dd3fc)]">1.20</output></span>
+            <input id="velLambdaSlider" type="range" min="0" max="3.0" step="0.1" value="1.2" class="w-full" />
+          </label>
+          <label class="flex items-start gap-2.5 panel-soft p-2.5 cursor-pointer">
+            <input id="velFailureToggle" type="checkbox" class="mt-0.5 accent-[var(--chart-4,#fb7185)]" />
+            <span>
+              <strong class="block text-[var(--chart-4,#fda4af)]">Stress Test: Niche Override / Burst</strong>
+              <span class="text-[var(--muted-foreground,#9ab0b6)]">Show two cells with identical internal (u, s) diverging under unmeasured extrinsic niche signals.</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="panel-soft p-2 space-y-1">
+            <div class="text-xs font-semibold px-1">Internal Phase Space (s, u) — Drag Cell State</div>
+            <canvas id="velPhaseCanvas" class="w-full rounded-lg cursor-grab" style="height:295px;"></canvas>
+          </div>
+          <div class="panel-soft p-2 space-y-1">
+            <div class="text-xs font-semibold px-1">Relational k-NN Manifold (Outgoing P<sub>ij</sub> &amp; OT Cost)</div>
+            <canvas id="velManifoldCanvas" class="w-full rounded-lg" style="height:295px;"></canvas>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Internal State (s, u)</div>
+            <div id="velStateOut" class="mono font-bold text-sm mt-0.5">(0.55, 0.72)</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Velocity v = βu − γs</div>
+            <div id="velVOut" class="mono font-bold text-sm text-[var(--success,#6ee7b7)] mt-0.5">+0.25 (inducing)</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Top Outgoing Fate P<sub>ij</sub></div>
+            <div id="velTopFateOut" class="mono font-bold text-sm text-[var(--chart-1,#7dd3fc)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">OT Cost to Target Cluster</div>
+            <div id="velCostOut" class="mono font-bold text-sm mt-0.5">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout text-xs sm:text-sm">
+        <strong>Where RNA velocity fails the Yoneda check:</strong> Splicing only sees a single-gene 1-jet under constant kinetic rates <span class="math-inline">(α, β, γ)</span>. Multi-rate transcriptional bursts, gene-specific splicing lags, chromatin priming, or <strong>unmeasured spatial niche signaling</strong> (which Laminar directly encodes!) mean two cells with identical internal <span class="math-inline">(u, s)</span> can commit to opposite fates. You cannot recover the full future morphism set from an uncontextualized 2-number splicing ratio.
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: SCHRÖDINGER BRIDGES & DOOB'S h-TRANSFORM -->
+    <section id="ch6-bridge" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--warning,#fcd34d)]">CHAPTER 06</span>
+          <span class="badge badge-theorem">Theorem · Fortet–Sinkhorn / Doob h-Transform</span>
+          <span class="badge badge-biophys">Schrödinger 1931/32 · Léonard 2014</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">Schrödinger Bridges: Interior State Is Past × Future</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Sequencing destroys the cell. You measure a cloud of progenitors <span class="math-inline">μ<sub>0</sub></span> at <span class="math-inline">t = 0</span> and a separate cloud of differentiated fates <span class="math-inline">μ<sub>1</sub></span> at <span class="math-inline">t = 1</span> — <strong>no cell is ever tracked twice.</strong>
+          The <strong>Schrödinger Bridge</strong> asks for the path distribution <span class="math-inline">P*</span> matching both boundary marginals while staying closest in relative entropy (KL divergence) to a reference biophysical diffusion <span class="math-inline">Q</span>.
+          Its exact solution is astonishingly Yoneda-shaped: every interior point <span class="math-inline">(x, t)</span> is completely factored into its <strong>incoming arrows from the past</strong> (<span class="math-inline">φ̂<sub>t</sub></span>) and its <strong>outgoing arrows to the future</strong> (<span class="math-inline">φ<sub>t</sub></span>).
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="math-block">
+          <div class="text-xs text-[var(--warning,#fcd34d)] font-bold uppercase mb-1">Dynamic Schrödinger Problem &amp; Factorization</div>
+          <div>P* = argmin<sub>P₀=μ₀, P₁=μ₁</sub> KL(P ‖ Q)</div>
+          <div class="mt-1 text-[var(--success,#6ee7b7)] font-bold">ρ<sub>t</sub>(x) &nbsp;=&nbsp; φ̂<sub>t</sub>(x) · φ<sub>t</sub>(x)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            <strong>φ̂<sub>t</sub>(x)</strong> propagates forward from <span class="math-inline">t = 0</span> (all incoming paths, like <span class="math-inline">Hom(−, x)</span>).<br/>
+            <strong>φ<sub>t</sub>(x) = 𝔼<sub>Q</sub>[g₁(X₁) | X<sub>t</sub> = x]</strong> propagates backward from <span class="math-inline">t = 1</span> (all outgoing paths, like <span class="math-inline">Hom(x, −)</span>).
+          </div>
+        </div>
+        <div class="math-block">
+          <div class="text-xs text-[var(--chart-1,#7dd3fc)] font-bold uppercase mb-1">Doob’s h-Transform &amp; Discrete Sinkhorn Scaling</div>
+          <div class="text-[var(--chart-1,#7dd3fc)] font-bold">u*<sub>t</sub>(x) &nbsp;=&nbsp; 2ε ∇<sub>x</sub> log φ<sub>t</sub>(x)</div>
+          <div class="mt-1">P<sub>ij</sub> = u<sub>i</sub> K<sub>ij</sub> v<sub>j</sub> , &nbsp;&nbsp; K<sub>ij</sub> = exp(−c<sub>ij</sub> / ε)</div>
+          <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] mt-2">
+            A cell’s <strong>internal optimal steering force</strong> <span class="math-inline">u*<sub>t</sub></span> is literally the log-gradient of its relational expectation over the future boundary!
+            As <span class="math-inline">ε → 0</span>, the bridge sharpens onto optimal transport (<span class="math-inline">W<sub>2</sub></span>) geodesics.
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE LAB 6: LIVE DYNAMIC SINKHORN / IPF SOLVER -->
+      <div class="panel p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--card-border,#21343e)] pb-4">
+          <div>
+            <h3 class="text-lg font-bold m-0">Lab 6 · Live Dynamic Schrödinger Bridge (2D Iterative Proportional Fitting Solver)</h3>
+            <p class="text-xs text-[var(--muted-foreground,#9ab0b6)] m-0 mt-1">
+              Actually solves the discrete Schrödinger system on a 20×14 grid × 24 time steps right in your browser (progenitors <span class="math-inline">μ<sub>0</sub></span> → Waddington barrier → Fate A &amp; Fate B <span class="math-inline">μ<sub>1</sub></span>). Click any cell inside the grid to inspect its fate commitment <span class="math-inline">P(Fate A | X<sub>t</sub>=x)</span>.
+            </p>
+          </div>
+          <span class="badge badge-toy">Live Toy PDE / IPF Solver</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Diffusivity (ε)</span><output id="sbEpsilonOut" class="mono text-[var(--chart-1,#7dd3fc)]">0.16</output></span>
+            <input id="sbEpsilon" type="range" min="0.08" max="0.60" step="0.02" value="0.16" class="w-full" />
+          </label>
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Interior Time (t)</span><output id="sbTimeOut" class="mono text-[var(--primary,#34d399)]">0.48</output></span>
+            <input id="sbTime" type="range" min="0" max="1" step="0.043478" value="0.47826" class="w-full" />
+          </label>
+          <label class="space-y-1">
+            <span class="flex justify-between font-semibold"><span>Central Barrier Height</span><output id="sbBarrierOut" class="mono text-[var(--warning,#fcd34d)]">1.40</output></span>
+            <input id="sbBarrier" type="range" min="0" max="3.0" step="0.1" value="1.4" class="w-full" />
+          </label>
+          <div>
+            <label for="sbViewMode" class="block font-semibold mb-1">Potential View Mode</label>
+            <select id="sbViewMode" class="w-full rounded-lg border border-[var(--border,#2e4855)] bg-[var(--content,#0e1920)] text-[var(--foreground,#ecf2f3)] px-2.5 py-1.5 text-xs">
+              <option value="density">Density ρ_t = φ̂_t · φ_t + Paths</option>
+              <option value="forward">Past Cone φ̂_t (Hom(−, x))</option>
+              <option value="backward">Future Cone φ_t + Doob Drift u*_t</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 text-xs">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="sbPlayBtn" class="btn">▶ Play t = 0 → 1</button>
+            <label class="inline-flex items-center gap-2 panel-soft px-3 py-1.5 cursor-pointer">
+              <input id="sbCurlToggle" type="checkbox" class="accent-[var(--chart-4,#fb7185)]" />
+              <span class="font-semibold text-[var(--chart-4,#fda4af)]">Counterexample: Add Divergence-Free Curl to Prior Q</span>
+            </label>
+          </div>
+          <span class="text-[var(--muted-foreground,#9ab0b6)]">Click grid to probe a cell’s future fate probability</span>
+        </div>
+
+        <div class="panel-soft p-2">
+          <canvas id="sbCanvas" class="w-full rounded-lg cursor-crosshair" style="height:345px;"></canvas>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Marginal Residual ‖P₁ − μ₁‖₁</div>
+            <div id="sbResOut" class="mono font-bold text-sm text-[var(--success,#6ee7b7)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Bridge Action KL(P* ‖ Q)</div>
+            <div id="sbKlOut" class="mono font-bold text-sm text-[var(--chart-1,#7dd3fc)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Probed Fate A Odds P(A | X<sub>t</sub>=x)</div>
+            <div id="sbFateOut" class="mono font-bold text-sm text-[var(--warning,#fcd34d)] mt-0.5">—</div>
+          </div>
+          <div class="panel-soft p-2.5">
+            <div class="text-[var(--muted-foreground,#9ab0b6)]">Mean Interior Curl Bias</div>
+            <div id="sbCurlOut" class="mono font-bold text-sm mt-0.5">0.00 (reversible)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout text-xs sm:text-sm">
+        <strong>The Curl Counterexample (why Schrödinger bridges still need a prior):</strong>
+        Toggle the rotational curl checkbox above. Both <span class="math-inline">μ<sub>0</sub></span> and <span class="math-inline">μ<sub>1</sub></span> match to <span class="math-inline">&lt; 10<sup>−3</sup></span>, yet the interior trajectories twist into completely different routes!
+        In Yoneda terms: observing only two time slices gives you an <em>incomplete morphism set</em>. Divergence-free cycles (like cell-cycle oscillations or non-equilibrium steady-state flux) are invisible to boundary marginals alone — you need either <strong>intermediate snapshots</strong> or an <strong>RNA-velocity / biophysical drift prior</strong> <span class="math-inline">b<sub>0</sub></span> inside <span class="math-inline">Q</span> to break the degeneracy.
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: ROSETTA STONE & UNIFIED BLUEPRINT -->
+    <section id="ch7-synthesis" class="section-anchor space-y-6">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono text-xs font-bold text-[var(--primary,#34d399)]">CHAPTER 07</span>
+          <span class="badge badge-toy">Structural Synthesis &amp; Boundaries</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-normal">The Grand Rosetta Stone &amp; Falsifiable Frontiers</h2>
+        <p class="text-[var(--muted-foreground,#9ab0b6)] max-w-3xl text-base m-0">
+          Every framework in this explainer solves the same core biological dilemma: <strong>destructive or partial observation.</strong>
+          Below is the exact structural dictionary — including the final row that keeps hype honest: <em>where the functor stops being faithful.</em>
+        </p>
+      </div>
+
+      <div class="panel p-4 sm:p-5 tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th class="text-[var(--chart-1,#7dd3fc)]">Category Theory (Yoneda)</th>
+              <th class="text-[var(--success,#6ee7b7)]">Laminar Fields (arXiv:2612.12003)</th>
+              <th class="text-[var(--warning,#fcd34d)]">RNA Velocity</th>
+              <th class="text-[var(--chart-4,#fda4af)]">Schrödinger Bridges</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Atomic Object</strong></td>
+              <td>Object <span class="math-inline">X ∈ 𝒞</span></td>
+              <td>Transcript <span class="math-inline">(p<sub>i</sub>, g<sub>i</sub>)</span> &amp; any query region <span class="math-inline">A ⊆ Ω<sub>𝒳</sub></span></td>
+              <td>Single cell state <span class="math-inline">(s<sub>i</sub>, u<sub>i</sub>)</span></td>
+              <td>State-time slice <span class="math-inline">(x, t)</span> between marginals</td>
+            </tr>
+            <tr>
+              <td><strong>The “Inside” F(X)</strong></td>
+              <td>Internal element <span class="math-inline">x = α<sub>X</sub>(id<sub>X</sub>)</span></td>
+              <td>Local molecular state <span class="math-inline">u<sub>i</sub></span>, pre-mask gene composition, cell/core phenotype</td>
+              <td>Tangent 1-jet <span class="math-inline">v<sub>i</sub> = βu<sub>i</sub> − γs<sub>i</sub> ∈ T<sub>x</sub>M</span></td>
+              <td>Interior density <span class="math-inline">ρ<sub>t</sub>(x)</span> &amp; optimal drift <span class="math-inline">u*<sub>t</sub>(x)</span></td>
+            </tr>
+            <tr>
+              <td><strong>The “Outside” Hom</strong></td>
+              <td>Incoming <span class="math-inline">Hom(−, X)</span> / outgoing <span class="math-inline">Hom(X, −)</span></td>
+              <td>Multiscale quadtree + 3×3 NAT context <span class="math-inline">c<sub>i</sub></span>; enclosing region abundances (<span class="math-inline">ℒ<sub>ctx</sub></span>)</td>
+              <td>Neighbor transition kernel <span class="math-inline">P<sub>ij</sub></span> &amp; velocity-aware OT cost</td>
+              <td>Past cone <span class="math-inline">φ̂<sub>t</sub></span> (<span class="math-inline">t=0</span>) &amp; future cone <span class="math-inline">φ<sub>t</sub></span> (<span class="math-inline">t=1</span>)</td>
+            </tr>
+            <tr>
+              <td><strong>Naturality / Readout Law</strong></td>
+              <td><span class="math-inline">α<sub>Y</sub>(f) = F(f)(α<sub>X</sub>(id<sub>X</sub>))</span></td>
+              <td>Additive readout <span class="math-inline">S(A∪B) = S(A) + S(B)</span>, <span class="math-inline">Φ(A) = S(A)/‖S(A)‖</span></td>
+              <td><span class="math-inline">P<sub>ij</sub> ∝ exp(cos(x<sub>j</sub>−x<sub>i</sub>, v<sub>i</sub>)/σ)</span></td>
+              <td><span class="math-inline">ρ<sub>t</sub> = φ̂<sub>t</sub> · φ<sub>t</sub></span> &amp; <span class="math-inline">u*<sub>t</sub> = 2ε∇ log φ<sub>t</sub></span></td>
+            </tr>
+            <tr>
+              <td><strong>What Keeps It Faithful</strong></td>
+              <td>Full morphism set (no missing probes)</td>
+              <td><span class="math-inline">ℒ<sub>iso</sub></span> anti-collapse + <span class="math-inline">ℒ<sub>counts</sub>, ℒ<sub>ctx</sub></span> molecular anchors</td>
+              <td>Consistent kinetic rates <span class="math-inline">(α, β, γ)</span> &amp; resolved splicing ratio</td>
+              <td>Known reference drift <span class="math-inline">b<sub>0</sub></span> in <span class="math-inline">Q</span> + sufficient time slices</td>
+            </tr>
+            <tr>
+              <td><strong>Where It Breaks (Failure Mode)</strong></td>
+              <td>Partial probes → distinct states share one readout</td>
+              <td>2D static crop limit; pole collapse w/o <span class="math-inline">ℒ<sub>iso</sub></span>; missing fast unanchored dynamics or cross-modal protein/morphology</td>
+              <td>Multi-rate bursts, unmeasured spatial niche signaling, non-steady-state lag</td>
+              <td>Divergence-free curl flux (cell cycle) &amp; unmodeled birth/death mass imbalance</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- FORWARD SYNTHESIS -->
+      <div class="panel p-5 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-xl font-bold m-0">Next Frontier: Spatiotemporal Tissue Bridges on Top of Laminar Fields</h3>
+          <span class="badge badge-toy">Open Research Hypothesis</span>
+        </div>
+        <p class="text-sm text-[var(--muted-foreground,#9ab0b6)] m-0 leading-relaxed">
+          Notice how the three biological frameworks are actually <strong>three orthogonal axes</strong> of one future object — a virtual perturbed tissue:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="panel-soft p-3.5 space-y-1.5">
+            <strong class="text-[var(--success,#6ee7b7)]">1. Space (Laminar v1)</strong>
+            <p class="m-0 text-[var(--muted-foreground,#9ab0b6)]">
+              Encodes a static 2D section once into an additive <span class="math-inline">𝕊<sup>d−1</sup></span> transcript field <span class="math-inline">Φ<sub>𝒳</sub>(A)</span> — avoiding segmentation bias and giving any niche/cell/core its coordinate-free relational state.
+            </p>
+          </div>
+          <div class="panel-soft p-3.5 space-y-1.5">
+            <strong class="text-[var(--warning,#fcd34d)]">2. Local Time (Spatial Velocity)</strong>
+            <p class="m-0 text-[var(--muted-foreground,#9ab0b6)]">
+              Subcellular RNA localization (nuclear vs cytoplasmic) and intron/exon probes inside iST turn static points into <em>context-conditioned 1-jets</em> — resolving the extrinsic niche blind spot and fixing curl degeneracies.
+            </p>
+          </div>
+          <div class="panel-soft p-3.5 space-y-1.5">
+            <strong class="text-[var(--chart-1,#7dd3fc)]">3. Macro Time (Unbalanced Bridges)</strong>
+            <p class="m-0 text-[var(--muted-foreground,#9ab0b6)]">
+              Running an <strong>unbalanced Schrödinger bridge</strong> (handling cell division/apoptosis + explicit wall-clock elapsed time <span class="math-inline">Δt</span>) over Laminar region embeddings across perturbation timepoints lets you forecast how a drug propagates through neighboring niches.
+            </p>
+          </div>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground,#9ab0b6)] pt-1">
+          <strong>Important falsification check:</strong> Don’t mistake an elegant mathematical analogy for empirical validation. Laminar’s <span class="math-inline">Φ(A)</span> is a learned normalized sum, not literally a universal category; a real spatiotemporal bridge would need held-out perturbation assays, donor-level splits, unbalanced proliferation weights, and direct tests against curl/hysteresis controls.
+        </div>
+      </div>
+
+      <!-- PRIMARY SOURCES -->
+      <div class="panel p-5 space-y-3">
+        <h3 class="text-base font-bold m-0">Primary Sources &amp; Further Reading</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-[var(--muted-foreground,#9ab0b6)]">
+          <ul class="space-y-2 list-disc pl-5 m-0">
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">Laminar (Heidari et al., Dec 2026):</strong> <em>Querying Biology at Any Scale with Tissue Embedding Fields.</em> <a href="https://arxiv.org/abs/2612.12003" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">arXiv:2612.12003</a> · <a href="https://elihei2.github.io/laminar/" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">Project site</a> · <a href="https://elihei2.github.io/laminar/docs/" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">Docs</a> · <a href="https://github.com/gerstung-lab/laminar" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">GitHub</a> · <a href="https://huggingface.co/Elihei/laminar-b" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">HF weights</a>.</li>
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">Indra Representation Hypothesis (2025/2026):</strong> <em>V-enriched Yoneda embedding via angular distances for multimodal alignment.</em> <a href="https://arxiv.org/abs/2604.04496" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">arXiv:2604.04496</a>.</li>
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">Category Theory &amp; Metric Yoneda:</strong> E. Riehl, <em>Category Theory in Context</em> (Ch. 2, Yoneda Lemma); F. W. Lawvere (1973), <em>Metric spaces, generalized logic, and closed categories</em>.</li>
+          </ul>
+          <ul class="space-y-2 list-disc pl-5 m-0">
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">RNA Velocity:</strong> La Manno et al. (2018), <em>RNA velocity of single cells</em> (Nature); Bergen et al. (2020), <em>Generalizing RNA velocity to transient cell states through dynamical modeling</em> (Nat. Biotechnol., scVelo).</li>
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">Schrödinger Bridges &amp; Single-Cell OT:</strong> E. Schrödinger (1931/32); C. Léonard (2014), <em>A survey of the Schrödinger problem</em>; Schiebinger et al. (2019), <em>Waddington-OT</em> (Cell); Klein et al. (2025), <em>moscot</em> (Nature).</li>
+            <li><strong class="text-[var(--foreground,#ecf2f3)]">Original Thread:</strong> <a href="https://x.com/syntacrobat/status/2133285363124699329" target="_blank" rel="noopener" class="text-[var(--link,#7dd3fc)] underline">@syntacrobat (Dec 16, 2026)</a> quoting @bvalosek (Dec 15, 2026).</li>
+          </ul>
+        </div>
+      </div>
+
+      <footer class="text-xs text-[var(--muted-foreground,#9ab0b6)] border-t border-[var(--border,#263c47)] pt-6 flex flex-wrap justify-between gap-2">
+        <span><a href="./" class="underline text-[var(--link,#7dd3fc)]">Alex K. Chen</a> · <a href="atlas-index.html" class="underline text-[var(--link,#7dd3fc)]">Atlas directory</a> · <a href="research-reviews.html" class="underline text-[var(--link,#7dd3fc)]">Research reviews</a> · Zero external CDN dependencies</span>
+        <span>All browser simulations are synthetic mathematical demonstrations, not patient or clinical predictions.</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+
+    /* ------------------------------------------------------------
+       THEME & DPR CANVAS HELPERS
+    ------------------------------------------------------------ */
+    const canvasRegistry = [];
+
+    function cssVar(name, fallback) {
+      const val = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      return val || fallback;
+    }
+
+    function isLightTheme() {
+      if (document.documentElement.classList.contains("light")) return true;
+      const bg = cssVar("--background", "#0b1317");
+      const m = bg.match(/^#([0-9a-f]{6})$/i);
+      if (m) {
+        const r = parseInt(m[1].slice(0, 2), 16);
+        const g = parseInt(m[1].slice(2, 4), 16);
+        const b = parseInt(m[1].slice(4, 6), 16);
+        return (0.299 * r + 0.587 * g + 0.114 * b) > 150;
+      }
+      const rgb = bg.match(/rgb\((\d+),\s*(\d+),\s*(\d+)\)/i);
+      if (rgb) {
+        return (0.299 * +rgb[1] + 0.587 * +rgb[2] + 0.114 * +rgb[3]) > 150;
+      }
+      return false;
+    }
+
+    function getPalette() {
+      const light = isLightTheme();
+      return {
+        light,
+        surface: cssVar("--content", light ? "#f3f6f8" : "#0b151b"),
+        card: cssVar("--card", light ? "#ffffff" : "#121f26"),
+        ink: cssVar("--foreground", light ? "#111b22" : "#ecf2f3"),
+        muted: cssVar("--muted-foreground", light ? "#51636e" : "#9ab0b6"),
+        line: cssVar("--border", light ? "#cbd5dc" : "#263c47"),
+        grid: light ? "rgba(17,27,34,0.09)" : "rgba(236,242,243,0.09)",
+        teal: cssVar("--success", light ? "#059669" : "#34d399"),
+        sky: cssVar("--chart-1", light ? "#0284c7" : "#38bdf8"),
+        amber: cssVar("--warning", light ? "#d97706" : "#fbbf24"),
+        rose: cssVar("--chart-4", light ? "#e11d48" : "#fb7185"),
+        cyan: cssVar("--primary", light ? "#0d9488" : "#2dd4bf")
+      };
+    }
+
+    function sizeCanvas(canvas) {
+      const rect = canvas.getBoundingClientRect();
+      const w = Math.max(240, Math.round(rect.width || canvas.clientWidth || 400));
+      const h = Math.max(180, Math.round(rect.height || parseInt(canvas.style.height, 10) || 280));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+      }
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return { ctx, w, h };
+    }
+
+    function registerRedraw(fn) {
+      canvasRegistry.push(fn);
+    }
+
+    function redrawAll() {
+      canvasRegistry.forEach(fn => fn());
+    }
+
+    window.addEventListener("themechange", redrawAll);
+    window.addEventListener("resize", () => {
+      clearTimeout(window.__yonedaResizeTimer);
+      window.__yonedaResizeTimer = setTimeout(redrawAll, 60);
+    });
+    const themeObs = new MutationObserver(redrawAll);
+    themeObs.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style", "data-theme"] });
+
+    function mulberry32(seed) {
+      let a = seed >>> 0;
+      return function () {
+        a |= 0; a = (a + 0x6D2B79F5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function gauss(rng) {
+      const u1 = Math.max(1e-7, rng());
+      const u2 = rng();
+      return Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2);
+    }
+
+    function normVec(v) {
+      let s = 0;
+      for (let i = 0; i < v.length; i++) s += v[i] * v[i];
+      const n = Math.sqrt(s);
+      if (n < 1e-12) return v.map(() => 0);
+      return v.map(x => x / n);
+    }
+
+    function dotVec(a, b) {
+      let s = 0;
+      for (let i = 0; i < a.length; i++) s += a[i] * b[i];
+      return s;
+    }
+
+    /* ------------------------------------------------------------
+       LAB 1: YONEDA DIAGRAM & BLACK-BOX PROBE
+    ------------------------------------------------------------ */
+    (function initYonedaDiagramLab() {
+      const svgEdges = document.getElementById("yonedaEdges");
+      const svgNodes = document.getElementById("yonedaNodes");
+      const svgTable = document.getElementById("yonedaReadoutTable");
+      const lensSel = document.getElementById("yonedaLens");
+      const partialToggle = document.getElementById("yonedaPartialToggle");
+      const mysteryBtn = document.getElementById("yonedaMysteryBtn");
+      const mysteryPanel = document.getElementById("yonedaMysteryPanel");
+      const guessFeedback = document.getElementById("yonedaGuessFeedback");
+      const traceBar = document.getElementById("yonedaTraceBar");
+      const cardOut = document.getElementById("yonedaCardReadout");
+      const idOut = document.getElementById("yonedaIdReadout");
+      const identOut = document.getElementById("yonedaIdentReadout");
+
+      const LENSES = {
+        category: {
+          X: "X", probes: ["A", "B", "C", "D"],
+          arrows: ["f_A", "f_B", "f_C", "f_D"],
+          states: ["s₀", "s₁", "s₂"],
+          table: [
+            ["a₁", "b₁", "c₀", "d₁"],
+            ["a₁", "b₂", "c₀", "d₀"],
+            ["a₀", "b₁", "c₁", "d₁"]
+          ],
+          arrowLabel: (a, p) => `${a} : ${p} → X`
+        },
+        signaling: {
+          X: "Cell X", probes: ["EGF", "TGFβ", "IFNγ", "Hypoxia"],
+          arrows: ["pEGF", "pTGF", "pIFN", "pO₂"],
+          states: ["Quiescent", "EMT-Primed", "Inflammatory"],
+          table: [
+            ["ERK+", "SMAD−", "STAT1−", "HIF−"],
+            ["ERK+", "SMAD+", "STAT1−", "HIF+"],
+            ["ERK−", "SMAD−", "STAT1+", "HIF+"]
+          ],
+          arrowLabel: (a, p) => `${a} (${p} probe)`
+        },
+        spatial: {
+          X: "ROI X", probes: ["5 µm Gene", "20 µm Edge", "80 µm Niche", "200 µm Core"],
+          arrows: ["crop₅", "crop₂₀", "crop₈₀", "crop₂₀₀"],
+          states: ["Tumor Core", "Invasive Edge", "Immune Hub"],
+          table: [
+            ["EPCAM↑", "CDH1+", "Stroma−", "Grade-H"],
+            ["EPCAM↑", "VIM+", "Stroma+", "Grade-I"],
+            ["CD3E↑", "CDH1−", "Lymph+", "Grade-L"]
+          ],
+          arrowLabel: (a, p) => `${a} (${p})`
+        }
+      };
+
+      let curState = 0;
+      let mystery = false;
+      let revealed = false;
+      let activeIdx = 0;
+
+      function render() {
+        const P = getPalette();
+        const L = LENSES[lensSel.value];
+        const partial = partialToggle.checked;
+        // When partial is ON, probes index 1 (B) and 3 (D) are disabled.
+        // Notice in all 3 lenses: states 0 and 1 match on probe 0 and probe 2! (e.g. a₁ & c₀)
+        const enabled = [true, !partial, true, !partial];
+        const showInside = !mystery || revealed;
+
+        const nodesPos = [
+          { x: 96, y: 66 },
+          { x: 96, y: 140 },
+          { x: 96, y: 214 },
+          { x: 96, y: 288 }
+        ];
+        const xNode = { x: 300, y: 176 };
+
+        let edgesHtml = "";
+        let nodesHtml = "";
+        let tblHtml = "";
+
+        L.probes.forEach((p, i) => {
+          const np = nodesPos[i];
+          const isEn = enabled[i];
+          const isAct = activeIdx === i && isEn;
+          const stroke = !isEn ? P.muted : (isAct ? P.teal : P.sky);
+          const op = !isEn ? 0.25 : (isAct ? 1 : 0.72);
+          const dash = !isEn ? 'stroke-dasharray="5 5"' : "";
+          const sw = isAct ? 3.2 : 2;
+          const midX = (np.x + 56 + xNode.x - 44) / 2;
+          const midY = (np.y + xNode.y) / 2 - 8;
+
+          edgesHtml += `<g class="diagram-arrow" data-idx="${i}" style="color:${stroke};opacity:${op};cursor:${isEn ? "pointer" : "not-allowed"}">
+            <line x1="${np.x + 58}" y1="${np.y}" x2="${xNode.x - 46}" y2="${xNode.y + (i - 1.5) * 14}" stroke="${stroke}" stroke-width="${sw}" ${dash} marker-end="url(#yArr)" />
+            <text x="${midX}" y="${midY}" text-anchor="middle" fill="${stroke}" font-size="12" font-weight="${isAct ? "700" : "500"}">${L.arrows[i]}</text>
+          </g>`;
+
+          // Probe node
+          nodesHtml += `<g data-idx="${i}" style="cursor:${isEn ? "pointer" : "not-allowed"};opacity:${isEn ? 1 : 0.4}">
+            <rect x="${np.x - 62}" y="${np.y - 20}" width="120" height="40" rx="8" fill="${P.card}" stroke="${isAct ? P.teal : P.line}" stroke-width="${isAct ? 2.5 : 1.5}" />
+            <text x="${np.x - 2}" y="${np.y + 4}" text-anchor="middle" fill="${P.ink}" font-size="12" font-weight="600">${p}</text>
+          </g>`;
+
+          // Readout row on right
+          const ry = 66 + i * 74;
+          const outVal = isEn ? L.table[curState][i] : "— masked —";
+          const rowStroke = isAct ? P.teal : P.line;
+          tblHtml += `<g>
+            <line x1="${xNode.x + 44}" y1="${xNode.y + (i - 1.5) * 14}" x2="412" y2="${ry}" stroke="${isEn ? (isAct ? P.teal : P.line) : P.muted}" stroke-dasharray="${isEn ? "3 4" : "2 6"}" stroke-width="${isAct ? 2.2 : 1.2}" opacity="${isEn ? 0.9 : 0.3}" />
+            <rect x="415" y="${ry - 21}" width="246" height="42" rx="8" fill="${isAct ? P.surface : P.card}" stroke="${rowStroke}" stroke-width="${isAct ? 2.2 : 1.2}" opacity="${isEn ? 1 : 0.45}" />
+            <text x="428" y="${ry - 3}" fill="${P.muted}" font-size="12">α(${L.arrows[i]}) ∈ F(${p.split(" ")[0]})</text>
+            <text x="428" y="${ry + 14}" fill="${isEn ? (isAct ? P.teal : P.ink) : P.muted}" font-size="13" font-weight="700" font-family="ui-monospace,monospace">${outVal}</text>
+          </g>`;
+        });
+
+        // Self identity loop on X
+        nodesHtml += `<path d="M ${xNode.x - 22} ${xNode.y - 38} C ${xNode.x - 50} ${xNode.y - 86}, ${xNode.x + 50} ${xNode.y - 86}, ${xNode.x + 22} ${xNode.y - 38}" fill="none" stroke="${P.amber}" stroke-width="2" marker-end="url(#yArr)" style="color:${P.amber}" />
+          <text x="${xNode.x}" y="${xNode.y - 78}" text-anchor="middle" fill="${P.amber}" font-size="12" font-weight="700">id_X</text>`;
+
+        // Central X node
+        nodesHtml += `<g>
+          <rect x="${xNode.x - 45}" y="${xNode.y - 38}" width="90" height="76" rx="14" fill="${showInside ? P.card : P.surface}" stroke="${showInside ? P.teal : P.amber}" stroke-width="2.5" />
+          <text x="${xNode.x}" y="${xNode.y - 10}" text-anchor="middle" fill="${P.muted}" font-size="12" font-weight="700">${L.X}</text>
+          <text x="${xNode.x}" y="${xNode.y + 14}" text-anchor="middle" fill="${showInside ? P.teal : P.amber}" font-size="13" font-weight="700" font-family="ui-monospace,monospace">${showInside ? L.states[curState].slice(0, 9) : "???"}</text>
+        </g>`;
+
+        svgEdges.innerHTML = edgesHtml;
+        svgNodes.innerHTML = nodesHtml;
+        svgTable.innerHTML = tblHtml;
+
+        svgEdges.querySelectorAll("[data-idx]").forEach(el => {
+          el.addEventListener("click", () => {
+            const idx = +el.getAttribute("data-idx");
+            if (!enabled[idx]) return;
+            activeIdx = idx;
+            render();
+          });
+        });
+        svgNodes.querySelectorAll("[data-idx]").forEach(el => {
+          el.addEventListener("click", () => {
+            const idx = +el.getAttribute("data-idx");
+            if (!enabled[idx]) return;
+            activeIdx = idx;
+            render();
+          });
+        });
+
+        // Readouts
+        cardOut.textContent = partial ? "3 / 2 obs." : "3 / 3";
+        idOut.textContent = showInside ? L.states[curState] : "hidden (?)";
+        if (partial) {
+          identOut.textContent = "Non-faithful: State 0 ≡ State 1!";
+          identOut.style.color = P.amber;
+        } else {
+          identOut.textContent = "Exact Bijection (Full Probes)";
+          identOut.style.color = P.teal;
+        }
+
+        const ai = enabled[activeIdx] ? activeIdx : 0;
+        const innerLabel = showInside ? L.states[curState] : "α_X(id_X)";
+        traceBar.textContent = `Naturality trace:  α(${L.arrows[ai]}) = F(${L.arrows[ai]})(${innerLabel})  =  "${L.table[curState][ai]}"` +
+          (partial ? "   [⚠ probes B & D dropped: States 0 & 1 yield identical outputs!]" : "   [✓ full probe signature uniquely identifies state]");
+
+        document.querySelectorAll("#yonedaStateBtns button").forEach((b, i) => {
+          b.textContent = L.states[i];
+          b.classList.toggle("btn-active", i === curState);
+        });
+        document.querySelectorAll("[data-guess]").forEach((b, i) => {
+          b.textContent = `Guess ${L.states[i]}`;
+        });
+      }
+
+      document.querySelectorAll("#yonedaStateBtns button").forEach(b => {
+        b.addEventListener("click", () => {
+          curState = +b.getAttribute("data-state");
+          mystery = false; revealed = false;
+          mysteryPanel.classList.add("hidden");
+          mysteryBtn.classList.remove("btn-active");
+          guessFeedback.textContent = "";
+          render();
+        });
+      });
+
+      mysteryBtn.addEventListener("click", () => {
+        mystery = true; revealed = false;
+        curState = Math.floor(Math.random() * 2); // 0 or 1 so partial toggle really matters!
+        mysteryPanel.classList.remove("hidden");
+        mysteryBtn.classList.add("btn-active");
+        guessFeedback.textContent = "Try identifying the hidden state using only the right-hand readouts!";
+        render();
+      });
+
+      document.querySelectorAll("[data-guess]").forEach(b => {
+        b.addEventListener("click", () => {
+          const g = +b.getAttribute("data-guess");
+          const L = LENSES[lensSel.value];
+          if (partialToggle.checked && (g === 0 || g === 1) && (curState === 0 || curState === 1)) {
+            guessFeedback.textContent = g === curState
+              ? `Correct (${L.states[curState]}), BUT only by luck — with probes B & D disabled, State 0 and State 1 produce the exact same outside readouts!`
+              : `Not distinguishable! You guessed ${L.states[g]}, true is ${L.states[curState]} — both give identical outputs without probes B & D.`;
+          } else {
+            guessFeedback.textContent = g === curState
+              ? `Exact match! ${L.states[curState]} is uniquely pinned by its full probe tuple.`
+              : `Mismatch: ${L.states[g]} would disagree with the observed arrows on the right.`;
+          }
+        });
+      });
+
+      document.getElementById("yonedaRevealBtn").addEventListener("click", () => {
+        revealed = true;
+        render();
+      });
+
+      lensSel.addEventListener("change", render);
+      partialToggle.addEventListener("change", () => {
+        if (![true, !partialToggle.checked, true, !partialToggle.checked][activeIdx]) activeIdx = 0;
+        render();
+      });
+      registerRedraw(render);
+      render();
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 2: ENRICHED METRIC YONEDA
+    ------------------------------------------------------------ */
+    (function initEnrichedMetricLab() {
+      const cvMap = document.getElementById("metricCanvas");
+      const cvProf = document.getElementById("metricProfileCanvas");
+      const anchorRange = document.getElementById("anchorCount");
+      const noiseRange = document.getElementById("anchorNoise");
+      const anchorOut = document.getElementById("anchorCountOut");
+      const noiseOut = document.getElementById("anchorNoiseOut");
+      const rotBtn = document.getElementById("rotateBasisBtn");
+      const resetBtn = document.getElementById("resetAnchorBtn");
+      const rawOut = document.getElementById("metricRawCoords");
+      const rotOut = document.getElementById("metricRotAngle");
+      const driftOut = document.getElementById("metricRotDrift");
+      const statusOut = document.getElementById("metricReconStatus");
+
+      const rng = mulberry32(4207);
+      const baseAnchors = Array.from({ length: 10 }, (_, i) => {
+        const ang = (i / 10) * Math.PI * 2 + 0.25;
+        const r = 0.56 + 0.24 * ((i % 2 === 0) ? 1 : -0.45);
+        return { x: r * Math.cos(ang), y: r * Math.sin(ang), noise: gauss(rng) };
+      });
+
+      let target = { x: 0.22, y: 0.16 };
+      let rotDeg = 0;
+      let dragging = false;
+
+      function rotPt(p, deg) {
+        const th = deg * Math.PI / 180;
+        const c = Math.cos(th), s = Math.sin(th);
+        return { x: c * p.x - s * p.y, y: s * p.x + c * p.y };
+      }
+
+      function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
+
+      function solveFromDistances(anchors, dists) {
+        // Multi-start damped Gauss-Newton from grid to find global min (exposes M=1,2 ambiguity)
+        const seeds = [];
+        for (let gx = -0.8; gx <= 0.81; gx += 0.4) {
+          for (let gy = -0.8; gy <= 0.81; gy += 0.4) seeds.push({ x: gx, y: gy });
+        }
+        const candidates = [];
+        seeds.forEach(seed => {
+          let x = seed.x, y = seed.y;
+          for (let it = 0; it < 20; it++) {
+            let gxx = 1e-4, gxy = 0, gyy = 1e-4, bx = 0, by = 0;
+            for (let i = 0; i < anchors.length; i++) {
+              const dx = x - anchors[i].x, dy = y - anchors[i].y;
+              const d = Math.max(1e-5, Math.hypot(dx, dy));
+              const res = d - dists[i];
+              const jx = dx / d, jy = dy / d;
+              gxx += jx * jx; gxy += jx * jy; gyy += jy * jy;
+              bx -= jx * res; by -= jy * res;
+            }
+            const det = gxx * gyy - gxy * gxy;
+            if (Math.abs(det) < 1e-10) break;
+            const sx = (gyy * bx - gxy * by) / det;
+            const sy = (-gxy * bx + gxx * by) / det;
+            x = Math.max(-1.05, Math.min(1.05, x + sx * 0.8));
+            y = Math.max(-1.05, Math.min(1.05, y + sy * 0.8));
+            if (sx * sx + sy * sy < 1e-8) break;
+          }
+          let err = 0;
+          for (let i = 0; i < anchors.length; i++) {
+            const e = dist({ x, y }, anchors[i]) - dists[i];
+            err += e * e;
+          }
+          candidates.push({ x, y, err });
+        });
+        candidates.sort((a, b) => a.err - b.err);
+        // Find distinct optimal solutions within tolerance
+        const bestErr = candidates[0].err;
+        const distinct = [];
+        candidates.forEach(c => {
+          if (c.err <= bestErr + 0.004) {
+            if (!distinct.some(d => dist(d, c) < 0.08)) distinct.push(c);
+          }
+        });
+        return distinct.slice(0, 6);
+      }
+
+      function render() {
+        const P = getPalette();
+        const M = +anchorRange.value;
+        const sigma = +noiseRange.value;
+        anchorOut.textContent = M;
+        noiseOut.textContent = sigma.toFixed(2);
+
+        const anchors = baseAnchors.slice(0, M).map(a => ({ ...rotPt(a, rotDeg), noise: a.noise }));
+        const tRot = rotPt(target, rotDeg);
+        const trueDistsBase = baseAnchors.slice(0, M).map(a => dist(target, a));
+        const trueDistsRot = anchors.map(a => dist(tRot, a));
+        const obsDists = anchors.map((a, i) => Math.max(0.02, trueDistsRot[i] + sigma * a.noise));
+
+        let maxRotDrift = 0;
+        for (let i = 0; i < M; i++) maxRotDrift = Math.max(maxRotDrift, Math.abs(trueDistsBase[i] - trueDistsRot[i]));
+
+        const sols = solveFromDistances(anchors, obsDists);
+        const bestSol = sols[0];
+
+        // Draw left manifold canvas
+        const { ctx, w, h } = sizeCanvas(cvMap);
+        ctx.fillStyle = P.surface;
+        ctx.fillRect(0, 0, w, h);
+
+        const scale = Math.min(w, h) * 0.44;
+        const cx = w / 2, cy = h / 2;
+        const toX = x => cx + x * scale;
+        const toY = y => cy - y * scale;
+
+        // Subtle axes showing rotation
+        const axX = rotPt({ x: 0.95, y: 0 }, rotDeg);
+        const axY = rotPt({ x: 0, y: 0.95 }, rotDeg);
+        ctx.strokeStyle = P.grid;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(toX(-axX.x), toY(-axX.y)); ctx.lineTo(toX(axX.x), toY(axX.y));
+        ctx.moveTo(toX(-axY.x), toY(-axY.y)); ctx.lineTo(toX(axY.x), toY(axY.y));
+        ctx.stroke();
+
+        // Ambiguity circles for M <= 2
+        anchors.forEach((a, i) => {
+          ctx.strokeStyle = M <= 2 ? P.amber : P.line;
+          ctx.globalAlpha = M <= 2 ? 0.55 : 0.25;
+          ctx.lineWidth = M <= 2 ? 1.8 : 1;
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.arc(toX(a.x), toY(a.y), obsDists[i] * scale, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.globalAlpha = 1;
+
+          // Distance spoke to target
+          ctx.strokeStyle = P.sky;
+          ctx.globalAlpha = 0.35;
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.moveTo(toX(a.x), toY(a.y));
+          ctx.lineTo(toX(tRot.x), toY(tRot.y));
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        });
+
+        // Draw anchors
+        anchors.forEach((a, i) => {
+          ctx.fillStyle = P.sky;
+          ctx.beginPath();
+          ctx.arc(toX(a.x), toY(a.y), 6, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = P.ink;
+          ctx.font = "12px ui-monospace, monospace";
+          ctx.fillText(`a${i + 1}`, toX(a.x) + 9, toY(a.y) + 4);
+        });
+
+        // Draw ghost mirror solution if M == 2
+        if (M === 2) {
+          const a = anchors[0], b = anchors[1];
+          const vx = b.x - a.x, vy = b.y - a.y;
+          const vlen2 = vx * vx + vy * vy || 1;
+          const proj = ((tRot.x - a.x) * vx + (tRot.y - a.y) * vy) / vlen2;
+          const fx = a.x + proj * vx, fy = a.y + proj * vy;
+          const mx = 2 * fx - tRot.x, my = 2 * fy - tRot.y;
+          ctx.strokeStyle = P.amber;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(toX(mx), toY(my), 9, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.fillStyle = P.amber;
+          ctx.font = "12px ui-sans-serif, sans-serif";
+          ctx.fillText("mirror twin", toX(mx) + 12, toY(my) + 4);
+        }
+
+        // Draw reconstructed x̂
+        ctx.strokeStyle = P.rose;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.arc(toX(bestSol.x), toY(bestSol.y), 11, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Draw true x
+        ctx.fillStyle = P.teal;
+        ctx.beginPath();
+        ctx.arc(toX(tRot.x), toY(tRot.y), 7.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = P.teal;
+        ctx.font = "bold 12px ui-monospace, monospace";
+        ctx.fillText("x (drag)", toX(tRot.x) + 13, toY(tRot.y) - 8);
+
+        ctx.fillStyle = P.muted;
+        ctx.font = "12px ui-sans-serif, sans-serif";
+        ctx.fillText("● true x   ○ reconstructed x̂", 12, h - 12);
+
+        // Right profile bar chart
+        const rp = sizeCanvas(cvProf);
+        const pctx = rp.ctx, pw = rp.w, ph = rp.h;
+        pctx.fillStyle = P.surface;
+        pctx.fillRect(0, 0, pw, ph);
+
+        pctx.fillStyle = P.ink;
+        pctx.font = "bold 12px ui-sans-serif, sans-serif";
+        pctx.fillText("Yoneda Distance Profile d(a_i, x)", 14, 24);
+        pctx.fillStyle = P.muted;
+        pctx.font = "12px ui-sans-serif, sans-serif";
+        pctx.fillText("True (sky) vs Observed (teal) vs Recon (rose)", 14, 42);
+
+        const top = 58, bot = ph - 32, left = 40, right = pw - 16;
+        const maxD = 2.0;
+        const slot = (right - left) / Math.max(1, M);
+        for (let t = 0; t <= 4; t++) {
+          const val = t * 0.5;
+          const y = bot - (val / maxD) * (bot - top);
+          pctx.strokeStyle = P.grid;
+          pctx.beginPath(); pctx.moveTo(left, y); pctx.lineTo(right, y); pctx.stroke();
+          pctx.fillStyle = P.muted;
+          pctx.font = "12px ui-monospace, monospace";
+          pctx.fillText(val.toFixed(1), 6, y + 4);
+        }
+
+        for (let i = 0; i < M; i++) {
+          const bx = left + i * slot + slot * 0.14;
+          const bw = Math.max(4, slot * 0.22);
+          const rd = dist(bestSol, anchors[i]);
+          const bars = [
+            { val: trueDistsRot[i], col: P.sky },
+            { val: obsDists[i], col: P.teal },
+            { val: rd, col: P.rose }
+          ];
+          bars.forEach((b, k) => {
+            const bh = Math.min(1, b.val / maxD) * (bot - top);
+            pctx.fillStyle = b.col;
+            pctx.fillRect(bx + k * bw, bot - bh, Math.max(2, bw - 1), bh);
+          });
+          pctx.fillStyle = P.muted;
+          pctx.font = "12px ui-monospace, monospace";
+          pctx.fillText(`a${i + 1}`, bx + bw * 0.5, ph - 10);
+        }
+
+        rawOut.textContent = `(${tRot.x.toFixed(2)}, ${tRot.y.toFixed(2)})`;
+        rotOut.textContent = `${rotDeg}°`;
+        driftOut.textContent = maxRotDrift.toFixed(4);
+        driftOut.style.color = P.teal;
+
+        const errDist = dist(bestSol, tRot);
+        if (M === 1) {
+          statusOut.textContent = "Circle Ambiguity (M=1)";
+          statusOut.style.color = P.amber;
+        } else if (M === 2) {
+          statusOut.textContent = "Mirror Twin Ambiguity (M=2)";
+          statusOut.style.color = P.amber;
+        } else if (sigma > 0.12) {
+          statusOut.textContent = `Noisy Fit (err ${errDist.toFixed(2)})`;
+          statusOut.style.color = P.amber;
+        } else {
+          statusOut.textContent = `Locked (err ${errDist.toFixed(3)})`;
+          statusOut.style.color = P.teal;
+        }
+      }
+
+      function updateTargetFromEvent(e) {
+        const rect = cvMap.getBoundingClientRect();
+        const px = e.clientX - rect.left;
+        const py = e.clientY - rect.top;
+        const scale = Math.min(rect.width, rect.height) * 0.44;
+        const rx = Math.max(-0.92, Math.min(0.92, (px - rect.width / 2) / scale));
+        const ry = Math.max(-0.92, Math.min(0.92, -(py - rect.height / 2) / scale));
+        target = rotPt({ x: rx, y: ry }, -rotDeg);
+        render();
+      }
+
+      cvMap.addEventListener("pointerdown", e => { dragging = true; cvMap.setPointerCapture(e.pointerId); updateTargetFromEvent(e); });
+      cvMap.addEventListener("pointermove", e => { if (dragging) updateTargetFromEvent(e); });
+      cvMap.addEventListener("pointerup", () => { dragging = false; });
+
+      anchorRange.addEventListener("input", render);
+      noiseRange.addEventListener("input", render);
+      rotBtn.addEventListener("click", () => { rotDeg = (rotDeg + 37) % 360; render(); });
+      resetBtn.addEventListener("click", () => { rotDeg = 0; target = { x: 0.22, y: 0.16 }; anchorRange.value = "5"; noiseRange.value = "0"; render(); });
+      registerRedraw(render);
+      render();
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 3A: LAMINAR QUERY-TIME TISSUE EMBEDDING FIELD
+    ------------------------------------------------------------ */
+    (function initLaminarFieldLab() {
+      const cvTissue = document.getElementById("laminarTissueCanvas");
+      const cvCos = document.getElementById("laminarCosCanvas");
+      const radRange = document.getElementById("queryRadius");
+      const radOut = document.getElementById("queryRadiusOut");
+      const unionToggle = document.getElementById("unionModeToggle");
+      const dragHint = document.getElementById("fieldDragHint");
+      const countOut = document.getElementById("lfCountOut");
+      const cohOut = document.getElementById("lfCoherenceOut");
+      const domOut = document.getElementById("lfDomOut");
+      const addErrOut = document.getElementById("lfAddErrOut");
+
+      const rng = mulberry32(99173);
+      const D = 8;
+      // 4 biological compartments in 8D unit sphere space
+      const prototypes = [
+        normVec([1.0, 0.2, -0.5, -0.4, 0.6, -0.2, 0.3, -0.1]),   // Tumor Core (sky)
+        normVec([0.3, 0.9, 0.4, -0.5, -0.2, 0.6, -0.2, 0.2]),    // Invasive Margin (rose)
+        normVec([-0.7, 0.2, 0.8, 0.5, -0.1, -0.4, 0.7, 0.3]),    // CAF Stroma (amber)
+        normVec([-0.5, -0.7, -0.3, 0.9, 0.4, 0.5, -0.3, -0.4])   // Lymphoid Niche (teal)
+      ];
+      const compNames = ["Tumor Core", "Invasive Margin", "CAF Stroma", "Lymphoid Niche"];
+      const compColors = ["#38bdf8", "#fb7185", "#fbbf24", "#34d399"];
+
+      // Tissue domain: 300 x 210 µm synthetic biopsy window
+      const W_UM = 300, H_UM = 210;
+      function trueComp(x, y) {
+        const dTumor = Math.hypot((x - 78) / 1.05, (y - 98) / 1.15);
+        const dLymph1 = Math.hypot(x - 235, y - 62);
+        const dLymph2 = Math.hypot(x - 210, y - 165);
+        if (dLymph1 < 36 || dLymph2 < 28) return 3;
+        if (dTumor < 62) return 0;
+        if (dTumor < 88) return 1;
+        return 2;
+      }
+
+      const transcripts = [];
+      for (let i = 0; i < 1200; i++) {
+        const x = rng() * W_UM;
+        const y = rng() * H_UM;
+        const c = trueComp(x, y);
+        const base = prototypes[c];
+        // Contextualized unit vector with realistic molecular variance
+        const z = normVec(base.map(v => v + gauss(rng) * 0.38));
+        transcripts.push({ x, y, c, z });
+      }
+
+      // Precompute 20 µm spatial bins (15 x 11)
+      const BIN = 20;
+      const bxN = Math.ceil(W_UM / BIN), byN = Math.ceil(H_UM / BIN);
+      const bins = [];
+      for (let gy = 0; gy < byN; gy++) {
+        for (let gx = 0; gx < bxN; gx++) {
+          const sum = new Array(D).fill(0);
+          let n = 0;
+          const x0 = gx * BIN, y0 = gy * BIN;
+          for (let i = 0; i < transcripts.length; i++) {
+            const t = transcripts[i];
+            if (t.x >= x0 && t.x < x0 + BIN && t.y >= y0 && t.y < y0 + BIN) {
+              for (let k = 0; k < D; k++) sum[k] += t.z[k];
+              n++;
+            }
+          }
+          bins.push({ gx, gy, n, phi: n > 0 ? normVec(sum) : null });
+        }
+      }
+
+      let regA = { x: 78, y: 100 };
+      let regB = { x: 235, y: 65 };
+      let dragging = null;
+
+      function sumRegion(pts) {
+        const S = new Array(D).fill(0);
+        for (let i = 0; i < pts.length; i++) {
+          const z = pts[i].z;
+          for (let k = 0; k < D; k++) S[k] += z[k];
+        }
+        return S;
+      }
+
+      function ptsInDisc(center, r) {
+        const out = [];
+        const r2 = r * r;
+        for (let i = 0; i < transcripts.length; i++) {
+          const t = transcripts[i];
+          const dx = t.x - center.x, dy = t.y - center.y;
+          if (dx * dx + dy * dy <= r2) out.push(t);
+        }
+        return out;
+      }
+
+      function describeRadius(r) {
+        if (r <= 10) return "subcellular";
+        if (r <= 20) return "single cell";
+        if (r <= 65) return "multicellular niche";
+        return "tissue core";
+      }
+
+      function render() {
+        const P = getPalette();
+        const r = +radRange.value;
+        const unionOn = unionToggle.checked;
+        radOut.textContent = `${r} µm (${describeRadius(r)})`;
+        dragHint.textContent = unionOn ? "Drag A (teal) or B (amber)" : "Drag to move Region A";
+
+        const inA = ptsInDisc(regA, r);
+        const inB = unionOn ? ptsInDisc(regB, r) : [];
+        const inASet = new Set(inA);
+        const inUnion = unionOn ? inA.concat(inB.filter(t => !inASet.has(t))) : inA;
+
+        const SA = sumRegion(inA);
+        const SB = sumRegion(inB);
+        const SUnionDirect = sumRegion(inUnion);
+        const SAdd = SA.map((v, k) => v + SB[k]);
+        const disjoint = unionOn ? Math.hypot(regA.x - regB.x, regA.y - regB.y) > 2 * r : true;
+        let addErr = 0;
+        for (let k = 0; k < D; k++) {
+          const diff = SAdd[k] - SUnionDirect[k];
+          addErr += diff * diff;
+        }
+        addErr = Math.sqrt(addErr);
+
+        const activeSum = unionOn ? SUnionDirect : SA;
+        const activeN = inUnion.length;
+        const activeNorm = Math.sqrt(activeSum.reduce((a, v) => a + v * v, 0));
+        const phiQ = activeN > 0 ? activeSum.map(v => v / Math.max(1e-12, activeNorm)) : new Array(D).fill(0);
+        const coh = activeN > 0 ? activeNorm / activeN : 0;
+
+        let bestC = 0, bestDot = -2;
+        prototypes.forEach((pr, idx) => {
+          const d = dotVec(phiQ, pr);
+          if (d > bestDot) { bestDot = d; bestC = idx; }
+        });
+
+        // Left canvas: transcripts + query circles
+        const L = sizeCanvas(cvTissue);
+        const ctx = L.ctx, lw = L.w, lh = L.h;
+        ctx.fillStyle = P.surface;
+        ctx.fillRect(0, 0, lw, lh);
+        const sx = lw / W_UM, sy = lh / H_UM;
+
+        for (let i = 0; i < transcripts.length; i++) {
+          const t = transcripts[i];
+          ctx.fillStyle = compColors[t.c];
+          ctx.globalAlpha = 0.72;
+          ctx.beginPath();
+          ctx.arc(t.x * sx, t.y * sy, 2.3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+
+        function drawDisc(pt, label, strokeCol) {
+          ctx.strokeStyle = strokeCol;
+          ctx.fillStyle = strokeCol;
+          ctx.globalAlpha = 0.14;
+          ctx.beginPath();
+          ctx.ellipse(pt.x * sx, pt.y * sy, r * sx, r * sy, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.globalAlpha = 1;
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.ellipse(pt.x * sx, pt.y * sy, r * sx, r * sy, 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.fillStyle = P.ink;
+          ctx.font = "bold 12px ui-monospace, monospace";
+          ctx.fillText(label, pt.x * sx - 5, pt.y * sy + 4);
+        }
+
+        drawDisc(regA, "A", P.cyan);
+        if (unionOn) drawDisc(regB, "B", P.amber);
+
+        // Right canvas: cosine similarity field across bins
+        const R = sizeCanvas(cvCos);
+        const rctx = R.ctx, rw = R.w, rh = R.h;
+        rctx.fillStyle = P.surface;
+        rctx.fillRect(0, 0, rw, rh);
+        const bsx = rw / W_UM, bsy = rh / H_UM;
+
+        bins.forEach(b => {
+          const sim = (b.phi && activeN > 0) ? dotVec(b.phi, phiQ) : 0;
+          const t = Math.max(0, Math.min(1, (sim + 1) / 2));
+          // Color ramp: deep blue -> slate -> amber -> emerald
+          let rr, gg, bb;
+          if (t < 0.45) {
+            const u = t / 0.45;
+            rr = 30 + u * 21; gg = 58 + u * 7; bb = 95 - u * 10;
+          } else if (t < 0.78) {
+            const u = (t - 0.45) / 0.33;
+            rr = 51 + u * 200; gg = 65 + u * 126; bb = 85 - u * 49;
+          } else {
+            const u = (t - 0.78) / 0.22;
+            rr = 251 - u * 199; gg = 191 + u * 20; bb = 36 + u * 117;
+          }
+          rctx.fillStyle = `rgb(${Math.round(rr)},${Math.round(gg)},${Math.round(bb)})`;
+          rctx.fillRect(b.gx * BIN * bsx, b.gy * BIN * bsy, BIN * bsx + 0.8, BIN * bsy + 0.8);
+        });
+
+        rctx.strokeStyle = P.ink;
+        rctx.lineWidth = 1.8;
+        rctx.beginPath();
+        rctx.ellipse(regA.x * bsx, regA.y * bsy, r * bsx, r * bsy, 0, 0, Math.PI * 2);
+        rctx.stroke();
+        if (unionOn) {
+          rctx.strokeStyle = P.amber;
+          rctx.beginPath();
+          rctx.ellipse(regB.x * bsx, regB.y * bsy, r * bsx, r * bsy, 0, 0, Math.PI * 2);
+          rctx.stroke();
+        }
+
+        countOut.textContent = activeN;
+        cohOut.textContent = coh.toFixed(3);
+        domOut.textContent = activeN > 0 ? compNames[bestC] : "empty";
+        if (!unionOn) {
+          addErrOut.textContent = "enable A ∪ B";
+          addErrOut.style.color = P.muted;
+        } else if (disjoint) {
+          addErrOut.textContent = addErr.toExponential(1) === "0.0e+0" ? "0.0000 ✓" : addErr.toFixed(6);
+          addErrOut.style.color = P.teal;
+        } else {
+          addErrOut.textContent = `${addErr.toFixed(2)} (overlap!)`;
+          addErrOut.style.color = P.amber;
+        }
+      }
+
+      function pointerToUm(e) {
+        const rect = cvTissue.getBoundingClientRect();
+        return {
+          x: Math.max(8, Math.min(W_UM - 8, (e.clientX - rect.left) / rect.width * W_UM)),
+          y: Math.max(8, Math.min(H_UM - 8, (e.clientY - rect.top) / rect.height * H_UM))
+        };
+      }
+
+      cvTissue.addEventListener("pointerdown", e => {
+        const p = pointerToUm(e);
+        if (unionToggle.checked && Math.hypot(p.x - regB.x, p.y - regB.y) < Math.hypot(p.x - regA.x, p.y - regA.y)) {
+          dragging = "B"; regB = p;
+        } else {
+          dragging = "A"; regA = p;
+        }
+        cvTissue.setPointerCapture(e.pointerId);
+        render();
+      });
+      cvTissue.addEventListener("pointermove", e => {
+        if (!dragging) return;
+        const p = pointerToUm(e);
+        if (dragging === "B") regB = p; else regA = p;
+        render();
+      });
+      cvTissue.addEventListener("pointerup", () => { dragging = null; });
+
+      radRange.addEventListener("input", render);
+      unionToggle.addEventListener("change", render);
+      document.querySelectorAll("[data-rad]").forEach(b => {
+        b.addEventListener("click", () => { radRange.value = b.getAttribute("data-rad"); render(); });
+      });
+      registerRedraw(render);
+      render();
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 3B: EXACT LAMINAR TABLE 1 BENCHMARK EXPLORER
+    ------------------------------------------------------------ */
+    (function initLaminarBenchmarkChart() {
+      const ROWS = [
+        { name: "Laminar", unit: "transcript", grp: "field", s: [.701, .684, .405, .897, .708, .454, .541], rank: 1.86, elo: 1674 },
+        { name: "scGPT-spatial", unit: "cell", grp: "cell", s: [.733, .721, .369, .824, .696, .314, .431], rank: 5.43, elo: 1631 },
+        { name: "SToFM-CE", unit: "cell", grp: "cell", s: [.697, .669, .392, .821, .566, .193, .477], rank: 7.14, elo: 1506 },
+        { name: "Nicheformer", unit: "cell", grp: "cell", s: [.688, .664, .373, .811, .660, .133, .507], rank: 8.07, elo: 1514 },
+        { name: "UCE-4L", unit: "cell", grp: "cell", s: [.694, .686, .350, .802, .609, .308, .391], rank: 8.43, elo: 1485 },
+        { name: "TERRA-96", unit: "cell + neigh.", grp: "niche", s: [.679, .632, .343, .810, .729, .248, .438], rank: 8.00, elo: 1505 },
+        { name: "TERRA-112", unit: "cell + neigh.", grp: "niche", s: [.677, .606, .384, .834, .703, .128, .460], rank: 8.07, elo: 1525 },
+        { name: "Novae", unit: "cell graph", grp: "niche", s: [.373, .611, .305, .862, .794, .154, .460], rank: 8.79, elo: 1470 },
+        { name: "SToFM", unit: "cell + ctx", grp: "niche", s: [.640, .658, .316, .801, .542, .194, .471], rank: 10.43, elo: 1430 },
+        { name: "AnyGraph", unit: "graph (0-shot)", grp: "baseline", s: [.390, .591, .320, .766, .669, .350, .540], rank: 8.93, elo: 1435 },
+        { name: "scVI", unit: "all cells (in-dom)", grp: "baseline", s: [.674, .521, .432, .779, .694, .327, .518], rank: 7.43, elo: 1473 },
+        { name: "BANKSY", unit: "per sec (in-dom)", grp: "baseline", s: [.688, null, .299, .733, .686, .239, .529], rank: 9.42, elo: 1461 },
+        { name: "CellCharter", unit: "per sec (in-dom)", grp: "baseline", s: [.152, .509, .105, .820, .029, .165, .300], rank: 12.86, elo: 1228 },
+        { name: "Raw counts", unit: "none", grp: "baseline", s: [.698, .208, .371, .780, .663, .450, .540], rank: 7.14, elo: 1500 },
+        { name: "Counts PCA-64", unit: "none", grp: "baseline", s: [.698, .208, .398, .780, .665, .448, .480], rank: 7.21, elo: 1464 }
+      ];
+
+      // Compute exact column ranks (1-based) to highlight top 3
+      const colRanks = Array.from({ length: 7 }, (_, c) => {
+        const vals = ROWS.map((r, i) => ({ i, v: r.s[c] })).filter(o => o.v !== null);
+        vals.sort((a, b) => b.v - a.v);
+        const map = {};
+        vals.forEach((o, idx) => { map[o.i] = idx + 1; });
+        return map;
+      });
+
+      const tbody = document.getElementById("benchTbody");
+      const slopeSvg = document.getElementById("benchSlopeSvg");
+      let curGrp = "all";
+
+      function meanScaleRanks(rowIdx) {
+        const rCell = (colRanks[0][rowIdx] + colRanks[1][rowIdx]) / 2;
+        const rMulti = (colRanks[2][rowIdx] + colRanks[3][rowIdx] + colRanks[4][rowIdx]) / 3;
+        const rCore = (colRanks[5][rowIdx] + colRanks[6][rowIdx]) / 2;
+        return [rCell, rMulti, rCore];
+      }
+
+      function render() {
+        const P = getPalette();
+        const filtered = ROWS.map((r, idx) => ({ r, idx })).filter(o => curGrp === "all" || o.r.grp === curGrp);
+
+        tbody.innerHTML = filtered.map(({ r, idx }) => {
+          const isLam = r.name === "Laminar";
+          const cells = r.s.map((v, c) => {
+            if (v === null) return `<td class="mono text-[var(--muted-foreground,#9ab0b6)]">–</td>`;
+            const rk = colRanks[c][idx];
+            const cls = rk === 1 ? "rank-1" : rk === 2 ? "rank-2" : rk === 3 ? "rank-3" : "";
+            return `<td class="mono ${cls}">${v.toFixed(3)}${rk <= 3 ? `<sup>${rk}</sup>` : ""}</td>`;
+          }).join("");
+          return `<tr class="${isLam ? "row-highlight" : ""}">
+            <td class="${isLam ? "font-bold text-[var(--primary,#34d399)]" : "font-semibold"}">${r.name}</td>
+            <td class="text-xs text-[var(--muted-foreground,#9ab0b6)]">${r.unit}</td>
+            ${cells}
+            <td class="mono font-bold">${r.rank.toFixed(2)}</td>
+            <td class="mono">${r.elo}</td>
+          </tr>`;
+        }).join("");
+
+        // Slope chart (Cell Scale -> Multicellular -> Tissue Core)
+        const X = [110, 350, 590];
+        const yMap = rk => 32 + ((rk - 1) / 14) * 156;
+        let svg = "";
+        [1, 5, 10, 15].forEach(rk => {
+          const y = yMap(rk);
+          svg += `<line x1="70" x2="630" y1="${y}" y2="${y}" stroke="${P.grid}" stroke-width="1" />
+            <text x="58" y="${y + 4}" text-anchor="end" fill="${P.muted}" font-size="12">#${rk}</text>`;
+        });
+        ["Cell Scale (2 tasks)", "Multicellular Scale (3 tasks)", "Tissue Core Scale (2 tasks)"].forEach((lbl, i) => {
+          svg += `<text x="${X[i]}" y="208" text-anchor="middle" fill="${P.ink}" font-size="12" font-weight="700">${lbl}</text>`;
+        });
+
+        const highlights = { "Laminar": P.teal, "scGPT-spatial": P.rose, "TERRA-112": P.amber, "Novae": P.sky };
+        const rightLabels = [];
+        ROWS.forEach((r, idx) => {
+          if (r.name === "BANKSY") return;
+          const pts = meanScaleRanks(idx);
+          const inGrp = curGrp === "all" || r.grp === curGrp;
+          const col = highlights[r.name] || P.muted;
+          const isKey = Boolean(highlights[r.name]);
+          const op = !inGrp ? 0.1 : (isKey ? 0.95 : 0.3);
+          const sw = r.name === "Laminar" ? 3.5 : (isKey ? 2.4 : 1.1);
+          const d = `M ${X[0]} ${yMap(pts[0]).toFixed(1)} L ${X[1]} ${yMap(pts[1]).toFixed(1)} L ${X[2]} ${yMap(pts[2]).toFixed(1)}`;
+          svg += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" opacity="${op}" />`;
+          if (isKey && inGrp) {
+            pts.forEach((rk, i) => {
+              svg += `<circle cx="${X[i]}" cy="${yMap(rk).toFixed(1)}" r="${r.name === "Laminar" ? 5 : 4}" fill="${col}" />`;
+            });
+            rightLabels.push({ name: r.name, col, y: yMap(pts[2]) + 4 });
+          }
+        });
+        rightLabels.sort((a, b) => a.y - b.y);
+        for (let i = 1; i < rightLabels.length; i++) {
+          if (rightLabels[i].y - rightLabels[i - 1].y < 16) {
+            rightLabels[i].y = rightLabels[i - 1].y + 16;
+          }
+        }
+        rightLabels.forEach(lb => {
+          svg += `<text x="${X[2] + 9}" y="${lb.y.toFixed(1)}" fill="${lb.col}" font-size="12" font-weight="700">${lb.name}</text>`;
+        });
+        slopeSvg.innerHTML = svg;
+      }
+
+      document.querySelectorAll("#benchFilterBar button").forEach(b => {
+        b.addEventListener("click", () => {
+          curGrp = b.getAttribute("data-group");
+          document.querySelectorAll("#benchFilterBar button").forEach(x => x.classList.toggle("btn-active", x === b));
+          render();
+        });
+      });
+      registerRedraw(render);
+      render();
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 4: JEPA HYPERSPHERE COLLAPSE & EXACT FIG. 6 ABLATIONS
+    ------------------------------------------------------------ */
+    (function initJepaAblationLab() {
+      const cv = document.getElementById("jepaSphereCanvas");
+      const isoT = document.getElementById("jepaIsoToggle");
+      const cntT = document.getElementById("jepaCountsToggle");
+      const predT = document.getElementById("jepaPredToggle");
+      const hierT = document.getElementById("jepaHierToggle");
+      const readT = document.getElementById("jepaReadoutToggle");
+      const erankOut = document.getElementById("jepaErank");
+      const meanNormOut = document.getElementById("jepaMeanNorm");
+      const barsDiv = document.getElementById("jepaAblationBars");
+      const noteDiv = document.getElementById("jepaStatusNote");
+
+      const rng = mulberry32(314159);
+      const basePts = Array.from({ length: 72 }, (_, i) => {
+        const grp = i % 4;
+        const centers = [[1, 0.2, 0.2], [-0.9, 0.4, 0.2], [0.1, -0.95, 0.2], [0, 0.1, -1]];
+        const c = centers[grp];
+        return { grp, v: normVec([c[0] + gauss(rng) * 0.34, c[1] + gauss(rng) * 0.34, c[2] + gauss(rng) * 0.34]) };
+      });
+      const grpCols = ["#38bdf8", "#fb7185", "#fbbf24", "#34d399"];
+      let angle = 0.4;
+
+      function computeEffectivePoints() {
+        const iso = isoT.checked;
+        const cnt = cntT.checked;
+        const pred = predT.checked;
+        const hier = hierT.checked;
+        const pole = normVec([0.2, 0.9, 0.4]);
+
+        return basePts.map((p, idx) => {
+          let v = [...p.v];
+          if (!iso) {
+            // Severe pole collapse onto one direction
+            v = normVec([v[0] * 0.12 + pole[0] * 0.95, v[1] * 0.12 + pole[1] * 0.95, v[2] * 0.12 + pole[2] * 0.95]);
+          } else {
+            if (!cnt) {
+              // Clusters blur along molecular-distinguishing axis
+              const noise = (idx % 2 === 0 ? 1 : -1) * 0.45;
+              v = normVec([v[0] * 0.45 + noise, v[1] * 0.7, v[2] * 0.45]);
+            }
+            if (!pred) {
+              // High-variance unaligned scatter across sphere
+              v = normVec([v[0] + 0.65 * Math.sin(idx * 2.1), v[1] + 0.65 * Math.cos(idx * 1.7), v[2] + 0.4 * Math.sin(idx)]);
+            }
+            if (!hier) {
+              // Collapse z-axis (macro tissue scale)
+              v = normVec([v[0], v[1], v[2] * 0.15]);
+            }
+          }
+          return { grp: p.grp, v };
+        });
+      }
+
+      function render() {
+        const P = getPalette();
+        const pts = computeEffectivePoints();
+        const { ctx, w, h } = sizeCanvas(cv);
+        ctx.fillStyle = P.surface;
+        ctx.fillRect(0, 0, w, h);
+
+        const cx = w / 2, cy = h / 2, R = Math.min(w, h) * 0.41;
+
+        // Wireframe great circles
+        ctx.strokeStyle = P.line;
+        ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+        ctx.strokeStyle = P.grid;
+        ctx.beginPath(); ctx.ellipse(cx, cy, R, R * 0.34, 0, 0, Math.PI * 2); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(cx, cy, R * 0.38, R, 0, 0, Math.PI * 2); ctx.stroke();
+
+        // Rotate and depth-sort
+        const ca = Math.cos(angle), sa = Math.sin(angle);
+        const proj = pts.map(p => {
+          const x = ca * p.v[0] + sa * p.v[2];
+          const z = -sa * p.v[0] + ca * p.v[2];
+          const y = p.v[1];
+          return { grp: p.grp, x, y, z };
+        }).sort((a, b) => a.z - b.z);
+
+        proj.forEach(p => {
+          const px = cx + p.x * R;
+          const py = cy - p.y * R;
+          const alpha = 0.28 + 0.72 * ((p.z + 1) / 2);
+          ctx.fillStyle = grpCols[p.grp];
+          ctx.globalAlpha = alpha;
+          ctx.beginPath();
+          ctx.arc(px, py, 3.6 + (p.z + 1) * 1.1, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        ctx.globalAlpha = 1;
+
+        // Compute mean norm & variance proxy for erank
+        const mean = [0, 0, 0];
+        pts.forEach(p => { mean[0] += p.v[0]; mean[1] += p.v[1]; mean[2] += p.v[2]; });
+        mean[0] /= pts.length; mean[1] /= pts.length; mean[2] /= pts.length;
+        const mNorm = Math.hypot(mean[0], mean[1], mean[2]);
+
+        // True Roy-Vetterli effective rank from exact eigenvalues of 3x3 second moment M = E[v v^T]
+        const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+        pts.forEach(p => {
+          for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) M[r][c] += p.v[r] * p.v[c];
+        });
+        for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) M[r][c] /= pts.length;
+        for (let it = 0; it < 18; it++) {
+          let pIdx = 0, qIdx = 1, maxOff = Math.abs(M[0][1]);
+          if (Math.abs(M[0][2]) > maxOff) { pIdx = 0; qIdx = 2; maxOff = Math.abs(M[0][2]); }
+          if (Math.abs(M[1][2]) > maxOff) { pIdx = 1; qIdx = 2; maxOff = Math.abs(M[1][2]); }
+          if (maxOff < 1e-10) break;
+          const phi = 0.5 * Math.atan2(2 * M[pIdx][qIdx], M[qIdx][qIdx] - M[pIdx][pIdx]);
+          const cs = Math.cos(phi), sn = Math.sin(phi);
+          const mpp = M[pIdx][pIdx], mqq = M[qIdx][qIdx], mpq = M[pIdx][qIdx];
+          M[pIdx][pIdx] = cs * cs * mpp - 2 * sn * cs * mpq + sn * sn * mqq;
+          M[qIdx][qIdx] = sn * sn * mpp + 2 * sn * cs * mpq + cs * cs * mqq;
+          M[pIdx][qIdx] = M[qIdx][pIdx] = 0;
+          const rIdx = 3 - pIdx - qIdx;
+          const mrp = M[rIdx][pIdx], mrq = M[rIdx][qIdx];
+          M[rIdx][pIdx] = M[pIdx][rIdx] = cs * mrp - sn * mrq;
+          M[rIdx][qIdx] = M[qIdx][rIdx] = sn * mrp + cs * mrq;
+        }
+        const eigs = [Math.max(0, M[0][0]), Math.max(0, M[1][1]), Math.max(0, M[2][2])];
+        const eSum = eigs[0] + eigs[1] + eigs[2] + 1e-12;
+        let H = 0;
+        eigs.forEach(ev => { const q = ev / eSum; if (q > 1e-12) H -= q * Math.log(q); });
+        const erank = Math.exp(H);
+
+        erankOut.textContent = `${erank.toFixed(2)} / 3.0`;
+        erankOut.style.color = erank > 2.3 ? P.teal : (erank > 1.7 ? P.amber : P.rose);
+        meanNormOut.textContent = mNorm.toFixed(2);
+        meanNormOut.style.color = mNorm < 0.35 ? P.teal : P.rose;
+
+        // Exact Fig. 6 empirical deltas
+        const items = [
+          { on: readT.checked, label: "Tile tokens (no transcript readout) → Cell Type", drop: 0.109, note: "also WHO grade −.116" },
+          { on: cntT.checked, label: "No abundance heads (ℒ_counts/ctx) → WHO Grade", drop: 0.183, note: "Cell −.067 · 18k Z=−3.49" },
+          { on: hierT.checked, label: "Flat ViT (no quadtree hierarchy) → WHO Grade", drop: 0.180, note: "graph-only: −.022 path/comp" },
+          { on: isoT.checked, label: "No ℒ_iso anti-collapse (degenerate functor)", drop: 0.500, note: "conceptual pole collapse", conceptual: true },
+          { on: predT.checked, label: "No ℒ_pred/field multi-scale JEPA context", drop: 0.140, note: "loses outside→inside", conceptual: true }
+        ];
+
+        barsDiv.innerHTML = items.map(it => {
+          const pct = Math.min(100, (it.drop / 0.25) * 100);
+          const col = it.on ? P.teal : (it.conceptual ? P.rose : P.amber);
+          const text = it.on ? "active (0 loss)" : (it.conceptual ? "unfaithful / degraded" : `−${it.drop.toFixed(3)} (${it.note})`);
+          return `<div class="space-y-1">
+            <div class="flex justify-between gap-2">
+              <span class="${it.on ? "text-[var(--muted-foreground,#9ab0b6)]" : "font-bold text-[var(--foreground,#ecf2f3)]"}">${it.label}</span>
+            </div>
+            <div class="h-3 rounded bg-[var(--background,#0b1317)] overflow-hidden border border-[var(--card-border,#21343e)]">
+              <div class="h-full transition-all duration-200" style="width:${it.on ? 4 : pct}%;background:${col};"></div>
+            </div>
+            <div class="mono text-xs" style="color:${col};">${text}</div>
+          </div>`;
+        }).join("");
+
+        const offCount = [!isoT.checked, !cntT.checked, !predT.checked, !hierT.checked, !readT.checked].filter(Boolean).length;
+        noteDiv.textContent = offCount === 0
+          ? "Full Laminar recipe active: faithful isotropic hypersphere + bidirectional outside↔inside objectives."
+          : `${offCount} component(s) disabled. Note: the two labeled 'conceptual' bars illustrate structural collapse direction; the numeric drops (−.183, −.180, −.109, −.067, −.022) are exact Heidari et al. Fig. 6 measurements.`;
+      }
+
+      [isoT, cntT, predT, hierT, readT].forEach(el => el.addEventListener("change", render));
+      registerRedraw(render);
+      // Gentle slow rotation animation
+      function tick() {
+        angle += 0.004;
+        render();
+        requestAnimationFrame(tick);
+      }
+      render();
+      requestAnimationFrame(tick);
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 5: RNA VELOCITY PHASE PORTRAIT & RELATIONAL KERNEL
+    ------------------------------------------------------------ */
+    (function initRnaVelocityLab() {
+      const cvPhase = document.getElementById("velPhaseCanvas");
+      const cvMan = document.getElementById("velManifoldCanvas");
+      const gbSlider = document.getElementById("gammaBetaSlider");
+      const gbOut = document.getElementById("gammaBetaOut");
+      const lamSlider = document.getElementById("velLambdaSlider");
+      const lamOut = document.getElementById("velLambdaOut");
+      const failToggle = document.getElementById("velFailureToggle");
+      const stOut = document.getElementById("velStateOut");
+      const vOut = document.getElementById("velVOut");
+      const fateOut = document.getElementById("velTopFateOut");
+      const costOut = document.getElementById("velCostOut");
+
+      let cell = { s: 0.42, u: 0.68 };
+      let dragging = false;
+
+      const neighbors = [
+        { name: "Progenitor (s↓)", x: 0.16, y: 0.48, v: [-0.8, 0.2], col: "#38bdf8" },
+        { name: "Peak Induce (s↑)", x: 0.80, y: 0.24, v: [0.95, 0.3], col: "#34d399" },
+        { name: "Stress Div. (alt)", x: 0.72, y: 0.78, v: [0.6, -0.7], col: "#fbbf24" },
+        { name: "Apoptotic / Sink", x: 0.28, y: 0.82, v: [-0.5, -0.8], col: "#fb7185" }
+      ];
+      const originNode = { x: 0.46, y: 0.56 };
+
+      function render() {
+        const P = getPalette();
+        const gb = +gbSlider.value;
+        const lam = +lamSlider.value;
+        const stress = failToggle.checked;
+        gbOut.textContent = gb.toFixed(2);
+        lamOut.textContent = lam.toFixed(2);
+
+        const vel = cell.u - gb * cell.s; // assuming beta=1
+
+        // 1. Phase portrait canvas
+        const L = sizeCanvas(cvPhase);
+        const ctx = L.ctx, lw = L.w, lh = L.h;
+        ctx.fillStyle = P.surface;
+        ctx.fillRect(0, 0, lw, lh);
+        const pad = 42;
+        const toX = s => pad + s * (lw - pad - 18);
+        const toY = u => lh - pad - u * (lh - pad - 20);
+
+        // Axes
+        ctx.strokeStyle = P.line;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(pad, 16); ctx.lineTo(pad, lh - pad); ctx.lineTo(lw - 14, lh - pad);
+        ctx.stroke();
+        ctx.fillStyle = P.muted;
+        ctx.font = "12px ui-monospace, monospace";
+        ctx.fillText("s (spliced mRNA)", lw / 2 - 48, lh - 12);
+        ctx.save(); ctx.translate(15, lh / 2 + 44); ctx.rotate(-Math.PI / 2); ctx.fillText("u (unspliced)", 0, 0); ctx.restore();
+
+        // Steady-state line u = (gamma/beta) s
+        ctx.strokeStyle = P.amber;
+        ctx.setLineDash([6, 5]);
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(toX(0), toY(0));
+        const maxS = Math.min(1, 1 / gb);
+        ctx.lineTo(toX(maxS), toY(gb * maxS));
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = P.amber;
+        ctx.fillText("v = 0 steady state", toX(Math.min(0.62, maxS * 0.65)), toY(Math.min(0.9, gb * maxS * 0.65)) - 10);
+
+        // Almond induction/repression loop
+        ctx.strokeStyle = P.sky;
+        ctx.globalAlpha = 0.45;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let t = 0; t <= 1; t += 0.02) {
+          const s = 0.1 + 0.72 * (1 - Math.exp(-3.2 * t));
+          const u = Math.min(0.95, (s * gb) + 0.34 * Math.sin(t * Math.PI));
+          if (t === 0) ctx.moveTo(toX(s), toY(u)); else ctx.lineTo(toX(s), toY(u));
+        }
+        ctx.stroke();
+        ctx.beginPath();
+        for (let t = 0; t <= 1; t += 0.02) {
+          const s = 0.82 * Math.exp(-3.0 * t) + 0.1;
+          const u = Math.max(0.05, (s * gb) - 0.30 * Math.sin(t * Math.PI));
+          if (t === 0) ctx.moveTo(toX(s), toY(u)); else ctx.lineTo(toX(s), toY(u));
+        }
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+
+        // Cell dot + velocity arrow
+        const cx = toX(cell.s), cy = toY(cell.u);
+        const arrowLen = Math.max(-0.28, Math.min(0.28, vel * 0.48));
+        ctx.strokeStyle = vel >= 0 ? P.teal : P.rose;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(toX(Math.max(0.02, Math.min(0.98, cell.s + arrowLen))), cy);
+        ctx.stroke();
+
+        ctx.fillStyle = vel >= 0 ? P.teal : P.rose;
+        ctx.beginPath();
+        ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = P.ink;
+        ctx.font = "bold 12px ui-sans-serif, sans-serif";
+        ctx.fillText(stress ? "Cell A & B (same u,s!)" : "Drag cell", cx + 11, cy - 10);
+
+        // 2. Relational Manifold canvas
+        const R = sizeCanvas(cvMan);
+        const rctx = R.ctx, rw = R.w, rh = R.h;
+        rctx.fillStyle = P.surface;
+        rctx.fillRect(0, 0, rw, rh);
+
+        // Map internal velocity v onto manifold tangent direction (s increasing -> right-up)
+        const vVec = normVec([vel, -Math.abs(vel) * 0.25 + (vel < 0 ? 0.15 : -0.15)]);
+        const vVecEff = Math.abs(vel) < 0.02 ? [0.05, 0.05] : vVec;
+        const vAlt = normVec([0.2, 0.98]); // Unmeasured extrinsic niche override direction
+
+        const scores = neighbors.map(nb => {
+          const disp = normVec([nb.x - originNode.x, nb.y - originNode.y]);
+          const cosDir = dotVec(disp, vVecEff);
+          const d2 = (nb.x - originNode.x) ** 2 + (nb.y - originNode.y) ** 2;
+          const vAlign = 1 - dotVec(vVecEff, normVec(nb.v));
+          const otCost = d2 + lam * vAlign * 0.12;
+          return { nb, cosDir, logit: Math.exp(cosDir * 2.8), otCost };
+        });
+        const sumExp = scores.reduce((a, o) => a + o.logit, 0);
+        scores.forEach(o => { o.prob = o.logit / sumExp; });
+        const best = [...scores].sort((a, b) => b.prob - a.prob)[0];
+
+        const mx = x => 26 + x * (rw - 52);
+        const my = y => 26 + (1 - y) * (rh - 52);
+
+        // Draw edges with thickness proportional to P_ij
+        scores.forEach(o => {
+          rctx.strokeStyle = o.nb.col;
+          rctx.globalAlpha = 0.2 + o.prob * 0.8;
+          rctx.lineWidth = 1.5 + o.prob * 7;
+          rctx.beginPath();
+          rctx.moveTo(mx(originNode.x), my(originNode.y));
+          rctx.lineTo(mx(o.nb.x), my(o.nb.y));
+          rctx.stroke();
+          rctx.globalAlpha = 1;
+
+          const midX = mx(originNode.x) * 0.56 + mx(o.nb.x) * 0.44;
+          const midY = my(originNode.y) * 0.56 + my(o.nb.y) * 0.44;
+          rctx.fillStyle = P.ink;
+          rctx.font = "bold 12px ui-monospace, monospace";
+          rctx.fillText(`P=${(o.prob * 100).toFixed(0)}%`, midX - 20, midY - (o.nb.y > 0.6 ? -14 : 8));
+        });
+
+        // Stress override ghost arrow
+        if (stress) {
+          rctx.strokeStyle = P.rose;
+          rctx.setLineDash([5, 4]);
+          rctx.lineWidth = 3;
+          rctx.beginPath();
+          rctx.moveTo(mx(originNode.x), my(originNode.y));
+          rctx.lineTo(mx(originNode.x + vAlt[0] * 0.22), my(originNode.y + vAlt[1] * 0.22));
+          rctx.stroke();
+          rctx.setLineDash([]);
+          rctx.fillStyle = P.rose;
+          rctx.font = "bold 12px ui-sans-serif, sans-serif";
+          rctx.fillText("Niche override → Cell B", mx(originNode.x + 0.04), my(originNode.y + 0.25));
+        }
+
+        // Draw nodes
+        neighbors.forEach(nb => {
+          rctx.fillStyle = nb.col;
+          rctx.beginPath(); rctx.arc(mx(nb.x), my(nb.y), 9, 0, Math.PI * 2); rctx.fill();
+          rctx.fillStyle = P.ink;
+          rctx.font = "12px ui-sans-serif, sans-serif";
+          rctx.fillText(nb.name, mx(nb.x) - 36, my(nb.y) + 23);
+        });
+
+        rctx.fillStyle = P.cyan;
+        rctx.beginPath(); rctx.arc(mx(originNode.x), my(originNode.y), 10, 0, Math.PI * 2); rctx.fill();
+        rctx.fillStyle = P.ink;
+        rctx.font = "bold 12px ui-sans-serif, sans-serif";
+        rctx.fillText("Cell i", mx(originNode.x) - 16, my(originNode.y) + 24);
+
+        stOut.textContent = `(${cell.s.toFixed(2)}, ${cell.u.toFixed(2)})`;
+        vOut.textContent = `${vel >= 0 ? "+" : ""}${vel.toFixed(2)} (${vel > 0.03 ? "inducing" : vel < -0.03 ? "repressing" : "steady"})`;
+        vOut.style.color = vel >= 0 ? P.teal : P.rose;
+        fateOut.textContent = `${best.nb.name.split(" ")[0]} (${(best.prob * 100).toFixed(0)}%)`;
+        costOut.textContent = `${best.otCost.toFixed(3)} (λ=${lam.toFixed(1)})`;
+      }
+
+      function updateFromEvent(e) {
+        const rect = cvPhase.getBoundingClientRect();
+        const pad = 42;
+        const s = (e.clientX - rect.left - pad) / (rect.width - pad - 18);
+        const u = (rect.height - pad - (e.clientY - rect.top)) / (rect.height - pad - 20);
+        cell = { s: Math.max(0.03, Math.min(0.97, s)), u: Math.max(0.03, Math.min(0.97, u)) };
+        render();
+      }
+
+      cvPhase.addEventListener("pointerdown", e => { dragging = true; cvPhase.setPointerCapture(e.pointerId); updateFromEvent(e); });
+      cvPhase.addEventListener("pointermove", e => { if (dragging) updateFromEvent(e); });
+      cvPhase.addEventListener("pointerup", () => { dragging = false; });
+
+      gbSlider.addEventListener("input", render);
+      lamSlider.addEventListener("input", render);
+      failToggle.addEventListener("change", render);
+      registerRedraw(render);
+      render();
+    })();
+
+    /* ------------------------------------------------------------
+       LAB 6: LIVE 2D DYNAMIC SCHRÖDINGER BRIDGE (IPF / SINKHORN)
+    ------------------------------------------------------------ */
+    (function initSchrodingerBridgeLab() {
+      const cv = document.getElementById("sbCanvas");
+      const epsSlider = document.getElementById("sbEpsilon");
+      const timeSlider = document.getElementById("sbTime");
+      const barSlider = document.getElementById("sbBarrier");
+      const viewSel = document.getElementById("sbViewMode");
+      const curlToggle = document.getElementById("sbCurlToggle");
+      const playBtn = document.getElementById("sbPlayBtn");
+      const epsOut = document.getElementById("sbEpsilonOut");
+      const timeOut = document.getElementById("sbTimeOut");
+      const barOut = document.getElementById("sbBarrierOut");
+      const resOut = document.getElementById("sbResOut");
+      const klOut = document.getElementById("sbKlOut");
+      const fateOut = document.getElementById("sbFateOut");
+      const curlOut = document.getElementById("sbCurlOut");
+
+      const NX = 20, NY = 14, N = NX * NY;
+      const NT = 24; // 23 local steps comfortably spans grid + barrier detour
+      const idx = (x, y) => y * NX + x;
+
+      // Boundary marginals: mu0 = progenitor left-center; mu1 = bifurcated Fate A (top-right) & Fate B (bottom-right)
+      const mu0 = new Float64Array(N);
+      const mu1 = new Float64Array(N);
+      const maskA = new Float64Array(N);
+      const maskB = new Float64Array(N);
+      let s0 = 0, s1 = 0;
+      for (let y = 0; y < NY; y++) {
+        for (let x = 0; x < NX; x++) {
+          const id = idx(x, y);
+          mu0[id] = Math.exp(-(((x - 3.0) / 1.35) ** 2 + ((y - 6.5) / 1.55) ** 2));
+          s0 += mu0[id];
+          const gA = Math.exp(-(((x - 16.0) / 1.45) ** 2 + ((y - 3.0) / 1.35) ** 2));
+          const gB = Math.exp(-(((x - 16.0) / 1.45) ** 2 + ((y - 10.0) / 1.35) ** 2));
+          mu1[id] = gA + gB;
+          s1 += mu1[id];
+          maskA[id] = gA > gB ? 1 : 0;
+          maskB[id] = gB >= gA ? 1 : 0;
+        }
+      }
+      for (let i = 0; i < N; i++) { mu0[i] /= s0; mu1[i] /= s1; }
+
+      let solution = null;
+      let probedCell = { x: 10, y: 5 };
+      let playing = false;
+      let playTimer = null;
+
+      function buildKernel(eps, barrier, curlOn) {
+        // Local 9-neighbor sparse transition matrix T(i -> j)
+        const nbrs = Array.from({ length: N }, () => []);
+        const cx = 9.5, cy = 6.5;
+        for (let y = 0; y < NY; y++) {
+          for (let x = 0; x < NX; x++) {
+            const i = idx(x, y);
+            // Divergence-free rotational field around center
+            let bx = 0, by = 0;
+            if (curlOn) {
+              const rx = (x - cx) / 5.5, ry = (y - cy) / 4.2;
+              const env = Math.exp(-(rx * rx + ry * ry) * 0.85);
+              bx = -ry * 1.15 * env;
+              by = rx * 1.15 * env;
+            }
+            const opts = [];
+            let sumW = 0;
+            for (let dy = -1; dy <= 1; dy++) {
+              for (let dx = -1; dx <= 1; dx++) {
+                const nx = x + dx, ny = y + dy;
+                if (nx < 0 || nx >= NX || ny < 0 || ny >= NY) continue;
+                const d2 = dx * dx + dy * dy;
+                const ux = (nx - 9.5) / 2.2, uy = (ny - 6.5) / 2.0;
+                const U = barrier * Math.exp(-(ux * ux + uy * uy));
+                const driftDot = (dx * bx + dy * by);
+                const cost = (0.36 * d2 + U * 0.45 - driftDot * 0.42) / Math.max(0.06, eps);
+                opts.push({ j: idx(nx, ny), c: -cost });
+              }
+            }
+            let maxC = -1e9;
+            opts.forEach(o => { if (o.c > maxC) maxC = o.c; });
+            opts.forEach(o => { o.w = Math.exp(o.c - maxC); sumW += o.w; });
+            opts.forEach(o => nbrs[i].push({ j: o.j, p: o.w / sumW }));
+          }
+        }
+        return nbrs;
+      }
+
+      function stepForward(src, K) {
+        const dst = new Float64Array(N);
+        for (let i = 0; i < N; i++) {
+          const val = src[i];
+          if (val === 0) continue;
+          const row = K[i];
+          for (let k = 0; k < row.length; k++) dst[row[k].j] += val * row[k].p;
+        }
+        return dst;
+      }
+
+      function stepBackward(src, K) {
+        const dst = new Float64Array(N);
+        for (let i = 0; i < N; i++) {
+          const row = K[i];
+          let acc = 0;
+          for (let k = 0; k < row.length; k++) acc += row[k].p * src[row[k].j];
+          dst[i] = acc;
+        }
+        return dst;
+      }
+
+      function solveBridge() {
+        const eps = +epsSlider.value;
+        const barrier = +barSlider.value;
+        const curlOn = curlToggle.checked;
+        const K = buildKernel(eps, barrier, curlOn);
+
+        let u = new Float64Array(N);
+        for (let i = 0; i < N; i++) u[i] = mu0[i] > 1e-12 ? mu0[i] : 0;
+        let v = new Float64Array(N).fill(1);
+
+        // Forward-backward Sinkhorn (IPF) with safe rescaling
+        const ITERS = 40;
+        for (let it = 0; it < ITERS; it++) {
+          let f = new Float64Array(u);
+          for (let t = 0; t < NT - 1; t++) f = stepForward(f, K);
+
+          let maxV = 0;
+          for (let i = 0; i < N; i++) {
+            v[i] = mu1[i] > 1e-12 ? mu1[i] / Math.max(f[i], 1e-300) : 0;
+            if (v[i] > maxV) maxV = v[i];
+          }
+          if (maxV > 0) for (let i = 0; i < N; i++) v[i] /= maxV;
+
+          let b = new Float64Array(v);
+          for (let t = NT - 2; t >= 0; t--) b = bwdSafe(b, K);
+
+          let maxU = 0;
+          for (let i = 0; i < N; i++) {
+            u[i] = mu0[i] > 1e-12 ? mu0[i] / Math.max(b[i], 1e-300) : 0;
+            if (u[i] > maxU) maxU = u[i];
+          }
+          if (maxU > 0) for (let i = 0; i < N; i++) u[i] /= maxU;
+        }
+
+        function bwdSafe(src, Kmat) { return stepBackward(src, Kmat); }
+
+        // Compute full forward/backward potential trajectories
+        const phiHat = new Array(NT);
+        const phi = new Array(NT);
+        const phiA = new Array(NT);
+        phiHat[0] = new Float64Array(u);
+        for (let t = 1; t < NT; t++) phiHat[t] = stepForward(phiHat[t - 1], K);
+
+        phi[NT - 1] = new Float64Array(v);
+        phiA[NT - 1] = new Float64Array(N);
+        for (let i = 0; i < N; i++) phiA[NT - 1][i] = v[i] * maskA[i];
+        for (let t = NT - 2; t >= 0; t--) {
+          phi[t] = stepBackward(phi[t + 1], K);
+          phiA[t] = stepBackward(phiA[t + 1], K);
+        }
+
+        // Compute normalized densities & marginal residual
+        const rho = new Array(NT);
+        for (let t = 0; t < NT; t++) {
+          const arr = new Float64Array(N);
+          let s = 0;
+          for (let i = 0; i < N; i++) { arr[i] = phiHat[t][i] * phi[t][i]; s += arr[i]; }
+          if (s > 0) for (let i = 0; i < N; i++) arr[i] /= s;
+          rho[t] = arr;
+        }
+        let residual = 0;
+        for (let i = 0; i < N; i++) residual += Math.abs(rho[NT - 1][i] - mu1[i]);
+
+        // Exact KL(P* || Q) where reference Q starts at mu0:
+        // dP*/dQ(x0, x1) = (u(x0) / (mu0(x0) * Z)) * v(x1), with Z = sum u_i phi_0(i)
+        let z0 = 0;
+        for (let i = 0; i < N; i++) z0 += u[i] * phi[0][i];
+        let kl = 0;
+        for (let i = 0; i < N; i++) {
+          if (mu0[i] > 1e-12) kl += mu0[i] * Math.log(Math.max(1e-300, u[i] / (mu0[i] * Math.max(1e-300, z0))));
+          if (mu1[i] > 1e-12) kl += mu1[i] * Math.log(Math.max(1e-300, v[i]));
+        }
+        kl = Math.max(0, kl);
+
+        function samplePaths(num, seed) {
+          const r = mulberry32(seed);
+          const paths = [];
+          for (let p = 0; p < num; p++) {
+            let u0 = r(), acc = 0, cur = idx(3, 6);
+            for (let i = 0; i < N; i++) { acc += mu0[i]; if (acc >= u0) { cur = i; break; } }
+            const pts = [{ x: cur % NX, y: Math.floor(cur / NX) }];
+            for (let t = 0; t < NT - 1; t++) {
+              const row = K[cur];
+              let sumW = 0;
+              const ws = row.map(o => { const w = o.p * phi[t + 1][o.j]; sumW += w; return w; });
+              if (sumW <= 0) { pts.push({ x: cur % NX, y: Math.floor(cur / NX) }); continue; }
+              let pick = r() * sumW, a = 0;
+              for (let k = 0; k < row.length; k++) { a += ws[k]; if (a >= pick) { cur = row[k].j; break; } }
+              pts.push({ x: cur % NX, y: Math.floor(cur / NX) });
+            }
+            paths.push(pts);
+          }
+          return paths;
+        }
+
+        solution = { K, phiHat, phi, phiA, rho, residual, kl, eps, barrier, curlOn, paths: samplePaths(22, 5511) };
+      }
+
+      function render() {
+        if (!solution) solveBridge();
+        const P = getPalette();
+        const mode = viewSel.value;
+        const tVal = +timeSlider.value;
+        const ti = Math.max(0, Math.min(NT - 1, Math.round(tVal * (NT - 1))));
+        epsOut.textContent = (+epsSlider.value).toFixed(2);
+        timeOut.textContent = (ti / (NT - 1)).toFixed(2);
+        barOut.textContent = (+barSlider.value).toFixed(2);
+
+        const { ctx, w, h } = sizeCanvas(cv);
+        ctx.fillStyle = P.surface;
+        ctx.fillRect(0, 0, w, h);
+
+        const cw = w / NX, ch = h / NY;
+        const field = mode === "forward" ? solution.phiHat[ti] : mode === "backward" ? solution.phi[ti] : solution.rho[ti];
+        let maxF = 1e-12;
+        for (let i = 0; i < N; i++) if (field[i] > maxF) maxF = field[i];
+
+        // Draw heatmap cells
+        for (let y = 0; y < NY; y++) {
+          for (let x = 0; x < NX; x++) {
+            const i = idx(x, y);
+            const val = Math.pow(Math.max(0, field[i] / maxF), mode === "density" ? 0.55 : 0.45);
+            let col;
+            if (mode === "forward") {
+              col = `rgba(56, 189, 248, ${(0.05 + 0.85 * val).toFixed(3)})`;
+            } else if (mode === "backward") {
+              col = `rgba(251, 191, 36, ${(0.05 + 0.85 * val).toFixed(3)})`;
+            } else {
+              col = `rgba(45, 212, 191, ${(0.04 + 0.88 * val).toFixed(3)})`;
+            }
+            ctx.fillStyle = col;
+            ctx.fillRect(x * cw + 0.5, y * ch + 0.5, cw - 1, ch - 1);
+
+            // Overlay barrier contour tint
+            const ux = (x - 9.5) / 2.3, uy = (y - 6.5) / 2.1;
+            const U = solution.barrier * Math.exp(-(ux * ux + uy * uy));
+            if (U > 0.35) {
+              ctx.fillStyle = `rgba(251, 113, 133, ${Math.min(0.45, U * 0.14).toFixed(3)})`;
+              ctx.fillRect(x * cw + 1, y * ch + 1, cw - 2, ch - 2);
+            }
+          }
+        }
+
+        // Sample paths in density mode
+        if (mode === "density") {
+          solution.paths.forEach(pts => {
+            const endY = pts[pts.length - 1].y;
+            ctx.strokeStyle = endY < 6.5 ? P.sky : P.amber;
+            ctx.globalAlpha = 0.38;
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            pts.forEach((p, k) => {
+              const px = (p.x + 0.5) * cw, py = (p.y + 0.5) * ch;
+              if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+            });
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+            // Dot at current slice ti
+            const cur = pts[ti];
+            ctx.fillStyle = endY < 6.5 ? P.sky : P.amber;
+            ctx.beginPath();
+            ctx.arc((cur.x + 0.5) * cw, (cur.y + 0.5) * ch, 3.2, 0, Math.PI * 2);
+            ctx.fill();
+          });
+        }
+
+        // Doob drift arrows u*_t = 2 eps grad log phi_t in backward mode
+        if (mode === "backward" && ti < NT - 1) {
+          const phiT = solution.phi[ti];
+          ctx.strokeStyle = P.ink;
+          ctx.lineWidth = 1.5;
+          for (let y = 1; y < NY - 1; y += 1) {
+            for (let x = 1; x < NX - 1; x += 2) {
+              const gx = Math.log(Math.max(1e-12, phiT[idx(x + 1, y)])) - Math.log(Math.max(1e-12, phiT[idx(x - 1, y)]));
+              const gy = Math.log(Math.max(1e-12, phiT[idx(x, y + 1)])) - Math.log(Math.max(1e-12, phiT[idx(x, y - 1)]));
+              const len = Math.hypot(gx, gy);
+              if (len < 0.05) continue;
+              const s = Math.min(cw * 0.55, 8 + len * 2.5) / len;
+              const cx0 = (x + 0.5) * cw, cy0 = (y + 0.5) * ch;
+              ctx.beginPath();
+              ctx.moveTo(cx0, cy0);
+              ctx.lineTo(cx0 + gx * s, cy0 + gy * s);
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Labels for μ0, Fate A, Fate B, Barrier
+        ctx.fillStyle = P.ink;
+        ctx.font = "bold 12px ui-sans-serif, sans-serif";
+        ctx.fillText("μ₀ Progenitors", 8, h * 0.5 + 4);
+        ctx.fillText("Fate A (t=1)", w - 92, ch * 3.1);
+        ctx.fillText("Fate B (t=1)", w - 92, ch * 10.6);
+        if (solution.barrier > 0.35) {
+          ctx.fillStyle = P.rose;
+          ctx.fillText("Barrier U", w * 0.43, h * 0.5 + 4);
+        }
+
+        // Probed cell crosshair
+        const px = (probedCell.x + 0.5) * cw, py = (probedCell.y + 0.5) * ch;
+        ctx.strokeStyle = P.ink;
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(px, py, 8, 0, Math.PI * 2); ctx.stroke();
+
+        const pid = idx(probedCell.x, probedCell.y);
+        const fateA = solution.phiA[ti][pid] / Math.max(1e-16, solution.phi[ti][pid]);
+
+        resOut.textContent = solution.residual.toExponential(2);
+        resOut.style.color = solution.residual < 0.02 ? P.teal : P.amber;
+        klOut.textContent = solution.kl.toFixed(3);
+        fateOut.textContent = `${(Math.max(0, Math.min(1, fateA)) * 100).toFixed(1)}% Fate A`;
+        curlOut.textContent = solution.curlOn ? "Rotational (non-rev!)" : "0.00 (reversible)";
+        curlOut.style.color = solution.curlOn ? P.rose : P.teal;
+      }
+
+      cv.addEventListener("click", e => {
+        const rect = cv.getBoundingClientRect();
+        probedCell = {
+          x: Math.max(0, Math.min(NX - 1, Math.floor((e.clientX - rect.left) / rect.width * NX))),
+          y: Math.max(0, Math.min(NY - 1, Math.floor((e.clientY - rect.top) / rect.height * NY)))
+        };
+        render();
+      });
+
+      function recomputeAndRender() { solveBridge(); render(); }
+      epsSlider.addEventListener("input", recomputeAndRender);
+      barSlider.addEventListener("input", recomputeAndRender);
+      curlToggle.addEventListener("change", recomputeAndRender);
+      timeSlider.addEventListener("input", render);
+      viewSel.addEventListener("change", render);
+
+      playBtn.addEventListener("click", () => {
+        playing = !playing;
+        playBtn.textContent = playing ? "❚❚ Pause" : "▶ Play t = 0 → 1";
+        playBtn.classList.toggle("btn-active", playing);
+        if (playing) {
+          let step = Math.round(+timeSlider.value * (NT - 1));
+          playTimer = setInterval(() => {
+            step = (step + 1) % NT;
+            timeSlider.value = (step / (NT - 1)).toFixed(4);
+            render();
+          }, 260);
+        } else {
+          clearInterval(playTimer);
+        }
+      });
+
+      registerRedraw(render);
+      solveBridge();
+      render();
+    })();
+  })();
+  </script>
+  <script defer src="/assets/site-traffic.js" data-counter-path="yoneda-tissue-embedding-fields.html"></script>
+</body>
+</html>
