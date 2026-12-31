@@ -107,7 +107,7 @@
 - [Mixed Selectivity Explained](https://thealexkchen.github.io/mixed-selectivity-explainer.html): Pure, linear and nonlinear neuronal selectivity.
 - [ASHG Quantile & Variance QTL Explorer](https://thealexkchen.github.io/quantile-variance-qtl-explorer.html): Percentile-dependent regulation and differential susceptibility.
 - [Dendritic Computation: Three Paper Explainers](https://thealexkchen.github.io/dendritic-computation-explainers.html): Shaft constrictions, compartment-specific plasticity, and functional complexity.
-- [Human Dendritic Spine Morphology & Density](https://thealexkchen.github.io/human-dendritic-spine-morphology.html): Actual study distributions and synaptic cooperation and competition.
+- [Human Dendritic Spine Morphology & Density](https://thealexkchen.github.io/human-dendritic-spine-morphology.html): Are dendritic spines selfish? Synaptic competition, branch-local cooperation, tagging and capture, heterosynaptic plasticity and local resource allocation; 'selfish' is a metaphor, not a claim about goals. [Are dendritic spines selfish?](https://thealexkchen.github.io/human-dendritic-spine-morphology.html#ecology).
 
 - [Genetics of Intelligence and Neuronal Complexity](https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/): Structure, physiology, molecular genetics and public human cortical-neuron evidence.
 - [Fine-Grain Neuron Morphology Explorer](https://thealexkchen.github.io/neuron-morphology-explorer.html): Real 3D dendritic reconstructions of striatal and midbrain neurons, with a separate human bipolar-disorder evidence module.
