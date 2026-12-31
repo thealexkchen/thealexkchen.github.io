@@ -182,3 +182,4 @@
 
 - [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
 - [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.
+- [Saved science YouTube playlists](https://thealexkchen.github.io/science-youtube-playlists.html): Public owner-curated playlists first, with other creators below; [cell biology videos and AJ Keefe](https://thealexkchen.github.io/cell-biology-video-guide.html) and [neuroscience video guide](https://thealexkchen.github.io/neuroscience-video-guide.html).
