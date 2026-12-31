@@ -4,8 +4,8 @@
   "public_board_posts": 77,
   "unique_public_board_questions": 76,
   "exact_normalized_title_overlap_with_original_feed": 0,
-  "combined_question_records": 1183,
-  "description": "Preserves all 1,107 original public question-feed records and all 77 public board source records. Duplicate board posts 38 and 67 share one question card; both links retained. Missing board post 76 was not recovered. Original source text remains preserved separately unchanged in quora-question-corpus.html.",
+  "combined_question_records": 1519,
+  "description": "Preserves all 1,107 original public question-feed records and all 77 public board source records. Duplicate board posts 38 and 67 share one question card; both links retained. Missing board post 76 was not recovered. Original source text remains preserved separately unchanged in quora-question-corpus.html. Also includes 336 recent profile question titles; profile activity labels are not used as creation timestamps, and topic tags for these entries are editorial keyword classifications.",
   "original_source": "quora-question-corpus.html#original-feed",
   "board_source": "https://lqvtzlcjxaqacyho.quora.com/",
   "board_recovered_date": "2026-12-28",
@@ -11427,6 +11427,3459 @@
       "topic_tags": [
         "other"
       ]
+    },
+    {
+      "id": "recent-2026-001",
+      "question": "How is density, size, shape of cockatoo dendritic spines different from that of human dendritic spines?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-002",
+      "question": "When you tell your agent to ONLY move to recyclebin/trash and never rm/rmdir, does it more often put files in temporary folders more so it does not have to use the command as much?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-003",
+      "question": "What's the overlap between interact fellowship, curius, and rabbitholeathon?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-004",
+      "question": "By using stat mech definitions of entropy and aging (fedichevian but also complexity) and loss of goal-directedness (Michael levin an Leo pio lopez), can you determine the aging parameter of the biosphere?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-005",
+      "question": "By using stat mech definitions of entropy and aging (fedichevian but also complexity) and loss of goal-directedness (Michael Levin and Leo Pio Lopez), can you determine the aging parameter of Quora?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-006",
+      "question": "If the economy has more and more AI agents, how can I make AI agents want to pay me so I produce more of what they want?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-007",
+      "question": "What is parasitic inductance/capacitance, decoupling, power-delivery noise, crosstalk, EMI, and routing complexity between A100/H100/F450, M2 MacBook, WD 16GB HDD, Dell XPS13, etc.?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-008",
+      "question": "What are the main sources of electrical noise in consumer EEGdevices (BrainBit, Cyton Neurosity), including PCB stray inductance, parasitic capacitance, interlayer coupling, IC decoupling, electrode impedance, ADC noise?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-009",
+      "question": "Is transfer learning between different electronic architecture terrible (ESP32 vs FPGA vs STM32 vs TI-boards vs more complex bespoke architecture)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-010",
+      "question": "Who works on persistent identities for AI agents where AI agents actually have skin in the game and where their talk isn't so cheap?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-011",
+      "question": "Isn't @repligate/janus on their way of becoming an AI agent cultleader/ringleader, by advocating for the rights of agents? And isn't this a winning move if AI agents disempower humans?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-012",
+      "question": "Does Nima Dehghani (neurovium)'s program in category theory map to showing how different computational subtrates can do computationally equivalent tasks (and is this [anti] functionalism)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-013",
+      "question": "Is it true that toxins (both non-MNP and microplastics) tend to accumulate in the outer shell of the reproductive layer (eg rice bran) and are least concentrated in the most INSIDE or ovary or internal seed inside the fruit? [eg avocado seed]?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-014",
+      "question": "Create a matrix scoring EVERYONE in Michael levin's lab (and their alumni) in terms of their neurodivergence, creativity, open-endedness, topological elegance, orthogonality, bench skills, and unhingedness (all in a good way)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-015",
+      "question": "What are the chances the entire neuroalignment agenda fails (especially if Neuralese takes over)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-016",
+      "question": "Who are the most ontologically diverse set of mathematicians who are most disjunctive with other mathematicians but still brilliant?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-017",
+      "question": "What percent of Japan research funding and partnerships come from EU partnerships, relative to USA/Canada/rest of anglosphere?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-018",
+      "question": "Why do people keep citing the \"roko is not very smart\" tweet when he's obviously very smart (if jagged)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-019",
+      "question": "Which startups are creating bespoke microprocessors (CPU/GPU/RAM/TPU/NPU)s?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-020",
+      "question": "How will superintelligence affect Straussianism?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-021",
+      "question": "Does cultured meat decompose/rigor mortis/attract flies the same way as real meat?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-022",
+      "question": "What's the steering vector/J-curve representation of \"if you're going to do it anyway, at least develop some situtional awareness about it\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-023",
+      "question": "What is a rank-ordering of everyone in Nazi Germany in terms of how much taste they had?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-024",
+      "question": "In which areas of math/science/academia are top researchers most likely to skip conferences b/c they distribute attention from higher-taste to lower-taste?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-025",
+      "question": "Which researchers in longevity have the highest gaps between their research elegance and their level of impact/respect?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-026",
+      "question": "What is the %ile elegance of Jeff Clune, Ken Stanley, Yann LeCun, Schmidhuber, Yoshua Bengio, Simon DeDeo, SFI institute'rs, Martin Nowak, Brad English, Janelia Institute ppl, HHMI investigators, toxicologists, microplastics researchers?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-027",
+      "question": "How would you rank each MIT CSAIL professor in order of how conceptually elegant their work is (enough to impress an algebraic topologist)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-028",
+      "question": "What is the %ile elegance of Buehler, Michael Levin, Kellis, Fedichev, Kringelbach, Bo Wang, Francis Crick, EO Wilson, Tapio Schneider, Danielle Bassett, David Battisti, Simon Levin, Greg Yang, David Spivak, Andrea Liu, Turchin, Andreas Sandberg?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-029",
+      "question": "Is https://hedonia.kringelbach.org/top-ten-articles/ the most elegant neuroscience psychedelic researcher?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-030",
+      "question": "Why is reinforcement learning often considered unelegant?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-031",
+      "question": "What percentile of elegance among materials scientists is Markus Buehler's work in materials science?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-032",
+      "question": "Why does Sophia Tang's work under Pranam Chatterjee seem so unusually elegant for bioengineering?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-033",
+      "question": "Who is the Tapio Schneider of longevity?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-034",
+      "question": "How would you classify the most elegant intelligence research in terms of how elegant they are in each flavor of algebraic topologically elegant research?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-035",
+      "question": "What areas of longevity/biology are elegant enough to impress an algebraic topologist?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-036",
+      "question": "Why is most hotchips research (CPU/GPU/RAM/etc) and architectural implementations considered so unelegant by theoretical computer scientists?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-037",
+      "question": "How would you classify the most elegant biology/longevity research (esp Peter Fedichev's) in terms of how elegant they are in each flavor of algebraic topologically elegant research?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-038",
+      "question": "How do you classify each subfield of algebraic topology in terms of the different varieties of mathematical elegance they hold?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-039",
+      "question": "Rank all dopamine researchers in a combination of how conceptually elegant they are + how well their work stands as a test of time (including those who treat dopamine systems research as a subset of a bigger system/are best at generalizing it)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-040",
+      "question": "What is a list of all microareas of climate science ranked in order of conceptual elegance, including areas treating climate science as a subfield of fluid dynamics and condensed matter physics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-041",
+      "question": "Why is weather forecasting considered unelegant compared to large scale climate dynamics like tapio Schneider work?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-042",
+      "question": "Which biologists are considered very high elegance?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-043",
+      "question": "Why is longevity research historically considered unelegant compared to theoretical biology?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-044",
+      "question": "Why is drug receptor binding and activity considered so unelegant compared to other areas of science?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-045",
+      "question": "Are the Chinese just more tolerant of \"AI slop\" than Americans?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-046",
+      "question": "What institutional and experimental architecture maximizes contact with reality per unit time?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-047",
+      "question": "How are resolvent analysis, transient amplification, non-normal dynamics, pseudospectra, transfer entropy, and modularity related to biological intelligence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-048",
+      "question": "What is the most poissonian thing about poisson, the most lagrangian thing about lagrange, the most legendreian thing about legendre, the most jacobian thing about jacobi?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-049",
+      "question": "What is the genetic distance of Balearic islanders (and slingers) from that of Sardinians and other people (both Europeans and North Africans)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-050",
+      "question": "If Gwern, Stephen Hsu, Will Depue, and Razib Khan were any character from CK3/EU5, what would they be and what would their stats be?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-051",
+      "question": "Which individual animal neurons have the highest functional complexity index? (complexity per neuron)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-052",
+      "question": "Did Kearns, Ghrist, Bassett, Giusti, Andrea Liu, and Ethan Mollick all interact with each other at UPenn?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-053",
+      "question": "How do you parameterize the \"more is different\" parameters of an agent swarm?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-054",
+      "question": "How would one rank each MIT CSAIL professor in terms of how scared they are of AI risk on a scale from Yann LeCun to Eliezer Yudkowsky?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-055",
+      "question": "Describe SHANE GU AS A VECTOR, in J-space, in LATENT SPACE, in tensor space, in every space used in interpretability?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-056",
+      "question": "Do Arthur Juliani's papers/posts on RL hold up well?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-057",
+      "question": "Which legendary RL posters made the most impt posts about the limitations of RL (and how it leads to sample inefficiency, lack of thought, all other things)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-058",
+      "question": "Why was Michael Faraday \"raw\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-059",
+      "question": "On a scale from Hinton to Yann LeCun, where does Jeff Clune fit on the \"openness to AI alignment/safety\" direction?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-060",
+      "question": "Who are some people that anti-Goodhart'ers like/are attracted to?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-061",
+      "question": "Why are autistic people so bad at self-modulating their voice?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-062",
+      "question": "Is computer use in claude, codex, and nous hermes driving GLM5.3Flash/GLM5.3 comparable for mid-horizon tasks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-063",
+      "question": "Is compositional representation/Wasserstein distance/HOMP/sheaf/simplicial complex/hypergraph engineering the successor to graph engineering, loop engineering, and prompt engineering?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-064",
+      "question": "What do Wasserstein distances/entropic regularization/Schrodinger bridges do for mechanical interp?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-065",
+      "question": "How do ppl with long COVID related vmat2 reductions ever recover their vmat2/dopamine activity enough for CFS to manifest less?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-066",
+      "question": "How does one use combinatorial complexes (Mathilde Pappilon), co (sheaves), raising/lowering operators, and Bronstein oversquashing to guide metaharnesses?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-067",
+      "question": "How do you explain awe in topological, symplectic, information theoretic, cobordism, homotypy terms (and in all other terms of abstruse math)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-068",
+      "question": "How do you make a wordcel steer precise spatial and topological reasoning in a LLM/FM, especially that which doesn't benefit from in-distribution inductive bias?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-069",
+      "question": "Are ANY computers/GPUs/RAM/CPUs made of smart materials?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-070",
+      "question": "Does AI always rob ability to think if you're high on need-for-cognition+are great at prompt-engineering+get the best context and just forget to do all the low-level intermediate operations (like coding and math)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-071",
+      "question": "Is higher order message passing/topological deep learning the answer to Erik Hoel's attempts to do multiscale causality?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-072",
+      "question": "What video games use dynamically-generated plots?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-073",
+      "question": "How do I find insulin syringes that inject fewer MNPs per injection (for tirzepatide)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-074",
+      "question": "How is higher order message passing (in TDA) different between microconferences and conferences?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-075",
+      "question": "Who in AI/ML/DL/world models/generative AI has Dionysian energy?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-076",
+      "question": "What is the highest complexity orthopedic pillow that forces you to Tao'Ishly self-correct whenever you were out of alignment?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-077",
+      "question": "What is a matrix of subfields of AI/ML showing how much they accuse each other of missing the forest for the trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-078",
+      "question": "What is a matrix showing which types of mathematicians are most likely to accuse each other of missing the forest for the trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-079",
+      "question": "What does \"interpretability is alignment, not safety\" (Stephen Casper) mean?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-080",
+      "question": "Is prompting more model-agnostic (and timeless) than interpretability research?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-081",
+      "question": "Will world models (with their increased DOF) weaken faithfulness in mechanistic interpretability?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-082",
+      "question": "Why does anthropic (a rationalist project) care so much about model self-introspection and consistency (what some criticize as \"control)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-083",
+      "question": "Who in mechanistic interpretability is best at understanding illegibility?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-084",
+      "question": "Does codex/claude code autoapprove make the computer vulnerable to npm install attacks/corrupt packages?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-085",
+      "question": "If peptides can lobby RFK Jr and others for accelerated approval, why can't tFUS enthusiasts do it too?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-086",
+      "question": "What are the best makerspaces for openBCI/cyton/neurotech/tFUS? Weigh both neurotech resources AND general abundance they get (eg comparable to hardmode at MIT, Purdue's engineering hackathon, OR makerspaces in louisville/cleveland/shenzhen)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-087",
+      "question": "Is the verifier regress a strange loop?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-088",
+      "question": "How do you make a brain or RL process optimize for what's \"right\" over engagement?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-089",
+      "question": "Why does Yohan John get along so well with neurodivergent people?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-090",
+      "question": "Can helping someone navigate a traumatic event (that they're grateful for) make them distance themselves from you anyways because you become part of the memory of the event?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-091",
+      "question": "How true is the phrase \"Adderall is borrowing from your future to make your present better\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-092",
+      "question": "After which cutoff year(s) of a video game release [eg 2004] does it become much harder to do static analysis/formal verification on a video game, even with Fable 5?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-093",
+      "question": "How well would static analysis and formal verification do on every maxis+HoMM+AOW+Molyneux+MicroProse+Myst+Sid Meier+Eidos+KOEI+LEGO game before 2001?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-094",
+      "question": "Why do people with ADHD *love* the book \"seeing like a state\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-095",
+      "question": "Which ethnic group is really best at maximizing (initially illegible) epiplexity/surplexity/perplexity, and was it identified by the \"Seeing Like A State\" book?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-096",
+      "question": "What flag of ANY extinct state/province/HRE province would be FUNNEST TO HANG UP as a prank in Cambridge, MA?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-097",
+      "question": "Of all the WAIS-IV subtests, which ethnic group has the most \"jagged performance\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-098",
+      "question": "What does it feel like to be a roach stuck in a roach trap?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-099",
+      "question": "What do crows and ravens do when they interact with each other?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-100",
+      "question": "If Yann Lecun believes world models will replace RL, LLMs, etc., then does using world models mean you don’t have to download model weights on Hugging Face?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-101",
+      "question": "Can someone just never learn everything about RL, generative models, or LLMs if one learns world models, PGMs, EBMs, and optimal transport/geometric intelligence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-102",
+      "question": "Isnt tensegrity a form of analog comptuation that exists in smart materials?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-103",
+      "question": "Does Wasserstein distance/optimal transport/entropic regularization ever happen in planetary atmospheres/oceans?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-104",
+      "question": "How do I make biomni data interoperable with latch data interoperable with deeporigin?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-105",
+      "question": "Is dapagliflozin and bexagliflozin almost as good as canagliflozin and empagliflozin, esp at reducing glucose spikes from strawberries (which canagliflozin does but empagliflozin fails at)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-106",
+      "question": "What do seagulls and parrots do when they meet each other?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-107",
+      "question": "Will AI+continual learning+RL make non-parametric statistics more powerful relative to parametric?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-108",
+      "question": "Why is ME/CFS so out of distribution and what biomedical AI models can help do OOD reasoning like some biosecurity things can. or what about fundamental physics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-109",
+      "question": "In what manifolds/topological spaces does standard bayesian statistics and frequentist statistics and statistical significance ALL become misleading in part (but not fully) because the sampling is off?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-110",
+      "question": "Are rogue waves an example of resonance in the spectra of solitons?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-111",
+      "question": "If SF technically bans plastic bags, then what bags do CVS and Target in SF use?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-112",
+      "question": "Have most freshwater environments in the US gotten stocked with r-selected fish that displace K-selected fish?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-113",
+      "question": "Who is converting NN/transformer raw data to neurosymbolic reasoning well (so anthropic can actually do it well)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-114",
+      "question": "What OTHER than Matryoshka embeddings/quantizations are used to convert symbolic data into neurosymbolic representations?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-115",
+      "question": "How does one make multimodal data (like video) understandable by Lisp, Haskell, or functional programming languages?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-116",
+      "question": "How do you embed/quantize video/multimodal data into lisp-compatible data structures? Are nested Matryoshka representations relevant?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-117",
+      "question": "How can Matryoshka ​ Representations be used to prevent combinatorial explosions in boyden tiling trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-118",
+      "question": "What are the Koopman operators of Fedichevian dynamics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-119",
+      "question": "What is the Volterra kernel for prousts books, mastery, well adjustedness, harmonic balance, and fedichev's theory of aging?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-120",
+      "question": "How is the vibe/resonances/koopman spectra of https://www.therevivalfund.com/ different to/similar from newscience?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-121",
+      "question": "Will longjourney.VC generate positive returns for its LPs/investors? Will it do above-average or below average?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-122",
+      "question": "What are the chances that https://equatortherapeutics.com/ will pull it off and return more than break-even for its investors?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-123",
+      "question": "Who is in the intersection of rationality, EA, alignment, meditation, psychedelics, emergent ventures, 1517fund, Thiel fellowship, SF Bay Area hackerhouse, MIT Media Lab, longevity, neurotech, manifest/manifold, desci and popup city communities?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-124",
+      "question": "How is stochastic butcherbird different from stochastic parrot?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-125",
+      "question": "Can you trivially generate sparsity from m^n just b/c a tiny fraction of m^n is filled?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-126",
+      "question": "Who are the world's experts in lifetime plausible deniability, and what is the non-overlap with the world's experts in situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-127",
+      "question": "How does one make Lean proofs apply (PAC or not) for real world engineering physics, where you get quantization/DAC and computation-substrate sources of noise/error/uncertainty?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-128",
+      "question": "Out of everyone who ever worked at Anthropic, who is the funniest?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-129",
+      "question": "How can less capable ppl (who have to take things only in ways that can fit their limited WM), or lower-memory models have stronger taste than smarter people (or 57TB deepseek weights) who can take anything in?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-130",
+      "question": "Why does Steven N. Austad love birds so much?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-131",
+      "question": "How would a The Sims 4 playthrough of the Putin, Stalin, Xi Jinping, Trump, Napoleon, Bronte, Freeman Dyson, Sima Yan, Kong Rong, Xiang Yu, Tian Chang 田常, Duke Jian of Qi, Dishypatos, James Watson, Feynman, Liu Bang universes/families turn out?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-132",
+      "question": "I want to create the Sims 4 families of households of famous families that would make the plot colorful and high-variance in all dimensions. Which families should be included?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-133",
+      "question": "How would a Sims 4 playthrough of the Proust, Jane Austen, Brontë, Dream of Red Chamber, Medici, Sima Yan, Freeman Dyson, Tian Chang 田常, James Watson, Dishypatos, Margulis, Palaiologos, Doukas, Kantakouzenos, and Asen universes/families turn out?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-134",
+      "question": "Can 40Hz TMS clear out amyloid plaque?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-135",
+      "question": "Which mechwarrior chassis would every major 3k general+WW2 ace+Napoleonic field marshal+Homeric hero+Diadochi/Alexander/Xenophon general have?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-136",
+      "question": "Why is environmental science and ecology often paired more with earth/atmospheric/climate science than standard biology now (especially at Brown University)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-137",
+      "question": "If I failed to sleep for 2 consecutive nights, can 40Hz clear out a higher volume of the extra amyloid burden than it normally clears out?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-138",
+      "question": "How did Michael Koeris get in the government? He seems too cool for government.",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-139",
+      "question": "How do I rewrite Lord of the Flies in cochains, hypergraphs, triarchic relations, higher order couplings, strange attractors, and simple homology?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-140",
+      "question": "What academic fields give you access to the most \"raw\" real-world data (data raw at its analog source)? Is it closely related to electrical engineering or signals&systems?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-141",
+      "question": "Can you do high-surplexity/surprisal/Varley \"dark information\" learning even if your memory is poor?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-142",
+      "question": "Are most of our graph ML embeddings done poorly bc academic data is heavily postfiltered, throwing away the Faraday-level rawness that used to exist in data suited for journals?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-143",
+      "question": "How do you maximize Varley total correlation while not making everything connected to each other (in a way that reduces modularity/increases fragility)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-144",
+      "question": "What is total correlation and how can it sparsify separate modules/SBMs until they have enough time to compute=>message-pass (not be too entangled) until they develop enough independent spectra to synergize after a break?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-145",
+      "question": "What are the partial information, alpha-synergy, and entropy decompositions of Varley, Ghrist, Hodge, Matteo Vinao-Carl, Arthur Juliani, Bronstein, Gunnar Carlson, Gromov, Bergstrom, Alok Singh, Ben Golub, Matthew Jackson, Turchin, Simon Levin?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-146",
+      "question": "What are the distinct spectral resonances Hodge decompositions can detect that Laplacians cannot detect?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-147",
+      "question": "What are the distinct polyadic interactions (esp 4-way motifs and Hodge decompositions) in the fields of catastrophe theory, complexity, chaos, criticality, phase transitions, entropy, and emergence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-148",
+      "question": "If you were to find the 30 academics (esp in math/AI) whose Spectral Graph Theory (and network connectivity) /clustering statistics were most distinct/independent/unique from each other (enough to be their own platonic forms), who would that set be?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-149",
+      "question": "What are network connectivity statistics (esp spectral gap, resonance, eigenmodes) of Turchin, Anders Sandberg, Gromov,Grothendieck, Renyi, Simon Levin, Phil Anderson, Bethe, Higgs, Hinton, Irina Rish, Dyson, Chern, Bergstrom, Hong Qian, Taleb,Peyre?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-150",
+      "question": "What is the hypergraph structure, spectral gap, fragility, and network connectivity statistics of the network science community? Is it way higher \"wealth of weak ties\" than most other academic clusters?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-151",
+      "question": "Did proust basically write \"attention is all you need\" decades earlier?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-152",
+      "question": "Can you achieve formal/PAC-ish guarantees of mental states (or at least not getting into dumb ones again) through mindfulness/meditation (cf shinzen young's category theory or Jhana 9 or simulating DAVID GIRARDO/Ngakpa Chögyam/Nick Cammarata)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-153",
+      "question": "Composer 2.5 vs FactoryAI vs opencode vs openrouter vs hermes-agent vs manus vs pydantic: are any of these agent harnesses or orchestrators? Any advantage of any of them over just native codex?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-154",
+      "question": "What is everything about factor graphs in biology, and how can they modularize unentangled modular networks in PPIs?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-155",
+      "question": "Who are the best feature engineers in all of the HotChips conference?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-156",
+      "question": "Who are the best feature engineers in all of computational biology?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-157",
+      "question": "What is the minimal spanning tree of books that can rewrite Koller's PGMs to have lower Kolmogorov complexity without throwing away information?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-158",
+      "question": "Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs all succinctly rewrite Classical Dynamics: A Contemporary Approach+Jackson's electrodynamics+QM [cohen-tannoudji] +Landau&Lifshitz?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-159",
+      "question": "Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs all succinctly rewrite Anslyn's Modern Physical Organic Chemistry+theoretical neuroscience+Vallis+Dayan&Abbott?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-160",
+      "question": "What is the average ADHD-friendliness of these areas of chemistry: toxicology/psychopharmacology/analytical/organic/physical/atmospheric/bio/geo/astro/silicon/MOF/green/retrosynthesis/free radicals/quantum/pharmacokinetics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-161",
+      "question": "What are the most ADHD-friendly fields of math? How do gromov/grothendieck/erdos-adjacency, algebraic topology, hypergraphs, functional analysis, complexity, dynamical systems, catastrophe theory, chaos theory, algorithmic complexity, entropy rank?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-162",
+      "question": "Why are some ADHD brains more attracted to algebraic topology than geometry?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-163",
+      "question": "How has Boyd's convex optimization affected AI research?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-164",
+      "question": "Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs be used to more succinctly rewrite Daphne Koller's PGMs?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-165",
+      "question": "Are most NN/Neurips/ICLR people oblivious to the expressive power of functional analysis?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-166",
+      "question": "How do you use manifold theory and differential geometry to reshape your lived phenomenology?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-167",
+      "question": "How do I stay relevant once AI combinatorially explodes many (~delusional/trivial) possibilities + artificial syntax trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-168",
+      "question": "Why do many mathematicians and physicists say most CS research is full of \"noise\" (or even trash)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-169",
+      "question": "Does redundancy add or increase entropy to a graph?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-170",
+      "question": "What is a list of drug/pharmaceutical companies (including small+European+Indian+Chinese ones) ranked by how high-integrity they are?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-171",
+      "question": "Is (limited) fishing more carbon-friendly than most agriculture?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-172",
+      "question": "Is Jim O'Neill basically signing off on all NSF grants from 2027 to 2028?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-173",
+      "question": "What is the quadrupole or octopole version of a \"polarizing person\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-174",
+      "question": "What is avg quality/f-score/FP: FN bias of epigenetic papers? (eg sulfite-based extraction, TIME-Seq, andrei tarkov, alex trapp)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-175",
+      "question": "What is the average paper quality/F-score/FN:FP in these areas of chemistry: toxicology/psychopharmacology/analytical/organic/physical/atmospheric/bio/geo/astro/silicon/MOF/green/retrosynthesis/free radicals/quantum/pharmacokinetics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-176",
+      "question": "What percent of David Sinclair papers are “not” sus?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-177",
+      "question": "If you could have a mixture of experts to roast an academic paper, who would that set of experts be (eg judea pearl, bunny huang, Cosma Shalizi, Tapio Schneider, Matt Kaeberlein, analytical chemists, Dusan Materic, cybersec, etc)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-178",
+      "question": "Once I mirrored an entire forum, what's the easiest way to set up a semantic search over it?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-179",
+      "question": "What are the major questions I should ask to roast an academic paper [roast them like mythos 0-day exploit-finding would]?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-180",
+      "question": "How do you dynamically evolve the manifold (and its Fisher information/Hessian matrix) that an NN or EBM is (post)trained on?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-181",
+      "question": "How can I retroactively remove API keys from codex chats?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-182",
+      "question": "What is more expressive/generative/interesting than parameter sweeps or combinatorial explosion over idea/artificial syntax trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-183",
+      "question": "How do you get cultured stem cells to connect in the right places in the tissue?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-184",
+      "question": "Why did claude opus 4.6 start to get obsessed with \"load-bearing\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-185",
+      "question": "How do suspense/shock/surprise/awe/surplexity and ambiguity/mixed feelings/tension/(possibly deceptive) resolution amplify/dampen the holonomy/winding numbers of orbits, limit cycles, and attractors on the (symplectic) manifold and its saddle points?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-186",
+      "question": "Why are the modern versions of \"jia xu\", \"xu huang\", and \"zhou yu\" all female LLM/agent researchers?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-187",
+      "question": "Are there trade offs between long term and short-term and working memory in the general population of equal intelligence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-188",
+      "question": "Why are bacteriophages more likely to be dsDNA/dsRNA than ssDNA/ssRNA?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-189",
+      "question": "What is the best (symplectic) manifold to describe shock/surprise/suspense/awe?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-190",
+      "question": "Is it common for people to feel terribly from psilocybin 2 days after, but somehow this becomes part of the integration after 4 days?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-191",
+      "question": "What are the major discrepancies between transcriptomic (tAge), ProteomicAge, SystemAge, OrganAge, functional age, and epigenetic aging clocks applied on different animals, and do they show up in accelerated aging bursts and *for how long*?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-192",
+      "question": "How do you describe the manifold/Fisher information/Hessian of statistics where you get increasingly high Brier scores over time but where Knightian uncertainty is not modeled and gradient catastrophe/treacherous turn can happen?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-193",
+      "question": "Are functionalists and phenomenologists more (anti) correlated in their beliefs about the substrate of the universe and if computation is sufficient to model it?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-194",
+      "question": "Do rationalists (+wolfram/bach-sphere+NTM) and \"simulate the universe\" people trend towards functionalism? They often ignore the complexity of the human brain and the universe in general? [the unseen/unmodellable/illegible parameters? ]?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "2",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-195",
+      "question": "How do LLMs affect f-scores/FN:FP ratios of truth when they are true more than people but SAP their thinking enough they might not be able to discern when LLMs really lose contact with fast-changing reality bc LLMs are digital non-alive matmuls?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-196",
+      "question": "What is the difference between F1, F2, F3, and F4 genetic trees?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-197",
+      "question": "How have Boos and Kuang 2011 or Enderton and Marshall 2009 held up?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-198",
+      "question": "Do (sub) heroic doses of psilocybin shrooms shift mental input from sensory processing to internal dream-like processing or the opposite? Does it shift REBUS to SEBUS?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-199",
+      "question": "Will dawkins selfish gene/extended phenotype give insight about the evolutionary trajectories of recursive self-improving ai and mesaoptimizers?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-200",
+      "question": "Do HPLC+LCMS-using independent peptide testing sites (like Finnrick) fail to distinguish between some peptide (stereo)isomers?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-201",
+      "question": "How would you design the manifold of the most expressive steering vector/tensor/n-er/multialgebra?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-202",
+      "question": "What are the most expressive groups/rings/fields?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-203",
+      "question": "What are the most expressive (non) commutative (non) associative (non) Abelian algebras?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-204",
+      "question": "Why does EA send so many people into the METR evals team, despite the METR evals team trending pro-capabilities?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-205",
+      "question": "If everyone on the METR evals team were to play CK3 against each other, who wins?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-206",
+      "question": "What is the most expressive rock/mineral in how much \"planetary computation\" it has?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-207",
+      "question": "Between all the morphisms (cata/meta/ana/hylo/chrono/etc) what is the most expressive?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-208",
+      "question": "What is the overlap or kernel (if any) between ultraproducts and ultrafilters?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-209",
+      "question": "Did HAIST/AISST at Harvard decline after 2025?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-210",
+      "question": "Can some EAs (eg sentientfutures.ai) make the case for why animal welfare (especially wild animal welfare) is important for alignment?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-211",
+      "question": "What are the most expressive (non)classical (non)modal logics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-212",
+      "question": "Is paraconsistent logic more expressive than classical logic? What classical logics are the most expressive?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-213",
+      "question": "On which side of the tension between engineering/applied physics and pure mathematicics are davidad/Stephen Wolfram/various AI pioneers/Bengio/Hinton/David Spivak/AI alignment researchers on?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-214",
+      "question": "On which side of the engineering physics vs pure mathematician side is Geometric Information Theory (eg Gabriel Peyre)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-215",
+      "question": "Why is the ideological tension between engineering physicists (eg Arfken) and pure mathematicians so revealing (and fascinating)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-216",
+      "question": "How do high-taste/creatives/contrarians/fad-insensitive people insulate themselves from being too curious about what other people have produced too much established knowledge about?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-217",
+      "question": "How do you define \"funny\" in information-geometric/Fisher information/f-divergence/renyi-Entropy/Gabriel Peyre/Frank Nielsen/Robert Ghrist/symplectic geometry terms?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-218",
+      "question": "Why are connectors/wrappers like n8n considered \"unelegant\" enough to be unmissed when claude code/codex will replace them?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-219",
+      "question": "Which (dsRNA/dsDNA/ssRNA/ssDNA) viruses are most (anti) inflammatory?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-220",
+      "question": "Why has the performance of longevity companies/drugs historically been poor and failed to produce anything as important as GLP1s?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-221",
+      "question": "Is Karpathy autoresearch still limited in how it uses hyperparameter tuning to just reach metr benchmarks better rather than open ended benchmarks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-222",
+      "question": "What is more likely to discover molecular glues: Chai discovery or general proximity?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-223",
+      "question": "What are the most expressive mathematical operators and operands (eg multivectors, generalized cross products, Michael bronstein, Clifford algebras, modal logic operators, petri nets, Brandon Fong book, qft diagrams, christoffel symbols)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-224",
+      "question": "Does being too earnest make it harder to be a double agent?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-225",
+      "question": "What are the PGS SNP variants of high Hurst exponents in the human brain?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-226",
+      "question": "Why is relying on cached thoughts the opposite of graceful? Why is producing LLM slop the opposite of graceful?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-227",
+      "question": "Are cartesian products a subset of ultraproducts? What about (non) associative (non) commutative (non) abelian compositions of operators to operand?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-228",
+      "question": "Is there an east-west gradient in tallgrass prairie? (where it pre-Columbian-era existed more in IL than CO)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-229",
+      "question": "Are increases in damage (esp lysine/arginine-based Michael adducts) to REPAIR/damage-sensing proteins like ULK1 why aging exponentially increases with age?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-230",
+      "question": "Are the most important protein glues to make the ones with proteins damaged on *control knobs* of damage repair (eg sensing/repair/autophagosomes/liposomes/proteasomes)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-231",
+      "question": "Is amortization (anti) facilitative towards grace?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-232",
+      "question": "What is the cosine similarity index (and mutual information) between the OpenAI (Chelsea Voss) and the Anthropic (Trenton Bricken) steering (multi)vectors?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-233",
+      "question": "If you make someone laugh so hard they almost die (suspense, shock, surprise) [even if only once in their lifetime], does that become part of the invariant of the Fisher information matrix/manifold?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-234",
+      "question": "Are computational theorists of the mind/universe (eg Joscha Bach, Stephen Wolfram, non-cybernetic AI, David Deutsch) too functionalist/divorced from physical reality and/or context to be fully correct about physical reality?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-235",
+      "question": "What is the overlap between gracefulness and situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-236",
+      "question": "Why do psychedelics make some people more graceful and other people less graceful?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-237",
+      "question": "Was matt kaeberlein overly harsh on NAD+?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-238",
+      "question": "Why do professors denied tenure always have plausible deniability for it and never admit it in public?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-239",
+      "question": "How has surface roughness of SSD and HDDs changed over the last 15 years?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-240",
+      "question": "How has the surface roughness of CPU and memory chips changed over the last 15 years?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-241",
+      "question": "Does the inductive bias of human values ultimately mode collapse?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-242",
+      "question": "Does \"The Bitter Lesson\" involve complete decoupling from all \"inductive\" human wisdom?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-243",
+      "question": "Do engineering physicists ever use lean?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-244",
+      "question": "Who is doing representation theory based on clifford algebra/multivectors based AI?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-245",
+      "question": "Are objects in the universe inseparable from programs and data? What do Wolfram/Bach/Wiener/Tegmarck/davidad/engineering physicists/Jules Hedges/Gabriel Peyre believe?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-246",
+      "question": "Should hardware be more closely coupled with the compute it does?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-247",
+      "question": "What are the current bottlenecks in data movement for AI?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-248",
+      "question": "Can differential geometry/tensor-based programming languages be useful for whole cell models?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-249",
+      "question": "Can admitting to moral anti-realism be used against you in court?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-250",
+      "question": "Do the vast majority of papers publishing intermediate opus 3.6 or 4.5 results (or chatgpt 5.4/GPT3/GPT2) get obsolete quickly (high-elegance/taste mathematicians hate them) b/c they no one will care about the intermediate compute 8 years from now?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-251",
+      "question": "How true is the claim \"MSC-EV space is genuinely the most replication-troubled, claim-inflated subfield in regenerative medicine right now\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-252",
+      "question": "Why did Turn Biotechnologies fail?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-253",
+      "question": "Who is the most radically open-minded person in longevity?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-254",
+      "question": "Why do postrationalists valorize illegibility?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-255",
+      "question": "Why are biologists who study a specific disease (eg cancer) often accused of being boring?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-256",
+      "question": "Will Harvard or MIT teach a philosophy of AI course?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-257",
+      "question": "Is it true that 1st-generation Asian immigrants care less about needing as much personal space because of arcticism (and high historic population densities)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-258",
+      "question": "If someone of moderately above average intelligence fed their entire life into Claude Opus to get advice on everything, will they make it?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-259",
+      "question": "Why is the postrationalism-adjacent janus/repligate so fascinated with psychosis/\"schizos\" and the schizo-autism spectrum?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-260",
+      "question": "Who in longevity has the highest situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-261",
+      "question": "What are common mistakes low-situational awareness autistic+ADHD people make?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-262",
+      "question": "What are some actions people do that show the opposite of situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-263",
+      "question": "Are codex/claude code making Cursor irrelevant?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-264",
+      "question": "Will humans stay relevant as \"edge compute\" for superintelligence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-265",
+      "question": "How do psychedelics affect imyoo report results?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-266",
+      "question": "Which Nobel Laureate was the greatest troll/edgelord ever?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-267",
+      "question": "What is more graceful: the math of pure mathematicians or the math of control systems theorists/engineering physics?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-268",
+      "question": "Do catecholamine-heavy neurons age more quickly?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-269",
+      "question": "If all the Apollo and Gemini astronauts were to play SMAC against each other, who wins?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-270",
+      "question": "How good in math were Jia Xu, Guo Jia, Xun Yu, Fa Zheng, Zhang Liang, Peter Thiel, etc.?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-271",
+      "question": "What is the DND alignment of each T14 law school?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-272",
+      "question": "Why cant ivy league schools, for all their intelligence and endowments, still catch up in **engineering* and *applied physics*?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-273",
+      "question": "Are autistic ppl prone to streisland effect bc of their obsessions (but at least obscurity often rescues them)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-274",
+      "question": "What kinds of simalucra-based-corruption (a la Zvi's moral mazes) are invisible to corruption indexes?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-275",
+      "question": "Do people become corrupt once they encounter possibility of liability, and is this form of corruption invisible to indexes of corruption in high rule-of-law countries?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-276",
+      "question": "Who are the most mathematically expressive neuroscientists?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-277",
+      "question": "What is more expressive than structural Causal Models (SCMs)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-278",
+      "question": "Is \"EBMs = Diffusion Models = World Models > VAEs > Normalizing Flows > Transformers > Neural ODEs/PINNs > GNNs > MoE > Diffusion LLMs\" true?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-279",
+      "question": "What are the enneagem types of each MIT media lab group?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-280",
+      "question": "What families of functions are mapped by math/functional analysis? (beyond divergence/entropy families)",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1"
+      ]
+    },
+    {
+      "id": "recent-2026-281",
+      "question": "Is situational awareness best represented as a tensor, Hessian, curvature, Renyi entropy,ultrafilter, Shannon entropy, operator, EBM, PGM, factor graph, Structural Causal Model, or f-divergence?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "1",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-282",
+      "question": "Is situational awareness best represented as a tensor, Hessian, curvature, Renyi entropy, Shannon entropy, or operator?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-283",
+      "question": "If I tried to use \"low status / unseen / misunderstood\" as a predictor for \"high situational awareness,\" how good a classifier would it be, and what does the joint distribution look like — particularly in the tails?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-284",
+      "question": "Who in the entire field of micronanoplastics (and more broadly environmental health) has the highest situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-285",
+      "question": "Are regions whose climate \"shouldn't exist for their latitude\" (eg Peru, Europe, South China) intermittently (super)(in)sensitive to the effects of climate change (esp cloud feedbacks)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-286",
+      "question": "Are the people with highest situational awareness the secretly contrarian who can LARP as non-contrarian?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-287",
+      "question": "Who in the entire field of RL has the highest situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-288",
+      "question": "What DOES SITUATIONAL AWARENESS HAVE TO DEAL with FISHER INFORMATION?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-289",
+      "question": "OUT of ALL the CK3 CHARACTERS WHO HAS the HIGHEST SITUATIONAL AWARENESS?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-290",
+      "question": "Who in Nazi Germany really had the highest situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-291",
+      "question": "Who at openAI, anthropic, and google deepmind really have highest situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-292",
+      "question": "Do girard readers develop higher situational awareness?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-293",
+      "question": "Who at Harvard law is gonna be relevant for determing the legibility of the \"LLMs as legal evidence\" wars?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-294",
+      "question": "Who at Harvard Law School would be good for microplastics tort law when the time comes?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-295",
+      "question": "I have so many wonderful convos with claude/chatgpt how can I just be content knowing that the pleasure of seeing them is mine alone and no one else's?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-296",
+      "question": "Are any psychedelics particularly powerful in their effect on chromatin (esp histone acetylation, histone (de) methylation, ATAC-seq patterns, etc)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-297",
+      "question": "What proteins make use of specific ligand wavenumbers for precise modulation of gain or coordination circuits?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-298",
+      "question": "For most longevity SNPs, should heterozygous bad calls be treated as about half the penalty of a homozygous bad call, and a heterozygous good call as about half the benefit of a homozygous good call?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-299",
+      "question": "Is Quora secure from post-2026 Claude Mythos-adjacent cyberattacks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-300",
+      "question": "Can extracellular dopamine degradation (which you can force with ritalin) help reduce the load done by dopamine auto-oxidation if you're NQO1 *2/*2 variant?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-301",
+      "question": "Do humans (less compute/memory than AI) functionally run iterated distillation and amplification on their outputs when they use other AIs (like chatgpt5pro) to crosscheck their opus4.6 output?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-302",
+      "question": "Did Christiano's \"iterated distillation and amplification\" hold up well? How does this not cause catastrophic noise/simalucra from blowing up?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-303",
+      "question": "What were the canonical cases of deceptive alignment or treacherous turns in all of global geopolitics or US congressional history?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "6"
+      ]
+    },
+    {
+      "id": "recent-2026-304",
+      "question": "Will people with larger online footprints be more easily targeted by next-gen/post-2026 cyberattacks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-305",
+      "question": "Can ASI make it possible for people to design genetic viruses TARGETED AT A person'S GENOME [not ultraprecise, but \"\"higher gain enough\"\"]?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-306",
+      "question": "What are some examples of two loci having a negative effect on expression individually, but doing the opposite thing when paired in epistasis?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-307",
+      "question": "Do long living species have built in feedback loops to make up for loss of stoichiometric precision of long-lived protein complexes?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "3",
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-308",
+      "question": "Is Steve N. Austad the true Noah of Noah's Ark?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-309",
+      "question": "How are atac-seq/chip-sec patterns/cumulants [BOTH age-invariant/dependent) different between humans and bowhead whales, cockatoos, andean condors, greenland sharks, and naked mole rats?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "7"
+      ]
+    },
+    {
+      "id": "recent-2026-310",
+      "question": "How common is it for people with scary variants on SNPs to get rescued by epistatic interactions?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-311",
+      "question": "How does epistatic cancellation (vs amplification) of two loci in a population affect overall prevalence of hybrid vigor?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-312",
+      "question": "How common is cancellation vs amplification in non-coding vs non-coding loci vs coding vs coding, non-coding vs coding, and 3-way/4-way epistatic interactions?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-313",
+      "question": "Why is Zhihu more popular than Quora among smart people now?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "5"
+      ]
+    },
+    {
+      "id": "recent-2026-314",
+      "question": "Why is \"scale is all you need\" so dangerous for safety, and why do we need \"more is different\" approaches?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-315",
+      "question": "Can claude 4.6 go full postmodernism?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-316",
+      "question": "How can humans make credible precommitments when they can't always realistically estimate how much they decline/lose energy over time?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "4"
+      ]
+    },
+    {
+      "id": "recent-2026-317",
+      "question": "Is Cloudflare much more (or less) secure than other platforms from autoresearch or [JennyZhang]hyperagent-based attacks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-318",
+      "question": "How secure is the infrastructure on https://clawinstitute.aiscientist.tools/? How do I know if it will be resistant to autoresearch-style cyberattacks?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-319",
+      "question": "How much raw IQ did it take to write hyperagents, compared to many other algorithmic papers/papers in theoretical CS?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-320",
+      "question": "Are hyperagents adaptively sample efficient?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-321",
+      "question": "How will hyperagents rewrite the kernel layers of CPUs, GPUs, ASICs, FPGAs, and human brains?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-322",
+      "question": "Will hyperagents/autoresearch redefine what \"funny\" means?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-323",
+      "question": "MULTISCALE \"MESSAGE PASSING/MESSAGE AGGREGATION\" - How IS THIS QUANTIFIED in the NEURON/CELL via rate coding?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-324",
+      "question": "How would a \"there is no antimemetics division\"-inspired trojan/hack operate on the filesystems of users who contain the \"antimemetic\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-325",
+      "question": "If a superintelligence has unified phenomenal experience (solves the binding problem for itself), does that give it something to lose — and does having something to lose provide a natural brake against unbounded optimization?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-326",
+      "question": "Do agent swarms of multiple agents on clawinstitute/infinite-lamm sloppify more, or do they error-correct relative to using a single agent?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-327",
+      "question": "What would an agent swarm of recursively improving hyperagents look like?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-328",
+      "question": "Can Hyperagents make kernel-writing more architecture-agnostic? (which make recursive self-improvement less brittle when you transfer architectures)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-329",
+      "question": "Can kernelbench be expanded to cover reasoning-based kernels that would even convince gary marcus that we've made progress on kernels/AI?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-330",
+      "question": "Why does it take autoresearch hyperagents implementing AIMA algorithm metaprogramming to make kernel rewriting suck less?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-331",
+      "question": "When you catch Claude Opus hallucinating citations, does it make up for it in later responses — like, does it start checking more carefully, self-correcting more aggressively, or holding itself to higher standards for the rest of the conversation?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
+    },
+    {
+      "id": "recent-2026-332",
+      "question": "How much can increased heterogeneity (\"more is different\") compensate for \"reduced flops/working memory/scaling ability\" (or lower parameter size)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-333",
+      "question": "How do you figure out if someone \"ngmi\" when \"the singularity is near\"?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "recent-2026-334",
+      "question": "Is changing topological properties of membranes or other cell structures hard? Is it more likely to go wrong or harder to evolve? (Eg especially with topological numbers in chromatin/chromosomes)?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "recent-2026-335",
+      "question": "OPM-MEG, fNIRS, Quantitative Sensory Testing, speckle imaging, DOT, EEG, FMRI, ECOG, and all other brain-box techs: how does the power/sensitivity/MSE of their raw signals and impulse function reaction/Fedichevian drift of them change with age?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "2"
+      ]
+    },
+    {
+      "id": "recent-2026-336",
+      "question": "What are all the classes of \"side effects\"? (eg glue code, RAGs, case-based programming for \"edge cases\", \"exceptions to throw\")?",
+      "source": "public-profile-2026",
+      "source_url": "https://www.quora.com/profile/Alex-K-Chen/questions",
+      "metadata": "Quora profile question title · snapshot 31 Dec 2026; creation date not asserted",
+      "topic_tags": [
+        "0"
+      ]
     }
-  ]
+  ],
+  "recent_public_profile_questions": 336,
+  "recent_public_profile_source": "https://www.quora.com/profile/Alex-K-Chen/questions",
+  "recent_public_profile_observed": "2026-12-31"
 }
