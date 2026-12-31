@@ -1,6 +1,6 @@
 # LIST OF QUESTIONS
 
-> **✍️ Raw human archive (677 questions, 100% Alex).** This page keeps the full unfiltered question dump intact. For the curated, citeable, answerable front door — with discriminating tests, micro-bounties, and a live submission form — start at ❓12 Open Questions & Research Bounties (2027) or reply directly via ⚡Guest Submission Form. Structured database view: (a private page) (see **Active Bounties (12)** tab).
+> **✍️ Selected human archive (676 questions, 100% Alex).** This page preserves the selected public question text. For the curated, citeable, answerable front door — with discriminating tests, micro-bounties, and a live submission form — start at ❓12 Open Questions & Research Bounties (2027) or reply directly via ⚡Guest Submission Form. Structured database view: (a private page) (see **Active Bounties (12)** tab).
 
 63.6K Questions
 Which LLM ([z.ai](http://z.ai/), kimi, deepseek, Mistral, etc) has a Chrome extension letting you clip highlights directly into them to note-take/cross-check accuracy?
@@ -842,8 +842,6 @@ Why does vibe-coded code in claude produce cleaner/more interpretable code than 
 Why are outsiders/antidisciplinary people more trustworthy?
 No answer yet · Last followed 10mo
 Can awe-proneness increase predisposition to bipolar disorder? Is the common factor of the reason why bipolar can be correlated with intelligence?
-No answer yet · Last followed 10mo
-Are people once seen as threatening/unsafe/volatile safer to be around after they've gotten tFUS/TMS or cybertherapy with openAI's o3 [or claude]?
 No answer yet · Last followed 10mo
 How do psychedelics affect atavistic gene expression from trauma/rumination/regret?
 No answer yet · Last followed 10mo
