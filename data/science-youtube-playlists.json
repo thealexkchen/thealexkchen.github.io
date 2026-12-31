@@ -1,0 +1,3299 @@
+{
+  "snapshot_date": "2026-12-31",
+  "title": "Saved public science YouTube playlists",
+  "source_policy": "Owner-authored public source descriptions exact, third-party descriptions summarized, blank descriptions labeled. Only verified public science playlists; private or unlisted records omitted. Example titles are source titles, not claims or endorsements.",
+  "counts": {
+    "playlists": 138,
+    "video_slots": 3737,
+    "described_playlists": 17,
+    "categories": {
+      "Neuroscience & cognition": 15,
+      "Cell & molecular biology": 31,
+      "Aging & health science": 9,
+      "Physics, mathematics & systems": 24,
+      "AI, computing & engineering": 31,
+      "Environmental, earth & space science": 13,
+      "Animal behavior": 3,
+      "Science education & collections": 12
+    },
+    "sources": {
+      "My public playlists": 118,
+      "Saved from other creators": 15,
+      "Earlier saved video links": 5
+    }
+  },
+  "playlists": [
+    {
+      "id": "PLS0Z3q_IH63IHT1J25rjOqcPbUvOB22bj",
+      "title": "Neuroscience",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IHT1J25rjOqcPbUvOB22bj",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 224,
+      "updated": "Sep 27, 2026",
+      "examples": [
+        "Brain Imaging Studies with Psilocybin and MDMA - Robin Carhart-Harris",
+        "LSD Neuroscience - David E. Nichols",
+        "Disinhibition of Striatal Neurons Gates Cocaine Inhibition",
+        "Methylphenidate (Concerta/Ritalin) Induced Neurotoxicity",
+        "Optimal Control Outro"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "title": "CCN 2026",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "owner": "Cognitive Computational Neuroscience",
+      "description": "Recordings from the Cognitive Computational Neuroscience meeting in New York, 3–6 August 2026; see the conference program at 2026.ccneuro.org.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 24,
+      "updated": "Aug 12, 2026",
+      "examples": [
+        "CCN 2026 | Opening",
+        "CCN 2026 | K&T Keynotes",
+        "CCN 2026 | Tutorial: Adaptive, degenerate, and yet comparable?",
+        "CCN 2026 | Decision-Making & Cognitive Control (CT)",
+        "CCN 2026 | Back2NY Event"
+      ],
+      "creator_url": "https://www.youtube.com/@cogcompneuro"
+    },
+    {
+      "id": "PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "title": "Introduction to M/EEG",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "owner": "Lioba Berndt",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 10,
+      "updated": "Dec 9, 2026",
+      "examples": [
+        "Session 10: Parametric Empirical Bayes",
+        "Session 9: Hands-on Dynamic Causal Modelling",
+        "Session 8: Introduction to Neural Mass Models",
+        "Session 7: Hands-on Source Modelling (II)",
+        "Session6:  Source Reconstruction I"
+      ],
+      "creator_url": "https://www.youtube.com/@LiobaBerndt"
+    },
+    {
+      "id": "PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "title": "CNS5 - Variability of spikes trains",
+      "category": "Neuroscience & cognition",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "owner": "Gerstner Lab",
+      "description": "Gerstner Lab examines the apparent noise of neural data, possible sources of spike-train variability, and models used to describe it. The topic corresponds to Chapter 7 of Neuronal Dynamics.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 8,
+      "updated": "May 25, 2024",
+      "examples": [
+        "CNS5.1 - Variability of Spike Trains",
+        "CNS5.2 - Sources of Variability?",
+        "CNS5.3A - Three Definitions of Rate Code",
+        "CNS5.3B - Poisson Model",
+        "CNS5.4A - Stochastic Spike Arrival"
+      ],
+      "creator_url": "https://www.youtube.com/@gerstnerlab"
+    },
+    {
+      "id": "PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "title": "Rethinking Computational Approaches to the Mind",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "owner": "Rethinking Computational Approaches to the Mind",
+      "description": "Recorded presentations from the online symposium on fundamental questions and future directions in computational approaches to cognition, 21 October 2022.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "Oct 31, 2022",
+      "examples": [
+        "Joseph Lizier: Enabling tools to model information processing in brain",
+        "Romain Brette: Computation in the brain",
+        "Gaël Varoquaux: Model predictions advance science more than modelling ingredients",
+        "Konrad Kording: Causality, computation and learning in the study of the mind",
+        "Jessica Flack: Coarse-graining + collective computation + hourglass emergence + channel switching"
+      ],
+      "creator_url": "https://www.youtube.com/@rethinkingcomputationalapp3901"
+    },
+    {
+      "id": "PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "title": "FENS-SfN Summer School 2018 on Neural stem cells, brain organoids and brain repair",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "owner": "FENS",
+      "description": "FENS educational recordings from the FENS–SfN school in Bertinoro, Italy, 3–9 June 2018, including selected lectures and an interview with the organizers.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "May 28, 2019",
+      "examples": [
+        "Introduction to the FENS-SfN Summer School 2018 on Neural stem cells, brain organoids & brain repair",
+        "Madeline A. Lancaster on Modeling human brain development in cerebral organoids",
+        "Lorenz Studer on Building & repairing human nervous system using pluripotent cell-derived lineages",
+        "Barbara Treutlein on Reconstructing human neurogenesis using single-cell transcriptomics",
+        "Juergen A. Knoblich on Cerebral organoids - modelling human brain development and tumorigenesis"
+      ],
+      "creator_url": "https://www.youtube.com/@FENSForum"
+    },
+    {
+      "id": "PLS0Z3q_IH63Idmyli_7KIhYNuZohM_SN1",
+      "title": "BCIs",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Idmyli_7KIhYNuZohM_SN1",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 67,
+      "updated": "Aug 10, 2025",
+      "examples": [
+        "I literally connected my brain to GPT-4 with JavaScript",
+        "GPT-4 + Brain-computer interface (BCI or BMI) simulation - LifeArchitect.ai LIVE - with Q&A",
+        "SLXCA 2019 Leader Talk: Raffi Hotter, \"Hacking the brain\"",
+        "Brain Computer Interface - The Future Frontier of Neurosurgery",
+        "[IN-DEPTH INTERVIEW] Ddog: The World’s First Brain-Controlled Spot Robot"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IrwcJL_yUP8a_ASnrmupAn",
+      "title": "Glymphatic",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IrwcJL_yUP8a_ASnrmupAn",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Dec 29, 2025",
+      "examples": [
+        "KIS - Prof. Geir Ringstad - Glymphatic MRI (gMRI): Mapping Intrathecal Tracer Pathways in the Brain",
+        "OHBM 2025 | Oral Session | Sihui Li | Structural Bias on the Assessment of Periventricular Flow as…",
+        "Exact 40 Hz Gamma Brainwave audio used by MIT to prevent Alzheimer’s",
+        "Imaging Perivascular Interstitial Solute Clearance  Relevance to Age related Neurodegeneration"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LyXAhFC3EwCvL5EVwQ2Oua",
+      "title": "Brain aging",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LyXAhFC3EwCvL5EVwQ2Oua",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Dec 18, 2021",
+      "examples": [
+        "10   Diffuse Slow and PDs",
+        "6   Normal Awake EEG",
+        "Rudolph Tanzi: Stopping Alzheimer's Disease",
+        "Brain Summit | Dayan Goodenowe  - Good Fat and Bad Fat",
+        "Brain Ageing Biochemistry & Therapeutics - Sebastian A. Brunemeier"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLcUOaumHwiZ0",
+      "title": "Tfus",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLcUOaumHwiZ0",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 5,
+      "updated": "Sep 2, 2026",
+      "examples": [
+        "Andrew Drainville: Simulation of Transcranial FUS Propagation",
+        "Acoustic Properties (Skulls)",
+        "Kasra Naftchi -Transcranial Ultrasound Stimulation: Optimizing Simulation & Modulation of Neurons",
+        "Brainbox Initiative Webinar: Advanced Transcranial Ultrasound Techniques",
+        "Ultrasound Holograms for Biomedical Applications"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63J3uOIuVPxHGmfOXW8xgA9H",
+      "title": "tFUS",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J3uOIuVPxHGmfOXW8xgA9H",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Jan 13, 2024",
+      "examples": [
+        "Ultrasonic Neuromodulation for Mindfulness -- Jay Sanguinetti",
+        "Dr. Jay Sanguinetti",
+        "The past, present, and future of ultrasound neuromodulation with Dr. Jamie Tyler",
+        "Ultrasound Scatter and Attenuation | Ultrasound Physics | Radiology Physics Course #8"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IagoDyVeV9Bv3zuXYiCzNU",
+      "title": "Neuromorphic computing",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IagoDyVeV9Bv3zuXYiCzNU",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Nov 2, 2023",
+      "examples": [
+        "J. Grollier - Neuromorphic computing: overview and challenges",
+        "Karlheinz Meier - Neuromorphic Computing - Extreme Approaches to weak and strong scaling",
+        "Neuromorphic dynamics and information processing in self-organised nanowire networks",
+        "Limits of CMOS and Prospects for Adiabatic Reversible CMOS"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JweAk5gUSk1-PfDliaNy3k",
+      "title": "Intelligence",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JweAk5gUSk1-PfDliaNy3k",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Nov 2, 2018",
+      "examples": [
+        "Working Memory Influences Reinforcement Learning Computations in Brain and Behavior"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IuayBSvNNpbDR2QMJ9Uo48",
+      "title": "autism",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IuayBSvNNpbDR2QMJ9Uo48",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Jul 16, 2023",
+      "examples": [
+        "Network Neuroscience of Autism",
+        "Q&A Video About Stem Cell Therapy for Autism",
+        "Transplanting human-derived “organoids” allows scientists to study brain disorders | 90 Seconds",
+        "Speed A(DHD)ccelerationism"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jw15dmg8lf9vF6nAelrxMv",
+      "title": "Creativity",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jw15dmg8lf9vF6nAelrxMv",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jul 1, 2022",
+      "examples": [
+        "Talk: Alex Graves, DeepMind"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "title": "autophagy",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Mar 18, 2023",
+      "examples": [
+        "Broad-MIT Seminars in Chemical Biology: Jeff Kelly (2023)",
+        "How to Maximize Autophagy"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "title": "biochem",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 153,
+      "updated": "Nov 27, 2026",
+      "examples": [
+        "SFI Community Event - Nick Lane",
+        "MODERNA STOCK 🚀 The TESLA of BIOTECH??",
+        "Finding the Bar Codes in our Brains: Using Genetics to Identify the Brain’s 100 Billion Neurons",
+        "Lipid Rafts and Microdomains Part 1",
+        "The Scientist"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "title": "Biochemistry",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "owner": "Elliot Nicholson",
+      "description": "Standalone molecular biology and biochemistry tutorials, with particular attention to receptors, signaling within cells and drug-target relevance. Most assume introductory organic chemistry and cell biology.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 513,
+      "updated": "Dec 6, 2022",
+      "examples": [
+        "Types of Receptors Part 1",
+        "Types of Receptors Part 2",
+        "G Protein Coupled Receptors Part 1",
+        "G Protein Coupled Receptors Part 2",
+        "G Protein Coupled Receptors Part 3"
+      ],
+      "creator_url": "https://www.youtube.com/@elliotnicholson5117"
+    },
+    {
+      "id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "title": "Bioinformatics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 44,
+      "updated": "Jul 19, 2025",
+      "examples": [
+        "Live R Coding Session - single cell spatial transcriptomics data visualization in base R",
+        "Spatial transcriptome profiling by MERFISH reveals subcellular RNA compartmentalization",
+        "Live R Coding Session - normalizing spatial transcriptomics data for clustering vs deconvolution",
+        "Weighted Gene Co-expression Network Analysis (WGCNA) Step-by-step Tutorial - Part 1",
+        "Pseudotime and trajectory inference analysis in snapshot scRNA-seq data"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "title": "bioinformatics/BROAD BIOLOGY",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jun 26, 2020",
+      "examples": [
+        "GKM Explain Part 1"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "title": "biological techniques",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 30,
+      "updated": "Aug 18, 2023",
+      "examples": [
+        "Single Cell Injection, Deposition and Aspiration - Force controlled manipulation with FluidFM®",
+        "MENDEL LECTURES / Sunney Xie / Life at the Single Molecule Level: Single Cell Genomics / 2.4.2015",
+        "Webinar: Reprogramming Human Regulatory T Cells to Quell Autoimmunity and Transplant Rejection",
+        "Reprogramming human regulatory T cell specificity with a novel anti-HLA-A2 chimeric antigen receptor",
+        "MPG Primer: gnomAD: Using large genomic data sets to interpret human genetic variation (2019)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "title": "Biology",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 187,
+      "updated": "Jul 14, 2025",
+      "examples": [
+        "When Fungus Grew to the Size of Trees",
+        "THE PROTEASOME, UBIQUITINATION, AND PROTEIN DESTRUCTION",
+        "BPF Neuroscience Journal Club on Kasai et al. 2003",
+        "Ubiquitination (protein degradation)",
+        "Programmable Bacteria: Nature's Most Powerful Tool"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "title": "biophysics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 33,
+      "updated": "Nov 12, 2026",
+      "examples": [
+        "Vivek Shenoy- NCI working group research talk",
+        "Talin. A mechanosensing love story (from memory to armour and everything in between)",
+        "Presentation on Ion Traps",
+        "Electrophysiology in Space by Adam E. Cohen",
+        "Langevin Equation"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "title": "Biophysics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Aug 31, 2018",
+      "examples": [
+        "2014 Buhl Lecture: Biophysics and Biochemistry One Molecule at a Time",
+        "[SAMA] Episode 33: Sulfate: The Most Common Nutritional Deficiency That You Never Heard Of"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "title": "biotech methods",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "May 24, 2022",
+      "examples": [
+        "Advancing Biology with Spatial Genomics (Speaker: Brian R. Fritz, Spatial Genomics)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "title": "chemistry",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 44,
+      "updated": "Mar 23, 2025",
+      "examples": [
+        "2.6 Energy Differences Between Singlet and Triplet States",
+        "2.5 A Vector Model for Electron Spins",
+        "Biochemistry | Superoxide Dismutase - Physiology, Biochemistry, & Mechanism",
+        "Biochemistry | Catalase - Physiology, Biochemistry, & Mechanism",
+        "Internal Conversion and Photoprotection: Applications in Biochemistry"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "title": "comp bio",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Apr 17, 2020",
+      "examples": [
+        "Machine Learning-based Design of Proteins and Small Molecules",
+        "Danielle Bassett - Network architectures supporting learnability",
+        "Danielle Bassett - \"Networks Thinking Themselves\" (SFI Community Lecture)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "title": "Computational chemistry",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 19,
+      "updated": "Oct 17, 2022",
+      "examples": [
+        "An Introduction to Molecular Dynamics",
+        "AutoDock Tutorial - The best free software for molecular docking |Free Tutorial|",
+        "CompChem.02.01 The Potential Energy Surface — Preamble to the Basic Force Field Part I",
+        "CompChem.04.03 Post Hartree-Fock Theory: Perturbation and Coupled Cluster Theories",
+        "UCSF Chimera"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "title": "Dev bio",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Nov 11, 2018",
+      "examples": [
+        "Katherine Thompson-Peer (UCSF): Neuronal Regeneration After Dendrite Injury",
+        "Embryology/Neurology - Neurogenesis [Animation]",
+        "DNA Binding motifs overview",
+        "NEURON Conference 2014 - \"Adult Hippocampal Neurogenesis...\" - Amelia Eisch"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "title": "DNA damage and repair",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Mar 25, 2024",
+      "examples": [
+        "K. Caldecott - Chromosomal single-strand break repair and human genetic disease",
+        "CBHI Annual Meeting 2021/Walsh",
+        "Christopher Walsh Kavli Prize Laureate Lecture"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "title": "exosomes/EVs",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Oct 13, 2022",
+      "examples": [
+        "Scaling-Up Exosomes and Other Extracellular Vesicles",
+        "Biogenesis and Intercellular Transfer of exRNA via Extracellular Vesicles - Alissa Weaver",
+        "Aging affects extracellular RNA and extracellular vesicles",
+        "Education Session 101  Introducing Therapeutic Exosome",
+        "The Power of Exosomes  Diagnostic Applications and Beyond"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "title": "extracellular matrix (ECM)",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jan 1, 2023",
+      "examples": [
+        "USMLE Step 1 - Lesson 24 - Elastin and Marfan Syndrome"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "title": "gene/drug delivery",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 14,
+      "updated": "Jun 8, 2024",
+      "examples": [
+        "Archive: Better Drug Delivery and Engineering Proteins with Molecular Engineering Technologies",
+        "Drug Transport Across the Blood Brain Barrier with Dr. Sadhana Jackson",
+        "Delivery of Chemically Stabilized RNAi molecules to the Central Nervous System",
+        "SENDing CRISPR & other RNA tools into cells",
+        "ERCC Webinar: Michael Segel - Harnessing endogenous retroviral-like proteins for RNA delivery"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "title": "Genomics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Apr 24, 2023",
+      "examples": [
+        "Telomere-to-telomere sequencing and evolution of complex regions of the human genome",
+        "Sergey Koren - Producing Highly-Contiguous, Complete, Telomere to Telomere Genome Assemblies",
+        "CGC 2022 Keynote Presentation   Discovering New Biology and Function in Complete, Telomere to Telome",
+        "CSHL Keynote; Dr. Adam Phillippy, National Human Genome Research Institute, NIH",
+        "Load Force change epigenetics in confined structure"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "title": "Mechanobiology beginner",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "owner": "Jung-Hwan Lee (ITREN Professor)",
+      "description": "An introductory mechanobiology collection.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 23,
+      "updated": "Dec 12, 2021",
+      "examples": [
+        "생체재료학개론8주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독1)",
+        "생체재료학개론9주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독2)",
+        "생체재료학개론11주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독1)",
+        "생체재료학개론12주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독2)",
+        "재료과학과물성강의9주차_단국대_치과대학_치의예과2학년_이정환환"
+      ],
+      "creator_url": "https://www.youtube.com/@JungHwan1ee"
+    },
+    {
+      "id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "owner": "MIT OpenCourseWare",
+      "description": "MIT’s OpenCourseWare introduction to computational biology, covering analysis of DNA, RNA and protein sequence and structure as well as biological systems; taught by Christopher Burge, David Gifford and Ernest Fraenkel. The complete course and CC BY-NC-SA license are linked at OCW.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 22,
+      "updated": "Jan 20, 2015",
+      "examples": [
+        "1. Introduction to Computational and Systems Biology",
+        "2. Local Alignment (BLAST) and Statistics",
+        "3. Global Alignment of Protein Sequences (NW, SW, PAM, BLOSUM)",
+        "4. Comparative Genomic Analysis of Gene Regulation",
+        "5. Library Complexity and Short Read Alignment (Mapping)"
+      ],
+      "creator_url": "https://www.youtube.com/@mitocw"
+    },
+    {
+      "id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "owner": "Manolis Kellis",
+      "description": "Lecture recordings from the Fall 2018 computational biology course. The creator’s description also points to its Fall 2019 successor.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 26,
+      "updated": "Dec 6, 2019",
+      "examples": [
+        "MIT CompBio Lecture 01 - Introduction",
+        "MIT CompBio Lecture 02 - DynamicProgramming (Part1)",
+        "MIT CompBio Lecture 02 - DynamicProgramming (Part2)",
+        "MIT CompBio Lecture 03 - Database Search",
+        "MIT CompBio Lecture 04 - HMMs I"
+      ],
+      "creator_url": "https://www.youtube.com/@ManolisKellis1"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "title": "Mitochondria",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 18,
+      "updated": "Jul 26, 2026",
+      "examples": [
+        "Scott M. Plafker, PhD\r - Mitochondrial Dynamics and AMD",
+        "Protein Transport in Mitochondria",
+        "Mitophagy, mtUPR, & Translocation",
+        "2024 methods for improving mitochondria | Scientifically validated",
+        "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "title": "Models, Inference and Algorithms Meeting",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "owner": "Broad Institute",
+      "description": "The Broad Institute’s MIA seminars explore shared methods across biology, mathematics, statistics, ML and computing. The series combines primers and talks with discussion, emphasizing broadly applicable methods and questions.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 233,
+      "updated": "Dec 8, 2026",
+      "examples": [
+        "MIA: Mingxuan Zhang, Cellular Perturbations to Multiscale Causal Inference; primer by Elham Azizi",
+        "MIA: Yakir Reshef, Case-Control Analysis of Spatial Molecular Data; primer by Rajshikhar Gupta",
+        "MIA: Emma Dann, Interpreting Genetic Variation with Perturb-Seq; primer by Jeff Spence",
+        "MIA: Bo Wang, How to build a virtual cell; primer by Ci Chu",
+        "MIA: Samantha Petti, Genotype-Phenotype Maps; primer by Carlos Marti Gomez Aldaravi"
+      ],
+      "creator_url": "https://www.youtube.com/@broadinstitute"
+    },
+    {
+      "id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "title": "Molecular Biology",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 32,
+      "updated": "Nov 21, 2014",
+      "examples": [
+        "Retrovirus Replication 3D Animation",
+        "Histone acetylation and cancer, Rate My Science",
+        "Introduction to Cancer Biology (Part 1): Abnormal Signal Transduction",
+        "Apoptosis *WATERMARK* (2006)  by Drew Berry wehi.tv, sound design Franc Tétaz",
+        "The PI3K/AKT signalling pathway"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "title": "organoids/iPSCs",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 13,
+      "updated": "Sep 24, 2024",
+      "examples": [
+        "Juergen A. Knoblich on Cerebral organoids - modelling human brain development and tumorigenesis",
+        "Brain Organoids 101",
+        "Transplanting human-derived “organoids” allows scientists to study brain disorders | 90 Seconds",
+        "Madeline Lancaster: “Understanding human brain structure and function with cerebral organoids”",
+        "Madeline Lancaster - Exploring mechanisms of human brain expansion in cerebral organoids - Cam Neuro"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "title": "plants",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Aug 29, 2023",
+      "examples": [
+        "Exploring the fascinating development of cannabinoid-producing trichomes -  Zamir Punja, PhD",
+        "Pharmacology of Cannabis | Ethan Russo",
+        "I Grew Fruit Trees from Store Bought Fruits and this is what happened - Full Tutorial",
+        "Olivier Husson: Redox Potential and Reduction-Oxidation Reactions | 2019 Soil & Nutrition Conference",
+        "Bionutrient Food Association Webinar with Author Anne Biklé and David Montgomery"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "title": "protein engineering",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 22,
+      "updated": "Jul 23, 2026",
+      "examples": [
+        "Predicting the Deleteriousness of Genomic Variants – Big and Small",
+        "Developing drugs through Understanding Proteins",
+        "GPCRs in VR: Psychedelic! Structure of LSD bound to human serotonin receptor",
+        "Dr. Erika DeBenedictis  (Mutational Scanning Symposium 2021)",
+        "RSC CICAG Open Source Tools for Chemistry Workshops:- ChimeraX"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLImjfwuJZC7U",
+      "title": "SCP2026 | The 9th single-cell proteomics conference",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "owner": "Nikolai Slavov",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 8,
+      "updated": "Sep 26, 2026",
+      "examples": [
+        "Single-cell proteomics reveals cell-type-specific functional coordination in PBMCs | Luke Khoury",
+        "Single-cell proteomics panel discussion: Ophir Shalem, Manu Leonetti, Nikolai Slavov l SCP2026",
+        "Automated acoustic levitation system for single-cell processing |  Prof. Yu (Tom) Gao | SCP2026",
+        "In situ Single-Molecule Proteomics: Expansion Microscopy & Edman Degradation | Sara Tavana | SCP2026",
+        "Integrating single-cell transcriptomics, histone PTM profiling, and proteomics | Ronnie Cutler"
+      ],
+      "creator_url": "https://www.youtube.com/@NikolaiSlavovResearch"
+    },
+    {
+      "id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "title": "stem cells",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 12,
+      "updated": "Jul 4, 2025",
+      "examples": [
+        "MENDEL LECTURES / AUSTIN SMITH / Design Principles of Pluripotency / 10.11.2016",
+        "Ana Martin-Villalba, ARDD2022: Regulation of stem cell biology by interferons",
+        "Stem Cells and Matrix Stiffness",
+        "How Stem Cells Contribute to Aging and Age-Related Diseases with Rob Signer",
+        "Cambridge Neuroscience - Stefano Pluchino - Regenerative Neuroimmunology: a stem cell perspective"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "title": "tissue engineering",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 13,
+      "updated": "Mar 11, 2022",
+      "examples": [
+        "\"3D Bioprinting and the Manufacturing of Engineered Tissues\"",
+        "3D Bioprinting of Organs Part 1 - MRS OnDemand Webinar",
+        "3D Bioprinting applied for Tissue Engineering - Ali Khademhosseini",
+        "e-Seminar on Translational Biomedical Engineering with Prof. Ali Khademhosseini (2020-07-08)",
+        "e-Seminar Series on Translational Biomedical Engineering with Prof. Adam Feinberg (2020-11-18)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IAph94K6MCE2FKdBB6i50C",
+      "title": "!!!!!!Aging",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IAph94K6MCE2FKdBB6i50C",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 138,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "Epigenetics Podcast #120 - H3K36me3, H4K16ac and Cryptic Transcription in Aging with Weiwei Dang",
+        "Imaging Structure/Function of Retinal Cells in Normal and Diseased Eyes, Donald T. Miller, PhD | UCI",
+        "Aging, Mitochondria, and the Heart - Dr. Antentor Hinton, Jr.",
+        "John Speakman at ARDD2023: Stepping stones towards anti-ageing drug discovery",
+        "mtDNA as Parkinson's Biomarker - Dr. Laurie Sanders"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LoW8nVHFySSYjrBAuHXxUf",
+      "title": "aging INTERVENTIONS",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LoW8nVHFySSYjrBAuHXxUf",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jun 13, 2023",
+      "examples": [
+        "Exosomes for anti-aging with Dr Sandra Kaufmann"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IrKiFF0RrwpnfVMrdNr7Jd",
+      "title": "Aging LESS TECHNICAL",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IrKiFF0RrwpnfVMrdNr7Jd",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "May 30, 2026",
+      "examples": [
+        "Exploring Relationships Between Lifespan, Body Mass & Mutation Rate | Review By Modern Healthspan",
+        "Longevity Science Singapore Conference & Opening of NUHS Centre for Healthy Longevity | AM Session"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LmLSLa0ivWM2scdGKHwMvw",
+      "title": "biohackers",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LmLSLa0ivWM2scdGKHwMvw",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 4, 2025",
+      "examples": [
+        "#120 - How to Reverse Aging With Peptide Bioregulators | Dr. Bill Lawrence"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L9HxnOimgQ50LYtlYSnBcP",
+      "title": "health",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9HxnOimgQ50LYtlYSnBcP",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 39,
+      "updated": "Aug 31, 2025",
+      "examples": [
+        "Heart Rate Variability Science | Lane Michel | Talks at Google",
+        "Best HRV Monitor and Cardiac Coherence app (cheap vs expensive options)",
+        "High Yield Topic : Optic Disc Changes in Glaucoma - The Complete Course",
+        "Navigating Stormy Seas: How does President Xi Jinping lead people to a happy life?",
+        "Using CGM to better understand metabolic health – Diet Doctor Podcast with Dr. Casey Means"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KPgJdx3rwqYisTGsIGu2Fm",
+      "title": "longevity community",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KPgJdx3rwqYisTGsIGu2Fm",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jun 2, 2020",
+      "examples": [
+        "BRIAN KENNEDY - Reversing Human Aging (#004)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JSyiCzFPQLp5OZa5Ln67Eq",
+      "title": "medicine",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JSyiCzFPQLp5OZa5Ln67Eq",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Feb 10, 2023",
+      "examples": [
+        "Blood Viscosity: This is Worse Than High Cholesterol",
+        "Nano 2022 | Lecture 11 | Passage of exogeneous fine particles from the lung into...(Liu)",
+        "L. Amber O'Hearn -  'Ketogenic Diets and Sleep'",
+        "Exposing the links between Calcium, Vitamin K2, and Plaque Buildup in Blood Vessels",
+        "Stanford University Lecture for the Lipid Energy Model"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KTliojFyfLaH9_lTvd6WwG",
+      "title": "nutrition",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KTliojFyfLaH9_lTvd6WwG",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "May 26, 2020",
+      "examples": [
+        "The Results of My Blood Sugar Experiment",
+        "AHS12 Chris Masterjohn — Oxidative Stress & Carbohydrate Intolerance: An Ancestral Perspective",
+        "Prof. Jeff Volek - 'The Art and Science of Low Carb Living: Cardio-Metabolic Benefits and Beyond'",
+        "A Boy Ate Only Chips And French Fries For 10 Years. This Is What Happened To His Eyes.",
+        "Chris A. Knobbe - Omega-6 Apocalypse: From Heart Disease to Cancer and Macular Degeneration - AHS19"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63J80RRtxxOo2g7hRUHyV1Sq",
+      "title": "psychedelic",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J80RRtxxOo2g7hRUHyV1Sq",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 33,
+      "updated": "Aug 18, 2026",
+      "examples": [
+        "KUNDALINI RISING - ACTIVATION & MATT MONACO",
+        "Brain Dissolve ASMR Lo-Fi 40 HZ Tone",
+        "The Tucker Zone (A 3D Sound Experience) (Wear Earphones)",
+        "Alan Watts & Akira The Don - DO THINGS THAT ARE DELIGHTFUL TO YOU | Music Video | Meaningwave",
+        "The Third Order - Mandelbrot Fractal Zoom (3e1511) (4k60fps)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KvtBVpJMBktCSVptVnESEk",
+      "title": "best math/physics/technical/etc",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KvtBVpJMBktCSVptVnESEk",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 220,
+      "updated": "Sep 1, 2025",
+      "examples": [
+        "A Short Introduction to Entropy, Cross-Entropy and KL-Divergence",
+        "Karl Friston: Active inference and artificial curiosity",
+        "The Evolution Of CPU Processing Power Part 2: Rise Of The x86",
+        "Microplastics from 3D printing (Fluorescence Microscopy detection of Fluo Filament Microparticles)",
+        "Illustrated Guide to Transformers Neural Network: A step by step explanation"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63ILMJC7WZ2l-Meyj66snDoh",
+      "title": "Casual modeling",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ILMJC7WZ2l-Meyj66snDoh",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jun 24, 2023",
+      "examples": [
+        "Taco Cohen: \"Categorical Causality & Systems Theory\""
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLED5C073C07378C90",
+      "title": "complexsystems",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLED5C073C07378C90",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "complexsystems",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Original public playlist description",
+      "count": 2,
+      "updated": "Feb 7, 2009",
+      "examples": [
+        "Will Wright and Brian Eno - Generative Systems",
+        "Henry Jenkins interviews Will Wright, Education Arcade 2004"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K_u7tkBxgY2BZL1Srizv7B",
+      "title": "computation",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K_u7tkBxgY2BZL1Srizv7B",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 23,
+      "updated": "May 25, 2024",
+      "examples": [
+        "Galen Wilkerson: Spontaneous Emergence of Computation in Network Cascades",
+        "07: VC-Dimension: Fit vs. Predict (93min)",
+        "How Dark Matter & Ai Will Shape Our Existence: Stephen Wolfram",
+        "Procedural Generation with Wave Function Collapse and Model Synthesis | Unity Devlog",
+        "This Is What Happens When You Re-Upload a YouTube Video 1000 Times!"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L6AMiPKIf7Gi22q4JiKzL7",
+      "title": "DSP",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L6AMiPKIf7Gi22q4JiKzL7",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Nov 25, 2025",
+      "examples": [
+        "Using Tensor Decomposition to Analyse Human EEG | Zuzana Rošťáková"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LbY87-Ye1_jIxg5OcN_xoW",
+      "title": "ENTROPY",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbY87-Ye1_jIxg5OcN_xoW",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Apr 26, 2026",
+      "examples": [
+        "\"Optimal Transport for Statistics and Machine Learning\" Prof. Philippe Rigollet, MIT",
+        "AI Seminar Series - Dr. Gabriel Peyré",
+        "Diversity metrics easily explained: Shannon, Simpson, Gini, Chao1 and Hill numbers!"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IXbnWgQ0S7jDudYExWjT7H",
+      "title": "Entropy",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IXbnWgQ0S7jDudYExWjT7H",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Jul 4, 2024",
+      "examples": [
+        "Evaluating Psilocybin Effects on Multiple Entropy Metrics by Drummond McCulloch at ALPS 2023",
+        "TVB Node 10: Multiscale entropy: an abstract measure with clinical application by Jil Meier",
+        "Beta Diversity in R"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KDB1hTcIAO-GTkZHTQE03x",
+      "title": "FINE GRAINED CONTROL/ACTUATORS/SIGNALS AND SYSTEMS",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KDB1hTcIAO-GTkZHTQE03x",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Sep 4, 2025",
+      "examples": [
+        "An Open Source Motorized XYZ Micro-Manipulator - Affordable sub µm Motion Control"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "title": "Foundations of Topological Data Analysis",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "owner": "Prof Ghrist Math",
+      "description": "Robert Ghrist and Vidit Nanda present animated introductions to algebraic topology for data analysis, aimed at mathematically trained students and researchers.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 8,
+      "updated": "Sep 2, 2023",
+      "examples": [
+        "FTDA : Teaser trailer",
+        "FTDA : INTRO to TOPOLOGICAL DATA ANALYSIS",
+        "FTDA 1.1 : COMPLEXES : Combinatorics",
+        "FTDA 1.2 : COMPLEXES : Subcomplexes",
+        "FTDA 1.3 : COMPLEXES : Realization"
+      ],
+      "creator_url": "https://www.youtube.com/@prof-g"
+    },
+    {
+      "id": "PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
+      "title": "fractals",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "May 1, 2024",
+      "examples": [
+        "Hopf Fibration Explained Better than Eric Weinstein on Joe Rogan"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KEWfpxG8GZ40RBzwKMqasR",
+      "title": "game theory",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KEWfpxG8GZ40RBzwKMqasR",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Feb 19, 2023",
+      "examples": [
+        "S-process funding - Andrew Critch"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
+      "title": "graph theory and networks",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 37,
+      "updated": "Aug 22, 2026",
+      "examples": [
+        "Rob Peach/Alexis Arnaudon: Learning the structure and investigating the geometry of complex networks",
+        "Dallas Symposium 2017: 10 - Robert Hazen",
+        "ICLR 2021 Keynote - \"Geometric Deep Learning: The Erlangen Programme of ML\" - M Bronstein",
+        "Graph Theory Blink 3.3 (Graph percolation, perturbation and robustness)",
+        "Evaluating Psilocybin Effects on Multiple Entropy Metrics by Drummond McCulloch at ALPS 2023"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
+      "title": "high-dimensional math",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 19,
+      "updated": "Jun 25, 2026",
+      "examples": [
+        "Anna Seigal: \"From Linear Algebra to Multi-Linear Algebra\"",
+        "Conformal Mapping",
+        "Nearest-neighbour network in hyperbolic space - Mike Tamm",
+        "Hopf Fibration Explained Better than Eric Weinstein on Joe Rogan",
+        "Topology shapes dynamics of higher-order networks by Ginestra Bianconi"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLDDFA2662CEB5E015",
+      "title": "Math/Technical Science",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLDDFA2662CEB5E015",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Jul 1, 2012",
+      "examples": [
+        "Convolving.avi",
+        "What's a Tensor?"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "title": "MIT 2.57 Nano-to-Micro Transport Processes, Spring 2012",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "owner": "Ali Mzzi",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 25,
+      "updated": "Mar 4, 2013",
+      "examples": [
+        "1. Intro to Nanotechnology, Nanoscale Transport Phenomena",
+        "2. Characteristic Time and Length, Simple Kinetic Theory",
+        "3. Schrödinger Equation and Material Waves",
+        "4. Solutions to Schrödinger Equation, Energy Quantization",
+        "5. Electronic Levels in One-Dimensional Lattice Chain"
+      ],
+      "creator_url": "https://www.youtube.com/@jjg5460"
+    },
+    {
+      "id": "PLS0Z3q_IH63L9oFokZBT2dpk3WPGXPqH8",
+      "title": "Physics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9oFokZBT2dpk3WPGXPqH8",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 54,
+      "updated": "Feb 22, 2026",
+      "examples": [
+        "Austria's Quantum Machines | How scientists use Quantum Fields to revolutionise Thermodynamics",
+        "von Neumann probes, Dyson spheres, exploratory engineering and the Fermi paradox",
+        "A12_Josephson Junctions and SQuIDs_JZepeda",
+        "The Length of Time's Arrow – Dr. Gavin Crooks | Harvard SPS Chilloquium",
+        "The Fermi Gas and Sommerfeld Model - Statistical Physics - University Physics"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K55At8SsmZXMQAU6Ozffd6",
+      "title": "physics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K55At8SsmZXMQAU6Ozffd6",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Jan 9, 2019",
+      "examples": [
+        "Solid State Physics in a Nutshell: Week 5.4 Phonon density of states",
+        "Solid State Physics in a Nutshell: Week 6.2 Heat capacity with the Debye model",
+        "Tensors Explained Intuitively: Covariant, Contravariant, Rank",
+        "Einstein's Field Equations of General Relativity Explained",
+        "Schrodinger's Equation"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LiiEu4kIq9PlauDkZDMPbQ",
+      "title": "quantum computing",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LiiEu4kIq9PlauDkZDMPbQ",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Apr 10, 2025",
+      "examples": [
+        "Fault-tolerant quantum computing with photonics | Mercedes Gimeno-Segovia",
+        "How to stop worrying and love the photons | Terry Rudolph",
+        "Photonic Quantum Computing – Part 2 | Terry Rudolph",
+        "QRISE 2024 QuEra Workshop",
+        "The Quantum Age: from Atoms and Photons to Quantum Computers with Vladan Vuletić"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L0tCZUlx0TZJ63R6bFwqhG",
+      "title": "Signals and systems",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L0tCZUlx0TZJ63R6bFwqhG",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 23,
+      "updated": "Feb 26, 2026",
+      "examples": [
+        "Sound - Precision editing by frequency in Audacity using the spectrograph display",
+        "Spectral Editing Part 1",
+        "Digital Music Module 16: Mel Filterbanks And Mel Spectrograms",
+        "Neural Data Science — Lecture 1 — Spike detection",
+        "Interference Analysis on the Spectrogram"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K2uaaEy-6aK-F9CH4nBJE9",
+      "title": "Statistics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K2uaaEy-6aK-F9CH4nBJE9",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 23,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "WHAT ARE LOGIT MODELS?? (Logistic models)",
+        "Statistics 101: Logistic Regression, Logit and Regression Equation",
+        "Mahalanobis distance for classification | Machine Learning",
+        "Two-way ANOVA by hand",
+        "Factorial ANOVA"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "title": "Tensor Calculus",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "owner": "eigenchris",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 29,
+      "updated": "Jul 4, 2020",
+      "examples": [
+        "Tensor Calculus 0: Introduction",
+        "Tensor Calculus 1: Multi-variable Calculus Review (Updated with correction)",
+        "Tensor Calculus 2: Cartesian/Polar Coordinates, and Basis Vectors",
+        "Tensor Calculus 3: The Jacobian",
+        "Tensor Calculus 4: Derivatives are Vectors"
+      ],
+      "creator_url": "https://www.youtube.com/@eigenchris"
+    },
+    {
+      "id": "PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
+      "title": "theory for later",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Mar 1, 2022",
+      "examples": [
+        "Jules Hedges - compositional game theory - part I",
+        "L22, Santiago Rigamonti, Cluster expansion",
+        "NYU Deep Learning Week 13 – Lecture: Graph Convolutional Networks (GCNs) | Xavier Bresson"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63J7mvOdUoSgzSeXOPCdVbpI",
+      "title": "Time series",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J7mvOdUoSgzSeXOPCdVbpI",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Feb 19, 2024",
+      "examples": [
+        "Taming Local Effects in Graph-based Spatiotemporal Forecasting"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JB6NLCFhFtYxcrsqglJE8h",
+      "title": "units of computation",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JB6NLCFhFtYxcrsqglJE8h",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Sep 4, 2023",
+      "examples": [
+        "How GPU Computing Works | GTC 2021",
+        "How does Computer Memory Work? 💻🛠"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "title": "\"Designing Machine Learning Systems\" book club",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "owner": "MLOps Learners",
+      "description": "A weekly discussion and chapter-by-chapter reading group for Chip Huyen’s Designing Machine Learning Systems.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 12,
+      "updated": "Jun 15, 2024",
+      "examples": [
+        "[Book club] Designing Machine Learning Systems: Chapter 1 (@Chip Huyen , O'Reilly 2022)",
+        "[Book club] Designing Machine Learning Systems: Chapter 2",
+        "[Book club] Designing Machine Learning Systems: Chapter 3",
+        "[Book club] Designing Machine Learning Systems: Chapter 4",
+        "[Book club] Designing Machine Learning Systems: Chapter 5"
+      ],
+      "creator_url": "https://www.youtube.com/@mlopslearners"
+    },
+    {
+      "id": "PLS0Z3q_IH63L1DQLTp4fwzAKnnPwmlyPr",
+      "title": "AI",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L1DQLTp4fwzAKnnPwmlyPr",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 94,
+      "updated": "May 22, 2026",
+      "examples": [
+        "Image Generation with CLIP + Diffusion models (Disco Diffusion 4.1)",
+        "OpenAI GPT3 - New Capabilities First Look [Insert and Edit]",
+        "Try out OpenAI's New Edit Models in Riku Now!",
+        "Muse API from Lighton - First Look!",
+        "Yoshua Bengio Guest Talk - Towards Causal Representation Learning"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IyvDvd0moI1Lc7Kvr5Fvi-",
+      "title": "AI in coding/agents",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IyvDvd0moI1Lc7Kvr5Fvi-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Apr 30, 2026",
+      "examples": [
+        "Claude Code Brand New Feature: Subagents",
+        "Claude Code Agents - ChatGPT Agent - Veo 3 JSON Prompt",
+        "The Fastest Way to Build AI Agents With Your Data (MindsDB Walkthrough)",
+        "Building AI agents with Claude in Amazon Bedrock | Code w/ Claude",
+        "GEPA Explained!"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JPjyMeFv7d5uYmHfmvE9uz",
+      "title": "AI tools/prompting",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JPjyMeFv7d5uYmHfmvE9uz",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 29, 2023",
+      "examples": [
+        "This Is Better Than ChatGPT (With Prompting Guide)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Lv-NwCWObTlC8RbKotuC-A",
+      "title": "alternative computing architectures",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lv-NwCWObTlC8RbKotuC-A",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 27,
+      "updated": "Jul 18, 2024",
+      "examples": [
+        "Karlheinz Meier - Neuromorphic Computing - Extreme Approaches to weak and strong scaling",
+        "J. Grollier - Neuromorphic computing: overview and challenges",
+        "Programmable Photonics - PhotonHUB Europe Course (Sept. 2023)",
+        "Limits of CMOS and Prospects for Adiabatic Reversible CMOS",
+        "Getting to femtojoule optics – what physics and what technology?"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LPqooyhZ0cfIQk7pFoxDEX",
+      "title": "AR/VR",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LPqooyhZ0cfIQk7pFoxDEX",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Nov 27, 2025",
+      "examples": [
+        "CHI'21: Virtual Makerspaces: Merging AR/VR/MR to Enable Remote Maker Activities (pres: Iulian Radu)",
+        "MGH AR/VR Lab | Raul Uppot, MD – Mixed Reality in Clinical Care",
+        "Virtual reality for molecular simulation and design: from quantum chemistry to drug binding",
+        "UChicago's Human Computer Integration Lab at UIST 2025 (Introduction by Pedro Lopes)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KAIhuoKQ0pUhxod99Yh_Zd",
+      "title": "chatgpt",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KAIhuoKQ0pUhxod99Yh_Zd",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 14,
+      "updated": "May 16, 2026",
+      "examples": [
+        "Create Standalone Chat Apps without Code using ChatGPT & GPT-4",
+        "Web Scraping Using ChatGPT  #openai  #chatgpt  #webscraping | extract data from website",
+        "Using GPT-4 powered ChatGPT to make a simple simulation",
+        "'Sparks of AGI' - Bombshell GPT-4 Paper: Fully Read w/ 15 Revelations",
+        "8 Post-Singularity Lifestyles + The Latest and Best AI Tools + Functional Machine Sentience!"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LVIUvXb3K1MD8mx7pghlSh",
+      "title": "Computer systems",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LVIUvXb3K1MD8mx7pghlSh",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Oct 27, 2023",
+      "examples": [
+        "Computer Architecture - Lecture 3: Memory Systems: Trends, Challenges, Opportunities (Fall 2021)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JYFP_-NxUvCjuzotXDyUaH",
+      "title": "CS",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JYFP_-NxUvCjuzotXDyUaH",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 5,
+      "updated": "Feb 17, 2018",
+      "examples": [
+        "Grammar Variational Autoencoder",
+        "Java 8#3 Stateless Functions in Functional Programming | Java9s.com",
+        "Anouk Ruhaak – Get started with Functional Programming | otsconf 2015",
+        "21. Synthetic Biology: From Parts to Modules to Therapeutic Systems",
+        "How Bayes Theorem works"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63INxHvugzp0XmcvfaTy557k",
+      "title": "engineers",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INxHvugzp0XmcvfaTy557k",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jan 10, 2023",
+      "examples": [
+        "Electrodeless Ring Discharge History (since 1884!)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IjyidORT4_yBEGnUeJbfxt",
+      "title": "GPS",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IjyidORT4_yBEGnUeJbfxt",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "May 28, 2020",
+      "examples": [
+        "A man found an EAGLE with a GPS tracker. He connected it to a computer and couldn’t believe his eyes"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KzV0ex4nUX1ErQBrp87-HC",
+      "title": "hard drives",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KzV0ex4nUX1ErQBrp87-HC",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 12,
+      "updated": "Jul 2, 2024",
+      "examples": [
+        "Seagate Hard Drive Data Recovery by Swapping Boards and Firmware",
+        "What's inside my broken hard drive? HDD teardown",
+        "full rebuild of WD passport to get data recovered",
+        "Learn Forensic Data Recovery from Scott Moulton Parts",
+        "The Engineering Puzzle of Storing Trillions of Bits in your Smartphone / SSD using Quantum Mechanics"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JBC64xRbW4rApOr2droNaG",
+      "title": "Hardware",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JBC64xRbW4rApOr2droNaG",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 33,
+      "updated": "Jan 10, 2026",
+      "examples": [
+        "OnePlus 5 LCD & Touch Screen Replacement Guide - RepairsUniverse",
+        "M.2 NVMe SSD Explained - M.2 vs SSD",
+        "The FASTEST SSD Technology Explained - M.2, U.2, and MORE",
+        "They LIED to me! - DDR4 RAM to M.2 SSD Adapter",
+        "Intel Could Take YEARS to Catch Up… - Ryzen 9 3950X Review"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63J4o5BBupNa3cg4spVw55fB",
+      "title": "instrumentation",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J4o5BBupNa3cg4spVw55fB",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Feb 9, 2026",
+      "examples": [
+        "Choosing Your #Microscope with Matt Powers [FULL WEBINAR]",
+        "Visualizing Magnetic Fields in Ansys Maxwell",
+        "Semiconductor Modeling with COMSOL"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL52B1423D0F42F6A9",
+      "title": "kinect",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL52B1423D0F42F6A9",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 5,
+      "updated": "May 2, 2012",
+      "examples": [
+        "Star Wars Kinect - Podracing - Mos Eisley",
+        "Kinect Star Wars - Rancor Rampage"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63I9PO-Ca33lhOkZAwU4bYcy",
+      "title": "L1 cache",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I9PO-Ca33lhOkZAwU4bYcy",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 29, 2017",
+      "examples": [
+        "J Kao: Investigating cryptic genetic variation through position effect variegation."
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
+      "title": "lab automation",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Dec 30, 2025",
+      "examples": [
+        "Arvind Ramanathan's Talk: Towards Complex Biological Systems Design with Scalable Agentic Reasoning"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
+      "title": "Makers",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 13,
+      "updated": "Mar 1, 2024",
+      "examples": [
+        "From Idea to Schematic to PCB - How to do it easily!",
+        "KiCAD 7 PCB Layout in 5 steps",
+        "#1 How To Use New Kicad 7.0 - Introduction | #PCBCupid",
+        "Essential Tools For An Electronics Lab",
+        "Sub-pixel resolution for DLP 3D printing"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LbWQNGpNu0JApdT25vuU3S",
+      "title": "materials science",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbWQNGpNu0JApdT25vuU3S",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 9,
+      "updated": "May 8, 2025",
+      "examples": [
+        "Topological Theory of Glass Formation (Lecture 6, Glass Science)",
+        "Xiao-Gang Wen: Topological order",
+        "Twistronics and Moiré Materials",
+        "Quenching and tempering of steel | Heat treatment | Hardening | Quenching | Tempering",
+        "Grain Boundaries in Materials (Low Angle Boundaries, Coincidence Site Lattices)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LX7z28qtrLimFxcG9Ccqhy",
+      "title": "materials science",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LX7z28qtrLimFxcG9Ccqhy",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Jul 19, 2023",
+      "examples": [
+        "Liquid Crystals pt1 Definitions",
+        "The Micro Mechanisms in Your Phone",
+        "38. Prof. Sergei Kalinin  -  Machine Learning for Automated Experiments",
+        "The Great Divide: Quantum Trajectories",
+        "Webinar:  Getting Started with AFM in Biology -- It's Easier Than You Think"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L3t7G6yyriWGV1kQNbOY5c",
+      "title": "nanotech",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L3t7G6yyriWGV1kQNbOY5c",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 11, 2023",
+      "examples": [
+        "A brief introduction to e-beam lithography"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LWF2Y3GI0J8mYIRBWUDwhT",
+      "title": "programming",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LWF2Y3GI0J8mYIRBWUDwhT",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 21,
+      "updated": "Aug 8, 2025",
+      "examples": [
+        "Standard Dask Demo",
+        "How to buy Stocks with JavaScript // Algo Trading Tutorial for Dummies",
+        "Scraping Infinite Scrolling Pages",
+        "OpenAI Embeddings API - (Interview Recap and Background)",
+        "Rust makes you feel like a GENIUS"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LrsQzv3MmXCa02FQsQ-XOV",
+      "title": "Programs/AI tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LrsQzv3MmXCa02FQsQ-XOV",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Mar 25, 2023",
+      "examples": [
+        "This app records everything you do on your Mac",
+        "8 AI Tools that NO ONE is Talking About",
+        "These AI Tools Are BETTER Than ChatGPT, But Nobodies Using Them (Use Responsibly)",
+        "LangChain101: Question A 300 Page Book (w/ OpenAI + Pinecone)",
+        "Modal: an upgrade from the Kubernetes model deployment standard"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L9DQLTKO0GsW3MEyjm8Kmd",
+      "title": "Representation learning",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9DQLTKO0GsW3MEyjm8Kmd",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "Jun 25, 2023",
+      "examples": [
+        "Interpretable Deep Learning for New Physics Discovery",
+        "Categories for AI 2: Essential building blocks: Categories and Functors - Petar Veličković",
+        "Topological Graph Neural Networks"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LO2XcdigTaKBPQJdY22eAR",
+      "title": "SEMs & other tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LO2XcdigTaKBPQJdY22eAR",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Apr 10, 2023",
+      "examples": [
+        "Exploring the fascinating development of cannabinoid-producing trichomes -  Zamir Punja, PhD"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JJRfEDEfq3NBUM6mPVGebA",
+      "title": "SEMs and other tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJRfEDEfq3NBUM6mPVGebA",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 56,
+      "updated": "Sep 13, 2026",
+      "examples": [
+        "Exploring the fascinating development of cannabinoid-producing trichomes -  Zamir Punja, PhD",
+        "Webinar - Amyloid aggregates in neurons using IR and Raman microscopy",
+        "Frontiers in Physics Seminar: Quantum Sensing the Brain (Dr Niall Holmes)",
+        "Atomic Force Microscopy Basics",
+        "OpenFlow: Fluorescence Compensation in Diva"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LkFAcbmssyF-ZQ-85AqYUB",
+      "title": "Software",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LkFAcbmssyF-ZQ-85AqYUB",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "May 30, 2026",
+      "examples": [
+        "Standard Dask Demo"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IQiy1lCY4Xfhs_O8WltcaY",
+      "title": "Tech",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IQiy1lCY4Xfhs_O8WltcaY",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Sep 6, 2019",
+      "examples": [
+        "Inside the United Kingdom's Tech Renaissance",
+        "Profile: LISA SU - A new AMD is rising"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "title": "V1.0 Dexhand assembly details #dexhand #v1.0 #robot #hand #diy #lowcost #buildarobot",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "owner": "therobotstudio",
+      "description": "A close look at the tendon assembly within the V1 robotic hand palm.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 12,
+      "updated": "Jan 8, 2025",
+      "examples": [
+        "How to build a V1.0 DexHand Part 2: Finger overview #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 3: Finger assembly #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 4: Knuckle and palm prep #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 5: First finger example assemble to palm #DIY #lowcost #robot #hand",
+        "How to build a V1.0 DexHand Part 6: Installation of palm servos #DIY low cost #robot #hand"
+      ],
+      "creator_url": "https://www.youtube.com/@therobotstudio"
+    },
+    {
+      "id": "PLS0Z3q_IH63IqIdG8bLJwyBYZIyL7ptuQ",
+      "title": "vibe coding",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IqIdG8bLJwyBYZIyL7ptuQ",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 5,
+      "updated": "Jan 2, 2026",
+      "examples": [
+        "Spiking neural network from scratch,. bio inspired, no backpropagation or SGD",
+        "The Cursor Workflow Nobody's Talking About",
+        "Agent Skills Explained: Why This Changes Everything for AI Development",
+        "Trending AI Projects #1: Auto Claude, Tally, dev-browser, Vibium, quint-code, automaker, PersonaLive",
+        "3 best MCPs for AI coding every developer should know"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IcWflqXGqXQbmhf5YBu2EJ",
+      "title": "visualizations",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IcWflqXGqXQbmhf5YBu2EJ",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 12, 2022",
+      "examples": [
+        "Blender for Scientists: 3 quick modifiers for styling your protein"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "title": "2024 ESE 161",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "owner": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Feb 1, 2026",
+      "examples": [
+        "ESE 161: Antimicrobial",
+        "ESE 161: Bisphenols",
+        "ESE 161: PFAS",
+        "ESE 161: Flame Retardants",
+        "ESE 161: Heavy Metals"
+      ],
+      "creator_url": "https://www.youtube.com/@harvardengineering"
+    },
+    {
+      "id": "PLcxdlFQZp06k",
+      "title": "AI in Plastic Research - An ASN Focused Event",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLcxdlFQZp06k",
+      "owner": "The Anthropocene Sediment Network",
+      "description": "An event on applying AI to plastic-pollution research, with researchers discussing difficult measurement and analysis problems and possible new methods.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "Aug 21, 2026",
+      "examples": [
+        "Opening remarks - Hannah Hapich",
+        "Microplastics and Trash Cleaning and Harmonization (MaTCH): Data Ingestion and Harmonization With AI",
+        "Open Specy 1.0: AI and Automation in Spectral Matching and Mapping         - Win Cowger",
+        "Robust Analysis for Spectroscopic Data via Manifold Learning Informed Classifiers - Frithjof Herb",
+        "microparticlesAI – Overcoming Scattering and Absorbance Effects in µFTIR Imaging - Benedikt Hufnagl"
+      ],
+      "creator_url": "https://www.youtube.com/@anthrosednet"
+    },
+    {
+      "id": "PLS0Z3q_IH63JId6Msv5Csr1dIYc2t3ysg",
+      "title": "air pollution",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JId6Msv5Csr1dIYc2t3ysg",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Jul 26, 2019",
+      "examples": [
+        "Air Quality in the Urban Environment"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL4C6D416D749E271C",
+      "title": "Alex K. Chen's Astronomy Collection",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL4C6D416D749E271C",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 13,
+      "updated": "Jan 19, 2012",
+      "examples": [
+        "Scientists Research Surface of the Titan Moon | BBC Studios",
+        "Voyager 1 & 2 as they approach interstellar space",
+        "High Energy Vision: The Chandra X-ray Observatory",
+        "Titan Flying Down to Canyon Country",
+        "Ice Volcano on Titan"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jng0IA7XvGKXybjdbz8yw4",
+      "title": "astronomy",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jng0IA7XvGKXybjdbz8yw4",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 20,
+      "updated": "Feb 24, 2026",
+      "examples": [
+        "A 3D Guide to the Milky Way: Introduction",
+        "Gaia 3D map trailer",
+        "SOLAR CYCLE 25 UPDATE AUGUST 2022",
+        "How Jupiter Shocked NASA Scientists | Juno 3 Year Update",
+        "How Opportunity Shocked NASA Scientists | Supercut"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLF3A29D7F23DD61D3",
+      "title": "Atmospheric Science and Fluid Dynamics",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLF3A29D7F23DD61D3",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "Also see http://web.mit.edu/hml/ncfmf.html (or http://www.youtube.com/playlist?list=PL0EC6527BE871ABA3&feature=plcp ) and http://www.quora.com/Alex-K-Chen/Climatology-Educational-Material",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Original public playlist description",
+      "count": 45,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "Determination of Omega for a wavenumber of k=2",
+        "World Ocean Circulation - Upwelling",
+        "Turbulent boundary layer at high Reynolds number",
+        "Rayleigh-Benard-convection at high aspect ratio",
+        "Turbulent Boundary Layer (OLD)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IW_kdOJSwtCM2wDAN5tvQp",
+      "title": "CERES dataset anomalies",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IW_kdOJSwtCM2wDAN5tvQp",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 6,
+      "updated": "Oct 20, 2016",
+      "examples": [
+        "Net/SW/LW/Temp Anomalies from CERES dataset (3 FPS)",
+        "CERES Net, Clear, Cloud (12 Month MAs), 3 FPS",
+        "12-Month MAs of Net/SW/LW (3 FPS)",
+        "CERES NetNetClearNetCloudSWCFAnomaly (1 month MAs)",
+        "Net SW/LW Anomalies from CERES Dataset (12-month MAs)"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K-CWzaNBA2_4VnOCKrDhsU",
+      "title": "climatology",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K-CWzaNBA2_4VnOCKrDhsU",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Apr 16, 2020",
+      "examples": [
+        "Why tracking history of April snow in Denver is tricky",
+        "Why is Boulder close to its biggest snow season in history but Denver isn't?"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Kf6Rxo_NYvhq5qEMceRE6X",
+      "title": "Earth, environmental, planetary science",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Kf6Rxo_NYvhq5qEMceRE6X",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 28,
+      "updated": "Jun 21, 2026",
+      "examples": [
+        "How We Broke the Everglades (but can maybe fix them???)",
+        "Climate: Eastern Pacific Ocean is cooling NOT warming! Are the climate models wrong??",
+        "Elon Musk’s INSANE Plan to DESTROY Lithium Prices",
+        "How did the Rocky Mountains Form?",
+        "Earth Materials: Core and lower mantle mineralogy"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63IM46juSeNQheshDAQMYR_e",
+      "title": "environmental health (+microplastics)",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IM46juSeNQheshDAQMYR_e",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 49,
+      "updated": "Aug 18, 2026",
+      "examples": [
+        "Extracting Microplastics with Olive Oil",
+        "Manta rays inspire a new device to filter microplastics - BBC World Service",
+        "How to find the microplastics in your seafood",
+        "Searching for microplastics within the human body",
+        "Phytoremediation Demystified"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KBtl5JzTLjW1J8EkgD1l5K",
+      "title": "Food and farming",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KBtl5JzTLjW1J8EkgD1l5K",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Jan 19, 2023",
+      "examples": [
+        "A Beginner's Guide to Bean-to-Bar Chocolate",
+        "Stanford University Lecture for the Lipid Energy Model",
+        "How we're reinventing science",
+        "Medicinal Plants in their Environments: The chemical warfare of ethnobotany"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K53LaF3oDPA6_y0znslc3B",
+      "title": "geo",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K53LaF3oDPA6_y0znslc3B",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Jun 11, 2020",
+      "examples": [
+        "Town With Underground Fire That Inspired Silent Hill Is Uninhabitable | Massive Engineering Mistakes",
+        "Climate: Is the Gulf Stream collapsing?"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL0EC6527BE871ABA3",
+      "title": "NSF Fluid Mechanics Series",
+      "category": "Environmental, earth & space science",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL0EC6527BE871ABA3",
+      "owner": "Barry Belmont",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 25,
+      "updated": "Aug 17, 2014",
+      "examples": [
+        "1. Eulerian and Lagrangian Descriptions in Fluid Mechanics",
+        "2. Deformation of Continuous Media",
+        "3. Rheological Behavior of Fluids",
+        "4. Surface Tension in Fluid Mechanics",
+        "5. Flow Visualization"
+      ],
+      "creator_url": "https://www.youtube.com/@BarryBelmont"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jcd5QJNrRMVeZkBzQW4EmB",
+      "title": "ANIMALS",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jcd5QJNrRMVeZkBzQW4EmB",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 107,
+      "updated": "Aug 16, 2026",
+      "examples": [
+        "Cockatoos coming from all around to say Good Morning",
+        "Norwich Cathedral - The Peregrine 2016 Story",
+        "Langur Monkeys Grieve Over Robot Monkey",
+        "Robot Spy Ostrich Chick Joins Real Chicks in Nest",
+        "Episode 3 - Kākāpō Conservation Field Work on Whenua Hou"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63JBKN0ZMQzCHJVO52s4susg",
+      "title": "animals",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JBKN0ZMQzCHJVO52s4susg",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 5,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "Ducks Savage Seagull",
+        "'Spy' Beluga Plays with Seagull",
+        "Petting Sharks like Dogs?! | Blue Planet Live | BBC Earth",
+        "Wild Polar Bear Pets Dog"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLDE906F607CB50BEB",
+      "title": "Animals - Unusual Behavior",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLDE906F607CB50BEB",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "I'm biased towards avians and wild animals.\n\nFeel free to suggest more videos. =)\n\nBut I try not to include any videos that show impressive feats when such feats come from operant conditioning. I'll also try not to include anything that's boring (unfortunately, a lot of the scientific experiments are boring).\n\n-InquilineKea",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Original public playlist description",
+      "count": 211,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "WOW! Guitar Playing parrot - funny pet bird cockatoo video!",
+        "CLASSIC! What my parrot does when I go out...",
+        "Genuine Flea Circus",
+        "World‑Famous Skidboot: Texas’ Smartest Blue Heeler",
+        "Sea World Shamu Killer Whale Attacks Birds play chicken"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63KaCN6434eMZfKSkEytlgrC",
+      "title": "!GENERALIZATIONS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KaCN6434eMZfKSkEytlgrC",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Apr 28, 2023",
+      "examples": [
+        "A Universal Law of Robustness"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63K1Uew2be_8Pt9vVMI-Hgyu",
+      "title": "!how things work",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K1Uew2be_8Pt9vVMI-Hgyu",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Aug 14, 2013",
+      "examples": [
+        "2 Stroke Engine vs 4 Stroke Engine"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL3F881C62210FB004",
+      "title": "!popularization",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL3F881C62210FB004",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "Vitamin C And Common Ancestry",
+        "What's Inside a Black Hole?",
+        "supernova explosion",
+        "Boiling water on a 433MHz Celeron processor",
+        "Earth's motion around the Sun, not as simple as I thought"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PL1FF7802382984A83",
+      "title": "Alex K. Chen's Science Video Collection",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL1FF7802382984A83",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 47,
+      "updated": "Mar 19, 2026",
+      "examples": [
+        "Earth 100 Million Years From Now",
+        "LiDAR-Illuminating Earthquake Hazards",
+        "High-Resolution Earthquake Simulations",
+        "Cascadia mega earthquake",
+        "Lidar Analyst"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLD0444BD542B4D7D9",
+      "title": "Biomedical Animation by wehi.tv",
+      "category": "Science education & collections",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLD0444BD542B4D7D9",
+      "owner": "WEHImovies",
+      "description": "Biomedical animations from WEHI-TV.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 87,
+      "updated": "Aug 10, 2026",
+      "examples": [
+        "DNA animation (2002-2014) by Drew Berry and Etsuko Uno wehi.tv #ScienceArt",
+        "Malaria Lifecycle – no narration (2016) by Drew Berry wehi.tv",
+        "DNA Break Repair by Homologous Recombination (2024) Drew Berry wehi.tv",
+        "Why Women Are Stripey",
+        "Molecular animation – Tech Talk by Drew Berry wehi.tv (2022)"
+      ],
+      "creator_url": "https://www.youtube.com/@WEHImovies"
+    },
+    {
+      "id": "PLAC01C6EAA1A339C3",
+      "title": "educational",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLAC01C6EAA1A339C3",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Apr 8, 2010",
+      "examples": [
+        "GDB Debugger"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63InE4udtTEiQ9I54d6jYLR_",
+      "title": "ExCITING SCIENCE TO NEW PEOPLE",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63InE4udtTEiQ9I54d6jYLR_",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Mar 30, 2021",
+      "examples": [
+        "The Grabby Aliens Model — 3D Sim"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LjLEz45GzBe2L9Zli78HlU",
+      "title": "Future of science",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LjLEz45GzBe2L9Zli78HlU",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 2,
+      "updated": "Sep 29, 2017",
+      "examples": [
+        "21. Synthetic Biology: From Parts to Modules to Therapeutic Systems",
+        "Electrical & Computer Engineering 2015-2016 Distinguished Lecture Series: Ron Weiss"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63Jh2YLu8BUubK5lUHhC_iUs",
+      "title": "Makes hard concepts simple",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jh2YLu8BUubK5lUHhC_iUs",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 3,
+      "updated": "May 22, 2024",
+      "examples": [
+        "Jacobian - how it works",
+        "Change of Variables and the Jacobian",
+        "Complexity of the Metropolis Hastings Algorithm"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63I7NUp5F-tRN9zhlXHEhqE-",
+      "title": "SCIENCE TUTORIALS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I7NUp5F-tRN9zhlXHEhqE-",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 1,
+      "updated": "Aug 8, 2020",
+      "examples": [
+        "Marvin Live: Analyze reactions & Markushes, visualize protein-ligand interactions"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63L5F93TuiddhGIJzAcZWGVt",
+      "title": "technical tutorials",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L5F93TuiddhGIJzAcZWGVt",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 4,
+      "updated": "Oct 3, 2020",
+      "examples": [
+        "Handmade Hero Day 001 - Setting Up the Windows Build",
+        "How to extract capsaicinoids from chili peppers",
+        "Making Soap",
+        "Complex Morlet wavelet convolution"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLS0Z3q_IH63LbpIu19vk0MDocGMZtWheD",
+      "title": "TUTORIALS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbpIu19vk0MDocGMZtWheD",
+      "owner": "Alex K. Chen’s public channel",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 93,
+      "updated": "Jan 26, 2026",
+      "examples": [
+        "NTMSS2022 Day5 S4 - Cytoscape II",
+        "Is AI going too far? 🤖 + 🌎 (LangChain + OpenAI)",
+        "an introduction to neuroinformatics",
+        "Training an AI Image Model - Reverse Engineering Lexica Aperture with StableTuner - Part 2",
+        "Using Human Connectome Project HCP Data Part 2"
+      ],
+      "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    }
+  ]
+}
