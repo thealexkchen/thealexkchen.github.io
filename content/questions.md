@@ -534,7 +534,6 @@
 - Do you need extremely large memory to make sparsity really work out?
 - Why does vibe-coded code in claude produce cleaner/more interpretable code than code vibe-coded in Gemini or chatgpt?
 - Can awe-proneness increase predisposition to bipolar disorder? Is the common factor of the reason why bipolar can be correlated with intelligence?
-- Are people once seen as threatening/unsafe/volatile safer to be around after they've gotten tFUS/TMS or cybertherapy with openAI's o3 [or claude]?
 - How do psychedelics affect atavistic gene expression from trauma/rumination/regret?
 - How do you determine is someone is saveable (transcending higher levels of baudrillard's simalucra, not moloch, able to update one's priors, radically open-minded, able to change one's strongly held beliefs, infinitely neuroplastic)?
 - ON average, are autistic people more likely to be intuitionists or formalists?
