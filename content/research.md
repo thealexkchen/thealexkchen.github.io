@@ -25,17 +25,17 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 [Selective Plasticity Under Multiscale Invariants](https://thealexkchen.github.io/#read/selective-plasticity) The broader framework: heterogeneous representations, susceptibility, permeability, higher-order and typed message passing, and selective adaptation.
 
-## Oceanography: Southern Elephant Seals
+## Oceanography coursework: Southern Elephant Seals
 
-[Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection](https://thealexkchen.github.io/historical-work/southern-elephant-seals-argo-floats.pdf)
+[Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection (class project)](https://thealexkchen.github.io/historical-work/southern-elephant-seals-argo-floats.pdf)
 
-## Oceanography: Peru ENSO & Ekman Transport
+## Oceanography coursework: Peru ENSO & Ekman Transport
 
-[The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru](https://thealexkchen.github.io/historical-work/peru-enso-heat-budget-ekman-transport.pdf)
+[The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru (class project)](https://thealexkchen.github.io/historical-work/peru-enso-heat-budget-ekman-transport.pdf)
 
-## Oceanography: Indian Ocean 32°S Flow
+## Oceanography coursework: Indian Ocean 32°S Flow
 
-[Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current](https://thealexkchen.github.io/historical-work/indian-ocean-32s-meridional-flow.pdf)
+[Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current (class project)](https://thealexkchen.github.io/historical-work/indian-ocean-32s-meridional-flow.pdf)
 
 ## AI-drafted: ontology flows
 
@@ -53,7 +53,7 @@ I like borrowing concepts from algebraic topology, higher-order message passing,
 
 Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://www.alexkchen.com/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
 
-## Earlier research and writing
+## Earlier coursework and writing
 
 - [Measuring the Peak Velocity over Dispersion versus Ellipticity in a N-body Simulation of a Disk Galaxy — Alex K. Chen & Victor P. Debattista (archived draft)](https://thealexkchen.github.io/historical-work/barred-spiral-simulation.pdf)
 - [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://thealexkchen.github.io/historical-work/io-paterae.pdf)
