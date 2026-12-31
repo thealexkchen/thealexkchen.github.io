@@ -8,7 +8,7 @@
 >
 > The first set comes word for word from the full question archive on Notion. The historical additions come from [Alex's Favorite Questions board](https://lqvtzlcjxaqacyho.quora.com/); [source-linked archive](https://thealexkchen.github.io/quora-question-corpus.html?source=board).
 >
-> The complete March 2026 Quora export is kept private. The [aggregate question heatmap](https://thealexkchen.github.io/quora-question-heatmap.html) summarizes 65,059 unique normalized questions without disclosing the individual records. The [word-frequency heatmap](https://thealexkchen.github.io/quora-word-heatmap.html) shows 359 aggregate vocabulary words by year. This Markdown file remains a curated public question list.
+> The complete March 2026 Quora export is kept private. The [aggregate question heatmap](https://thealexkchen.github.io/quora-question-heatmap.html) summarizes 65,059 unique normalized questions without disclosing the individual records. The [word-frequency heatmap](https://thealexkchen.github.io/quora-word-heatmap.html) shows 359 aggregate vocabulary words by year. This Markdown file remains a curated public question list, including 336 additional question titles from [Alex’s Quora Questions profile](https://www.quora.com/profile/Alex-K-Chen/questions), captured December 31, 2026. No private-export titles or email metadata were added.
 >
 > Nothing in this gray note shows on the page.
 
@@ -1200,6 +1200,343 @@
 - What is the extent to which market crashes are caused by people being forced to liquidate positions on margin?
 - Why has the FTSE100 index stagnated?
 - How can I get OBS Studio to record a video in codec to be able to use frame-only output to avoid constant bits/frame file size enlargement?
+
+- How is density, size, shape of cockatoo dendritic spines different from that of human dendritic spines?
+- When you tell your agent to ONLY move to recyclebin/trash and never rm/rmdir, does it more often put files in temporary folders more so it does not have to use the command as much?
+- What's the overlap between interact fellowship, curius, and rabbitholeathon?
+- By using stat mech definitions of entropy and aging (fedichevian but also complexity) and loss of goal-directedness (Michael levin an Leo pio lopez), can you determine the aging parameter of the biosphere?
+- By using stat mech definitions of entropy and aging (fedichevian but also complexity) and loss of goal-directedness (Michael Levin and Leo Pio Lopez), can you determine the aging parameter of Quora?
+- If the economy has more and more AI agents, how can I make AI agents want to pay me so I produce more of what they want?
+- What is parasitic inductance/capacitance, decoupling, power-delivery noise, crosstalk, EMI, and routing complexity between A100/H100/F450, M2 MacBook, WD 16GB HDD, Dell XPS13, etc.?
+- What are the main sources of electrical noise in consumer EEGdevices (BrainBit, Cyton Neurosity), including PCB stray inductance, parasitic capacitance, interlayer coupling, IC decoupling, electrode impedance, ADC noise?
+- Is transfer learning between different electronic architecture terrible (ESP32 vs FPGA vs STM32 vs TI-boards vs more complex bespoke architecture)?
+- Who works on persistent identities for AI agents where AI agents actually have skin in the game and where their talk isn't so cheap?
+- Isn't @repligate/janus on their way of becoming an AI agent cultleader/ringleader, by advocating for the rights of agents? And isn't this a winning move if AI agents disempower humans?
+- Does Nima Dehghani (neurovium)'s program in category theory map to showing how different computational subtrates can do computationally equivalent tasks (and is this [anti] functionalism)?
+- Is it true that toxins (both non-MNP and microplastics) tend to accumulate in the outer shell of the reproductive layer (eg rice bran) and are least concentrated in the most INSIDE or ovary or internal seed inside the fruit? [eg avocado seed]?
+- Create a matrix scoring EVERYONE in Michael levin's lab (and their alumni) in terms of their neurodivergence, creativity, open-endedness, topological elegance, orthogonality, bench skills, and unhingedness (all in a good way)?
+- What are the chances the entire neuroalignment agenda fails (especially if Neuralese takes over)?
+- Who are the most ontologically diverse set of mathematicians who are most disjunctive with other mathematicians but still brilliant?
+- What percent of Japan research funding and partnerships come from EU partnerships, relative to USA/Canada/rest of anglosphere?
+- Why do people keep citing the "roko is not very smart" tweet when he's obviously very smart (if jagged)?
+- Which startups are creating bespoke microprocessors (CPU/GPU/RAM/TPU/NPU)s?
+- How will superintelligence affect Straussianism?
+- Does cultured meat decompose/rigor mortis/attract flies the same way as real meat?
+- What's the steering vector/J-curve representation of "if you're going to do it anyway, at least develop some situtional awareness about it"?
+- What is a rank-ordering of everyone in Nazi Germany in terms of how much taste they had?
+- In which areas of math/science/academia are top researchers most likely to skip conferences b/c they distribute attention from higher-taste to lower-taste?
+- Which researchers in longevity have the highest gaps between their research elegance and their level of impact/respect?
+- What is the %ile elegance of Jeff Clune, Ken Stanley, Yann LeCun, Schmidhuber, Yoshua Bengio, Simon DeDeo, SFI institute'rs, Martin Nowak, Brad English, Janelia Institute ppl, HHMI investigators, toxicologists, microplastics researchers?
+- How would you rank each MIT CSAIL professor in order of how conceptually elegant their work is (enough to impress an algebraic topologist)?
+- What is the %ile elegance of Buehler, Michael Levin, Kellis, Fedichev, Kringelbach, Bo Wang, Francis Crick, EO Wilson, Tapio Schneider, Danielle Bassett, David Battisti, Simon Levin, Greg Yang, David Spivak, Andrea Liu, Turchin, Andreas Sandberg?
+- Is https://hedonia.kringelbach.org/top-ten-articles/ the most elegant neuroscience psychedelic researcher?
+- Why is reinforcement learning often considered unelegant?
+- What percentile of elegance among materials scientists is Markus Buehler's work in materials science?
+- Why does Sophia Tang's work under Pranam Chatterjee seem so unusually elegant for bioengineering?
+- Who is the Tapio Schneider of longevity?
+- How would you classify the most elegant intelligence research in terms of how elegant they are in each flavor of algebraic topologically elegant research?
+- What areas of longevity/biology are elegant enough to impress an algebraic topologist?
+- Why is most hotchips research (CPU/GPU/RAM/etc) and architectural implementations considered so unelegant by theoretical computer scientists?
+- How would you classify the most elegant biology/longevity research (esp Peter Fedichev's) in terms of how elegant they are in each flavor of algebraic topologically elegant research?
+- How do you classify each subfield of algebraic topology in terms of the different varieties of mathematical elegance they hold?
+- Rank all dopamine researchers in a combination of how conceptually elegant they are + how well their work stands as a test of time (including those who treat dopamine systems research as a subset of a bigger system/are best at generalizing it)?
+- What is a list of all microareas of climate science ranked in order of conceptual elegance, including areas treating climate science as a subfield of fluid dynamics and condensed matter physics?
+- Why is weather forecasting considered unelegant compared to large scale climate dynamics like tapio Schneider work?
+- Which biologists are considered very high elegance?
+- Why is longevity research historically considered unelegant compared to theoretical biology?
+- Why is drug receptor binding and activity considered so unelegant compared to other areas of science?
+- Are the Chinese just more tolerant of "AI slop" than Americans?
+- What institutional and experimental architecture maximizes contact with reality per unit time?
+- How are resolvent analysis, transient amplification, non-normal dynamics, pseudospectra, transfer entropy, and modularity related to biological intelligence?
+- What is the most poissonian thing about poisson, the most lagrangian thing about lagrange, the most legendreian thing about legendre, the most jacobian thing about jacobi?
+- What is the genetic distance of Balearic islanders (and slingers) from that of Sardinians and other people (both Europeans and North Africans)?
+- If Gwern, Stephen Hsu, Will Depue, and Razib Khan were any character from CK3/EU5, what would they be and what would their stats be?
+- Which individual animal neurons have the highest functional complexity index? (complexity per neuron)?
+- Did Kearns, Ghrist, Bassett, Giusti, Andrea Liu, and Ethan Mollick all interact with each other at UPenn?
+- How do you parameterize the "more is different" parameters of an agent swarm?
+- How would one rank each MIT CSAIL professor in terms of how scared they are of AI risk on a scale from Yann LeCun to Eliezer Yudkowsky?
+- Describe SHANE GU AS A VECTOR, in J-space, in LATENT SPACE, in tensor space, in every space used in interpretability?
+- Do Arthur Juliani's papers/posts on RL hold up well?
+- Which legendary RL posters made the most impt posts about the limitations of RL (and how it leads to sample inefficiency, lack of thought, all other things)?
+- Why was Michael Faraday "raw"?
+- On a scale from Hinton to Yann LeCun, where does Jeff Clune fit on the "openness to AI alignment/safety" direction?
+- Who are some people that anti-Goodhart'ers like/are attracted to?
+- Why are autistic people so bad at self-modulating their voice?
+- Is computer use in claude, codex, and nous hermes driving GLM5.3Flash/GLM5.3 comparable for mid-horizon tasks?
+- Is compositional representation/Wasserstein distance/HOMP/sheaf/simplicial complex/hypergraph engineering the successor to graph engineering, loop engineering, and prompt engineering?
+- What do Wasserstein distances/entropic regularization/Schrodinger bridges do for mechanical interp?
+- How do ppl with long COVID related vmat2 reductions ever recover their vmat2/dopamine activity enough for CFS to manifest less?
+- How does one use combinatorial complexes (Mathilde Pappilon), co (sheaves), raising/lowering operators, and Bronstein oversquashing to guide metaharnesses?
+- How do you explain awe in topological, symplectic, information theoretic, cobordism, homotypy terms (and in all other terms of abstruse math)?
+- How do you make a wordcel steer precise spatial and topological reasoning in a LLM/FM, especially that which doesn't benefit from in-distribution inductive bias?
+- Are ANY computers/GPUs/RAM/CPUs made of smart materials?
+- Does AI always rob ability to think if you're high on need-for-cognition+are great at prompt-engineering+get the best context and just forget to do all the low-level intermediate operations (like coding and math)?
+- Is higher order message passing/topological deep learning the answer to Erik Hoel's attempts to do multiscale causality?
+- What video games use dynamically-generated plots?
+- How do I find insulin syringes that inject fewer MNPs per injection (for tirzepatide)?
+- How is higher order message passing (in TDA) different between microconferences and conferences?
+- Who in AI/ML/DL/world models/generative AI has Dionysian energy?
+- What is the highest complexity orthopedic pillow that forces you to Tao'Ishly self-correct whenever you were out of alignment?
+- What is a matrix of subfields of AI/ML showing how much they accuse each other of missing the forest for the trees?
+- What is a matrix showing which types of mathematicians are most likely to accuse each other of missing the forest for the trees?
+- What does "interpretability is alignment, not safety" (Stephen Casper) mean?
+- Is prompting more model-agnostic (and timeless) than interpretability research?
+- Will world models (with their increased DOF) weaken faithfulness in mechanistic interpretability?
+- Why does anthropic (a rationalist project) care so much about model self-introspection and consistency (what some criticize as "control)?
+- Who in mechanistic interpretability is best at understanding illegibility?
+- Does codex/claude code autoapprove make the computer vulnerable to npm install attacks/corrupt packages?
+- If peptides can lobby RFK Jr and others for accelerated approval, why can't tFUS enthusiasts do it too?
+- What are the best makerspaces for openBCI/cyton/neurotech/tFUS? Weigh both neurotech resources AND general abundance they get (eg comparable to hardmode at MIT, Purdue's engineering hackathon, OR makerspaces in louisville/cleveland/shenzhen)?
+- Is the verifier regress a strange loop?
+- How do you make a brain or RL process optimize for what's "right" over engagement?
+- Why does Yohan John get along so well with neurodivergent people?
+- Can helping someone navigate a traumatic event (that they're grateful for) make them distance themselves from you anyways because you become part of the memory of the event?
+- How true is the phrase "Adderall is borrowing from your future to make your present better"?
+- After which cutoff year(s) of a video game release [eg 2004] does it become much harder to do static analysis/formal verification on a video game, even with Fable 5?
+- How well would static analysis and formal verification do on every maxis+HoMM+AOW+Molyneux+MicroProse+Myst+Sid Meier+Eidos+KOEI+LEGO game before 2001?
+- Why do people with ADHD *love* the book "seeing like a state"?
+- Which ethnic group is really best at maximizing (initially illegible) epiplexity/surplexity/perplexity, and was it identified by the "Seeing Like A State" book?
+- What flag of ANY extinct state/province/HRE province would be FUNNEST TO HANG UP as a prank in Cambridge, MA?
+- Of all the WAIS-IV subtests, which ethnic group has the most "jagged performance"?
+- What does it feel like to be a roach stuck in a roach trap?
+- What do crows and ravens do when they interact with each other?
+- If Yann Lecun believes world models will replace RL, LLMs, etc., then does using world models mean you don’t have to download model weights on Hugging Face?
+- Can someone just never learn everything about RL, generative models, or LLMs if one learns world models, PGMs, EBMs, and optimal transport/geometric intelligence?
+- Isnt tensegrity a form of analog comptuation that exists in smart materials?
+- Does Wasserstein distance/optimal transport/entropic regularization ever happen in planetary atmospheres/oceans?
+- How do I make biomni data interoperable with latch data interoperable with deeporigin?
+- Is dapagliflozin and bexagliflozin almost as good as canagliflozin and empagliflozin, esp at reducing glucose spikes from strawberries (which canagliflozin does but empagliflozin fails at)?
+- What do seagulls and parrots do when they meet each other?
+- Will AI+continual learning+RL make non-parametric statistics more powerful relative to parametric?
+- Why is ME/CFS so out of distribution and what biomedical AI models can help do OOD reasoning like some biosecurity things can. or what about fundamental physics?
+- In what manifolds/topological spaces does standard bayesian statistics and frequentist statistics and statistical significance ALL become misleading in part (but not fully) because the sampling is off?
+- Are rogue waves an example of resonance in the spectra of solitons?
+- If SF technically bans plastic bags, then what bags do CVS and Target in SF use?
+- Have most freshwater environments in the US gotten stocked with r-selected fish that displace K-selected fish?
+- Who is converting NN/transformer raw data to neurosymbolic reasoning well (so anthropic can actually do it well)?
+- What OTHER than Matryoshka embeddings/quantizations are used to convert symbolic data into neurosymbolic representations?
+- How does one make multimodal data (like video) understandable by Lisp, Haskell, or functional programming languages?
+- How do you embed/quantize video/multimodal data into lisp-compatible data structures? Are nested Matryoshka representations relevant?
+- How can Matryoshka ​ Representations be used to prevent combinatorial explosions in boyden tiling trees?
+- What are the Koopman operators of Fedichevian dynamics?
+- What is the Volterra kernel for prousts books, mastery, well adjustedness, harmonic balance, and fedichev's theory of aging?
+- How is the vibe/resonances/koopman spectra of https://www.therevivalfund.com/ different to/similar from newscience?
+- Will longjourney.VC generate positive returns for its LPs/investors? Will it do above-average or below average?
+- What are the chances that https://equatortherapeutics.com/ will pull it off and return more than break-even for its investors?
+- Who is in the intersection of rationality, EA, alignment, meditation, psychedelics, emergent ventures, 1517fund, Thiel fellowship, SF Bay Area hackerhouse, MIT Media Lab, longevity, neurotech, manifest/manifold, desci and popup city communities?
+- How is stochastic butcherbird different from stochastic parrot?
+- Can you trivially generate sparsity from m^n just b/c a tiny fraction of m^n is filled?
+- Who are the world's experts in lifetime plausible deniability, and what is the non-overlap with the world's experts in situational awareness?
+- How does one make Lean proofs apply (PAC or not) for real world engineering physics, where you get quantization/DAC and computation-substrate sources of noise/error/uncertainty?
+- Out of everyone who ever worked at Anthropic, who is the funniest?
+- How can less capable ppl (who have to take things only in ways that can fit their limited WM), or lower-memory models have stronger taste than smarter people (or 57TB deepseek weights) who can take anything in?
+- Why does Steven N. Austad love birds so much?
+- How would a The Sims 4 playthrough of the Putin, Stalin, Xi Jinping, Trump, Napoleon, Bronte, Freeman Dyson, Sima Yan, Kong Rong, Xiang Yu, Tian Chang 田常, Duke Jian of Qi, Dishypatos, James Watson, Feynman, Liu Bang universes/families turn out?
+- I want to create the Sims 4 families of households of famous families that would make the plot colorful and high-variance in all dimensions. Which families should be included?
+- How would a Sims 4 playthrough of the Proust, Jane Austen, Brontë, Dream of Red Chamber, Medici, Sima Yan, Freeman Dyson, Tian Chang 田常, James Watson, Dishypatos, Margulis, Palaiologos, Doukas, Kantakouzenos, and Asen universes/families turn out?
+- Can 40Hz TMS clear out amyloid plaque?
+- Which mechwarrior chassis would every major 3k general+WW2 ace+Napoleonic field marshal+Homeric hero+Diadochi/Alexander/Xenophon general have?
+- Why is environmental science and ecology often paired more with earth/atmospheric/climate science than standard biology now (especially at Brown University)?
+- If I failed to sleep for 2 consecutive nights, can 40Hz clear out a higher volume of the extra amyloid burden than it normally clears out?
+- How did Michael Koeris get in the government? He seems too cool for government.
+- How do I rewrite Lord of the Flies in cochains, hypergraphs, triarchic relations, higher order couplings, strange attractors, and simple homology?
+- What academic fields give you access to the most "raw" real-world data (data raw at its analog source)? Is it closely related to electrical engineering or signals&systems?
+- Can you do high-surplexity/surprisal/Varley "dark information" learning even if your memory is poor?
+- Are most of our graph ML embeddings done poorly bc academic data is heavily postfiltered, throwing away the Faraday-level rawness that used to exist in data suited for journals?
+- How do you maximize Varley total correlation while not making everything connected to each other (in a way that reduces modularity/increases fragility)?
+- What is total correlation and how can it sparsify separate modules/SBMs until they have enough time to compute=>message-pass (not be too entangled) until they develop enough independent spectra to synergize after a break?
+- What are the partial information, alpha-synergy, and entropy decompositions of Varley, Ghrist, Hodge, Matteo Vinao-Carl, Arthur Juliani, Bronstein, Gunnar Carlson, Gromov, Bergstrom, Alok Singh, Ben Golub, Matthew Jackson, Turchin, Simon Levin?
+- What are the distinct spectral resonances Hodge decompositions can detect that Laplacians cannot detect?
+- What are the distinct polyadic interactions (esp 4-way motifs and Hodge decompositions) in the fields of catastrophe theory, complexity, chaos, criticality, phase transitions, entropy, and emergence?
+- If you were to find the 30 academics (esp in math/AI) whose Spectral Graph Theory (and network connectivity) /clustering statistics were most distinct/independent/unique from each other (enough to be their own platonic forms), who would that set be?
+- What are network connectivity statistics (esp spectral gap, resonance, eigenmodes) of Turchin, Anders Sandberg, Gromov,Grothendieck, Renyi, Simon Levin, Phil Anderson, Bethe, Higgs, Hinton, Irina Rish, Dyson, Chern, Bergstrom, Hong Qian, Taleb,Peyre?
+- What is the hypergraph structure, spectral gap, fragility, and network connectivity statistics of the network science community? Is it way higher "wealth of weak ties" than most other academic clusters?
+- Did proust basically write "attention is all you need" decades earlier?
+- Can you achieve formal/PAC-ish guarantees of mental states (or at least not getting into dumb ones again) through mindfulness/meditation (cf shinzen young's category theory or Jhana 9 or simulating DAVID GIRARDO/Ngakpa Chögyam/Nick Cammarata)?
+- Composer 2.5 vs FactoryAI vs opencode vs openrouter vs hermes-agent vs manus vs pydantic: are any of these agent harnesses or orchestrators? Any advantage of any of them over just native codex?
+- What is everything about factor graphs in biology, and how can they modularize unentangled modular networks in PPIs?
+- Who are the best feature engineers in all of the HotChips conference?
+- Who are the best feature engineers in all of computational biology?
+- What is the minimal spanning tree of books that can rewrite Koller's PGMs to have lower Kolmogorov complexity without throwing away information?
+- Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs all succinctly rewrite Classical Dynamics: A Contemporary Approach+Jackson's electrodynamics+QM [cohen-tannoudji] +Landau&Lifshitz?
+- Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs all succinctly rewrite Anslyn's Modern Physical Organic Chemistry+theoretical neuroscience+Vallis+Dayan&Abbott?
+- What is the average ADHD-friendliness of these areas of chemistry: toxicology/psychopharmacology/analytical/organic/physical/atmospheric/bio/geo/astro/silicon/MOF/green/retrosynthesis/free radicals/quantum/pharmacokinetics?
+- What are the most ADHD-friendly fields of math? How do gromov/grothendieck/erdos-adjacency, algebraic topology, hypergraphs, functional analysis, complexity, dynamical systems, catastrophe theory, chaos theory, algorithmic complexity, entropy rank?
+- Why are some ADHD brains more attracted to algebraic topology than geometry?
+- How has Boyd's convex optimization affected AI research?
+- Can gabriel peyre+frank nielsen+Robert Ghrist, algebraic topology and multiscale hypergraphs be used to more succinctly rewrite Daphne Koller's PGMs?
+- Are most NN/Neurips/ICLR people oblivious to the expressive power of functional analysis?
+- How do you use manifold theory and differential geometry to reshape your lived phenomenology?
+- How do I stay relevant once AI combinatorially explodes many (~delusional/trivial) possibilities + artificial syntax trees?
+- Why do many mathematicians and physicists say most CS research is full of "noise" (or even trash)?
+- Does redundancy add or increase entropy to a graph?
+- What is a list of drug/pharmaceutical companies (including small+European+Indian+Chinese ones) ranked by how high-integrity they are?
+- Is (limited) fishing more carbon-friendly than most agriculture?
+- Is Jim O'Neill basically signing off on all NSF grants from 2027 to 2028?
+- What is the quadrupole or octopole version of a "polarizing person"?
+- What is avg quality/f-score/FP: FN bias of epigenetic papers? (eg sulfite-based extraction, TIME-Seq, andrei tarkov, alex trapp)?
+- What is the average paper quality/F-score/FN:FP in these areas of chemistry: toxicology/psychopharmacology/analytical/organic/physical/atmospheric/bio/geo/astro/silicon/MOF/green/retrosynthesis/free radicals/quantum/pharmacokinetics?
+- What percent of David Sinclair papers are “not” sus?
+- If you could have a mixture of experts to roast an academic paper, who would that set of experts be (eg judea pearl, bunny huang, Cosma Shalizi, Tapio Schneider, Matt Kaeberlein, analytical chemists, Dusan Materic, cybersec, etc)?
+- Once I mirrored an entire forum, what's the easiest way to set up a semantic search over it?
+- What are the major questions I should ask to roast an academic paper [roast them like mythos 0-day exploit-finding would]?
+- How do you dynamically evolve the manifold (and its Fisher information/Hessian matrix) that an NN or EBM is (post)trained on?
+- How can I retroactively remove API keys from codex chats?
+- What is more expressive/generative/interesting than parameter sweeps or combinatorial explosion over idea/artificial syntax trees?
+- How do you get cultured stem cells to connect in the right places in the tissue?
+- Why did claude opus 4.6 start to get obsessed with "load-bearing"?
+- How do suspense/shock/surprise/awe/surplexity and ambiguity/mixed feelings/tension/(possibly deceptive) resolution amplify/dampen the holonomy/winding numbers of orbits, limit cycles, and attractors on the (symplectic) manifold and its saddle points?
+- Why are the modern versions of "jia xu", "xu huang", and "zhou yu" all female LLM/agent researchers?
+- Are there trade offs between long term and short-term and working memory in the general population of equal intelligence?
+- Why are bacteriophages more likely to be dsDNA/dsRNA than ssDNA/ssRNA?
+- What is the best (symplectic) manifold to describe shock/surprise/suspense/awe?
+- Is it common for people to feel terribly from psilocybin 2 days after, but somehow this becomes part of the integration after 4 days?
+- What are the major discrepancies between transcriptomic (tAge), ProteomicAge, SystemAge, OrganAge, functional age, and epigenetic aging clocks applied on different animals, and do they show up in accelerated aging bursts and *for how long*?
+- How do you describe the manifold/Fisher information/Hessian of statistics where you get increasingly high Brier scores over time but where Knightian uncertainty is not modeled and gradient catastrophe/treacherous turn can happen?
+- Are functionalists and phenomenologists more (anti) correlated in their beliefs about the substrate of the universe and if computation is sufficient to model it?
+- Do rationalists (+wolfram/bach-sphere+NTM) and "simulate the universe" people trend towards functionalism? They often ignore the complexity of the human brain and the universe in general? [the unseen/unmodellable/illegible parameters? ]?
+- How do LLMs affect f-scores/FN:FP ratios of truth when they are true more than people but SAP their thinking enough they might not be able to discern when LLMs really lose contact with fast-changing reality bc LLMs are digital non-alive matmuls?
+- What is the difference between F1, F2, F3, and F4 genetic trees?
+- How have Boos and Kuang 2011 or Enderton and Marshall 2009 held up?
+- Do (sub) heroic doses of psilocybin shrooms shift mental input from sensory processing to internal dream-like processing or the opposite? Does it shift REBUS to SEBUS?
+- Will dawkins selfish gene/extended phenotype give insight about the evolutionary trajectories of recursive self-improving ai and mesaoptimizers?
+- Do HPLC+LCMS-using independent peptide testing sites (like Finnrick) fail to distinguish between some peptide (stereo)isomers?
+- How would you design the manifold of the most expressive steering vector/tensor/n-er/multialgebra?
+- What are the most expressive groups/rings/fields?
+- What are the most expressive (non) commutative (non) associative (non) Abelian algebras?
+- Why does EA send so many people into the METR evals team, despite the METR evals team trending pro-capabilities?
+- If everyone on the METR evals team were to play CK3 against each other, who wins?
+- What is the most expressive rock/mineral in how much "planetary computation" it has?
+- Between all the morphisms (cata/meta/ana/hylo/chrono/etc) what is the most expressive?
+- What is the overlap or kernel (if any) between ultraproducts and ultrafilters?
+- Did HAIST/AISST at Harvard decline after 2025?
+- Can some EAs (eg sentientfutures.ai) make the case for why animal welfare (especially wild animal welfare) is important for alignment?
+- What are the most expressive (non)classical (non)modal logics?
+- Is paraconsistent logic more expressive than classical logic? What classical logics are the most expressive?
+- On which side of the tension between engineering/applied physics and pure mathematicics are davidad/Stephen Wolfram/various AI pioneers/Bengio/Hinton/David Spivak/AI alignment researchers on?
+- On which side of the engineering physics vs pure mathematician side is Geometric Information Theory (eg Gabriel Peyre)?
+- Why is the ideological tension between engineering physicists (eg Arfken) and pure mathematicians so revealing (and fascinating)?
+- How do high-taste/creatives/contrarians/fad-insensitive people insulate themselves from being too curious about what other people have produced too much established knowledge about?
+- How do you define "funny" in information-geometric/Fisher information/f-divergence/renyi-Entropy/Gabriel Peyre/Frank Nielsen/Robert Ghrist/symplectic geometry terms?
+- Why are connectors/wrappers like n8n considered "unelegant" enough to be unmissed when claude code/codex will replace them?
+- Which (dsRNA/dsDNA/ssRNA/ssDNA) viruses are most (anti) inflammatory?
+- Why has the performance of longevity companies/drugs historically been poor and failed to produce anything as important as GLP1s?
+- Is Karpathy autoresearch still limited in how it uses hyperparameter tuning to just reach metr benchmarks better rather than open ended benchmarks?
+- What is more likely to discover molecular glues: Chai discovery or general proximity?
+- What are the most expressive mathematical operators and operands (eg multivectors, generalized cross products, Michael bronstein, Clifford algebras, modal logic operators, petri nets, Brandon Fong book, qft diagrams, christoffel symbols)?
+- Does being too earnest make it harder to be a double agent?
+- What are the PGS SNP variants of high Hurst exponents in the human brain?
+- Why is relying on cached thoughts the opposite of graceful? Why is producing LLM slop the opposite of graceful?
+- Are cartesian products a subset of ultraproducts? What about (non) associative (non) commutative (non) abelian compositions of operators to operand?
+- Is there an east-west gradient in tallgrass prairie? (where it pre-Columbian-era existed more in IL than CO)?
+- Are increases in damage (esp lysine/arginine-based Michael adducts) to REPAIR/damage-sensing proteins like ULK1 why aging exponentially increases with age?
+- Are the most important protein glues to make the ones with proteins damaged on *control knobs* of damage repair (eg sensing/repair/autophagosomes/liposomes/proteasomes)?
+- Is amortization (anti) facilitative towards grace?
+- What is the cosine similarity index (and mutual information) between the OpenAI (Chelsea Voss) and the Anthropic (Trenton Bricken) steering (multi)vectors?
+- If you make someone laugh so hard they almost die (suspense, shock, surprise) [even if only once in their lifetime], does that become part of the invariant of the Fisher information matrix/manifold?
+- Are computational theorists of the mind/universe (eg Joscha Bach, Stephen Wolfram, non-cybernetic AI, David Deutsch) too functionalist/divorced from physical reality and/or context to be fully correct about physical reality?
+- What is the overlap between gracefulness and situational awareness?
+- Why do psychedelics make some people more graceful and other people less graceful?
+- Was matt kaeberlein overly harsh on NAD+?
+- Why do professors denied tenure always have plausible deniability for it and never admit it in public?
+- How has surface roughness of SSD and HDDs changed over the last 15 years?
+- How has the surface roughness of CPU and memory chips changed over the last 15 years?
+- Does the inductive bias of human values ultimately mode collapse?
+- Does "The Bitter Lesson" involve complete decoupling from all "inductive" human wisdom?
+- Do engineering physicists ever use lean?
+- Who is doing representation theory based on clifford algebra/multivectors based AI?
+- Are objects in the universe inseparable from programs and data? What do Wolfram/Bach/Wiener/Tegmarck/davidad/engineering physicists/Jules Hedges/Gabriel Peyre believe?
+- Should hardware be more closely coupled with the compute it does?
+- What are the current bottlenecks in data movement for AI?
+- Can differential geometry/tensor-based programming languages be useful for whole cell models?
+- Can admitting to moral anti-realism be used against you in court?
+- Do the vast majority of papers publishing intermediate opus 3.6 or 4.5 results (or chatgpt 5.4/GPT3/GPT2) get obsolete quickly (high-elegance/taste mathematicians hate them) b/c they no one will care about the intermediate compute 8 years from now?
+- How true is the claim "MSC-EV space is genuinely the most replication-troubled, claim-inflated subfield in regenerative medicine right now"?
+- Why did Turn Biotechnologies fail?
+- Who is the most radically open-minded person in longevity?
+- Why do postrationalists valorize illegibility?
+- Why are biologists who study a specific disease (eg cancer) often accused of being boring?
+- Will Harvard or MIT teach a philosophy of AI course?
+- Is it true that 1st-generation Asian immigrants care less about needing as much personal space because of arcticism (and high historic population densities)?
+- If someone of moderately above average intelligence fed their entire life into Claude Opus to get advice on everything, will they make it?
+- Why is the postrationalism-adjacent janus/repligate so fascinated with psychosis/"schizos" and the schizo-autism spectrum?
+- Who in longevity has the highest situational awareness?
+- What are common mistakes low-situational awareness autistic+ADHD people make?
+- What are some actions people do that show the opposite of situational awareness?
+- Are codex/claude code making Cursor irrelevant?
+- Will humans stay relevant as "edge compute" for superintelligence?
+- How do psychedelics affect imyoo report results?
+- Which Nobel Laureate was the greatest troll/edgelord ever?
+- What is more graceful: the math of pure mathematicians or the math of control systems theorists/engineering physics?
+- Do catecholamine-heavy neurons age more quickly?
+- If all the Apollo and Gemini astronauts were to play SMAC against each other, who wins?
+- How good in math were Jia Xu, Guo Jia, Xun Yu, Fa Zheng, Zhang Liang, Peter Thiel, etc.?
+- What is the DND alignment of each T14 law school?
+- Why cant ivy league schools, for all their intelligence and endowments, still catch up in **engineering* and *applied physics*?
+- Are autistic ppl prone to streisland effect bc of their obsessions (but at least obscurity often rescues them)?
+- What kinds of simalucra-based-corruption (a la Zvi's moral mazes) are invisible to corruption indexes?
+- Do people become corrupt once they encounter possibility of liability, and is this form of corruption invisible to indexes of corruption in high rule-of-law countries?
+- Who are the most mathematically expressive neuroscientists?
+- What is more expressive than structural Causal Models (SCMs)?
+- Is "EBMs = Diffusion Models = World Models > VAEs > Normalizing Flows > Transformers > Neural ODEs/PINNs > GNNs > MoE > Diffusion LLMs" true?
+- What are the enneagem types of each MIT media lab group?
+- What families of functions are mapped by math/functional analysis? (beyond divergence/entropy families)
+- Is situational awareness best represented as a tensor, Hessian, curvature, Renyi entropy,ultrafilter, Shannon entropy, operator, EBM, PGM, factor graph, Structural Causal Model, or f-divergence?
+- Is situational awareness best represented as a tensor, Hessian, curvature, Renyi entropy, Shannon entropy, or operator?
+- If I tried to use "low status / unseen / misunderstood" as a predictor for "high situational awareness," how good a classifier would it be, and what does the joint distribution look like — particularly in the tails?
+- Who in the entire field of micronanoplastics (and more broadly environmental health) has the highest situational awareness?
+- Are regions whose climate "shouldn't exist for their latitude" (eg Peru, Europe, South China) intermittently (super)(in)sensitive to the effects of climate change (esp cloud feedbacks)?
+- Are the people with highest situational awareness the secretly contrarian who can LARP as non-contrarian?
+- Who in the entire field of RL has the highest situational awareness?
+- What DOES SITUATIONAL AWARENESS HAVE TO DEAL with FISHER INFORMATION?
+- OUT of ALL the CK3 CHARACTERS WHO HAS the HIGHEST SITUATIONAL AWARENESS?
+- Who in Nazi Germany really had the highest situational awareness?
+- Who at openAI, anthropic, and google deepmind really have highest situational awareness?
+- Do girard readers develop higher situational awareness?
+- Who at Harvard law is gonna be relevant for determing the legibility of the "LLMs as legal evidence" wars?
+- Who at Harvard Law School would be good for microplastics tort law when the time comes?
+- I have so many wonderful convos with claude/chatgpt how can I just be content knowing that the pleasure of seeing them is mine alone and no one else's?
+- Are any psychedelics particularly powerful in their effect on chromatin (esp histone acetylation, histone (de) methylation, ATAC-seq patterns, etc)?
+- What proteins make use of specific ligand wavenumbers for precise modulation of gain or coordination circuits?
+- For most longevity SNPs, should heterozygous bad calls be treated as about half the penalty of a homozygous bad call, and a heterozygous good call as about half the benefit of a homozygous good call?
+- Is Quora secure from post-2026 Claude Mythos-adjacent cyberattacks?
+- Can extracellular dopamine degradation (which you can force with ritalin) help reduce the load done by dopamine auto-oxidation if you're NQO1 *2/*2 variant?
+- Do humans (less compute/memory than AI) functionally run iterated distillation and amplification on their outputs when they use other AIs (like chatgpt5pro) to crosscheck their opus4.6 output?
+- Did Christiano's "iterated distillation and amplification" hold up well? How does this not cause catastrophic noise/simalucra from blowing up?
+- What were the canonical cases of deceptive alignment or treacherous turns in all of global geopolitics or US congressional history?
+- Will people with larger online footprints be more easily targeted by next-gen/post-2026 cyberattacks?
+- Can ASI make it possible for people to design genetic viruses TARGETED AT A person'S GENOME [not ultraprecise, but ""higher gain enough""]?
+- What are some examples of two loci having a negative effect on expression individually, but doing the opposite thing when paired in epistasis?
+- Do long living species have built in feedback loops to make up for loss of stoichiometric precision of long-lived protein complexes?
+- Is Steve N. Austad the true Noah of Noah's Ark?
+- How are atac-seq/chip-sec patterns/cumulants [BOTH age-invariant/dependent) different between humans and bowhead whales, cockatoos, andean condors, greenland sharks, and naked mole rats?
+- How common is it for people with scary variants on SNPs to get rescued by epistatic interactions?
+- How does epistatic cancellation (vs amplification) of two loci in a population affect overall prevalence of hybrid vigor?
+- How common is cancellation vs amplification in non-coding vs non-coding loci vs coding vs coding, non-coding vs coding, and 3-way/4-way epistatic interactions?
+- Why is Zhihu more popular than Quora among smart people now?
+- Why is "scale is all you need" so dangerous for safety, and why do we need "more is different" approaches?
+- Can claude 4.6 go full postmodernism?
+- How can humans make credible precommitments when they can't always realistically estimate how much they decline/lose energy over time?
+- Is Cloudflare much more (or less) secure than other platforms from autoresearch or [JennyZhang]hyperagent-based attacks?
+- How secure is the infrastructure on https://clawinstitute.aiscientist.tools/? How do I know if it will be resistant to autoresearch-style cyberattacks?
+- How much raw IQ did it take to write hyperagents, compared to many other algorithmic papers/papers in theoretical CS?
+- Are hyperagents adaptively sample efficient?
+- How will hyperagents rewrite the kernel layers of CPUs, GPUs, ASICs, FPGAs, and human brains?
+- Will hyperagents/autoresearch redefine what "funny" means?
+- MULTISCALE "MESSAGE PASSING/MESSAGE AGGREGATION" - How IS THIS QUANTIFIED in the NEURON/CELL via rate coding?
+- How would a "there is no antimemetics division"-inspired trojan/hack operate on the filesystems of users who contain the "antimemetic"?
+- If a superintelligence has unified phenomenal experience (solves the binding problem for itself), does that give it something to lose — and does having something to lose provide a natural brake against unbounded optimization?
+- Do agent swarms of multiple agents on clawinstitute/infinite-lamm sloppify more, or do they error-correct relative to using a single agent?
+- What would an agent swarm of recursively improving hyperagents look like?
+- Can Hyperagents make kernel-writing more architecture-agnostic? (which make recursive self-improvement less brittle when you transfer architectures)?
+- Can kernelbench be expanded to cover reasoning-based kernels that would even convince gary marcus that we've made progress on kernels/AI?
+- Why does it take autoresearch hyperagents implementing AIMA algorithm metaprogramming to make kernel rewriting suck less?
+- When you catch Claude Opus hallucinating citations, does it make up for it in later responses — like, does it start checking more carefully, self-correcting more aggressively, or holding itself to higher standards for the rest of the conversation?
+- How much can increased heterogeneity ("more is different") compensate for "reduced flops/working memory/scaling ability" (or lower parameter size)?
+- How do you figure out if someone "ngmi" when "the singularity is near"?
+- Is changing topological properties of membranes or other cell structures hard? Is it more likely to go wrong or harder to evolve? (Eg especially with topological numbers in chromatin/chromosomes)?
+- OPM-MEG, fNIRS, Quantitative Sensory Testing, speckle imaging, DOT, EEG, FMRI, ECOG, and all other brain-box techs: how does the power/sensitivity/MSE of their raw signals and impulse function reaction/Fedichevian drift of them change with age?
+- What are all the classes of "side effects"? (eg glue code, RAGs, case-based programming for "edge cases", "exceptions to throw")?
 
 ## Historical favorite-board provenance
 
