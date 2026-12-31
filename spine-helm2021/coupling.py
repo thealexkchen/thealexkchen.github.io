@@ -11,6 +11,8 @@ alias={'chromogranina':'cga','chromograninb':'cgb','chromograninc':'cgc','parval
 used=collections.Counter(); rows=[]
 for fit in d['fits']:
  k=norm(fit['name']); k=alias.get(k,k)
+ if 'Atp1a3' in fit['id'] or 'Scn1b' in fit['id']:k='na'
+ if 'Nefh' in fit['id'] or 'Nefl' in fit['id']:k='nf'
  m=counts[k]; i=used[k]; used[k]+=1
  name=fit['name']
  if k=='na':name='Na-K-ATPase' if 'Atp1a3' in fit['id'] else 'Na-beta-1'
