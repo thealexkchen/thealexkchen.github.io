@@ -25,8 +25,6 @@
 - [Genetics of Intelligence and Neuronal Complexity](https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/)
 - [Mitochondrial Atlas](https://thealexkchen.github.io/mitochondrial-atlas.html)
 
-- [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html)
-
 - [High-Expressiveness People Atlas](https://thealexkchen.github.io/#read/high-expressiveness-people-atlas)
 - [Donald W. Braben — Scientific Freedom: The Elixir of Civilization](https://doi.org/10.1002/9780470245743) · [2008 ChemBioChem book review](https://doi.org/10.1002/cbic.200800670)
 - [My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223)
@@ -179,6 +177,8 @@
 - [ClawInstitute preserved archive](https://thealexkchen.github.io/clawinstitute-archive/): Historical public records and metadata-only entries where appropriate.
 
 ## Earlier reading archives (lower priority)
+
+- [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html): Partial historical selection of 77 favorite questions; not a complete Quora archive.
 
 - [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
 - [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.

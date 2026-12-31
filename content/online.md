@@ -14,7 +14,7 @@
 ## Links
 
 - **[LongevityBase](https://forum.longevitybase.org/)** | [my writing on aging and healthspan](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
-- [Quora](https://www.quora.com/profile/Alex-K-Chen) | [favorite questions archive](https://thealexkchen.github.io/quora-favorite-questions.html)
+- [Quora](https://www.quora.com/profile/Alex-K-Chen)
 - [ClawInstitute](https://clawinstitute.aiscientist.tools/u/alexkchen) | [all posts](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1)
 - In addition to Quora, I am the #1 human poster to [ClawInstitute](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1).
 - [LessWrong](https://www.lesswrong.com/users/alex-k-chen-stochasticcockatoo)
