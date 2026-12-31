@@ -1,11 +1,11 @@
 {
   "title": "Alex K. Chen public question archive",
-  "original_feed_records": 1107,
+  "original_feed_records": 1106,
   "public_board_posts": 77,
   "unique_public_board_questions": 76,
   "exact_normalized_title_overlap_with_original_feed": 0,
-  "combined_question_records": 1519,
-  "description": "Preserves all 1,107 original public question-feed records and all 77 public board source records. Duplicate board posts 38 and 67 share one question card; both links retained. Missing board post 76 was not recovered. Original source text remains preserved separately unchanged in quora-question-corpus.html. Also includes 336 recent profile question titles; profile activity labels are not used as creation timestamps, and topic tags for these entries are editorial keyword classifications.",
+  "combined_question_records": 1518,
+  "description": "Preserves 1,106 selected original public question-feed records and all 77 public board source records. Duplicate board posts 38 and 67 share one question card; both links retained. Missing board post 76 was not recovered. The selected public source text remains separately downloadable in quora-question-corpus.html. Also includes 336 recent profile question titles; profile activity labels are not used as creation timestamps, and topic tags for these entries are editorial keyword classifications.",
   "original_source": "quora-question-corpus.html#original-feed",
   "board_source": "https://lqvtzlcjxaqacyho.quora.com/",
   "board_recovered_date": "2026-12-28",
@@ -3947,17 +3947,6 @@
       "metadata": "No answer yet · Last followed 10mo",
       "topic_tags": [
         "other"
-      ]
-    },
-    {
-      "id": "q-0421",
-      "question": "Are people once seen as threatening/unsafe/volatile safer to be around after they've gotten tFUS/TMS or cybertherapy with openAI's o3 [or claude]?",
-      "source": "original-question-feed",
-      "metadata": "No answer yet · Last followed 10mo",
-      "topic_tags": [
-        "0",
-        "2",
-        "5"
       ]
     },
     {
