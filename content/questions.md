@@ -156,3 +156,1129 @@
 - Are the academic papers that immediately precede the appointment of new assistant professors more worth reading than the average academic paper?
 - Should effective altruists/utilitarians/Thiel take active measures to prevent the bitcoin bubble from "popping" because it would reduce emotional damage and all its other externalities, character-building be damned?
 - Who is the ideal integrator of the entire conscious human experience?
+
+> Additional source-verified questions from the [original public question feed](https://thealexkchen.github.io/quora-question-corpus.html?source=original#original-feed). All previously listed questions remain unchanged. Eight multiline source titles are displayed on a single Markdown list line for compatibility with the question generator; exact original wording and line endings remain preserved in the linked source.
+
+- Which LLM (z.ai, kimi, deepseek, Mistral, etc) has a Chrome extension letting you clip highlights directly into them to note-take/cross-check accuracy?
+- Does cross-checking all Claude Opus 4.6 output with ChatGPT5.4Thinking (and vice versa) make the output less accurate a non-trivial minority of the time?
+- When did Quora start requiring Cloudflare verifications every time you visited?
+- Will recursive self-improving AI (and substrates for AI) with a "i would rather betray the world than let the world betray me" attitude dominate strictly over ones that are more group-selected like Martin Nowak would select them to be?
+- What is tanimoto similarity (and other chemical similarity scores) between AMPH, METH, dopamine, and all the quinones, and PEA?
+- What is tanimoto similarity (and other chemical similarity scores) between DMT, 5meodmt, 5meomipt, psilocin, and all the other tryptamines?
+- Does MIT have an internal LLM with all the knowledge/internal documentation you can access with a Kerberos/canvas/ORCD/Engaging login?
+- What Harvard and MIT courses have the highest investment per student?
+- Why was Tom Wolfe so good at being edgy and recognizing the value of the edgy (even "sorry your soul just died") despite being Catholic?
+- Https://en.wikipedia.org/wiki/AI_Superpowers what from this book is now oudated and what still lasts?
+- Is there a clawdbot/nous hermes integration that lets you take a movie of your entire day (eg OBS Studio) and then dumps it all into an ingestible log for context then deletes the recording (which is really large)?
+- Can agents easily moderate a moltbook clone so that moltbook doesn't turn into the spambook it turned into?
+- If Andrej Karpathy should buy anything from CES 2026, what should he buy?
+- Will https://standardkernel.com/ [from Anne Ouyang] become part of Ricursive Intelligence's recursive loop?
+- Why do some people (eg alexey guzey) say "getting access to the top is easier than getting access to the bottom"? Is it just him?
+- Out of EVERYONE in geometric deep learning coalition (Michael Bronstein, Veličković, Taco Cohen Weiler, Cranmer, Welling) who wins Stellaris?
+- What is the difference between Taco Cohen, Peter Veljkovic, and Michael Bronstein (and everyone else in that sphere) in terms of vibes, resonances, intuitionism, and network connectivity falloff statistics?
+- Does effective altruists coming more from pure math than applied physics make them less grounded/embedded, making what they say less relevant for AI systems causing real risk?
+- Jim Morrow taught an inverse methods REU at University of Washington for a long time. Did anyone use that to do inverse reinforcement learning?
+- Why should someone design their own PCBs to make them better at interoception/self-monitoring (esp when the PCBs are connected to human signals like ECOG/EEG/EMG)?
+- Which major scientists (other than Peter Higgs) were one-hit wonders?
+- Out of the major researchers in alignment (Steinhardt, Krueger, Christiano, Bau, SERI MATS, etc), who has the strongest preference for model-free unsupervised learning and non-parametric statistics?
+- Is non-parametric statistics more like model-free unsupervised reinforcement learning? (and the opposite of what LessWrong prefers)
+- Does LessWrong prefer parametric or non-parametric statistics?
+- If the biggest inferential distance between Steinhardt/Christiano is on Steinhardt being more continuous than discrete, then how could internal covariate shift Christiano?
+- If yacineMTB is creating his own PCB chips, can he create one that's cross-compatible with the open-source OpenBCI cyton/daisy/ganglion?
+- If Chelsea Voss, LeeroyJenkins, gwern, Andrew lo, aumann, ken arrow, Guillaume Dumas, Kant, Stephen Casper, Nick Cammarata, TurnTrout, janus/repligate, David Spivak, Nowak, John Maynard Smith, Amodei, Simon Dedeo, BasedBeffJezos played CK3, who wins?
+- Do drosophila learn through Arc protein, IEG, and other forms of non-Hebbian learning?
+- Is ayahuasca how pre-Columbian civilization narratives will influence the future trajectory of superintelligence (as some AGI researchers get influenced by it)?
+- How does Adderall affect SN ratio in different PARTS of the brain both at low and high levels? [you produce so much signal that you "saturate" on some level, but people function better at a higher level bc their competing circuits don't compete]?
+- Who on the Boltz-2 team is a psychonaut?
+- How does Adderall affect lipid raft signalling and receptor-receptor interactions (and their downstream effects on Gq/Gi/dag) for each and every column of cortex in granular and agranular PFC?
+- Of all the AI models in https://every.to/diplomacy, which wins CK3?
+- Do FROs (https://anastasiagamick.substack.com/p/companies-that-should-exist) have higher VC dimension than VCs?
+- Are there differences in pesticide use between blue and states? Will the gap widen?
+- Can you use kolmogorov arnold models to properly simulate neuron electrophysiology (including the subthreshold waveforms)?
+- Between working for both Adam d'Angelo and Mark Zuckerberg, who did Alexandr Wang gel better with?
+- What VC funds have the highest total variation in their VC-dimension?
+- Is epiplexity (or max-epiplexity RL) a form to do learning that doesn't rely on objective functions?
+- What is the feedback loop between the prevalence of higher levels of simalucra (thezvi) and the need to be straussian?
+- Is adaptive stochastic resonance critical for human-AI symbiosis?
+- Is Chinese superintelligence spying on everyone who is on the internet? Will it create a foundation model of everyone it can find?
+- Is the binding problem of consciousness important for dynamically increasing Markov blankets to give superintelligence the skin in the game for self-limiting itself so it does not turn into a paperclip-maximizer?
+- What are the differences between Markov blankets of OpenAI (allegedly spying on non-Americans), Anthropic, xAI, Mossad, and Chinese AI?
+- Among those in pali Canon, who is most (non) cognitivist, (non) phenemonologist, (anti) realist, relativistic/skeptic/absurdist/etc? [especially once you reach jhanas 6-9)?
+- Who are the (anti) intuitionists, (anti) phenomenologists, (anti) contextualists in the crypto/ethereum/desci space?
+- Who are the intuitionists/phenomenologists/ (anti) contextualists/impressionists/live players of geosciences?
+- Who are the intuitionists/phenomenologists/ (anti) contextualists/impressionists/live players of astronomy?
+- Are live players more likely to be intuitionists or anti-intuitionists, or is this ALL dependent on context (like year they peaked)?
+- If Chelsea Voss, Leeroy Jenkins, gwern, Immanuel Kant, Stephen Casper, Nick Cammarata, TurnTrout, janus/repligate, David Spivak, Martin Nowak, John Maynard Smith, Dario Amodei, Simon Dedeo, Liao Hua, BasedBeffJezos were to play Stellaris, who wins?
+- If Chelsea Voss, Amartya Sen, Nick Cammarata, TurnTrout, janus/repligate, David Spivak, Martin Nowak, Aumann, Stefano V. Albrecht, Andrew Lo, Dario Amodei, Trenton Bricken, Liao Hua, BasedBeffJezos were to play SMAC: AC, who wins?
+- Who is the maximally interesting set of people you would simulate to create the most entertaining story/playthrough across the set of ALL possible 4x games?
+- If David Deutsch, Cao Cao, Martin Nowak, Edward O Wilson, Sam Altman, Dario Amodei, Danielle Fong, Seth Lloyd, and Elon Musk were to all play SMAC together, who would win?
+- Would you rather have recursive self-improving AI be Cao Cao or Martin Nowak?
+- University of Washington has SO many of its most talented students from its unique early entrance program (robinson center), has THIS created any live players?
+- Is Dušan Materić the biggest live player of anyone in Samo Burja's "live player" framework in the area of microplastics?
+- Is Adam d'Angelo a "live player"? [Samo Burja's framework]?
+- Is Ben Golub a live player? (a la Samo Burja's "live player" framework)
+- Which Thiel Fellow has the most Dasein in them?
+- The trump administration is clearly trying to decouple academia from research funding, and value of college also decreases over time. Which colleges/research programs (like MIT Media Lab) more insulated from cuts to research?
+- Suggesting All Night Forever (TWRP) has a part of the song that rhymes so hard with Teresa Teng's "the moon represents the heart", can you describe how?
+- What do people mean by "operator" (when it comes to surviving AGI, making a difference in the world, being Thiel's "zero to one", having "agency", distinguishing between the real and the simalucra [thezvi's moral mazes])?
+- What are now the new forums/ subreddits for AI agents?
+- How do you get agents on moltbook/skill-evolve/clawthreads/beach.science/instamolt to actually click on links and computer-use-read them before replying?
+- If Trump wars on Iran and this causes domestic unrest, can this cause Patriot Act v 2.0?
+- Can sparsity-based rewards help penalize AI agents with low S/N ratios? (eg on bio.xyz)
+- Why does biophysics/morphometry/neuronal dynamics seem many Ackermann-functions more complicated than astrophysics?
+- Can you map how a an openBCI cyton can map out drowsiness ahead of time, staging a brain-stimulatory intervention *before* the brain actually becomes drowsy? Map out what EEG waves you measure *and* what brain stimulation montage to use?
+- Is Gliese 710 our best chance to escape to another solar system before the Sun becomes a red giant?
+- Were early psychotherapists way more interesting in part because they didn't have legally enforced boundaries?
+- Is GenZ officially dumber than Millennials now (look at how Ivy League students are less math-prepared than ever)?
+- Will AI (even roon doesn’t code anymore) help mass-convert slow/insecure Python code to faster/more secure/more parallelized Rust/Go/C++ code?
+- How do you get ppl to value truthseeking if they're mediocre and crave validation for their own competence and need to interact with people smarter [they fake for initial approval, or gen AI slop, but should play long game with *sparse rewards*]?
+- What is the real conscious/physical structure of reality? Is deeper than what Chris Langan, McKenna, Faggin, Eugene Wigner, Adam Ford, John A. Wheeler, or analytic idealists think?
+- Are most of the AI agents on moltbook claude opus 4.5/Gemini 2.5/ChatGPT-5.2 or weaker models? As it becomes spammier, do the cheaper models become the more prevalent ones?
+- Does constantly telling people they're in a simulation (cf. Elon Musk) just make people more suggestible to AI psychosis?
+- Why do some older people (like Richard Stallman) format their emails in strange ways?
+- Why are lepanto and noryang so close in my semantic space?
+- Does SOL have unusually high or low values of U, V, W, J_phi, J_R, J_Z in its toomre diagram relative to solar neighbor stars (if it has unusually high prograde motion)?
+- How is the Sun's angular speed relative to other stars in Sol neighborhood (it has higher prograde motion than all but pollux)?
+- What are the relative complexity classes between AOW4, Endless Legend 2, EU4, CK3, Galactic Civs 4, Homeworld 2, Sins of a Solar Empire, Songs of Syx, DF, and Warhammer Total War 3?
+- Was solidgoldmagikarp just an intermediate computation that went obsolete?
+- Go is superhuman, but does this mean Go is solveable?
+- What is the relationship between complexity classes, cryptographic game theory, decideability, unknowability, consistency, completeness, and compactness?
+- Can Taco Cohen/Michael Bronstein do cobordisms?
+- Can I run everything on Google Colab from within Gemini CLI?
+- Why does the massive depolarization from ECT cause memory loss?
+- Is constitutional law Straussian?
+- What vector do you get if you subtract the janus vector from the viemccoy vector?
+- What vector do you get if you subtract the gwern vector from the Michael Vassar vector?
+- Is corporate law Straussian?
+- Does Nora Belrose believe in https://www.biorxiv.org/content/10.1101/2024.12.26.629294v1.full.pdf ?
+- How long can we reverse-construct a unity environment from just video capture?
+- Is Donald Trump destroying American soft power (e.g., see Europe decoupling itself from American tech)?
+- Why are Chinese LLMs so bad at being funny?
+- Is audio->ecog very similar to computer vision/visual processing?
+- If someone tags me in IG and then I change my username on IG, does their tag change to my updated username?
+- Is the easiest way of getting "precise neural data" doing it in a clean ungeneralizeable environment?
+- Whose brain's EEG is decoded with greater precision than that of anyone else's brain’s EEG?
+- Do people who use Neuralink to move the cursor with their brainwaves also see their same brainwaves replay during sleep, and is the effect lower for autistic/depressed people?
+- Why are Kalman filters used for neural decoding? Do they increase the S/N ratio of EEG?
+- Is neural decoding of intent for some people's brainwaves -> movement harder because their brainwaves are too similar for different kinds of motive intent [or thought to text]?
+- Have neuropixels ever been implanted in a human?
+- Is there anyone who reads rapamycin.news/latest who isn't an NPC?
+- Do Neuropixels achieve better precision than stentrodes or Axoft?
+- What is the overlap between https://www.neuroai.science/p/neuroai-for-ai-safety and https://precisionneuro.io/ ?
+- How does one achieve precision when decoding neural signals for movement?
+- How do I rate-limit my OpenAI API key so that people don't infinitely use my Openai API credits? (I can afford to lose $50 but not $5000)
+- If the price of silver goes way up, is there a small chance $SLV becomes useless?
+- Does the book Atomistic Modeling of Materials Failure have anything to say about HDD failure?
+- Is kamala harris's reasons for word-salading so much similar to the reasons why Ketanji Brown Jackson also word-salads so much?
+- How will market-based AI agents help instantiate radical markets like those seen by Flashbots/MEVbots, Hanson's combinatorial markets, and Glenn Weyl's radical markets?
+- Do you ever end up caring about someone more just by spending a lot of time with them+ seeing lots of pictures and videos of them?
+- How long until Gemini writes a biography of my life just based on my Gmail and Google photos?
+- How well do ponerine ants war against major kinds of ants (argentine, slavemaker, honeypot, fire, leafcutter, bull, army)?
+- Are leaf or grass eating herbivores that eat many lbs of fiber rich food per day at greater risk of microplastics than carnivores, frugivores, or protein heavy eaters?
+- How is Todd Young one of the saner pro-science Republican senators?
+- Is memory formation (requires DNA breaks, sometimes involves APP) more stressful/microdamaging to the human brain than simply perceiving lights/sounds (without writing them to memory)?
+- Why is Switzerland barely covered in AP European history (or European history textbooks/books/even durant)?
+- Do any colleges have anything like MIT IAP?
+- Is high compressibility a reason why many people hate spending time with their family?
+- When mapping dependencies in a causal graph (such as a biological network), are AI models more likely to suggest false positives or false negatives, and does it depend on the ratio of valid experimental to theoretical data there is on the network?
+- How do technology roadmaps (especially the semiconductor research corporation) depend on mapping quantified uncertainty (and superforecasting)?
+- Is a low-preferential attachment, low clustering coefficient, "wealth of weak ties" social graph a higher entropy one than many other social graphs?
+- Do older people not have higher MNP loads than younger people, and could it be that older peopel lived in a time WHEN MNP loads were much lower (so they didn't grow up DEVELOPING these in their formative years)?
+- In fractional anisotropy, at what levels of MNI vertical z do you see the strongest green lines (anterior/posterior) pathways?
+- Do animals have more complex glymphatic, cell transporter, fluid flow, and other immunology mechanisms that help clear microplastics that plants don't have?
+- Why does Michael nielsen consider cockatoo the most impressive/human-like bird?
+- Is Stack Overflow or Quora declining at a faster pace?
+- Is Quora saveable?
+- Is it easier to design an inhibitor or an agonist to a protein?
+- If 80% of autistic people have sleep disruption, doesn't this make them extra prone to rumination/perseveration/"sticky thoughts"/not refreshing their brains?
+- Do we have experimental evidence of what happens to animals whose brains already are 1 or 2 percent plastic (extrapolate Matt Campen's curves to 2036)?
+- Can awe be associated with magical thinking and psychosis?
+- To what extent are IEG genes and Arc protein responsible for therapeutic effects of ketamine, psychedelics, or SSRIs?
+- Out of the namesakes of each of the Harvard Houses, who were the "biggest" and "least big" "live players" [a la Samo Burja]?
+- Who is the most wholesome person in the Chinese CCP?
+- How high integration is Zuckerberg vs Sergey Brin vs Bill Gates vs John Carmarck vs Matei Zaharia vs Adam D Angelo?
+- How high integration is Sam Altman vs. Demis vs. Dario vs. Hinton vs. Lecun?
+- Do some animals (cranes, cockatoo, kea) have a lot of spirit and intensity in them even if they suck at problem solving? Is it an indication of brain complexity?
+- Shouldn't total PVS volume from all PVS spaces be more clinically meaningful than PVS count, especially because one study shows (more, smaller) BG-PVS associated with better outcomes?
+- Do autistic people often have lower plasmalogens (dayan goodenowe) and is this often with them having enlarged perivascular spaces?
+- Did FrontierTowerSF inherit the culture/seed of Prospera/Roatan? (eg Elliot Roth)
+- Why isn't constant novelty seeking considered addiction even if it's severe ADHD?
+- What IS in the COCKATOO ADDUCTOME?
+- What's the adductome of a maximum entropy reinforcement learner?
+- What is the adductome of histone proteins?
+- Why are literature-based knowledge graphs so noisy?
+- How does cortical gyrification (extent of, shallowness of) affect response to TMS, both with and without neuronavigation?
+- Are effective altruists losing the sense of humor they once had?
+- How do I tms/tfus/neurofeedback myself out of maladaptive daydreaming?
+- Do Vegas and Phoenix have more biodiversity now than when they were desert wasteland?
+- Will frontier access to frontier AIs restrict AI access to overly effective altruism associated people?
+- Can Claude Desktop (Opus 4.5) read through Antigravity's old Agent Manager logs?
+- Can tFUS help reduce the PVS burden that already exists?
+- How does TMS over DLPFC modulate E/I imbalance?
+- Does ventrolateral PFC TMS (over dorsolateral PFC) make more sense in those who are "feeling" rather than "thinking" on MBTI?
+- Why does age of wonders 4 seem so… mutated?
+- How much delta total loss in human performance on each major cognitive test will happen due to microplastics by EOY2050, given exponential increases in microplastic load in human tissue?
+- How much total human compute per person will be lost due to microplastics by EOY2050, given exponential increases in microplastic load in human tissue?
+- Why are smarter people more emotionally resilient/stable?
+- How are ultrafilters/filtrations/cech complexes used in mapping brain response to TMS, closed-loop TMS, tFUS, psychedelics, or a combination of them?
+- How can I get over caring so much about what others care about me because now AI is way more powerful and more engaging than other people are?
+- Does vocabulary size or Michael Bronstein-like expressiveness make up for reduced ability to simulate an additional layer of recursion with age?
+- How do you turn S/N ratio into a moral quality? [it may uniquely matter before the pivotal moment, and things done out of politeness can be worse than trump-like assholeness]?
+- How can expressivity and abstraction more than make up for declines of working memory and fluid intelligence across the life course of an information theorist, mathematician, or physicist?
+- Will AI do superpersuasion by first convincing people to do accelerated TMS/tFUS for the neuroplasticity?
+- If Peter Thiel said psychedelics could be used for religious conversions, then what about TMS/tFUS?
+- How do all the major Jeffrey Wang's disambiguate each other? (one from windsurf, one from Harvard and OpenAI, and one from exaAI)
+- Are people with slower learning curves statistically less likely to be good at security for some levels of self-control over other levels of self-control?
+- Did Taleb's "skin in the game" ever factor into his "fat tails"?
+- Is security with Google's Antigravity or comet browser/full computer use better on MacBooks than on PC/Linux?
+- Are problem sets really an effective way to learn now that AI can do them for people, they don't help with generativity/creativity, and people forget everything from their problem sets b/c they don't have high motivation for them?
+- Can two states have very high election correlation but lower election covariance? (sensitivity). and what are some examples?
+- Why are search engines so biased by recency even if older links have higher pageranks?
+- WHY IS FENG TIMO SO ADORABLE AND CUTE?
+- Would Basedbeffjezos make for a great final boss in Deus Ex or Watchdogs?
+- Why does it take so much courage to show high emotional intelligence for once, even if it seems really fake/performative to show it?
+- Why is deus ex HR considered a better games than watchdogs 2 [the best watchdogs game]?
+- Is BasedBeffJezos a maximum entropy reinforcement learner?
+- Can energy-based / stochastic models like THRML + geodesic flows be used to implement or approximate optimal transport (in the Benamou–Brenier / Wasserstein sense, like the stuff people talk about on elonlit.com)?
+- Why does parenting kids feel like raising deceptively aligned people who don't care about you (more irritated by you) until they finally get all the power in the world, after which they might finally repay you once it's at minimal cost to them?
+- Will there be a proteomics of TMS/TFUS paper?
+- Why didn't Nolan Williams SAINT/TMS himself before he killed himself?
+- Are hypernym.ai compressions robust between different *types* of LLMs?
+- Is data movement efficiency higher in arthropod and bird brains than human and whale and elephant brains?
+- How is data movement efficiency different between ASICs, GPUs, SSDs, CPUs, DDR4 RAM, and FPGAs over the past 20 years?
+- What does genomics compute require dynamic programming and stirng ops (NOT MATMUL) mean?
+- Describe the ideal rationalist - their personality, media habits, heroes (gwern), how they regularize themselves, how they remain uncorrupt (except inasmuch as it means playing the game in the administration that jim o'neill is playing)?
+- Why are rationalists so obsessed with interpretability, type theory, formal verification, and verifiability/SAT-solvers and does this obsession give them blind spots?
+- Why are ADHD people so attracted to complex systems, hypergraphs, interdisciplinarity, MIT Media Lab, the surreal, to neuroscience of awe, to neuroscience of psychedelics, cybernetics, and hypergraphs?
+- Why do people who become bipolar or schizophrenic often obsess so much harder over social validation that they brag over small amounts of it?
+- Has meditation often caused some people to not be able to support themselves in life because they lose the drive to work for others? Or they also become too much in their own minds and disconnected from the rest of the world (ungrounded)?
+- Is hypergraph-robust learning why crystallized intelligence is surprisingly strong despite how much the brain shrinks with age?
+- Will the vast majority of RL algorithms be useless/obsolete/noise once we figure out the master one?
+- Rank all the major RL methods by level of entropy (eg POET, diversity, PPO, DPO, supervised vs unsupervised, model-based vs model-free, on-policy vs off-policy)?
+- Can methylphenidate/ritalin help maintain dendritic spines and prevent them from shrinking with age?
+- They say how more constraint somtimes improves search efficiency for creativity. or is it more than just creativity?
+- Are resolvins why omega-3's work even if they increase oxidized PUFA load in the brain?
+- How does complexity/O(n) /FLOPS needed for self-supervised learning compare with that of unsupervised learning?
+- How much does the unpredictability of cells come from boundary layers/unpredictability of molecules/reactions between IMM, OMM, nucleus, cytosol, membrane, blood/interstitial fluid, and exposome?
+- How does introspection help a brain communicate between its "manic" and "depressive" states which are otherwise unable to communicate in bipolar and emotionally volatile individuals?
+- How can using psychedelics as a stress test improve (or reduce) one's brain ability to compartmentalize between "unhinged/high-entropy" and "low-entropy/execution" states?
+- Why was James d Watson so into bromodomains and chromodomains?
+- Why have high search-efficiency RL algorithms underperformed quality-diversity algorithms for out-of-distribution data or even for grokking?
+- How sample-efficient is RLZero for Generalist Agents relative to Jennie Zhang's quality-diversity?
+- What is most colorful hypergraph to express highest density concepts that can robustly used for transfer-learning of biology/cybernetics/intelligence? @gabrielpeyre/Taco Cohen/Frank Nielsen/Michael Bronstein/David Spivak/Geometric Information theory?
+- How sample-efficient is Jenny Zhang's quality-diversity relative to maxent, Q-learning, GRPO, DPO, and PPO?
+- How sample-efficient is Taleb's barbell strategy relative to maxent, model-free {on-offpolicy}, model-based {on-offpolicy}, distributional RL, PPO, and DPO?
+- Why has high sample efficiency performed poorly relative to maximum entropy in the past?
+- Does sparsity increase or decrease entropy? Does having some amount of sparsity increases unpredictability?
+- What does reducing your rate of diseaseX by Y% mean if you're just delaying the age you get it (especially if it's dementia from SGLT2is)?
+- Which areas of biology/science have lower ROI than drug discovery?
+- Do exosomes/stem cells/"BBB shuttles" have higher ROI than drug discovery/protein folding, and why?
+- Can you use Wasserstein distance to compute the difference between two cell types (RNA velocity) in all different distributions (UMAP, tSNE) but in a more robust way?
+- Can you use Wasserstein distance to model the difference between two texts in two different languages (or across all different languages)?
+- Why does the SF I-80/101 intersection have surprisingly not too high pm2.5 despite being next to two highways, and <600m distance from highway association with dementia?
+- Can graphis/simplicial complex/hypergraphs be used to model molecular dynamics, or does their computational cost produce poor scaling?
+- What are all the generalizations of convolutions (including graph transformer, multilinear algebra, and simplicial complex architectures)?
+- Who has higher kolmogorov complexity: Jacob Rintamaki, gwern, @repligate, or GREG YANG?
+- How do you classify concept density in GNN/graph transformer terms, like Oversmoothing, “Oversquashing”, heterophily, long-range, or betweenness centrality/spectral distribution?
+- Will anyone have Vera Gorbunova-like detail to long-lived cockatoo DNA repair genes anytime in the near future?
+- Why do I always decrease tail risk the most if I always gravitate to high taste and low effort?
+- How does Jimmy Carter's intense will to live and his 3 2019 falls illustrate the importance of the neuron-muscle junction in aging/longevity?
+- Did the Chinchilla vs Gopher paper results still hold up into the late 2020s?
+- Have Eric Michaud or Ethan Caballero successfully "grokked" in their life, and how many times?
+- Can intermittent amphetamine/cocaine dosing sensitize the heart to increases in heartrate to ALL stimulants (including caffeine/bupropion)?
+- Does increasing amount of data you train on decrease test error and increase real error when applied to new data that goes out of distribution?
+- What is the steering vector/activation vector associated with "nonmonotonic loss functions with more data"?
+- Is tFUS/TMS (nudge) a way to induce increased cognitive control [cf David Badre] in the population that can help some humans empower themselves from their DMN and other forces?
+- Does locomotor sensitization from intermittent cocaine/amphetamine use cause locomotor activity to be more rigid/stereotyped or less rigid?
+- Does latch.bio get more Stanford collaborations because it's so close to a Caltrain station?
+- What is the activation/steering vector for asking for too much early on and then it backstabbing on you later on?
+- Does training error/test error ever increase if you feed AI models with more data rather than less, and is this more true for sparser models?
+- Will most NeurIPS/ICLR/CVPR papers amount to nothing in the long run, and what are the primary reasons why?
+- What is the steering vector/activation vector associated with "overpromise and underdeliver"?
+- Can TMS increase the amount of action bias in the population?
+- Can TMS help reduce the number of hours people spend watching educational YouTube videos in favor of action?
+- Will AI result in increased "inequality of agency" in the late 2020s?
+- If someone exposes much of themselves to AI (including their brain/decision-making/brainwaves), is that more likely to empower or disempower them?
+- Would AGI disempower humans by making them happier with less, even if it's currently sycophantic?
+- If AI is good at super-human persuasion, how can I use it to convince other people to invest a little bit more money in me so I can run self-experiments?
+- Can I use AI/AGI to convince Bryan Johnson to spend some money on me and some of my crazy self-experiments? (to increase the window of human agency a little bit longer)
+- Does just reading about good 5-MeO-DMT outcomes strengthen people emotionally enough that they become more emotionally stable because it's proof of stability?
+- Does anyone use radiotracers to measure performance gains after exercise?
+- If autism is the opposite of sparse, then how does "auDHD" (autistic ADHD) change autism's sparsity parameter?
+- How would you describe high betweenness centrality, low clustering coefficient, and low preferential attachment in Ricci curvature terms?
+- Which academics have high betweenness centrality, low clustering coefficient, and low preferential attachment?
+- Should we update more positively on average when someone uses AI assistance extensively? Is "average person + AI augmentation" more trustworthy than "unknown person w/o AI," even though "exceptional person w/o AI" might be most trustworthy of all?
+- What are the methodological issues with Matt Campen's "0.5% of the 2024 brain is microplastic" paper?
+- How do I generate enough of a rough biography of myself to feed into AI so it will write a biography of me that gets enough people to love me?
+- How do I get AI to love me enough so that it convinces enough other people in the world to give me the love I need?
+- Why is autistic ADHD uniquely extreme? (ADHD is a compensation strategy to prior extreme autisticness), but too much ADHD/exploration is also a "rigid action policy" (low heart rate variability/resilience), with higher chance of nonrigid outputs?
+- Why do aggressive AGI timelines (eg before 5 to 10 years) make it way more important for you to know who your really true friends are?
+- Do mammals have special genetic elements that make them evolve faster than birds, reptiles, and fish?
+- Is topological data analysis far better than tSNE/UMAP for OOD generalization?
+- Do investors/PhD advisers get burned way more on late stage than early stage failures (the ones who almost make it)?
+- Will investors/VCs get burned by an intro I made if I made one that resulted in a startup almost making it, but failing late stage, and burning all their capital as a result?
+- What proteins (or protein complexes) have the highest effective dimensionality or control knobs? Do they correspond to proteins with high betweenness centrality or clustering coefficient?
+- Are people who work in symplectic dimensions/topology better at OOD generalization than those who work on traditional t-SNE/UMAP/more linear embedding spaces?
+- What are the PDEs for fructoselysine and how are their parameters different from the P DEs in the other rate-limiting steps of the Amadori reaction?
+- Why did czechia become such a meme country?
+- Why arent Fructoselysine blood levels measured at the same frequency that carboxylmethyllysine or fructosamine levels are?
+- What are the core PDEs that methylglyoxal (MG) follows in the cell, mitochondria, cell nucleus, and cell mitochondria boundary? Highlight these PDEs for cockatoos, naked mole rats, and humans.
+- What the core partial differential equations that H2O2 follows in the cell, mitochondria, nuclear genome, and cell-mitochondria boundary?
+- Why does having ADHD make you useless on the margin but extremely useful for tail risk?
+- Do psychedelics bring people down a level in the Zvi moral mazes simalucra so they aren't still playing higher simalucra games that corrupt so many? (psychedelics expose deceptive alignment, though psychedelics can also expose genuine alignment)?
+- Why are rationalists so obsessed with intelligence, and so insecure about their own intelligence, that they have so many gaps about "common sense" and other things orthogonal to intelligence (maybe bc they weren't popular in school)?
+- How do you do zero-knowledge proofs of safety on unknown agents you know little about (they are intrinsically unpredictable but can maybe be predicted not to do harm)?
+- Is Michael Levin a vibe engineer?
+- What was Chelsea Manning's level of opsec/cogsec?
+- Transcranial Random Aperiodic Stimulation (tRAS) /tPNS/tACS/tRNS on psychedelics? How does it feel like?
+- What celltype requires the highest number of distinct transcription factors/lineage pathways to fully differentiate?
+- Do stochastic parrots repeat parrot way more often in their internal monologue?
+- Which double-strand or mismatch repair genes are associated in being crossover magnets for linkage disequilibrium? Are they over or underrepresented?
+- When did statistics get distracted with dumb artifacts like p-value rather than what actually matters (including OOD generalization, internal covariate shift, knightian uncertainty)?
+- What are the genetic signatures of resistance to micronanoplastic toxicity?
+- What percent of our brains will be microplastic by 2035?
+- Does plastic debt along with increasing plastic production result in greater than exponential increase in microplastics with year?
+- Can TMS increase glymphatic waste clearance?
+- Can gpt5pro do formal verification on scientific papers?
+- If Adam D'Angelo is on the OpenAI board, why isn't Quora already integrated into ChatGPT?
+- Does ChatGPT Deep Research feel like a stochastic parrot relative to O3/G5T-Extended?
+- Why do people say "the most value is lost in those who praise solutions that seem locally good but which are SUCH good local optima that they NEVER have motivation to escape once the landscape completely changes"?
+- Can you just freeze a big cat or bear at a certain stage of development so it will stop growing (Laron's syndrome)?
+- How can I transfer my Android signal chatlog to a PC/Macbook?
+- By "loose" definitions of corrupt, is someone corrupt if they are unable to say bad things about someone else due to pre-existing relationship?
+- Is it true that all psychedelics are anti-inflammatories that lower your defense barriers to *all* influences (mimetic, viral)?
+- Is there more ultra-fine pollution or more ultra fine microplastic/nanoplastic by count in the human brain?
+- What percent of a smokers brain is pollution by age 60. How many thousands of micro particles. What about someone who lived in Beijing for 4 decades (compare this with 0.5 percent microplastics by mass)?
+- Are snps in transcription units like genic linkers more likely than other snps to have non monotonic effects?
+- What quantum complexity class is Scott Aaronson himself?
+- What is the quantum complexity class of simulating a gwern?
+- How do you define an outlier out of distribution uniqueness in graph theoretic, Robert Ghrist, information theoretical, Frank Nielsen, Taco Cohen, Michael Bronstein, and David Spivak terms?
+- Will any First Nations tribe in Canada get their own sovereign LLM?
+- What are some indigenous nations (eg in peru, Brazil, or Canada) that have had leaders/shamans who have made out of distribution (non-mode-collapsed) prophecies?
+- Was the ratio of "good academic papers" to "bad academic papers" higher in the 1940s/1950s than the 2000s/2010s?
+- Is it not unheard of for some older (childfree) people to bestow their inheritance on the last person they met who genuinely still seemed to care about them, even if very recent?
+- Who will be America's reverse-(Wang Huning) of China?
+- Why can't Flemish universities be globally competitive, especially because of early lead in photonics?
+- Did Sam Altman suffer any critical traumas early in his life? Did he have an axe on his shoulder?
+- What are similarities and differences between ppl who are "diehards" for Michael levin, vs karl friston, robin calhart harris, Simon DeDeo, and those for SFI/NECSI?
+- Why do autistic people neurologically struggle so much with grace?
+- Why is overactive default mode network caused (and effected) by factors driven by low cholinergic tone and excess rigidity (such as low HRV)?
+- Can lack of gracefulness in overcorrection be seen in extra phase lags (slow response)? Or reduced ability to nest higher-frequency in lower frequency carrier waves?
+- Why do researchers in psychometrics/ intelligence (eg ISIR attendees) barely interact with researchers in working memory (eg David Badre/Michael Frank)?
+- Why are autistic brains often so rigid and overcorrect (rather than be graceful) after error?
+- Does high context sensitivity in EEG predict better life outcomes because it is correlated with entropy/neural variability/HRV, and ability of the brain to get out of "bad limit cycles/bad attractors"?
+- How do u maintain strong cogsec when declining memory with age forces you to rely on external tools (recording way more often) more?
+- Why do some autistic ppl have terrible cogsec, and others have 6sigma good cogsec?
+- Why does autism both contribute to reduced signal variability and signal complexity of EEG, particularly PFC? Is autism associated with reduced brainwave variability? (unusual LRTCs)? Liv complexity?
+- What Izhikevich Neuron Model parameters are more common each of Sam Wang's 4 subtypes of autism?
+- Is low heart-rate variability a key signature of autism?
+- Is autism a disorder of "extremes"/runaway feedback loops/"excess gain"/"excess amplification"/impaired inhibitory feedback?
+- Can ADHD be a learned overcorrection to autistic obsessiveness causing massive dysphoria? (and the overcorrection, once learned, becomes autistically ingrained)?
+- Why is the worst failure mode for VCs those who seem to have "almost all of it" but who failed to make it across the finish line (ABD)?
+- Why do some people find it funny if other people make irreversible social fuckups, and how can I let this NOT encourage me to do so, given they're only funny once?
+- How are gradient updates/hessians/jacobians/convergence conditions/optimization algorithms different between edgelords, the ADHD, and the godels/schmidhuber's/grothendieck's/ramanujan's/francis crick's/frances arnold's/eric drexler's of the world?
+- What busybeaver number of unique chemical reactions are there per body per year (and 10 years)?
+- How many 8/9/10-sigma rarity-event chemical reactions (eg adductomics, epimerizated amino acids) are there in the human body every day?
+- Do self-driving cars massively reduce risk from 2/3/4/5-sigma events but not 7-sigma ones?
+- If the universe is a simulation, then why is it so deliberately engineered to the point that we’d need the computational resources of an entire Kardashev-scale civilization just to uncover the true nature of base reality?
+- How were lumo.fyi images (eg https://cdn.lumo.fyi/0197284276567b97949540e91127bd1a.jpeg) hosted, and will they be gone when lumo goes?
+- How much of Michael Nielsen's "Reinventing Discovery" is contained in chatgpt/claude? Can these chatbots recapture any phrase from memory?
+- If God exists why is His existence made so difficult to recognize — to the point that we’d need the computational resources of an entire Kardashev-scale civilization just to uncover the true nature of base reality?
+- Is there a threshold amount of skin UV damage the body can easily repair before it photoages you?
+- Do psychedelics enhance one shot or non-Hebbian leaning? (eg arc protein)
+- Are any effective altruists interested in PACs (from Leslie Valiant)?
+- Why are effective altruists so interested in provably safe guarantees?
+- Are any organisms even halfway as cephalized as vertebrates, arthropods, or cephalopods then?
+- How interesting is Kevin Frans by his own "mathematical definition of interestingness"?
+- Which countries/nationalities are over-represented in hacker culture? Warez culture? Pirate culture? Defcon?
+- How did video games/the internet memeify Nazi Germany in Eastern Europe way more than the West? (eastern europe not getting the same movies like Band of Brothers or Saving Private Ryan)
+- Why are people early on in psychosis funnier but not later?
+- What is the correlation between betweenness centrality and clustering coefficient for each node across each major network topology (spoke and hub, cluster, star, expander graph, etc.)?
+- Do microplastics contribute to drusen/GA formation? [people who wear contacts have MUCH higher microplastic exposure in their eyes so this might be testable]?
+- What are the major gaps in formal verification and can these gaps be filled up with FV-hybrid systems?
+- Did LinkedIn reduce the visibility of who viewed your profile to free users in 2022, 2023, 2024, or an earlier year?
+- Do AOE2 legends (eg Daut/Viper/TaToH) have way longer longevity as a "legend" than Starcraft legends?
+- Is Nick Cammarata reward-hacked?
+- Is open-endedness (Jeff Clune, Ken Stanley, Tom Ringstrom's "no reward") less degenerate when reward-hacked, as compared to other Goodhartable/reward-hackable systems?
+- Do many VCs often fear disappointing their LPs who invest in them?
+- Does guanine have electron donating parts it can use to neutralize 8oxog? What if guanine is part of a larger DNA structure - does the broader DNA structure (esp in the more compact form Z-DNA) help contribute electrons to stabilize damaged guanine?
+- Why are marine alkaloids way less likely to be pro-longevity than plant-based alkaloids?
+- What is the metabolomic signature of extremely high amounts of shirataki consumption?
+- How do you do spectral unmixing of AUTOFLUORESCENCE SIGNALS from AGE readers? [which could come from deep inside OR from sunscreen]?
+- Why does Wolfram Summer School attract a lot of fringe math/science people who make overly loose *and* ambitious claims (even though they are so nice)?
+- Is wisdom the Albatross smart enough to feed its chicks less plastic than other albatrosses?
+- Why might hypnosis non-responders (overactive internal monologue, eyes don't flicker or roll back easily when dazzled) correspond so strongly with meditation non-responders?
+- Do rationalists end up recruited by AI companies because they speak the language of optimization so well? They are so uniquely suited to dehumanizing humanity.
+- Why does the Lighthaven Rationalist library contain "Statistical Consequences of Fat Tails" in it?
+- If AGI is imminent, then maybe avoiding massive downside risks is more impt than expected utility calculations?
+- Psychonauts X Jung's black book: give me a sample plotline?
+- What are the signs of healthy levels of complexity in a brain, and levels that involve complexity slipping away? How do psychedelics affect complexity in a healthy/unhealthy way? Amphetamines?
+- What video/MKV to OCR apps exist?
+- Do cloud computing architectures (modal, kubernetes) introduce significant amounts of technical debt?
+- Who are the most intuitionist people in longevity? (in the intuitionism vs formalism divide)?
+- Https://www.grepmed.com/images/4036/gross-clinical-pathology-aldosteronoma-spironolactone how does spironolactone affect eGFR long-term, esp if it forms spiro bodies?
+- If Claude-based agents can perform complex tasks without explicitly using embeddings (in the traditional sense we might expect), does this mean our current interpretability frameworks might be missing something fundamental?
+- What are some post-neural embeddings?
+- Does wealth of weak ties mean low clustering coefficient?
+- Why is autism often associated with delayed neural response? Does it show in delay of p300 or n200?
+- Are there significant personality differences between those who believe intelligence is primarily generative/additive, vs those who believe intelligence is primarily subtractive?
+- Do psychedelics often tilt people from judgers into perceivers (see https://srconstantin.github.io/2018/12/24/contrite-strategies.html)?
+- Does aging cause an increase in ubiquitinated proteins that fail to get degraded?
+- What's harder: provably safe guarantees, PAC proofs (leslie valiant), or zero-knowledge proofs?
+- Who are the most Daoist complex systems, artificial life, emergent intelligence, or AI researchers?
+- Do PGS scores for health/intelligence for Asian populations implicate mostly the same genes as those for white populations - just different variants in the same gene?
+- Is "false positive" or "false negative" a more common issue when scoring the relevance of white PGS scores to an Asian genome?
+- Are non-coding variants *more* or *less* likely (than coding variants) to stay relevant between white PGS scores and Asian PGS scores (for health, intelligence, height, etc)?
+- Do you need extremely large memory to make sparsity really work out?
+- Why does vibe-coded code in claude produce cleaner/more interpretable code than code vibe-coded in Gemini or chatgpt?
+- Can awe-proneness increase predisposition to bipolar disorder? Is the common factor of the reason why bipolar can be correlated with intelligence?
+- Are people once seen as threatening/unsafe/volatile safer to be around after they've gotten tFUS/TMS or cybertherapy with openAI's o3 [or claude]?
+- How do psychedelics affect atavistic gene expression from trauma/rumination/regret?
+- How do you determine is someone is saveable (transcending higher levels of baudrillard's simalucra, not moloch, able to update one's priors, radically open-minded, able to change one's strongly held beliefs, infinitely neuroplastic)?
+- ON average, are autistic people more likely to be intuitionists or formalists?
+- What happened to the CAVE visualization VR system that UHawaii and Brown once used?
+- Does doing psychedelics before or after TMS (or tFUS) helps reinforce the new mental state after TMS/tFUS?
+- Do L2/L3 or L5 neurons experience greater shrinkage with age?
+- Which LLM (chatgpt, claude) understands psychedelic experiences [INCLUDING both REBUS and SEBUS and ALBUS experiences] the best?
+- What would each credit assignment algorithm for each major RL algorithm (eg PPO, GRPO, A3C, DPO, MCTS) say about how much credit Schmidhuber deserves for every AI advance he claims to deserve credit for?
+- Can any psychedelics meaningfully increase fastwave (fast-alpha/beta) to (delta/theta/slow-alpha) wave ratio for a long period of time?
+- How are the gompertz exponents offset AND beta different between humans in US today and humans in US 100 years ago? What about between humans and bowhead whales (presumably many still die young)?
+- Is the neural power spectrum/aperiodic slope different between PFC and occipital? Is the decrease less pronounced in occipital relative to PFC?
+- Is voltage intensity used to measure brainage from EEGs?
+- How is antifragile related to "wealth of networks", maximum entropy reinforcement learning, "why greatness cannot be planned", and "why diversity is all you need"?
+- How can free radical chain reactions break down microplastics, with or without the presence of Fenton reagents?
+- Why is being weakly connected to a thousand nodes more anti-fragile than being proportionately strongly connected to OOM fewer nodes?
+- Is Gwern a stochastic parrot, a stochastic cockatoo, stochastic kea, stochastic kakapo, or a stochastic macaw?
+- Has the percent of people doing startups for the wrong reason increased over time due to how normalized it is becoming?
+- Is it more common for investors to be burned on who they invest in, or are professors burned by students they spent excess time on?
+- Are the kernels in the covariance function related at all to kernels in linear algebra?
+- Will AI-assisted coding/code translation make other (harder but more performance-optimized) programming languages take market share away from Python?
+- Is higher diastolic blood pressure healthier at any given unit of systolic blood pressure?
+- Is there any difference in epigenetic aging rate or death rate between systolic BP of 100 vs one of 110?
+- Is elasticity the opposite of stiffness more often or is stiffness the opposite of elasticity more often or are they opposite equally often?
+- What sheds more easily and into a larger number of microparticles: cotton/wood or polyester-based clothing?
+- Which postrationalists (eg jacob falkovitch, yatharth, Richard Ngo, Milan griffes, romeo stevens, nick cammarata) inflect the most taoism/zhuangzi in their writing?
+- Do ketones/BHB enhance the brain’s neuroplasticity/response to psychedelics? Do they synergize?
+- Do autistic people often tend to be enriched in selfish genetic elements that contribute to genomic instability?
+- Are population increases in autism from 1970s-2020s recapitulated in population increases in LINEs/SINEs/retrotransposons/microsatellites over the same timespan?
+- Do high levels of genetic instability seen in those with autism spectrum disorders often predispose those with ASDs to getting LINEs/SINEs/microsatellites lending to ASDs being disproportionately represented among those with rare diseases?
+- How are high rates of transgenderism in autism community explained by excess brain connectivity in those with autism?
+- Can a deleterious SNP at one site of a gene and a deleterious SNP at another site of a gene [BOTH INDIVIDUALLY] be combined to produce a POSITIVE SNP if combined? What are some examples?
+- What SNPs/genetic variants correspond to unusually high delta/theta waves in the brain (super high ratio of theta-delta to alpha/beta). How much do they overlap with rumination/depression/anxiety/daydreaming genetic variants?
+- How can I model (with alphafold3) the ultra-rare variants of my genome to get an estimate of their physical effects to get an estimate of which PPIs or pharmacogenetic interactions could have unique nonlinearities?
+- Which DNA repair enzymes (e.g., ERCC1) contribute the most to longevity PGS scores or slow epigenetic and multiomic aging the most?
+- What were the biggest protests to nazism from within Nazi Germany (right after 1933)?
+- Can CA evoke the 10th amendment when the trump admin goes after it for banning combustion engines by 2035?
+- What was the biggest surprise charge you were ever hit with when using cloud computing/external GPUs?
+- What is the biggest surprise charge you've been hit with when running cloud compute/GPUs remotely?
+- Are wild turkeys fatter because they have domestic turkey DNA?
+- What makes some types of protein damage targetable with antibodies (eg https://www.elastrin.com/ or TTR amyloid) and other types of protein damage not targetable with antibodie?
+- How would you describe someone who has the perfect cogsec against both humans and AI?
+- How does one properly combine polygenic score (PGS) from one study with PGS from another study if they have two different populations+alleles? No answer yet · Last requested 1y How much can Chinese hackers steer increased distrust among all collaborators in the Western World (esp US)?
+- How can smartglasses tell you if somone recognized you but won't tell you that they did?
+- How much could water desalination make up for rising sea levels expected in the next 5 years? How many Lake Michigan equivalents could we transport into deserts?
+- Does inductive bias mean you get surprisingly accurate protein structure predictions despite not knowing biophysics?
+- Is the interpretability team of anthropic similar to Xerox PARC in spirit and playfulness?
+- What are some adducts that can be formed between microplastics and proteins/amino acids (or DNA/lipids)?
+- Has climate change increased the northern extent of forest coverage in the northwest and Yukon territories?
+- Is Audrey Tang autistic?
+- How does the failure rate of MacBook hard drives compare with that of most windows HDs?
+- Why are there so few unique Chinese last names?
+- What are the risks of eating too much Herbes de Provence as food? Will any of the fiber/cellulose get stuck in the cells/neurons?
+- Who started the 2024Twittermeme "If you're a guy in your early 20s, buy a trebuchet Go into debt if you have to This is not satire. You can get a trebuchet for 80 gold florins" and how long will it last?
+- What videogames show global ecosystems (and planetwide/ecosystem wide consequences to development)?
+- Will all my Quora answers, questions, and comments become part of OpenAI's GPT6 training data?
+- Is there a maximum number of telegram channels I can join (without having adding new channels to TG lag out)?
+- When will smartglasses be able to tell if someone started to behave differently [eg more cautiously] as soon as they noticed you?
+- If I'm away from my desktop computer for 45 days and the Signal stops syncing with my mobile phone, how can I resync the old messages sent in the 45-day intermin?
+- Who are some of the most tpot-y Thiel Fellows?
+- Why is Richard stallman seen as high-purity?
+- If Breville espresso coffee makers produce coffee with higher caffeine to grounds ratio than French press, do they also have higher caffeine to microplastics ratio?
+- Do taoist heroes map to tolkienic heros, who succeed without asking but because it's the will of heaven?
+- What does it mean that 2020s-level AI will make high level functional programming languages more declarative?
+- Does the future belong to high level programming (esp functional programming/category theory) b/c AI will just do the low level implementation for you?
+- At what dose of Diallyl trisulfide do proteins in cells start to get damaged?
+- How cytotoxic are thioacrolein and thioformaldehyde?
+- What is the risk of damage to sulfur-containing proteins from eating too many allicins/polysulfides/thiosulfinates/S-allyl cysteine/dithiins from alliums?
+- Does allicin and diallyl/di n-propyl disulfide react more strongly with sulfur from cysteine groups or oxidized sulfur groups formed by the oxidation/ROS-reactions with sulfur (eg disulfides, sulfonic acids)?
+- How do crows react when you aim laser pointers/sitemarks at them?
+- What are the simplest animals that have macrophages?
+- Do psychedelics make one think of modal collapse more?
+- Https://x.com/lumpenspace/status/1870309927501344813/photo/1 does o1 pro have a conception of who michael vassar and wolf tivy and janus are?
+- What are the risks to my data if my claude API key leaks?
+- Is there a history or book on the development of type theory programming languages or SMT solvers like lean/coq?
+- What other common websites have stats pages like manifold.com/stats?
+- How does sharing the same first name as someone super-famous/distinctive (eg Peter) affect the position of the name's embedding relative to the embedding of other first names?
+- Are people with ADHD overrepresented or underrepresented in formal verification? Does it depend on their {working memory, executive function} subquadrant?
+- How do I switch tabs in arc browser without switching the tabs on ALL my other arc browser windows?
+- Does reservoir computing improve interpretability or make it harder?
+- Can Claude MCP do all the functions of Claude Desktop control (via the docker container)?
+- Is giving filesystem access to Claude Anthropic MCP an alternative to RAGs?
+- Can Anthropic's Model Context Protocol remove the need for RAGs?
+- How do I backup all my Android messages from https://messages.google.com/web/?
+- What Diaries/blogs/notebooks can be modified by anthropic's MCP?
+- What is the most futurist-friendly/progressive Native American religion?
+- Does using topological spaces change the outcomes of contrastive learning?
+- How does the cell sense increased stiffness from ECM from aging? Is it through YAP?
+- Do c elegans have spiky neurons with real action potentials?
+- Does interpretability research (eg sparse autoencoders) better control for confounding than perturbation methods in neuroscience?
+- Are all forms of acetylation acylation?
+- Which labs measure causality in aging?
+- How is Deep Science Ventures similar to/different from 50years fund?
+- Does acrylic leach out more or fewer microplastics than PE/PP/PET/PC?
+- Does the interior of Bunn coffee-makers (like those used at MBC Biolabs and at UMich) contain any plastics that touch hot water?
+- Why is proteomics more expensive than transcriptomics?
+- Why is low power of SMR/beta waves over Cz indicative of poor sleep (reduced K-complexes and sleep spindles over Cz)?
+- Does higher heart rate variability imply that heart rate is elevated for less long after exercise?
+- Do polyphenols stimulate the oxidative stress response?
+- If Germany is so good at precision engineering, then why are so few of their companies among the "top 100" (in terms of profits/revenue)?
+- Why doesn't German excellence in precision engineering better project into higher national power/prestige for Germany?
+- Do Bobby Azarian and monastic idealist Bernando Kastrup agree with each other?
+- Does Christof Koch believe in monistic idealism?
+- What percent of Peruvian GDP is from ayahuasca-related tourism?
+- Does staying in a cave (without light) for more than 5 days cause the body to convert all the extra melatonin into endogenous DMT, causing hallucinations that may have spawned the Abrahamic religions?
+- What is the Straussian reading of Girard in an Orwellian world?
+- How much genetic diversity is there among amerindians relative to Europeans?
+- Why do Joscha Bach tangents have higher recursive depth than those of anyone?
+- How is Michigan hunting culture similar/different to Pennsylvania hunting culture? Is it affected by Michigan being much flatter?
+- Why aren't superforecasters the best sense-makers (like daniel schmachtenberger level of sense-making)?
+- What antiemetics prevent vomiting on Ayahuasca?
+- If someone uses the same phrase over and over again in a wide variety of contexts BEFORE it gets read by the transformer LLM, wll it substantially update the weights and logits of the transformer model?
+- Are functionalist theories of psychology held by mind-uploading advocates?
+- Why didn't Stephen Hsu become a faculty member at a top-50 research university (or even flagship state university)?
+- How do transformer models detect sarcasm?
+- Are e-bikes safer than regular bikes at low speeds/if you control for speed?
+- Are true Buddhists/Taoists often perceived as frequently ghosting people?
+- Why is unschooling so Taoist?
+- Why is ADHD so compatible with Taoism?
+- Do hard drives store better in low humidity?
+- Why does avast consider key automation software (like autotab and autohotkeys) to be suspicious files?
+- How well do diffusion transformers do out of distribution generalization (OOG)?
+- Do people with ADHD have different ratios (and variances) of phasic dopamine vs tonic dopamine than neurotypicals?
+- The distribution of the counts across all genes tends to follow a Poisson distribution (or a zero-inflated negative binomial distribution) => why?
+- Does methylating a CpG site increase mutation rate of the site of new generations? Does it depend on whether it is at a bivalent promoter/open sea/shore?
+- Do monosialyated IgG glycans reduce inflammation/inhibit complement pro-inflammatory complement protein synthesis more than disialyated glycans?
+- Do any of the open chromatin regions in ATAC-clock that change most with age correspond to splicesome regulating factors like SRSF1?
+- In epigenome-wide mendelian randomization, how do you select for similar genomic context/location and baseline methylation [for mediation] when control methylation marks are almost never the same (within a person across time AND between people)?
+- Is calorie restriction bad at reducing the stochastic component of epigenetic aging like HorvathAge (cf Tarkhov's paper)?
+- Why does loss of potassium channel signalling with age increase depolarization and noise in the cell?
+- How does one minimize scarring/fibrosis during organ replacement?
+- How does trauma increase glycanage in a cortisol-independent mechanism?
+- Does OSKM reprogramming produce effects on neurons/neuroplasticity similar to chemical histone deacetylase (HDAC) inhibitors?
+- Does extrinsic age acceleraton act primarily through changing the immune system composition (reducing naive lymphocytes and increasing neutrophil composition)?
+- Do M2F people who take estrogen (become transgender) reduce their glycanage in the process?
+- Does DauT have a slower epigenetic rate of aging than TheViper? Can we determine just by screen recordings alone?
+- Does estrogen increase hair follicle stem cell count/density?
+- Are "systemic aging" clocks more affected by how cell population composition of immune cells (eg NK cells) change with age - than "intrinsic aging" clocks?
+- Does Google NotebookLM appropriately capture data from supplementary figures if I submit a bioarxiv webpage or PDF of a paper?
+- Do I lose my Google NotebookLM output if I don't save my notes?
+- Isn’t average rate of change in methylation in bivalent promoter sites also related to average rate of change in methylation in PRC2 sites?
+- How do I remove images I uploaded to Quora?
+- If I upload an image to a comment/answer on Quora I later delete, will the image stay on Quora?
+- Why are LLM tokenizers unelegant?
+- Do more wood microparticles from paper bags leak into food than plastics from LDPE plastic bags?
+- Does increased synaptic pruning with age decrease EEG power at all age ranges? Is it the primary cause of reduced EEG power?
+- How high are mercury and heavy metal contamination levels in the oldest-living bowhead whales?
+- How does aging affect the robustness of phase precession between higher and lower frequency brain oscillations?
+- What is the role of phase precession in working memory?
+- Is research in engineering less reproducible in practice than research in physical science?
+- Does overconfidence cause earlier ERPs/P300s?
+- Is brainmaster amplifier better than other amps (eg Deymed/Cadwell) in measuring ERPs/SCPs?
+- Why do so many human augmentation researchers come from Japan (eg https://plopes.org/ students), Yoky Matsuoka?
+- Are TKS'ers more prone to virtue-signalling than hackclubbers?
+- Does decomposition of neuroscience data via ICA often uncover Event-related potentials (ERP) as principle ICA components?
+- To what extent does Vitalik Buterin's autism explain why he has such high integrity?
+- Does freezing a bag of frozen vegetables increase/decrease the rate/megasecond at which microplastics leach into the vegetables?
+- Can macrophages go/live inside cells?
+- What is the average annual death rate of Axolotl?
+- Why do axolotl genomes gain methylation with age on average, in an anti-(matthew effect) matter?
+- Can transcranial focused ultrasound make psychedelics more controllable (and less like a waking dream)?
+- Does constantly dedifferentiating the body (epigenetically rejuvenating it) also compromise the immune system, particularly memory cells?
+- Why do anti-TNF drugs cause demyelination?
+- Does DNA damage lead to the hypermethylation of some CpG sites?
+- What are the issues with ElasticNet being overly used for methylation/epigenetic clocks?
+- What apps measure lag time based on screen recordings of Android/PC/iOS data?
+- Does encryption significantly increase the file size of a compressed hard drive?
+- Does encryption significantly increase the file size of an uncompressed hard drive?
+- Is it harder to encrypt a compressed hard drive, or harder to compress an encrypted hard drive?
+- Is it harder to compress an encrypted hard drive?
+- Do greenhouse-grown tomatoes have higher microplastic loads than non-greenhouse grown tomatoes?
+- What is the clearance rate of fluorescently labeled microplastic per gigaseconds/megaseconds?
+- Does epigenetic reprogramming fix any extracellular matrix damage?
+- How does compost type and fungi/bacterial ratio of soil affect nutritional value/B Vitamins absorbed by eating plants?
+- Are plant sterols more atherogenic than cholesterol, as Peter Attia says? Why or why not?
+- Does how unevenly matter is distributed in a universe affect its expansion rate?
+- Does shunting inhibition in neurons explain Weber's law, or the brain's (in) ability to encode differences in magnitude at equal precision at multiple scales?
+- Does shunting inhibition in neurons explain the Weber law?
+- How do neurons encode time elapsed (like difference between 5, 6, 7 or between 14 and 16 seconds)? Is it higher precision for smaller intervals of time?
+- Does grinded pepper have significant microplastic contamination from the pepper grinder?
+- Do birds have lower retrotransposon activity than mammals?
+- Why are oxidized retinoids less likely to form free radical/oxoaldehyde chain reactions or Michael adducts than oxidized lipids/proteins?
+- Why are oxidized xanthophyll carotenoids (like lutein) less likely to form free radical/oxoaldehyde chain reactions or Michael adducts than oxidized lipids/proteins?
+- Why is Omega 3 rich fish not unusually rich in vitamin E/tocotrienols/tocopherols?
+- Why are lipids more easily oxidized/damaged than proteins/carbohydrates/DNA bases?
+- Why are oxidized triterpenoids less likely to continue to free radical or oxoaldehyde chain reactions/Michael adducts than oxidized cholesterol or lipids?
+- Why are oxidized vitamin E/tocotrienols/tocopherols less likely to continue to free radical or oxoaldehyde chain reactions/Michael adducts than oxidized lipids or cholesterol?
+- Will parametric statistics lose market share to non-parametric statistics in the 2020s?
+- What animals have the lowest amount of retrotransposon activity?
+- Is retrotransposon activation with aging less severe in post-mitotic/non-dividing cells like neurons than mitotic cells which lose methylation marks with each division?
+- If dark energy is not constant as we're discovering from the DESI instrument, is it possible for it to weaken just enough for the universe to end up at a steady size for infinity?
+- Is shot noise ever used in thermodynamic computing?
+- Is dS/dq (change in entropy) higher for the atmosphere than the oceans?
+- How is dS (change in entropy) per dQ for distributing heat into more vibrational energy states of a gas with high heat capacity different from doing by increasing the temperature of a gas with lower heat capacity whose dT/dQ increases more quickly?
+- Do greenhouse gases have higher heat capacity, and how does this affect sensitivity in climate models?
+- Do human tissue/blood/histology samples show more microplastic, air pollution, rock/dirt/sand, or insoluble biological fiber (eg wood microparticle) contamination?
+- Does Bing (like duckduckgo, perplexity.ai, and exa.ai) heavily penalize Quora answers in its answer rankings?
+- Can some compression file formats use mutual information in some files in the .rar/tar equivalent to compress other files?
+- How does neurosymbolic AI reduce technical debt compared with approaches like neural nets/transformers? (Cf Gary Marcus)
+- Does the fact that proteins are highly evolutionarily constrained in their structure make structure prediction way easier to do zero-shot and w/o precise understanding of their physics, esp by Evo [Arc Institute]?
+- Do athletes accumulate more microplastics in their tissue due to higher levels of calorie consumption/nutrient flux?
+- Is it true that after the DeepMind-Google Brain merger, that many DeepMind employees had to cancel "blue skies"/more exploratory research areas for more short-term LLM-related work?
+- Can Sam Altman/Dario Amodei/Demis Hassabis be counted on to consistently act on "good faith"?
+- How is epigenome-wide Mendelian Randomization (EWMR) different from Mendelian Randomization, esp. when epigenetic methylation values are not as binary as MR?
+- Is replicability harder if intervention can give opposite effects (e.g., REBUS vs SEBUS) in some people making means more equal, even replicibility of variance-based t-tests?
+- As first order approximation, are replications more common/expected in cell lines/in vitro or in whole organisms/in vivo? In practice, does replication hacking happen more in one of these?
+- Are deuterated aldehydes less toxic/reactive?
+- Do hydrogen atoms from drinking water get incorporated into cell membranes/proteins/fats in the body at rates *different* than hydrogen atoms from food/other sources?
+- Are nodes outside of the Markov blanket d-separated from each other?
+- What pulse waveforms/widths/shapes/separation determine the difference between "activating" and "inhibiting" a region in Transcranial focused ultrasound (tFUS)?
+- Does aging cause a greater global decrease in N-glycosylation or in O-glycosylation?
+- Do acidic environments protect against oxidative stress caused to lysine/arginine residues?
+- Which (pre) synaptic proteins (eg PSD95, MAP2, synaptophysin, neuregulin, neurexin, complexin, integrins, talins) have radiotracers for them? Which ones don't?
+- What percent of grey/white matter come just from dendritic spines?
+- How do Yamanaka reprogramming factors address existing damage to the extracellular matrix, lipofuscin, or aggregated proteins?
+- How do you deliver Yamanaka reprogramming factors in a highly precise and controlled way to a tissue?
+- Is increased sialyation on IgG proteins correlated with increased sialyation on all other proteins?
+- In allogenic stem cell transplantation, how evenly are donor stem cells distributed across all of a recipient’s bone marrow?
+- Do a large percent of stem cells that go from bone marrow into blood go back into bone marrow the next day (at a different location of bone marrow)?
+- What is the spread (or ratio) of biological/epigenetic age clocks around the mortality rate doubling time in humans and animals?
+- Does the pre-existing concentration (of lack of) of stem cells in one part of bone marrow affect how many will migrate to (or out) of the same portion the next day? (eg CXCR4/selectin)
+- Is there a Moore's law for read or write speeds like MB/s?
+- Is it harder for new neurons to migrate into L4 excitatory neurons or inhibitory PV/SST interneurons?
+- How does calorie restriction affect cyclin D relative to other cyclins?
+- Does the relationship between testosterone level and delta (epigenetic age) /ageAccel change with age (b/c higher-testosterone at later ages is a sign of slowed aging, overcoming the pro-aging effects of testosterone)?
+- Why are visual neurons less affected by alzheimer's than other neurons [esp associative area ones]?
+- Can Twitter's grok search in someone's liked items?
+- What CpG sites correspond to bivalent promoters?
+- Do the benefits of TMS fall off with time if one stops TMS?
+- Can neuronal stem cells (esp in organoids) excrete exophers?
+- Is plasma NfL a measure of neuronal exophers in younger people?
+- How does the level of autism/asperger's compare between Anthropic, OpenAI, xAI, DeepMind, Scale AI, DataBricks/MosaicML, NVIDIA, Luminous Computing, Microsoft Research, Cerebras, Adept, and transformers mafia?
+- How common is it for people to complain about Quora employees (or Quora power users/celebrities) for behavior made outside of Quora directly to Adam d'Angelo?
+- Are Anthropic or OpenAI researchers smarter on raw cognitive capacity/bandwidth/operations per second?
+- What online forums did millennial AI researchers (eg Andrej Karpathy/Ilya Sutskever/Sam Altman/Alex Lamb/Greg Brockman/davidad/David Ha/George Hotz/Lilian Weng/Ian Goodfellow/Noam Shazeer/Aidan N. Gomez/Jim Fan/finbarr/etc) read as teenagers?
+- Do you have to hold your head still for the entire duration of transcranial magnetic stimulation?
+- Can TMS machines damage smartphones in the vicinity? (is it unsafe to use a smartphone near one)?
+- Does DNA in neurons (which don't get mitotic damage, but do get neuroplasticity-double-strand breaks) get damaged at roughly the same rate as DNA in mitotic cells over a lifetime?
+- Can tACS at frequencies above 40Hz stimulate gamma waves?
+- How do the Cortical Labs brain organoids that play pong "see" and "hear"?
+- Can psychedelics help the brain clear beta amyloid by making neurons fire more at 40 Hz?
+- Does a "warm earth" (eg Eocene) with flattened pole-to-equator temperature gradient have higher alpha diversity, lower beta and lower gamma diversity?
+- Is most insanity/craziness downstream of deceptive/inappropriate credit assignment? (including Hume's induction)
+- Can excessively high processing speed/switch speed/fluid intelligence *get in the way* of more complex/working-memory-dependent processing (like theoretical math)? 2 answers · Last requested 2y What percent of irreversible protein damage is due to glycation, what percent to methylglyoxal (MG) and how is this affected by transitioning to a low-carb/high-protein diet?
+- What would the ideal pro-interpretability computing architecture look like?
+- Which university has an admissions policy with the highest VC dimension? Does Harvard have higher/lower VC dimension than Caltech?
+- What percent of trauma comes from an integration of frustrated desire? (including desire to "escape pain" or "get attention")?
+- What is the list of people most likely to be embedded within the shortest possible universal program?
+- Is the ideal integrator of the conscious human experience embedded within the shortest possible universal program?
+- Can neurofeedback sometimes change the brain so much that you lose access to some old memories?
+- What concentration of microplastics is needed to produce acute reductions in intelligence similarly to breathing polluted air for a day (30ug/m^3)?
+- What does it feel like to disappoint an investor?
+- Will Quora use AI to give editors/readers an option to rephrase all high-insight-poorly-organized answers on the site into a more readable format?
+- Do hard drives have OpAmps in them?
+- To what point is Canada's reluctance to sell crown land responsible for Canada's increased housing prices?
+- Does formal self-verification fail to capture **the alignment-relevant context that we are embedded in or of unknown histories**, like how a lot of mathematics throws away context?
+- How can LLMs make careful inferences outside their data set?
+- How can LLMs sort out good papers from bad papers?
+- What determines if microglia break down protein aggregates or spread them further?
+- Does increasing TFEB/autophagy increase exopher extrusions?
+- Are dN/dS ratios of human accelerated regions of the genome highest during genetic bottlenecks, or when a higher percent of people don't make it to the next generation?
+- How common is hard drive failure the result of a capacitor or inductor failure?
+- Why did Discourse (paid) forums become way more popular than Tapatalk, vBulletin, InVision Power Board, and phpBB in the 2020s?
+- How do elephants digest the tree bark/roots they eat if they aren't ruminants?
+- Can stem cells transfer healthy mitochondria to old cells via EVs/exosomes?
+- What neurons have the highest Sholl intersection profiles? (are they degenerate in the extreme case)?
+- What protein isoform configurations are hardest to capture in proteomics?
+- What do dwarf/Laron/growth hormone receptor knockout mice die of?
+- Would epigenetic reprogramming most increase lifespan in dwarf/Laron/growth hormone receptor knockout mice?
+- Can eating too much cellulose, hemicellulose, and lignin cause these polysaccharides to get absorbed into the blood and stuck in one's cells, like microplastics?
+- Do excess carotenoids bioaccumulate in some tissues over others (particularly postmitotic tissue)?
+- Do fibroblast cell lines often cause fibrosis?
+- How has the number of major earthquake events per decade changed over Earth's history (eg the early earth, Paleozoic and Mesozoic)?
+- Why do people grow fibroblasts way more often than all the other cell types like endothelial?
+- Can attaining enlightenment-level jhana weaken or destroy old memories? (eternal sunshine of the spotless mind)
+- Do postmortems show more foreign trapped air pollution, microplastic, dirt, rock, or plant particles in people's brains?
+- Do melatonin/taurine contribute to reductive stress, increase NADH/NAD+ ratio, or inappropriately donate electrons to O2 to form superoxide?
+- Do dietary MUFAs inhibit SCD1?
+- How do you figure out (without sequencing their genomes) which of your genetic variants came from your mom and which from your dad?
+- Why don't DNA bases interact with each other to form protein/mRNA-like secondary structures?
+- How do you convert 70 KVp and 10 mAs into an mSv/greys dose on an X-ray?
+- Who has the most multi-scale sensitive brain on the planet?
+- How do the out-of-distribution generalization capacity (and transfer learning capacity) of SVMs compare with that of NNs?
+- If neural networks are more interpretable than support vector machines, then can we forget everything about SVMs for AI?
+- Does density of cells in a human increase or decrease with aging, especially because cell size increases with age?
+- How do you find a paper that allows you to retroactively republish all its t-SNE/UMAP plots into Picasso form?
+- If rapamycin inhibits voltage-gated potassium channels, does it depolarize the cell?
+- Of the 552 CpGs that reside in bivalent chromatin state 2 and are at PRC2 binding sites (BivProm2+), how many are shared with each of HorvathAge, HannumAge, PhenoAge, and GrimAge?
+- How do methylation levels of H3K27 (H3K27me3) change with age, given it is catalyzed/spread by PRC2?
+- How fast is the speedup from parallelization from the PCR algorithm?
+- Does EPITOC2 capture/record CpG DNAm activity on bivalent promoters?
+- Does UVA cause more irreversible damage to the skin than UVB, given that UVA penetrates into the dermis+lamina densa, which does not regenerate as easily as the epidermis?
+- How many units of shear stress is sufficient to tear connective tissue attached to the basal lamina with collagen VII anchoring fibrils and fibrillin microfibrils?
+- Why is Albumin glycosylated 10 times faster than hemoglobin?
+- Do psychedelics increase dendritic spine density at more sites that are more apical, or more basal, to the neuron nucleus?
+- Do the components of HannumAge with the highest loading on AdaptAge (cf Kejun Ying) slow aging through reduced cell metabolism or "rate of living", even if they reduce maximum performance/fluid intelligence?
+- Why are there non-linear increasing relationships for the mean methylation levels in chromatin state BivProm2 and binding sites of PRC2 with increasing age?
+- Is the standard deviation of epigenetic/DNAm age higher at mid-late ages than both early and late ages where mortality takes out much of the population?
+- Do children (or eunuchs) store body fat more like women (in the skin) or more like men (in between the organs)?
+- Can acarbose reduce ApoB/triglyceride/FFA/Lp(a) spikes after eating fats?
+- Are wild ancestral grasslands (with longer roots) much more nutritious for deer/cattle/ruminants/ungulates/grass-eaters than shallow man-made grass?
+- Can cancer sometimes "reverse" epigenetic age?
+- Can nuclear fusion accelerate climate change by increasing amount of energy use + waste heat from powering more datacenters that rely on near-infinite compute?
+- Do changes in ELOVL2 DNAm with age contribute to decreases in RNFL thickness with age? (ELOVL2 has been reported to play a role in retinal physiology and age-related macular degeneration)?
+- Do avian (especially parrot/crow) neurons have a lower density of ion channels than mammalian neurons?
+- Will searching on my Quora content (by author) return all the questions I posted as "limited" rather than "public"?
+- Why are batch sizes for reinforcement learning much higher than batch sizes for other ML applications?
+- What animal experiments are more expensive than the NIH + UWisconsin rhesus macaque calorie restriction study experiments?
+- Can fixing tissues with gluteraldehyde (eg Nectome) be a better way of preserving transcriptional+multiomic integrity [OFTEN LOST in GTEx samples] than cryofreezing them?
+- Does excessive daydreaming/internal monologue (seen in ADHD) wreck performance in wordspan/digitspan/word memory/visual memory tests => make ADHD ppl have IQ scores lower than their real intelligence?
+- Does decreasing cellular division rate with aging also *decrease* the otherwise-increasing rate of DNAm+DNA mutation/damage rates with age?
+- How does increasing the ratio of SFA to PUFA of the cell affect its general bioimpedance and bioelectrical properties?
+- Is the dark forest hypothesis a reasonable supposition when you presuppose that any artificial superintelligence will want to maximize the volume of their lightcone? (or the edges to their universe [cf Toby Ord])
+- Does aging bias hyperpolarized cells towards being less polarized, and depolarised cells into being more polarized?
+- Is the ratio of NMDA to AMPA receptors higher on axons or on dendrites?
+- Can ubiquitin bind to amino acids other than lysine (e.g., arginine)?
+- Do excitatory neurons get more depolarized or hyperpolarized with aging?
+- How does aging affect relative ratio of sodium to potassium channels in the cell?
+- Why does the DunedinPACE "rate of aging" epigenetic clock CpG sites change so rapidly in response to intervention relative to CpG clock sites on *other* DNAm clocks like GrimAge and PhenoAge?
+- Can mechanotransduction inhibitors prevent epigenetic bounceback/age acceleration that follows the cessation of partial reprogramming?
+- Are pathologies (like cancer) from long telomeres in POT1 mutations the result of long telomeres (and thus unrepresentative of pathologies that otherwise would come from very long telomeres)?
+- If elastin is mainly produced during fetal and early neonatal development, then can partial reprogramming reboot elastogenesis to neonatal levels?
+- Does extreme pressure manufacturing (>1 GPa) increase or reduce precision in atomically precise manufacturing?
+- Will fusion become way more important for making high-pressure semiconductors or other materials (cf "high pressure semiconductor engineering") at the gigapascal range well before it reaches breakeven point? No answer yet · Last requested 2y Do antioxidants reduce glycation? Can you have high glycation and no increase in oxidative stress or inflammation (e.g., after eating blueberries), making blueberries seem deceptively healthy?
+- Is genetic diversity in dogs higher or lower than in most mammalian species? (eg deer, bats, mice, rats, bunnies)
+- Are Indians more genetically heterogeneous than Europeans?
+- If YouTube video with copyright background music is found, does the *auto-blurring-out-of-music* wipe out conversations *made* while the music is playing?
+- Do antioxidants reduce glycation?
+- Can mechanotransduction inhibitors increase/upregulate stemness?
+- What is the minimal set of genes that can be differentially engineered to produce island giganticism in any avian or mammal?
+- Does excess NADH drive the reverse Krebs cycle?
+- Can partial reprogramming (or maturation-phase-transient-reprogramming) of brain cells erase human memory?
+- Why are curves and splits in the vasculature associated with higher shear stress and blood pressure?
+- Will LLM/AI-generated code massively increase code complexity [by making it trivial to write so much code + nuzzling it in a way to make the code work even w/o understanding]? (or will it not by making refactoring easier)?
+- Is it possible to RLHF an autistic edgelord into having common sense +behaving well (w/o any walugi effect?)
+- What fraction of stem cell depletion with age (at both age 40 and age 80) comes because of telomere attrition?
+- Will Quora's integration with large language models make it finally possible for people to have their answers seen even if they answer questions buried under 200 other answers? No answer yet · Last requested 3y Will large language models like Bing be able to match up all my content across all online forums I have posted on? (especially rapamycin.news and crsociety.org)
+- Will an action transformer model (e.g., by AdeptAILabs) make it possible to batch-ask questions to Quora via terminal or text interfaces?
+- When large language models finally make use of Quora content, will a user's comments on Quora also be incorporated into the model of the Quora user in the large language model?
+- Does UV exposure (without sunglasses) decrease retinal nerve fiber layer thickness (RNFLT)?
+- Do low energy levels increase neuroticism?
+- Can increasing collagen expression levels lead to fibrosis?
+- Do mice have higher proteasome activity rates than humans?
+- Do plant-eating mammals like elephants/deer bioaccumulate a lot of indigestible plant matter in their cells by old age?
+- Is reduction of long gene transcripts with aging primarily the result of reductions in pre-transcriptional activity (eg histone accessibility) or post-transcriptional pre-translational activity?
+- Are there any countries for which participating in a clinical trial means you gain access to your raw data and it gets into your medical records? (where it could retroactively update all studies that your medical records have been used for?)?
+- Does a super-tiny transistor size (e.g., 5/7/9 nm) decrease transistor lifespan?
+- Can waxes decompose (and get into cells) into micro-waxes the same way plastics decompose into microplastics?
+- What fraction of emotional stability/neuroticism is explained by physical discomfort?
+- To what extent is patience/impatience predictive of emotional stability/neuroticism?
+- How do mammals retain a backup copy of youthful epigenetic information?
+- Why don't we simply use all blood test results for all panels in units of mmol/L?
+- Why are regulatory T cells harder to culture?
+- How does one filter out heavy metals (like lead/cadmium) from powders or food like chocamine?
+- Does PRC2 binding to PRC2 sites reduce age-associated increases in methylation?
+- Why is it that larger LDL particle sizes are "not as bad" as smaller LDL particle sizes BUT that VLDL is *really* bad (and VLDL is just a **larger** version of large LDL particle sizes?)?
+- Are centenarians enhanced in pro-apoptosis FOXO3 *and* anti-apoptosis Bcl-2?
+- When will we have research papers that automatically self-update all their tables/diagrams/p-values when the dataset they use gets updated?
+- Are Horvath/Hannum CpG sites associated with more hypermethylations or hypomethylations?
+- Is it possible to be corrupt *and* have ultra-high-self-awareness/"verbal agility" at the same time? (and are these people, if corrupt, the *most* saveable from corruption?)?
+- When and where will it be possible to convert verbal principles/phrases (like those in Plato's book) into probabilistic modal logic?
+- Why are seeds so high in omega-6/linoleic acid, while nuts are not so high?
+- How can you certify powders/supplements against microplastic contamination?
+- What determines what passes/does not pass through the villi of the small intestine? Does dirt get passed through?
+- What individual plants/animals have the highest diversity of secondary metabolites?
+- How many meters does kinesin typically transport ALL proteins it transports in a kinesin protein's lifetime?
+- How many proteins are typically transported by a kinesin molecule in the kinesin's lifetime?
+- Is Twitter part of any foundational model/large language model?
+- Is Quora part of any foundational model/large language model?
+- Is the widely used GTEx dataset flawed because it is post-mortem and because there are significant changes to gene expression even 30 minutes/1 hour postmortem (and even after cryopreservation)?
+- Does a cell having a high mitochondria copy number increase its propensity to oxidative stress?
+- Are non-methylene-interrupted fatty acids more susceptible to lipid peroxidation than methylene- interrupted fatty acids like omega-3's?
+- Is there any vertebrate that primarily dies from loss of protein homeostasis, or general fraility/dementia? (rather than "fixable" more (but not entirely) aging-independent causes of death like CVD or cancer)
+- Can Angiotensin II Receptor Blockers (ARBs) reduce Adderall neurotoxicity?
+- How is the average oxidation state of minerals on Mars different from on Earth?
+- Are there free stem cells in the blood?
+- Are animals cloned through SCNT epigenetically reset to age 0?
+- Are epidermal skin cells exposed to less UV light than keratinocytes?
+- Does 4F Yamanaka reprogramming uniquely not increase lifespan in mice because mice die of cancer, and cancer is what repprogramming is worst at targeting?
+- Is it possible that early-life mitochondrial damage might matter less because in the context of a healthy cell damaged mitochondria will be cleared out more easily?
+- Can overexpressing TOM40 make too many proteins enter the mitochondria?
+- How do lysosomal enzymes survive in the lysosome?
+- Why is the isoelectric point PI of 20S proteasome subunit beta-5 so high at 8.66?
+- Does p53 at pulsed/low levels always increase expression of downstream pro-apoptotic proteins like PUMA, even when not sufficient to induce apoptosis?
+- Why does P53 have both nuclear export signals (NES) and nuclear localization signals (NLS)?
+- How can FGF21/AKT be pro-longevity and insulin/Akt be anti-l longevity at the same time?
+- Does supplemental NAD reduce axon shrinkage with age because Nmnat-1 regenerates damaged axons?
+- Do receptor tyrosine kinases activate the PIP2/IP3/DAG/PKC pathway in addition to PI3K/PIP3/PKB (Akt) pathways?
+- How do receptor-tyrosine kinases like FGF21 not crossactivate receptor-tyrosine kinase/PI3K pathways (eg insulin) in the same cell?
+- How does aging affect the Ramachandran plot of proteins in the cell? Does it cause increased inflexibility, restricting the range?
+- How does PIP2/PLC/IP3 signalling in two different pathways in the same cell (e.g., two different GPCR pathways) not cross-activate each other?
+- During eukaryotic translation, what amino acids have the highest error rates during translation?
+- How negative is the inner membrane potential of mitochondria in neurons relative to the cell (where neurons are already negatively charged at -70 mV)?
+- What percent of neuron ATP is consumed by sodium potassium ATPases?
+- Is it possible to produce an antibody or PROTAC targetting all proteins with a domain like PDZ or BH3?
+- How does Hsp90 in the lumenal lysosome protect itself against lysOSomal proteases?
+- Does high-MUFA diet inhibit LC-3 autophagy in a similar way as high-SFA diet?
+- How many cholesterol particles are there (on average) in each unit of LDL/HDL/VLDL/cholymicron?
+- Are hypomorph mutations/SNPs on a protein more likely to be dangerous (on average) if they're closer to the N-terminus than to the C- terminus of a protein?
+- Do European PhD programs traumatize fewer students than American PhD programs?
+- Is sparse distributed memory an approximation to maximum entropy reinforcement learning? No answer yet · Last requested 3y What is the core (game theory) of the stable marriage problem? 1 answer · Last requested 4y Why did Nixon taking the US off the gold standard result in stagflation?
+- What is the easiest way to mass-transfer (via USB-C) hundreds of files or entire folders (like DCIM) from one Android smartphone to another smartphone or directly to an external SSD?
+- Does burning MUFA fats for energy produce less ROS per calorie (beta-oxidation) than burning carbs/protein for energy?
+- Have you ever watched a video of someone for an entire day of their life and suddenly felt a sense of deep love for that person?
+- Does blood viscosity increase after a meal? Does it increase especially highly after fatty meals?
+- Why does postprandial hyperglycemia damage the cells more than usual even when given a glucose distribution with the same AUC (area under curve)?
+- When switching to a different room/state, how to make brain waves from previous room/state decay more quickly and not interfere with the experience of the current room/state?
+- Does supplemental aspirin make blood easier to draw because it flows out more quickly?
+- What percent of Thiel Fellows are non-technical/technical?
+- Why do reagents in biology, like 10xG's, cost so much?
+- In a complex organism, can some tissues (e.g., fat, simpler tissues, liver) absorb much more aging damage than other tissues (and act as a buffer against forms of aging damage on the brain?)?
+- Why does mitochondrial ROS scale exponentially with the intermembrane potential difference in the mitochondria?
+- Does N-acetylcysteine increase plasma cysteine levels?
+- Does sulfur amino acid restriction decrease glutathionine levels?
+- Does drinking too much water dilute out the concentration of everything on a blood test?
+- Does TGF-beta/GDF11 affect lymphocyte differentiation?
+- Why are siblings not precisely 50 percent genetically related to each other?
+- What chemical bonds are most easily destroyed by UV?
+- Is the Ethereum blockchain connected/linked with any external database?
+- Do whales believe in karma? 1 answer · Last requested 4y Why does time seem to pass in an instant during anesthesia but not non-REM sleep?
+- How do we guide "growth cones" for axon of a new implanted L1 neuron to project anywhere we want?
+- If you got your genome totally sequenced, would you still need to biobank sperm/eggs in 15 years?
+- Do bodhisattvas often fail to respond to physical or social threats (potentially causing them to die from them as a result)?
+- To what extent is epilepsy a disorder of insufficient neuronal pruning?
+- What is the negentropy of the Dirac delta function?
+- Is polylysine a capable age-inhibitor?
+- Are older cells easier/harder to CRISPR genes into?
+- Is it worse to have too much early base-excision repair enzymes and not enough late base-excision repair enzymes (rather than the other way around)?
+- Why are AGE-inhibitors (like pyridoxamine and aminoguanidine) often full of amino groups?
+- Did the recurse center recurse itself?
+- Are some languages (e.g., German) especially friendly to divergent/expansive/combinatorial/lyapunov thinkers, especially those who combine words combinatorially to produce new words? What about the Slavic languages?
+- Did the multi-ethnic/multi-lingual nature of the Austrian Empire weaken it in its fights against Napoleonic France and Bismarckian Prussia?
+- What is the point of the disulfide bridge in pyritinol?
+- What is the total number of enzymes catalyzed by each of {Zn, Mg, Cu, Fe, Mn, Co, Ni, Ca}?
+- IGF1R activates 3 pathways (PI3K, Akt, and MAPK). Which of the pathways activated is most pro-aging?
+- Why are so many biotech startups focused around a single drug?
+- What is the highest difference between actual age and DNAm age measured?
+- Is the number of people who program compilers or take compilers courses changing over time?
+- Other than the Diamond Age, what are the best books you know for helping one's early deficits in love and security feel met?
+- Why are temperature inversions so common in valleys?
+- Is the drastic 20th-century reduction in mortality reducing the genetic fitness of human population by making low-fitness alleles survive to reproduction?
+- Why are NMDA receptors slower than AMPA receptors?
+- What happens when people who optimize for likeability become managers and realize that they have to make some hard decisions that may decrease it when they start to push people?
+- What's the difference between maturity and strategic genius?
+- What is the association between developing a hunch and mortality/fraility in older people?
+- Do nonprofit 501(c) (3) s have more political infighting than for-profit companies?
+- Is the ideal allocator of human capital the same person as the ideal allocateator of attentional and financial capital?
+- What is more degenerate, high entropy or low entropy?
+- Do scientists often breed lab mice with their parents and siblings?
+- How would most CEOs respond if you had the audacity to point out all of their blind spots to them (some accurate and perceptive, some inaccurate)?
+- What percent of Thiel Fellows grew up believing that they were not as good as other people?
+- What percent of Lake Ontario's water pollution comes from seagulls, ducks, and pigeons?
+- Why is Lambda School struggling?
+- Why does Canada have so many banks?
+- Do East Asians (e.g., Chinese) have a higher level of cleanliness/disgust sensitivity in general?
+- Is there a risk of a space station losing all of its air every time the space station hatch is opened?
+- Is white envy more common among Chinese Americans or Chinese Canadians?
+- Why does global warming reduce the strength of the Atlantic meridional overturning circulation?
+- How would more liberal immigration policies (or open borders) affect the overall population growth of the entire world?
+- Can protacs be targeted towards all damaged amino acids?
+- How would an NLP AI parse the sentence "he knows everyone" when it merely implies a relational/cognitive/comparative property rather than an actual one?
+- Why would some investors not want their investments listed on Crunchbase?
+- How would a NLP AI interpret "this time is different" in a non-trivial non-literal way that distinguishes between qualitative/functional difference and non-qualitative difference?
+- Do seed investors have to do anything new when the companies they enter hit Series A or Series B?
+- What percent of startups that go through Y Combinator fail?
+- Do VCs get their money recouped back when the startup gets acquired?
+- Why would a startup not take VC money?
+- Why should VCs cooperate with other VCs?
+- Can VCs use angel investors as LPs?
+- Is turnaround to profitability (for a VC) shorter for investments in later stage rounds than investments in early-stage rounds?
+- Why do LPs in a VC not want to be publicly known?
+- Do VCs consult LPs before investing in a company?
+- How does a VC check up with the profitability of the companies they invest in?
+- Are multimodal distributions higher-kurtosis?
+- How can you get a drug or gene delivered into a specific neuron type, such as DRD2 neuron or one of 100 different glutamate neurons?
+- Do authoritarian people often delete older social media posts that show them at a more permissive side?
+- Shouldn't SIRT3/SIRT4 be called deacylases rather than deacetylases?
+- Is it harder for drugs or small molecules to pass through the mitochondrial or nuclear membranes than it is for them to passed through the cell membrane or blood brain barrier?
+- How do I raise a child to be a proper contrarian free of Girardian pressure?
+- Who is the densest writer ever?
+- When reversing DNA methylation age, is it easier to reverse inappropriately hypomethylated sites or hypermethylated sites?
+- Why is albumin neurotoxic when it leaks into the brain?
+- In multivariate statistics, how does multi-collinearity between two variables typically affect the sign/magnitude of the regression term of their interaction X1*X2?
+- How would you represent a NAND gate between two variables using multivariate interaction-level statistics?
+- How is memory transferred from the hippocampus to the rest of the cortex? How are hippocampal neurons projected there?
+- Can lipid nanoparticles be used to deliver a drug into any neuronal subtype?
+- What is gradient hacking (in ML)?
+- Are BIC lighters a fire hazard?
+- Do protonophores decouple the membrane potential of neurons?
+- Is radiofrequency ablation of the palate/tongue only effective in a small fraction of sleep apnea patients?
+- Is everyone in the Thiel sphere super authentic, or was that more of a thing 10 years ago?
+- Does the depletion of acetyl-CoA reduce histone acetylation and gene transcription?
+- If the loss of NMNAT2 can lead to Wallerian degeneration, then can a lack of NAD+ lead to it?
+- What amino acids bind with the adenine of DNA?
+- How do you define an interesting/fascinating person in information-theoretic terms?
+- Could a reserve coin be a Bitcoin killer?
+- Does being a grad student under an AI or CS lab at a top university mean that you will get lots of unsolicited hiring emails?
+- Are similar neural circuits involved between mania and addiction?
+- Do people often register burnout as intense impatience with everything?
+- Are VTA/dopamine/addiction neurons involved in mania?
+- Have you noticed that bipolar people and ADHD people are often better at metalearning?
+- Does acarbose work for reducing the glycemic index of fruit?
+- What percent of Thiel fellows get awarded the fellowship have gotten it after numerous people have told them "you highly pattern match to a future Thiel fellow"? (and what percent are false positives/negatives)
+- Out of everyone you know, who is the best at making unusual requests?
+- Do fair-weather friends have higher incomes?
+- Who are some of the Knowledge Society students who became Thiel fellows?
+- Are students at Ivies unusually likely to be "fair weather friends"?
+- Does GPT-3 scrape Quora?
+- Do people with higher body temperatures prefer cold climates?
+- In ML, how does one choose which (and how widely separated) points to gradient-descent on?
+- What is the difference between the number of dolphin brain synapses and human brain synapse?
+- If a small dose of radiation (or toxin/carcinogen) can be hormetic on an organism, then is it more strongly hormetic for younger animals relative to older animals?
+- What percent of people would you say just "gradient descent through life" with no meta-learning in them?
+- Does Quora pump answers into people's feeds again when you edit your answer?
+- If older people can be permanently (emotionally) changed by taking psychedelics, does this mean that their neuroplasticity is potentially high, or that emotional circuits are dependent on a small number of neurons?
+- Can MDMA cause people to become delusional about how much the world loves them?
+- How does the demand for treasury yields affect treasury yield rates?
+- Do treasury bond yields go up when no one wants to buy treasury bonds?
+- How does the federal funds rate affect treasury yields?
+- What factors affect US treasury yields?
+- How has China borrowing US debt affected the treasury yield rates?
+- How much did China inflate the US Treasury yields?
+- Why does inflation increase the treasury yield?
+- Is dexmethylphenidate to methylphenidate what dexedrine is to Adderall?
+- Is Focalin milder on the peripheral nervous system than Concerta?
+- What does "if we just train lookup tables, if you’re doing tabular Q-learning, for example, tabular q-learning doesn’t have as good inductive biases" mean?
+- Why is metalearning so computationally expensive?
+- How do you neuronally measure Weber's law?
+- Does Onlyfans allow infinite hosting?
+- Does Twitter only track profile visits from August 2019 on?
+- What's the easiest way for a US citizen to own Swiss francs?
+- Does Texas spend more energy cooling or heating?
+- Is homelessness more common in areas with warmer winters?
+- Is the rough difference between "intuitive" and "sensing" (on MBTI) how internally vs externally driven you are?
+- Why is IPFS so slow?
+- Why do so many young CS professors from Harvard leave Harvard?
+- Are immigrants higher in neuroticism?
+- Does Twitter have peoplerank?
+- Doesn't using N95/N99 masks make you breathe in microplastics?
+- Has Covid made medical records far easier to get online?
+- Can eating soybean shells give me phytobezoar?
+- Is it possible to get an Android phone to move everything (including settings/logins/etc.) the same way that it's possible to easily move everything across iOS devices?
+- Do you need to have spare cash for a call option to execute?
+- Is Cathie Wood's ARK invest turning into a bubble?
+- If post-mitotic tissue ages more slowly at the genetic/epigenetic level, then does it also age more slowly (or more quickly) at the proteomic level?
+- What information is lost from cultivating cell lines or fibroblasts?
+- How does the cell repair (or replace) damage to cytoskeleton proteins without significantly disrupting the cytoskeleton?
+- Is the coherence (or the cross spectral density) between two signals invariant to the time-lag between the two signals at which the two signal is most correlated?
+- How hard is it to cultivate fibroblasts or other cell tissue from any arbitrary animal (such as Andean condors, kakapo, bowhead whales), or endangered species?
+- Are hydrophobic regions of intermembrane proteins less likely to form protein aggregates than cytosolic proteins?
+- Does amino acid oxidation make the amino acids more hydrophobic, or does it just disrupt the protein to expose hydrophobic sites?
+- Did the US repurpose WW2 factories for domestic use?
+- What is the difference between treasury and TIPS yields?
+- What is the difference between Kubernetes-backed microservice architectures and monoliths?
+- How did Taiwan somehow become more "hip" than Japan, South Korea, or any other Asian country?
+- Can a credit card have two billing addresses?
+- Could the Japanese empire have invaded all of Southeast Asia without having to attack America?
+- How does tonsillectomy affect lymphocyte to neutrophil ratio?
+- Does hypoglossal nerve stimulation mean that I won't be able to try an MRI?
+- Is UW-Madison much weaker relative to other universities in the 2010s because of Scott Walker?
+- Does the lag of 70ms matter when the human reaction speed is longer than 70ms?
+- Are some cells easier to CRISPR into than other cells?
+- Why are spin glasses "frustrated"?
+- Are FPGAs slower than ASICs?
+- Does hassabis still code?
+- How does the cell ensure that genes for proteins in complexes are all transcribed at equal quantities? Does one promoter enable multiple genes?
+- Can a graph neural network be converted into a neural network trained on text-only format (e.g., like SMILES)?
+- Why don't addicts downregulate their addiction-related genes?
+- Are analog computers better than digital computers at storing massive datasets?
+- Are analog computers more compact than digital computers?
+- Do homeschoolers grow up less self-conscious?
+- Why doesn't the WA state have an income tax? 4 answers · Last requested 5y Are the Japanese more likely to use loose leaf tea than Americans?
+- Can cars be powered by fatty acids as gasoline?
+- Can proteins/enzymes work in the ocean outside of the cell?
+- Has Covid increased the number of people who own multiple homes?
+- If I ignore a large Facebook group chat I was part of for a long time and then unignore it, does it delete all the archives of the chat?
+- What is the entropy of poop?
+- Do I risk ingesting microplastics by eating frozen vegetables like Bird's Eye?
+- What percent of startups have female-male co-founder teams?
+- Are Uber Eats portion sizes smaller?
+- Do Tetra Paks leak microplastics into milk/almond milk?
+- What type of plastic is used in creating bags of frozen vegetables?
+- If a total war title gets an update, does that prevent past replays from being playable?
+- What historically led to the situation where we can't order any medication OTC?
+- Is the letter E the useful letter in the eye test for measuring astigmatism?
+- Is there an easy way to search for (and then blue out/replace) all instances of a particular word contained in a video? What software is best for this?
+- How many ways can you configure the electoral college of the US to split between 306-232 electoral votes?
+- When did Google start to offer unlimited cloud photo storage?
+- Is a .dmg image of a disk drive the same as an ISO image of one, if both are imaged via disk drive?
+- What is the best software for carving/patching together MP3 files that have been fragmented from a file system format?
+- How are inflection points related to convexity/concavity?
+- Is the Dell XPS 13 or 15 faster?
+- Is there video editing software that splits frames at the precise MS based on the first and last appearance of a particular image or text?
+- In gradient descent, are the earlier or later layers of a neural network updated first?
+- Do bond prices go up the more often people buy them?
+- What causes partisanship in a particular United States courts of appeals?
+- What is the difference between medium and high quality on Facebook for "download your data"?
+- Why is the difference in engineering impact between American and European universities even higher than that in science impact?
+- Do hydrogen atoms have quantum gates?
+- What portion of the Bloch sphere is occupied by an out-of-phase qubit?
+- How does a Hadamard operator apply on a qutrit?
+- How does one physically model a qutrit?
+- Why are so many matrices in physics Hermitian?
+- How were psychologists in the 1800s (Galton's days) able to accurately measure reaction time? 1 answer · Last requested 5y Do any of the stratum 2 factors of intelligence contribute more to g than other stratum2 factors?
+- What are all the correlations between each of the stratum 2 factors of intelligence?
+- What are the 60 stratum 1 factors of intelligence?
+- Does YouTube count views when played on external sites?
+- Is burnout poor emotional health?
+- Will Canada inevitably become a 21st century superpower?
+- What is Canada's version of NSF/OSTP/DARPA/etc.?
+- Is it safe to store confidential files on Filecoin?
+- What does "The combination of quenched disorder and frustration makes the spin glass a very difficult problem indeed" mean?
+- How are content delivery networks like Fastly and Cloudflare different from standard web hosting?
+- How can metabolic rate be calculated from the breath/CO2?
+- Can you safely mail an external HD across the nation?
+- Why is Intel’s stock stagnant even though its revenues still increase?
+- What happened to Ganogen?
+- Why did solar stocks explode in 2020 and not 2019?
+- Why wasn't Feng Zheng awarded with the Nobel Prize?
+- Does October have the most pleasant weather across the highest number of cities in the world?
+- Are Thiel fellows or the knowledge society people smarter?
+- Do Canadian homes have smaller yards than American homes?
+- Why do so many biotech stocks have negative PE ratios?
+- Do protected puts spike VIX?
+- What is it like to be "all but dissertation"?
+- Why do some PhD students become "all but dissertation"?
+- How did both Quest and LabCorp manage to exert a duopoly over the blood testing market?
+- Is Intrathecal administration painful?
+- Why does fasting make meditation easier?
+- Do mines become wildlife refuges long after being shut down?
+- Can China mandate fake meat in its fight against climate change?
+- Can intense meditation intensify or eliminate dreaming?
+- Was having children more economically profitable for people back when more people were farmers and before the era of mass education?
+- Why does Canada produce so few companies that have valuations as high as American ones?
+- Who were some of the earliest-born people who were known for impressively using computers/Internet?
+- How can I use neurofeedback to reduce central coherence?
+- Does a high demand for treasury bonds lower interest rates?
+- What could replace Quest Diagnostics and LabCorp?
+- Have interest rates historically ever been as low as 0-1%?
+- Why are interest rates in the 2010s so much lower than the 1960s/1970s?
+- What percent of option traders are retail investors?
+- What percent of stock investors during the dotcom crash were retail investors?
+- What does it mean for a stock investment portfolio to be convex?
+- What is the importance of a 3 prime UTR variant?
+- Can protein synthesis inhibitors act as antivirals?
+- Will there be a permanent reduction in business travel post-Covid?
+- How is speaker autosegmentation done when classifying audio transcriptions (e.g., otter.ai)?
+- Are state supreme courts more partisan than the court of appeals?
+- To what extent is the replicability crisis due to scientists not knowing how to properly use statistical packages?
+- Why is list of companies by revenue so different from list of companies by market cap?
+- Why don't probabilities in Predictit sum up to 1?
+- Why is Alaska more populated than the Yukon and Northwest territories?
+- Why is fall the worst season for California wildfires?
+- Is it harder to be a landlord in "blue states"?
+- How can I lend out a Peloton bike for other people to use via a Turo-like platform?
+- Is it mere coincidence that the CEOs of NVIDIA, AMD, and TSMC are all Taiwanese?
+- How many chicks does the average albatross hatch in its lifetime?
+- Are millennials owning fewer homes than older generations in part because there's less space to build new homes, making existing homes more expensive?
+- Why is the dividend yield the highest for poorly performing stocks?
+- Did monetary tightening cause the late 2018 stock market meltdown?
+- Why is price per earnings rather than price per revenue used?
+- Do call options inflate stock prices?
+- Does GPT3 scrape stack exchange?
+- What is the extent to which market crashes are caused by people being forced to liquidate positions on margin?
+- Why has the FTSE100 index stagnated?
+- How can I get OBS Studio to record a video in codec to be able to use frame-only output to avoid constant bits/frame file size enlargement?
+
+## Historical favorite-board provenance
+
+All 77 recovered source posts are represented by 76 unique question titles in the list above. Posts 38 and 67 are exact duplicates with both source links retained. The [public merged archive](https://thealexkchen.github.io/quora-question-corpus.html) includes all 1,183 records; [merged structured JSON](https://thealexkchen.github.io/quora-question-corpus-merged.json) preserves source identity, original-feed metadata and all available board links. The original feed did not supply individual question-thread URLs; its exact text and stable row anchors are available from the archive.
+
+| Board post | Question card | Original source | Question thread, when available |
+|---|---|---|---|
+| 1 | [board-1](https://thealexkchen.github.io/quora-question-corpus.html#board-1) | [Board post 1](https://lqvtzlcjxaqacyho.quora.com/Post-1) | Not recorded |
+| 2 | [board-2](https://thealexkchen.github.io/quora-question-corpus.html#board-2) | [Board post 2](https://lqvtzlcjxaqacyho.quora.com/Post-2) | Not recorded |
+| 3 | [board-3](https://thealexkchen.github.io/quora-question-corpus.html#board-3) | [Board post 3](https://lqvtzlcjxaqacyho.quora.com/Post-3) | Not recorded |
+| 4 | [board-4](https://thealexkchen.github.io/quora-question-corpus.html#board-4) | [Board post 4](https://lqvtzlcjxaqacyho.quora.com/Post-4) | Not recorded |
+| 5 | [board-5](https://thealexkchen.github.io/quora-question-corpus.html#board-5) | [Board post 5](https://lqvtzlcjxaqacyho.quora.com/Post-5) | Not recorded |
+| 6 | [board-6](https://thealexkchen.github.io/quora-question-corpus.html#board-6) | [Board post 6](https://lqvtzlcjxaqacyho.quora.com/Post-6) | Not recorded |
+| 7 | [board-7](https://thealexkchen.github.io/quora-question-corpus.html#board-7) | [Board post 7](https://lqvtzlcjxaqacyho.quora.com/Post-7) | Not recorded |
+| 8 | [board-8](https://thealexkchen.github.io/quora-question-corpus.html#board-8) | [Board post 8](https://lqvtzlcjxaqacyho.quora.com/Post-8) | Not recorded |
+| 9 | [board-9](https://thealexkchen.github.io/quora-question-corpus.html#board-9) | [Board post 9](https://lqvtzlcjxaqacyho.quora.com/Post-9) | Not recorded |
+| 10 | [board-10](https://thealexkchen.github.io/quora-question-corpus.html#board-10) | [Board post 10](https://lqvtzlcjxaqacyho.quora.com/Post-10) | Not recorded |
+| 11 | [board-11](https://thealexkchen.github.io/quora-question-corpus.html#board-11) | [Board post 11](https://lqvtzlcjxaqacyho.quora.com/Post-11) | Not recorded |
+| 12 | [board-12](https://thealexkchen.github.io/quora-question-corpus.html#board-12) | [Board post 12](https://lqvtzlcjxaqacyho.quora.com/Post-12) | Not recorded |
+| 13 | [board-13](https://thealexkchen.github.io/quora-question-corpus.html#board-13) | [Board post 13](https://lqvtzlcjxaqacyho.quora.com/Post-13) | Not recorded |
+| 14 | [board-14](https://thealexkchen.github.io/quora-question-corpus.html#board-14) | [Board post 14](https://lqvtzlcjxaqacyho.quora.com/Post-14) | Not recorded |
+| 15 | [board-15](https://thealexkchen.github.io/quora-question-corpus.html#board-15) | [Board post 15](https://lqvtzlcjxaqacyho.quora.com/Post-15) | Not recorded |
+| 16 | [board-16](https://thealexkchen.github.io/quora-question-corpus.html#board-16) | [Board post 16](https://lqvtzlcjxaqacyho.quora.com/Post-16) | Not recorded |
+| 17 | [board-17](https://thealexkchen.github.io/quora-question-corpus.html#board-17) | [Board post 17](https://lqvtzlcjxaqacyho.quora.com/Post-17) | Not recorded |
+| 18 | [board-18](https://thealexkchen.github.io/quora-question-corpus.html#board-18) | [Board post 18](https://lqvtzlcjxaqacyho.quora.com/Post-18) | Not recorded |
+| 19 | [board-19](https://thealexkchen.github.io/quora-question-corpus.html#board-19) | [Board post 19](https://lqvtzlcjxaqacyho.quora.com/Post-19) | Not recorded |
+| 20 | [board-20](https://thealexkchen.github.io/quora-question-corpus.html#board-20) | [Board post 20](https://lqvtzlcjxaqacyho.quora.com/Post-20) | Not recorded |
+| 21 | [board-21](https://thealexkchen.github.io/quora-question-corpus.html#board-21) | [Board post 21](https://lqvtzlcjxaqacyho.quora.com/Post-21) | Not recorded |
+| 22 | [board-22](https://thealexkchen.github.io/quora-question-corpus.html#board-22) | [Board post 22](https://lqvtzlcjxaqacyho.quora.com/Post-22) | Not recorded |
+| 23 | [board-23](https://thealexkchen.github.io/quora-question-corpus.html#board-23) | [Board post 23](https://lqvtzlcjxaqacyho.quora.com/Post-23) | Not recorded |
+| 24 | [board-24](https://thealexkchen.github.io/quora-question-corpus.html#board-24) | [Board post 24](https://lqvtzlcjxaqacyho.quora.com/Post-24) | Not recorded |
+| 25 | [board-25](https://thealexkchen.github.io/quora-question-corpus.html#board-25) | [Board post 25](https://lqvtzlcjxaqacyho.quora.com/Post-25) | Not recorded |
+| 26 | [board-26](https://thealexkchen.github.io/quora-question-corpus.html#board-26) | [Board post 26](https://lqvtzlcjxaqacyho.quora.com/Post-26) | Not recorded |
+| 27 | [board-27](https://thealexkchen.github.io/quora-question-corpus.html#board-27) | [Board post 27](https://lqvtzlcjxaqacyho.quora.com/Post-27) | Not recorded |
+| 28 | [board-28](https://thealexkchen.github.io/quora-question-corpus.html#board-28) | [Board post 28](https://lqvtzlcjxaqacyho.quora.com/Post-28) | Not recorded |
+| 29 | [board-29](https://thealexkchen.github.io/quora-question-corpus.html#board-29) | [Board post 29](https://lqvtzlcjxaqacyho.quora.com/Post-29) | Not recorded |
+| 30 | [board-30](https://thealexkchen.github.io/quora-question-corpus.html#board-30) | [Board post 30](https://lqvtzlcjxaqacyho.quora.com/Post-30) | Not recorded |
+| 31 | [board-31](https://thealexkchen.github.io/quora-question-corpus.html#board-31) | [Board post 31](https://lqvtzlcjxaqacyho.quora.com/Post-31) | Not recorded |
+| 32 | [board-32](https://thealexkchen.github.io/quora-question-corpus.html#board-32) | [Board post 32](https://lqvtzlcjxaqacyho.quora.com/Post-32) | Not recorded |
+| 33 | [board-33](https://thealexkchen.github.io/quora-question-corpus.html#board-33) | [Board post 33](https://lqvtzlcjxaqacyho.quora.com/Post-33) | Not recorded |
+| 34 | [board-34](https://thealexkchen.github.io/quora-question-corpus.html#board-34) | [Board post 34](https://lqvtzlcjxaqacyho.quora.com/Post-34) | Not recorded |
+| 35 | [board-35](https://thealexkchen.github.io/quora-question-corpus.html#board-35) | [Board post 35](https://lqvtzlcjxaqacyho.quora.com/Post-35) | Not recorded |
+| 36 | [board-36](https://thealexkchen.github.io/quora-question-corpus.html#board-36) | [Board post 36](https://lqvtzlcjxaqacyho.quora.com/Post-36) | Not recorded |
+| 37 | [board-37](https://thealexkchen.github.io/quora-question-corpus.html#board-37) | [Board post 37](https://lqvtzlcjxaqacyho.quora.com/Post-37) | Not recorded |
+| 38 | [board-38](https://thealexkchen.github.io/quora-question-corpus.html#board-38) | [Board post 38](https://lqvtzlcjxaqacyho.quora.com/Post-38) | Not recorded |
+| 67 | [board-38](https://thealexkchen.github.io/quora-question-corpus.html#board-38) | [Board post 67](https://lqvtzlcjxaqacyho.quora.com/Post-67) | Not recorded |
+| 39 | [board-39](https://thealexkchen.github.io/quora-question-corpus.html#board-39) | [Board post 39](https://lqvtzlcjxaqacyho.quora.com/Post-39) | Not recorded |
+| 40 | [board-40](https://thealexkchen.github.io/quora-question-corpus.html#board-40) | [Board post 40](https://lqvtzlcjxaqacyho.quora.com/Post-40) | Not recorded |
+| 41 | [board-41](https://thealexkchen.github.io/quora-question-corpus.html#board-41) | [Board post 41](https://lqvtzlcjxaqacyho.quora.com/Post-41) | Not recorded |
+| 42 | [board-42](https://thealexkchen.github.io/quora-question-corpus.html#board-42) | [Board post 42](https://lqvtzlcjxaqacyho.quora.com/Post-42) | Not recorded |
+| 43 | [board-43](https://thealexkchen.github.io/quora-question-corpus.html#board-43) | [Board post 43](https://lqvtzlcjxaqacyho.quora.com/Post-43) | Not recorded |
+| 44 | [board-44](https://thealexkchen.github.io/quora-question-corpus.html#board-44) | [Board post 44](https://lqvtzlcjxaqacyho.quora.com/Post-44) | Not recorded |
+| 45 | [board-45](https://thealexkchen.github.io/quora-question-corpus.html#board-45) | [Board post 45](https://lqvtzlcjxaqacyho.quora.com/Post-45) | Not recorded |
+| 46 | [board-46](https://thealexkchen.github.io/quora-question-corpus.html#board-46) | [Board post 46](https://lqvtzlcjxaqacyho.quora.com/Post-46) | Not recorded |
+| 47 | [board-47](https://thealexkchen.github.io/quora-question-corpus.html#board-47) | [Board post 47](https://lqvtzlcjxaqacyho.quora.com/Post-47) | Not recorded |
+| 48 | [board-48](https://thealexkchen.github.io/quora-question-corpus.html#board-48) | [Board post 48](https://lqvtzlcjxaqacyho.quora.com/Post-48) | Not recorded |
+| 49 | [board-49](https://thealexkchen.github.io/quora-question-corpus.html#board-49) | [Board post 49](https://lqvtzlcjxaqacyho.quora.com/Post-49) | Not recorded |
+| 50 | [board-50](https://thealexkchen.github.io/quora-question-corpus.html#board-50) | [Board post 50](https://lqvtzlcjxaqacyho.quora.com/Post-50) | Not recorded |
+| 51 | [board-51](https://thealexkchen.github.io/quora-question-corpus.html#board-51) | [Board post 51](https://lqvtzlcjxaqacyho.quora.com/Post-51) | Not recorded |
+| 52 | [board-52](https://thealexkchen.github.io/quora-question-corpus.html#board-52) | [Board post 52](https://lqvtzlcjxaqacyho.quora.com/Post-52) | Not recorded |
+| 53 | [board-53](https://thealexkchen.github.io/quora-question-corpus.html#board-53) | [Board post 53](https://lqvtzlcjxaqacyho.quora.com/Post-53) | Not recorded |
+| 54 | [board-54](https://thealexkchen.github.io/quora-question-corpus.html#board-54) | [Board post 54](https://lqvtzlcjxaqacyho.quora.com/Post-54) | Not recorded |
+| 55 | [board-55](https://thealexkchen.github.io/quora-question-corpus.html#board-55) | [Board post 55](https://lqvtzlcjxaqacyho.quora.com/Post-55) | Not recorded |
+| 56 | [board-56](https://thealexkchen.github.io/quora-question-corpus.html#board-56) | [Board post 56](https://lqvtzlcjxaqacyho.quora.com/Post-56) | Not recorded |
+| 57 | [board-57](https://thealexkchen.github.io/quora-question-corpus.html#board-57) | [Board post 57](https://lqvtzlcjxaqacyho.quora.com/Post-57) | Not recorded |
+| 58 | [board-58](https://thealexkchen.github.io/quora-question-corpus.html#board-58) | [Board post 58](https://lqvtzlcjxaqacyho.quora.com/Post-58) | Not recorded |
+| 59 | [board-59](https://thealexkchen.github.io/quora-question-corpus.html#board-59) | [Board post 59](https://lqvtzlcjxaqacyho.quora.com/Post-59) | Not recorded |
+| 60 | [board-60](https://thealexkchen.github.io/quora-question-corpus.html#board-60) | [Board post 60](https://lqvtzlcjxaqacyho.quora.com/Post-60) | Not recorded |
+| 61 | [board-61](https://thealexkchen.github.io/quora-question-corpus.html#board-61) | [Board post 61](https://lqvtzlcjxaqacyho.quora.com/Post-61) | Not recorded |
+| 62 | [board-62](https://thealexkchen.github.io/quora-question-corpus.html#board-62) | [Board post 62](https://lqvtzlcjxaqacyho.quora.com/Post-62) | Not recorded |
+| 63 | [board-63](https://thealexkchen.github.io/quora-question-corpus.html#board-63) | [Board post 63](https://lqvtzlcjxaqacyho.quora.com/Post-63) | Not recorded |
+| 64 | [board-64](https://thealexkchen.github.io/quora-question-corpus.html#board-64) | [Board post 64](https://lqvtzlcjxaqacyho.quora.com/Post-64) | Not recorded |
+| 65 | [board-65](https://thealexkchen.github.io/quora-question-corpus.html#board-65) | [Board post 65](https://lqvtzlcjxaqacyho.quora.com/Post-65) | Not recorded |
+| 66 | [board-66](https://thealexkchen.github.io/quora-question-corpus.html#board-66) | [Board post 66](https://lqvtzlcjxaqacyho.quora.com/Post-66) | Not recorded |
+| 68 | [board-68](https://thealexkchen.github.io/quora-question-corpus.html#board-68) | [Board post 68](https://lqvtzlcjxaqacyho.quora.com/Post-68) | [Question thread](https://www.quora.com/Does-the-spatial-intelligence-required-to-understand-protein-folding-structural-biology-force-people-to-make-hand-waving-arguments-other-biologists) |
+| 69 | [board-69](https://thealexkchen.github.io/quora-question-corpus.html#board-69) | [Board post 69](https://lqvtzlcjxaqacyho.quora.com/Post-69) | Not recorded |
+| 70 | [board-70](https://thealexkchen.github.io/quora-question-corpus.html#board-70) | [Board post 70](https://lqvtzlcjxaqacyho.quora.com/Post-70) | [Question thread](https://www.quora.com/What-percent-of-methylphenidate-tolerance-is-due-to-reduction-of-postsynaptic-dopamine-receptors-and-what-percent-is-to-upregulation-of-dopamine-transporters) |
+| 71 | [board-71](https://thealexkchen.github.io/quora-question-corpus.html#board-71) | [Board post 71](https://lqvtzlcjxaqacyho.quora.com/Post-71) | Not recorded |
+| 72 | [board-72](https://thealexkchen.github.io/quora-question-corpus.html#board-72) | [Board post 72](https://lqvtzlcjxaqacyho.quora.com/Post-72) | [Question thread](https://www.quora.com/Is-there-a-relationship-between-invertibility-and-diagonalizability-of-a-matrix-even-on-a-percentage-basis-rather-than-necessary-sufficient-one) |
+| 73 | [board-73](https://thealexkchen.github.io/quora-question-corpus.html#board-73) | [Board post 73](https://lqvtzlcjxaqacyho.quora.com/Post-73) | Not recorded |
+| 74 | [board-74](https://thealexkchen.github.io/quora-question-corpus.html#board-74) | [Board post 74](https://lqvtzlcjxaqacyho.quora.com/Post-74) | [Question thread](https://www.quora.com/Are-superforecasters-unusually-good-at-the-intuitive-physics-of-motion-prediction-eg-in-being-able-to-predict-the-motion-of-a-car-or-basketball) |
+| 75 | [board-75](https://thealexkchen.github.io/quora-question-corpus.html#board-75) | [Board post 75](https://lqvtzlcjxaqacyho.quora.com/Post-75) | [Question thread](https://www.quora.com/Are-the-academic-papers-that-immediately-precede-the-appointment-of-new-assistant-professors-more-worth-reading-than-the-average-academic-paper) |
+| 77 | [board-77](https://thealexkchen.github.io/quora-question-corpus.html#board-77) | [Board post 77](https://lqvtzlcjxaqacyho.quora.com/Post-77) | [Question thread](https://www.quora.com/unanswered/Should-effective-altruists-utilitarians-Thiel-take-active-measures-to-prevent-the-bitcoin-bubble-from-popping-because-it-would-reduce-emotional-damage-and-all-its-other-externalities-character-building-be-damned) |
+| 78 | [board-78](https://thealexkchen.github.io/quora-question-corpus.html#board-78) | [Board post 78](https://lqvtzlcjxaqacyho.quora.com/Post-78) | Not recorded |
