@@ -33,6 +33,8 @@ names=['active zone','membrane','mitochondria','cytosol','BDNF/Rab3','Chromo/Rab
 alloc_by_uid={r[2]:(i,r) for i,r in enumerate(alloc,1) if i>1 and isinstance(r[2],str) and r[2]!='#DIV/0!'}
 sha=lambda path:hashlib.sha256((base/path).read_bytes()).hexdigest()
 key=lambda n:re.sub('[^a-z0-9]','',str(n).lower())
+ZONE_PLACED=(0,1,3) # active zone, membrane, cytosol
+PLACEMENT_BASIS='The authors set the shares of membrane, cytosol and each organelle by hand, from literature and localization. Membrane and cytosol copies are then spread over the spine by measured STED zone abundance; organelle and vesicle copies go to that compartment. Cytosol here means everything outside membranes and organelles, the PSD included.'
 meta=[]
 for i,(r,a) in enumerate(zip(j['inventory'],source4[1:109]),2):
  assert r[0].strip()==str(a[0]).strip()
@@ -49,13 +51,21 @@ for i,(r,a) in enumerate(zip(j['inventory'],source4[1:109]),2):
  elif i<72:ma['originalSynapticIssue']='Publisher supplement stores fraction; source workbook reports percent.'
  if r[0]=='IGF1R':ma['abundanceQuality']='Negative whole-cell copy and SEM and negative related estimates in source; physical abundance invalid. Keep raw for audit only.'
  if uid in alloc_by_uid:
-  ai,ar=alloc_by_uid[uid]; raw=[float(x or 0) for x in ar[18:29]];den=sum(raw);ma['allocation']={'sourceRow':ai,'raw':raw,'rawSum':den,'normalizedPercent':[round(x/den*100,8)for x in raw] if den else None,'basis':'Manual organelle/compartment allocation from literature and localization, not measured STED zone abundance.'}
+  ai,ar=alloc_by_uid[uid]; raw=[float(x or 0) for x in ar[18:29]];den=sum(raw);ma['allocation']={'sourceRow':ai,'raw':raw,'rawSum':den,'normalizedPercent':[round(x/den*100,8)for x in raw] if den else None,'basis':PLACEMENT_BASIS}
+  # Membrane and cytosol copies follow the measured STED zones; every organelle or vesicle share is a literature assignment.
+  # The authors' code folds active-zone and PSD proteins into 'cytosol' (for_lego_model_stubby_use_play.m).
+  norm=ma['allocation']['normalizedPercent']
+  if norm:
+   zone=round(sum(norm[z] for z in ZONE_PLACED),6);ma['allocation']['placedBySTEDZonesPercent']=zone;ma['allocation']['placedByLiteraturePercent']=round(100-zone,6)
   if den!=100:ma['allocation']['warning']='Source weights do not sum to 100; normalized for visualization, raw retained.'
  else:ma['allocation']=None
  # Source percentage uncertainty is same as percentage value, not credible. Approximate SEM numerator / fixed total from exact columns, not independent denominator.
  if isinstance(c[52],(int,float)) and isinstance(c[24],(int,float)) and c[24]>0 and isinstance(c[49],(int,float)):
   ma['stubbyPSDPercent']={'sourceMean':c[52],'sourceSEM':c[53],'fixedDenominatorSEM_pp':100*c[49]/c[24],'formula':'100 × exact stubby PSD copy SEM ÷ exact stubby total copies; denominator treated fixed; covariance unavailable; not a validated ratio SEM.'}
  else:ma['stubbyPSDPercent']=None
+ # Supplementary Table 2 rounds molarity to 0.1 µM, too coarse for ratios. Keep the workbook's unrounded central values for detected rows.
+ exact=[c[22],c[24],c[37],c[39]]
+ if all(isinstance(v,(int,float)) and v>0 for v in exact):ma['unrounded']={'copies':exact[:2],'molarityUM':[exact[2]*1e6,exact[3]*1e6],'source':'copy workbook columns W, Y, AL, AN'}
  meta.append(ma)
 assert len(meta)==108
 # Exact UID-specific fit names, preserve original alias, source name ordering duplicate Na/NF.
@@ -80,7 +90,7 @@ voxelNm=[11*3.067,11*3.067,70];v=np.prod(voxelNm)/1e9
 vols={}
 for nm,fn,wv,er in [('Mushroom','Mushroom_scores.mat',.13075,.0104),('Stubby','Flat_scores.mat',.1757,.0065)]:
  from scipy.io import loadmat
- z=loadmat(base/'scripts'/fn)['CopyMap']; count=int(np.count_nonzero(z));vols[nm]={'occupiedVoxels':count,'occupiedVolumeUm3':count*v,'referenceVolumeUm3':wv,'candidateERvolumeUm3':None, 'candidateERwarning':'Actual organelle label mask not deposited. Review suggested approximate 0.0104/0.0065 µm³, but this audit cannot establish these values from the available masks.'}
+ z=loadmat(base/'scripts'/fn)['CopyMap']; count=int(np.count_nonzero(z));vols[nm]={'occupiedVoxels':count,'occupiedVolumeUm3':count*v,'referenceVolumeUm3':wv,'candidateERvolumeUm3':None, 'candidateERwarning':'Calreticulin is placed 100% in the ER by the allocation workbook, so its occupied voxels (130 mushroom, 81 stubby; 0.0104/0.0065 µm³) are the ER of the model. They are not a measured ER volume, and the organelle label mask itself is not deposited.'}
 j['geometrySource']={'voxelNm':voxelNm,'voxelVolumeUm3':v,'volumes':vols,'paperApproximateVoxelNm':[50,50,50], 'notes':'Author code bins 11×11 EM pixels (3.067 nm) and retains approximately 70-nm serial thickness. Paper Methods gives approximate ~50 nm cubed. Model support is CopyMap>0, not exact EM mask.'}
 j['calciumAudit']={'reportedERvolumeUm3':[1.088,1.139],'reportedCalreticulinMolarityUM':[2.26,4.56],'reportedBindingCapacityUM':[56.5,114],'referenceSpineVolumeUm3':[.13075,.1757],'status':'Invalid volume for within-spine ER in both author workbooks; suppress derived conclusion pending clarification. The reported ER volume is larger than entire spine. No verified deposited 3D ER mask; model occupancy is not an independent ER volume measurement.'}
 # Provenance for original report inputs, including source raw data hashes.
@@ -103,6 +113,8 @@ for n,name in [('Mushroom','mushroom_zones_plus_background.tif'),('Stubby','flat
 (base/'spine-data.corrected.json').write_text(json.dumps(j,separators=(',',':')))
 print('counts',len(meta),sum(m['allocation']!=None for m in meta),len(j['fits']),vols)
 print('fit median',np.median([v['n'] for v in j['fits']],axis=0))
+# Published R² divides by n·variance instead of (n−1)·variance; coupling.py explains and applies the same correction.
+r2c=lambda r,n:max(0,1-(1-r)*n/(n-1))
 for t in (0,1):
- print('fit Bonferroni',t,sum(fdist.sf(f['r2'][t]*(f['n'][t]-2)/(1-f['r2'][t]),1,f['n'][t]-2)<.05/110 for f in j['fits'] if f['r2'][t]<1))
+ print('fit Bonferroni',t,sum(fdist.sf(r2c(f['r2'][t],f['n'][t])*(f['n'][t]-2)/(1-r2c(f['r2'][t],f['n'][t])),1,f['n'][t]-2)<.05/110 for f in j['fits'] if f['r2'][t]<1))
 print('PSD95',next(r for r in meta if r['name']=='PSD95'))
