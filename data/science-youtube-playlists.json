@@ -49,131 +49,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
-      "title": "CCN 2026",
-      "category": "Neuroscience & cognition",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
-      "owner": "Cognitive Computational Neuroscience",
-      "description": "Recordings from the Cognitive Computational Neuroscience meeting in New York, 3–6 August 2026; see the conference program at 2026.ccneuro.org.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 24,
-      "updated": "Aug 12, 2026",
-      "examples": [
-        "CCN 2026 | Opening",
-        "CCN 2026 | K&T Keynotes",
-        "CCN 2026 | Tutorial: Adaptive, degenerate, and yet comparable?",
-        "CCN 2026 | Decision-Making & Cognitive Control (CT)",
-        "CCN 2026 | Back2NY Event"
-      ],
-      "creator_url": "https://www.youtube.com/@cogcompneuro"
-    },
-    {
-      "id": "PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
-      "title": "Introduction to M/EEG",
-      "category": "Neuroscience & cognition",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
-      "owner": "Lioba Berndt",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 10,
-      "updated": "Dec 9, 2026",
-      "examples": [
-        "Session 10: Parametric Empirical Bayes",
-        "Session 9: Hands-on Dynamic Causal Modelling",
-        "Session 8: Introduction to Neural Mass Models",
-        "Session 7: Hands-on Source Modelling (II)",
-        "Session6:  Source Reconstruction I"
-      ],
-      "creator_url": "https://www.youtube.com/@LiobaBerndt"
-    },
-    {
-      "id": "PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
-      "title": "CNS5 - Variability of spikes trains",
-      "category": "Neuroscience & cognition",
-      "source": "Earlier saved video links",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
-      "owner": "Gerstner Lab",
-      "description": "Gerstner Lab examines the apparent noise of neural data, possible sources of spike-train variability, and models used to describe it. The topic corresponds to Chapter 7 of Neuronal Dynamics.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 8,
-      "updated": "May 25, 2024",
-      "examples": [
-        "CNS5.1 - Variability of Spike Trains",
-        "CNS5.2 - Sources of Variability?",
-        "CNS5.3A - Three Definitions of Rate Code",
-        "CNS5.3B - Poisson Model",
-        "CNS5.4A - Stochastic Spike Arrival"
-      ],
-      "creator_url": "https://www.youtube.com/@gerstnerlab"
-    },
-    {
-      "id": "PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
-      "title": "Rethinking Computational Approaches to the Mind",
-      "category": "Neuroscience & cognition",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
-      "owner": "Rethinking Computational Approaches to the Mind",
-      "description": "Recorded presentations from the online symposium on fundamental questions and future directions in computational approaches to cognition, 21 October 2022.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 7,
-      "updated": "Oct 31, 2022",
-      "examples": [
-        "Joseph Lizier: Enabling tools to model information processing in brain",
-        "Romain Brette: Computation in the brain",
-        "Gaël Varoquaux: Model predictions advance science more than modelling ingredients",
-        "Konrad Kording: Causality, computation and learning in the study of the mind",
-        "Jessica Flack: Coarse-graining + collective computation + hourglass emergence + channel switching"
-      ],
-      "creator_url": "https://www.youtube.com/@rethinkingcomputationalapp3901"
-    },
-    {
-      "id": "PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
-      "title": "FENS-SfN Summer School 2018 on Neural stem cells, brain organoids and brain repair",
-      "category": "Neuroscience & cognition",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
-      "owner": "FENS",
-      "description": "FENS educational recordings from the FENS–SfN school in Bertinoro, Italy, 3–9 June 2018, including selected lectures and an interview with the organizers.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 7,
-      "updated": "May 28, 2019",
-      "examples": [
-        "Introduction to the FENS-SfN Summer School 2018 on Neural stem cells, brain organoids & brain repair",
-        "Madeline A. Lancaster on Modeling human brain development in cerebral organoids",
-        "Lorenz Studer on Building & repairing human nervous system using pluripotent cell-derived lineages",
-        "Barbara Treutlein on Reconstructing human neurogenesis using single-cell transcriptomics",
-        "Juergen A. Knoblich on Cerebral organoids - modelling human brain development and tumorigenesis"
-      ],
-      "creator_url": "https://www.youtube.com/@FENSForum"
-    },
-    {
       "id": "PLS0Z3q_IH63Idmyli_7KIhYNuZohM_SN1",
       "title": "BCIs",
       "category": "Neuroscience & cognition",
@@ -432,31 +307,6 @@
         "The Scientist"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
-      "title": "Biochemistry",
-      "category": "Cell & molecular biology",
-      "source": "Earlier saved video links",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
-      "owner": "Elliot Nicholson",
-      "description": "Standalone molecular biology and biochemistry tutorials, with particular attention to receptors, signaling within cells and drug-target relevance. Most assume introductory organic chemistry and cell biology.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 513,
-      "updated": "Dec 6, 2022",
-      "examples": [
-        "Types of Receptors Part 1",
-        "Types of Receptors Part 2",
-        "G Protein Coupled Receptors Part 1",
-        "G Protein Coupled Receptors Part 2",
-        "G Protein Coupled Receptors Part 3"
-      ],
-      "creator_url": "https://www.youtube.com/@elliotnicholson5117"
     },
     {
       "id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
@@ -839,81 +689,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
-      "title": "Mechanobiology beginner",
-      "category": "Cell & molecular biology",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
-      "owner": "Jung-Hwan Lee (ITREN Professor)",
-      "description": "An introductory mechanobiology collection.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 23,
-      "updated": "Dec 12, 2021",
-      "examples": [
-        "생체재료학개론8주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독1)",
-        "생체재료학개론9주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독2)",
-        "생체재료학개론11주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독1)",
-        "생체재료학개론12주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독2)",
-        "재료과학과물성강의9주차_단국대_치과대학_치의예과2학년_이정환환"
-      ],
-      "creator_url": "https://www.youtube.com/@JungHwan1ee"
-    },
-    {
-      "id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
-      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
-      "category": "Cell & molecular biology",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
-      "owner": "MIT OpenCourseWare",
-      "description": "MIT’s OpenCourseWare introduction to computational biology, covering analysis of DNA, RNA and protein sequence and structure as well as biological systems; taught by Christopher Burge, David Gifford and Ernest Fraenkel. The complete course and CC BY-NC-SA license are linked at OCW.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 22,
-      "updated": "Jan 20, 2015",
-      "examples": [
-        "1. Introduction to Computational and Systems Biology",
-        "2. Local Alignment (BLAST) and Statistics",
-        "3. Global Alignment of Protein Sequences (NW, SW, PAM, BLOSUM)",
-        "4. Comparative Genomic Analysis of Gene Regulation",
-        "5. Library Complexity and Short Read Alignment (Mapping)"
-      ],
-      "creator_url": "https://www.youtube.com/@mitocw"
-    },
-    {
-      "id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
-      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
-      "category": "Cell & molecular biology",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
-      "owner": "Manolis Kellis",
-      "description": "Lecture recordings from the Fall 2018 computational biology course. The creator’s description also points to its Fall 2019 successor.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 26,
-      "updated": "Dec 6, 2019",
-      "examples": [
-        "MIT CompBio Lecture 01 - Introduction",
-        "MIT CompBio Lecture 02 - DynamicProgramming (Part1)",
-        "MIT CompBio Lecture 02 - DynamicProgramming (Part2)",
-        "MIT CompBio Lecture 03 - Database Search",
-        "MIT CompBio Lecture 04 - HMMs I"
-      ],
-      "creator_url": "https://www.youtube.com/@ManolisKellis1"
-    },
-    {
       "id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
       "title": "Mitochondria",
       "category": "Cell & molecular biology",
@@ -937,31 +712,6 @@
         "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
-      "title": "Models, Inference and Algorithms Meeting",
-      "category": "Cell & molecular biology",
-      "source": "Earlier saved video links",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
-      "owner": "Broad Institute",
-      "description": "The Broad Institute’s MIA seminars explore shared methods across biology, mathematics, statistics, ML and computing. The series combines primers and talks with discussion, emphasizing broadly applicable methods and questions.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 233,
-      "updated": "Dec 8, 2026",
-      "examples": [
-        "MIA: Mingxuan Zhang, Cellular Perturbations to Multiscale Causal Inference; primer by Elham Azizi",
-        "MIA: Yakir Reshef, Case-Control Analysis of Spatial Molecular Data; primer by Rajshikhar Gupta",
-        "MIA: Emma Dann, Interpreting Genetic Variation with Perturb-Seq; primer by Jeff Spence",
-        "MIA: Bo Wang, How to build a virtual cell; primer by Ci Chu",
-        "MIA: Samantha Petti, Genotype-Phenotype Maps; primer by Carlos Marti Gomez Aldaravi"
-      ],
-      "creator_url": "https://www.youtube.com/@broadinstitute"
     },
     {
       "id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
@@ -1062,31 +812,6 @@
         "RSC CICAG Open Source Tools for Chemistry Workshops:- ChimeraX"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLImjfwuJZC7U",
-      "title": "SCP2026 | The 9th single-cell proteomics conference",
-      "category": "Cell & molecular biology",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
-      "owner": "Nikolai Slavov",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 8,
-      "updated": "Sep 26, 2026",
-      "examples": [
-        "Single-cell proteomics reveals cell-type-specific functional coordination in PBMCs | Luke Khoury",
-        "Single-cell proteomics panel discussion: Ophir Shalem, Manu Leonetti, Nikolai Slavov l SCP2026",
-        "Automated acoustic levitation system for single-cell processing |  Prof. Yu (Tom) Gao | SCP2026",
-        "In situ Single-Molecule Proteomics: Expansion Microscopy & Edman Degradation | Sara Tavana | SCP2026",
-        "Integrating single-cell transcriptomics, histone PTM profiling, and proteomics | Ronnie Cutler"
-      ],
-      "creator_url": "https://www.youtube.com/@NikolaiSlavovResearch"
     },
     {
       "id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
@@ -1530,31 +1255,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
-      "title": "Foundations of Topological Data Analysis",
-      "category": "Physics, mathematics & systems",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
-      "owner": "Prof Ghrist Math",
-      "description": "Robert Ghrist and Vidit Nanda present animated introductions to algebraic topology for data analysis, aimed at mathematically trained students and researchers.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 8,
-      "updated": "Sep 2, 2023",
-      "examples": [
-        "FTDA : Teaser trailer",
-        "FTDA : INTRO to TOPOLOGICAL DATA ANALYSIS",
-        "FTDA 1.1 : COMPLEXES : Combinatorics",
-        "FTDA 1.2 : COMPLEXES : Subcomplexes",
-        "FTDA 1.3 : COMPLEXES : Realization"
-      ],
-      "creator_url": "https://www.youtube.com/@prof-g"
-    },
-    {
       "id": "PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
       "title": "fractals",
       "category": "Physics, mathematics & systems",
@@ -1667,31 +1367,6 @@
         "What's a Tensor?"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
-      "title": "MIT 2.57 Nano-to-Micro Transport Processes, Spring 2012",
-      "category": "Physics, mathematics & systems",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
-      "owner": "Ali Mzzi",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 25,
-      "updated": "Mar 4, 2013",
-      "examples": [
-        "1. Intro to Nanotechnology, Nanoscale Transport Phenomena",
-        "2. Characteristic Time and Length, Simple Kinetic Theory",
-        "3. Schrödinger Equation and Material Waves",
-        "4. Solutions to Schrödinger Equation, Energy Quantization",
-        "5. Electronic Levels in One-Dimensional Lattice Chain"
-      ],
-      "creator_url": "https://www.youtube.com/@jjg5460"
     },
     {
       "id": "PLS0Z3q_IH63L9oFokZBT2dpk3WPGXPqH8",
@@ -1819,31 +1494,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
-      "title": "Tensor Calculus",
-      "category": "Physics, mathematics & systems",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
-      "owner": "eigenchris",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 29,
-      "updated": "Jul 4, 2020",
-      "examples": [
-        "Tensor Calculus 0: Introduction",
-        "Tensor Calculus 1: Multi-variable Calculus Review (Updated with correction)",
-        "Tensor Calculus 2: Cartesian/Polar Coordinates, and Basis Vectors",
-        "Tensor Calculus 3: The Jacobian",
-        "Tensor Calculus 4: Derivatives are Vectors"
-      ],
-      "creator_url": "https://www.youtube.com/@eigenchris"
-    },
-    {
       "id": "PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
       "title": "theory for later",
       "category": "Physics, mathematics & systems",
@@ -1908,31 +1558,6 @@
         "How does Computer Memory Work? 💻🛠"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
-      "title": "\"Designing Machine Learning Systems\" book club",
-      "category": "AI, computing & engineering",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
-      "owner": "MLOps Learners",
-      "description": "A weekly discussion and chapter-by-chapter reading group for Chip Huyen’s Designing Machine Learning Systems.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 12,
-      "updated": "Jun 15, 2024",
-      "examples": [
-        "[Book club] Designing Machine Learning Systems: Chapter 1 (@Chip Huyen , O'Reilly 2022)",
-        "[Book club] Designing Machine Learning Systems: Chapter 2",
-        "[Book club] Designing Machine Learning Systems: Chapter 3",
-        "[Book club] Designing Machine Learning Systems: Chapter 4",
-        "[Book club] Designing Machine Learning Systems: Chapter 5"
-      ],
-      "creator_url": "https://www.youtube.com/@mlopslearners"
     },
     {
       "id": "PLS0Z3q_IH63L1DQLTp4fwzAKnnPwmlyPr",
@@ -2563,31 +2188,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
-      "title": "V1.0 Dexhand assembly details #dexhand #v1.0 #robot #hand #diy #lowcost #buildarobot",
-      "category": "AI, computing & engineering",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
-      "owner": "therobotstudio",
-      "description": "A close look at the tendon assembly within the V1 robotic hand palm.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 12,
-      "updated": "Jan 8, 2025",
-      "examples": [
-        "How to build a V1.0 DexHand Part 2: Finger overview #DIY #lowcost  #robot #hand",
-        "How to build a V1.0 DexHand Part 3: Finger assembly #DIY #lowcost  #robot #hand",
-        "How to build a V1.0 DexHand Part 4: Knuckle and palm prep #DIY #lowcost  #robot #hand",
-        "How to build a V1.0 DexHand Part 5: First finger example assemble to palm #DIY #lowcost #robot #hand",
-        "How to build a V1.0 DexHand Part 6: Installation of palm servos #DIY low cost #robot #hand"
-      ],
-      "creator_url": "https://www.youtube.com/@therobotstudio"
-    },
-    {
       "id": "PLS0Z3q_IH63IqIdG8bLJwyBYZIyL7ptuQ",
       "title": "vibe coding",
       "category": "AI, computing & engineering",
@@ -2632,56 +2232,6 @@
         "Blender for Scientists: 3 quick modifiers for styling your protein"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
-    },
-    {
-      "id": "PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
-      "title": "2024 ESE 161",
-      "category": "Environmental, earth & space science",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
-      "owner": "Harvard John A. Paulson School of Engineering and Applied Sciences",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 7,
-      "updated": "Feb 1, 2026",
-      "examples": [
-        "ESE 161: Antimicrobial",
-        "ESE 161: Bisphenols",
-        "ESE 161: PFAS",
-        "ESE 161: Flame Retardants",
-        "ESE 161: Heavy Metals"
-      ],
-      "creator_url": "https://www.youtube.com/@harvardengineering"
-    },
-    {
-      "id": "PLcxdlFQZp06k",
-      "title": "AI in Plastic Research - An ASN Focused Event",
-      "category": "Environmental, earth & space science",
-      "source": "Saved from other creators",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLcxdlFQZp06k",
-      "owner": "The Anthropocene Sediment Network",
-      "description": "An event on applying AI to plastic-pollution research, with researchers discussing difficult measurement and analysis problems and possible new methods.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 7,
-      "updated": "Aug 21, 2026",
-      "examples": [
-        "Opening remarks - Hannah Hapich",
-        "Microplastics and Trash Cleaning and Harmonization (MaTCH): Data Ingestion and Harmonization With AI",
-        "Open Specy 1.0: AI and Automation in Spectral Matching and Mapping         - Win Cowger",
-        "Robust Analysis for Spectroscopic Data via Manifold Learning Informed Classifiers - Frithjof Herb",
-        "microparticlesAI – Overcoming Scattering and Absorbance Effects in µFTIR Imaging - Benedikt Hufnagl"
-      ],
-      "creator_url": "https://www.youtube.com/@anthrosednet"
     },
     {
       "id": "PLS0Z3q_IH63JId6Msv5Csr1dIYc2t3ysg",
@@ -2923,31 +2473,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PL0EC6527BE871ABA3",
-      "title": "NSF Fluid Mechanics Series",
-      "category": "Environmental, earth & space science",
-      "source": "Earlier saved video links",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PL0EC6527BE871ABA3",
-      "owner": "Barry Belmont",
-      "description": "",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "No description supplied",
-      "count": 25,
-      "updated": "Aug 17, 2014",
-      "examples": [
-        "1. Eulerian and Lagrangian Descriptions in Fluid Mechanics",
-        "2. Deformation of Continuous Media",
-        "3. Rheological Behavior of Fluids",
-        "4. Surface Tension in Fluid Mechanics",
-        "5. Flow Visualization"
-      ],
-      "creator_url": "https://www.youtube.com/@BarryBelmont"
-    },
-    {
       "id": "PLS0Z3q_IH63Jcd5QJNrRMVeZkBzQW4EmB",
       "title": "ANIMALS",
       "category": "Animal behavior",
@@ -3114,31 +2639,6 @@
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
     },
     {
-      "id": "PLD0444BD542B4D7D9",
-      "title": "Biomedical Animation by wehi.tv",
-      "category": "Science education & collections",
-      "source": "Earlier saved video links",
-      "status": "verified public",
-      "url": "https://www.youtube.com/playlist?list=PLD0444BD542B4D7D9",
-      "owner": "WEHImovies",
-      "description": "Biomedical animations from WEHI-TV.",
-      "visibility": {
-        "unlisted": false,
-        "noindex": false
-      },
-      "description_kind": "Creator description · paraphrased",
-      "count": 87,
-      "updated": "Aug 10, 2026",
-      "examples": [
-        "DNA animation (2002-2014) by Drew Berry and Etsuko Uno wehi.tv #ScienceArt",
-        "Malaria Lifecycle – no narration (2016) by Drew Berry wehi.tv",
-        "DNA Break Repair by Homologous Recombination (2024) Drew Berry wehi.tv",
-        "Why Women Are Stripey",
-        "Molecular animation – Tech Talk by Drew Berry wehi.tv (2022)"
-      ],
-      "creator_url": "https://www.youtube.com/@WEHImovies"
-    },
-    {
       "id": "PLAC01C6EAA1A339C3",
       "title": "educational",
       "category": "Science education & collections",
@@ -3294,6 +2794,506 @@
         "Using Human Connectome Project HCP Data Part 2"
       ],
       "creator_url": "https://www.youtube.com/@StochasticButcherbird"
+    },
+    {
+      "id": "PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "title": "CCN 2026",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "owner": "Cognitive Computational Neuroscience",
+      "description": "Recordings from the Cognitive Computational Neuroscience meeting in New York, 3–6 August 2026; see the conference program at 2026.ccneuro.org.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 24,
+      "updated": "Aug 12, 2026",
+      "examples": [
+        "CCN 2026 | Opening",
+        "CCN 2026 | K&T Keynotes",
+        "CCN 2026 | Tutorial: Adaptive, degenerate, and yet comparable?",
+        "CCN 2026 | Decision-Making & Cognitive Control (CT)",
+        "CCN 2026 | Back2NY Event"
+      ],
+      "creator_url": "https://www.youtube.com/@cogcompneuro"
+    },
+    {
+      "id": "PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "title": "Introduction to M/EEG",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "owner": "Lioba Berndt",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 10,
+      "updated": "Dec 9, 2026",
+      "examples": [
+        "Session 10: Parametric Empirical Bayes",
+        "Session 9: Hands-on Dynamic Causal Modelling",
+        "Session 8: Introduction to Neural Mass Models",
+        "Session 7: Hands-on Source Modelling (II)",
+        "Session6:  Source Reconstruction I"
+      ],
+      "creator_url": "https://www.youtube.com/@LiobaBerndt"
+    },
+    {
+      "id": "PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "title": "CNS5 - Variability of spikes trains",
+      "category": "Neuroscience & cognition",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "owner": "Gerstner Lab",
+      "description": "Gerstner Lab examines the apparent noise of neural data, possible sources of spike-train variability, and models used to describe it. The topic corresponds to Chapter 7 of Neuronal Dynamics.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 8,
+      "updated": "May 25, 2024",
+      "examples": [
+        "CNS5.1 - Variability of Spike Trains",
+        "CNS5.2 - Sources of Variability?",
+        "CNS5.3A - Three Definitions of Rate Code",
+        "CNS5.3B - Poisson Model",
+        "CNS5.4A - Stochastic Spike Arrival"
+      ],
+      "creator_url": "https://www.youtube.com/@gerstnerlab"
+    },
+    {
+      "id": "PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "title": "Rethinking Computational Approaches to the Mind",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "owner": "Rethinking Computational Approaches to the Mind",
+      "description": "Recorded presentations from the online symposium on fundamental questions and future directions in computational approaches to cognition, 21 October 2022.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "Oct 31, 2022",
+      "examples": [
+        "Joseph Lizier: Enabling tools to model information processing in brain",
+        "Romain Brette: Computation in the brain",
+        "Gaël Varoquaux: Model predictions advance science more than modelling ingredients",
+        "Konrad Kording: Causality, computation and learning in the study of the mind",
+        "Jessica Flack: Coarse-graining + collective computation + hourglass emergence + channel switching"
+      ],
+      "creator_url": "https://www.youtube.com/@rethinkingcomputationalapp3901"
+    },
+    {
+      "id": "PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "title": "FENS-SfN Summer School 2018 on Neural stem cells, brain organoids and brain repair",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "owner": "FENS",
+      "description": "FENS educational recordings from the FENS–SfN school in Bertinoro, Italy, 3–9 June 2018, including selected lectures and an interview with the organizers.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "May 28, 2019",
+      "examples": [
+        "Introduction to the FENS-SfN Summer School 2018 on Neural stem cells, brain organoids & brain repair",
+        "Madeline A. Lancaster on Modeling human brain development in cerebral organoids",
+        "Lorenz Studer on Building & repairing human nervous system using pluripotent cell-derived lineages",
+        "Barbara Treutlein on Reconstructing human neurogenesis using single-cell transcriptomics",
+        "Juergen A. Knoblich on Cerebral organoids - modelling human brain development and tumorigenesis"
+      ],
+      "creator_url": "https://www.youtube.com/@FENSForum"
+    },
+    {
+      "id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "title": "Biochemistry",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "owner": "Elliot Nicholson",
+      "description": "Standalone molecular biology and biochemistry tutorials, with particular attention to receptors, signaling within cells and drug-target relevance. Most assume introductory organic chemistry and cell biology.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 513,
+      "updated": "Dec 6, 2022",
+      "examples": [
+        "Types of Receptors Part 1",
+        "Types of Receptors Part 2",
+        "G Protein Coupled Receptors Part 1",
+        "G Protein Coupled Receptors Part 2",
+        "G Protein Coupled Receptors Part 3"
+      ],
+      "creator_url": "https://www.youtube.com/@elliotnicholson5117"
+    },
+    {
+      "id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "title": "Mechanobiology beginner",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "owner": "Jung-Hwan Lee (ITREN Professor)",
+      "description": "An introductory mechanobiology collection.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 23,
+      "updated": "Dec 12, 2021",
+      "examples": [
+        "생체재료학개론8주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독1)",
+        "생체재료학개론9주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독2)",
+        "생체재료학개론11주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독1)",
+        "생체재료학개론12주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독2)",
+        "재료과학과물성강의9주차_단국대_치과대학_치의예과2학년_이정환환"
+      ],
+      "creator_url": "https://www.youtube.com/@JungHwan1ee"
+    },
+    {
+      "id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "owner": "MIT OpenCourseWare",
+      "description": "MIT’s OpenCourseWare introduction to computational biology, covering analysis of DNA, RNA and protein sequence and structure as well as biological systems; taught by Christopher Burge, David Gifford and Ernest Fraenkel. The complete course and CC BY-NC-SA license are linked at OCW.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 22,
+      "updated": "Jan 20, 2015",
+      "examples": [
+        "1. Introduction to Computational and Systems Biology",
+        "2. Local Alignment (BLAST) and Statistics",
+        "3. Global Alignment of Protein Sequences (NW, SW, PAM, BLOSUM)",
+        "4. Comparative Genomic Analysis of Gene Regulation",
+        "5. Library Complexity and Short Read Alignment (Mapping)"
+      ],
+      "creator_url": "https://www.youtube.com/@mitocw"
+    },
+    {
+      "id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "owner": "Manolis Kellis",
+      "description": "Lecture recordings from the Fall 2018 computational biology course. The creator’s description also points to its Fall 2019 successor.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 26,
+      "updated": "Dec 6, 2019",
+      "examples": [
+        "MIT CompBio Lecture 01 - Introduction",
+        "MIT CompBio Lecture 02 - DynamicProgramming (Part1)",
+        "MIT CompBio Lecture 02 - DynamicProgramming (Part2)",
+        "MIT CompBio Lecture 03 - Database Search",
+        "MIT CompBio Lecture 04 - HMMs I"
+      ],
+      "creator_url": "https://www.youtube.com/@ManolisKellis1"
+    },
+    {
+      "id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "title": "Models, Inference and Algorithms Meeting",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "owner": "Broad Institute",
+      "description": "The Broad Institute’s MIA seminars explore shared methods across biology, mathematics, statistics, ML and computing. The series combines primers and talks with discussion, emphasizing broadly applicable methods and questions.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 233,
+      "updated": "Dec 8, 2026",
+      "examples": [
+        "MIA: Mingxuan Zhang, Cellular Perturbations to Multiscale Causal Inference; primer by Elham Azizi",
+        "MIA: Yakir Reshef, Case-Control Analysis of Spatial Molecular Data; primer by Rajshikhar Gupta",
+        "MIA: Emma Dann, Interpreting Genetic Variation with Perturb-Seq; primer by Jeff Spence",
+        "MIA: Bo Wang, How to build a virtual cell; primer by Ci Chu",
+        "MIA: Samantha Petti, Genotype-Phenotype Maps; primer by Carlos Marti Gomez Aldaravi"
+      ],
+      "creator_url": "https://www.youtube.com/@broadinstitute"
+    },
+    {
+      "id": "PLImjfwuJZC7U",
+      "title": "SCP2026 | The 9th single-cell proteomics conference",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "owner": "Nikolai Slavov",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 8,
+      "updated": "Sep 26, 2026",
+      "examples": [
+        "Single-cell proteomics reveals cell-type-specific functional coordination in PBMCs | Luke Khoury",
+        "Single-cell proteomics panel discussion: Ophir Shalem, Manu Leonetti, Nikolai Slavov l SCP2026",
+        "Automated acoustic levitation system for single-cell processing |  Prof. Yu (Tom) Gao | SCP2026",
+        "In situ Single-Molecule Proteomics: Expansion Microscopy & Edman Degradation | Sara Tavana | SCP2026",
+        "Integrating single-cell transcriptomics, histone PTM profiling, and proteomics | Ronnie Cutler"
+      ],
+      "creator_url": "https://www.youtube.com/@NikolaiSlavovResearch"
+    },
+    {
+      "id": "PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "title": "Foundations of Topological Data Analysis",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "owner": "Prof Ghrist Math",
+      "description": "Robert Ghrist and Vidit Nanda present animated introductions to algebraic topology for data analysis, aimed at mathematically trained students and researchers.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 8,
+      "updated": "Sep 2, 2023",
+      "examples": [
+        "FTDA : Teaser trailer",
+        "FTDA : INTRO to TOPOLOGICAL DATA ANALYSIS",
+        "FTDA 1.1 : COMPLEXES : Combinatorics",
+        "FTDA 1.2 : COMPLEXES : Subcomplexes",
+        "FTDA 1.3 : COMPLEXES : Realization"
+      ],
+      "creator_url": "https://www.youtube.com/@prof-g"
+    },
+    {
+      "id": "PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "title": "MIT 2.57 Nano-to-Micro Transport Processes, Spring 2012",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "owner": "Ali Mzzi",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 25,
+      "updated": "Mar 4, 2013",
+      "examples": [
+        "1. Intro to Nanotechnology, Nanoscale Transport Phenomena",
+        "2. Characteristic Time and Length, Simple Kinetic Theory",
+        "3. Schrödinger Equation and Material Waves",
+        "4. Solutions to Schrödinger Equation, Energy Quantization",
+        "5. Electronic Levels in One-Dimensional Lattice Chain"
+      ],
+      "creator_url": "https://www.youtube.com/@jjg5460"
+    },
+    {
+      "id": "PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "title": "Tensor Calculus",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "owner": "eigenchris",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 29,
+      "updated": "Jul 4, 2020",
+      "examples": [
+        "Tensor Calculus 0: Introduction",
+        "Tensor Calculus 1: Multi-variable Calculus Review (Updated with correction)",
+        "Tensor Calculus 2: Cartesian/Polar Coordinates, and Basis Vectors",
+        "Tensor Calculus 3: The Jacobian",
+        "Tensor Calculus 4: Derivatives are Vectors"
+      ],
+      "creator_url": "https://www.youtube.com/@eigenchris"
+    },
+    {
+      "id": "PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "title": "\"Designing Machine Learning Systems\" book club",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "owner": "MLOps Learners",
+      "description": "A weekly discussion and chapter-by-chapter reading group for Chip Huyen’s Designing Machine Learning Systems.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 12,
+      "updated": "Jun 15, 2024",
+      "examples": [
+        "[Book club] Designing Machine Learning Systems: Chapter 1 (@Chip Huyen , O'Reilly 2022)",
+        "[Book club] Designing Machine Learning Systems: Chapter 2",
+        "[Book club] Designing Machine Learning Systems: Chapter 3",
+        "[Book club] Designing Machine Learning Systems: Chapter 4",
+        "[Book club] Designing Machine Learning Systems: Chapter 5"
+      ],
+      "creator_url": "https://www.youtube.com/@mlopslearners"
+    },
+    {
+      "id": "PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "title": "V1.0 Dexhand assembly details #dexhand #v1.0 #robot #hand #diy #lowcost #buildarobot",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "owner": "therobotstudio",
+      "description": "A close look at the tendon assembly within the V1 robotic hand palm.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 12,
+      "updated": "Jan 8, 2025",
+      "examples": [
+        "How to build a V1.0 DexHand Part 2: Finger overview #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 3: Finger assembly #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 4: Knuckle and palm prep #DIY #lowcost  #robot #hand",
+        "How to build a V1.0 DexHand Part 5: First finger example assemble to palm #DIY #lowcost #robot #hand",
+        "How to build a V1.0 DexHand Part 6: Installation of palm servos #DIY low cost #robot #hand"
+      ],
+      "creator_url": "https://www.youtube.com/@therobotstudio"
+    },
+    {
+      "id": "PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "title": "2024 ESE 161",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "owner": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 7,
+      "updated": "Feb 1, 2026",
+      "examples": [
+        "ESE 161: Antimicrobial",
+        "ESE 161: Bisphenols",
+        "ESE 161: PFAS",
+        "ESE 161: Flame Retardants",
+        "ESE 161: Heavy Metals"
+      ],
+      "creator_url": "https://www.youtube.com/@harvardengineering"
+    },
+    {
+      "id": "PLcxdlFQZp06k",
+      "title": "AI in Plastic Research - An ASN Focused Event",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLcxdlFQZp06k",
+      "owner": "The Anthropocene Sediment Network",
+      "description": "An event on applying AI to plastic-pollution research, with researchers discussing difficult measurement and analysis problems and possible new methods.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 7,
+      "updated": "Aug 21, 2026",
+      "examples": [
+        "Opening remarks - Hannah Hapich",
+        "Microplastics and Trash Cleaning and Harmonization (MaTCH): Data Ingestion and Harmonization With AI",
+        "Open Specy 1.0: AI and Automation in Spectral Matching and Mapping         - Win Cowger",
+        "Robust Analysis for Spectroscopic Data via Manifold Learning Informed Classifiers - Frithjof Herb",
+        "microparticlesAI – Overcoming Scattering and Absorbance Effects in µFTIR Imaging - Benedikt Hufnagl"
+      ],
+      "creator_url": "https://www.youtube.com/@anthrosednet"
+    },
+    {
+      "id": "PL0EC6527BE871ABA3",
+      "title": "NSF Fluid Mechanics Series",
+      "category": "Environmental, earth & space science",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PL0EC6527BE871ABA3",
+      "owner": "Barry Belmont",
+      "description": "",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "No description supplied",
+      "count": 25,
+      "updated": "Aug 17, 2014",
+      "examples": [
+        "1. Eulerian and Lagrangian Descriptions in Fluid Mechanics",
+        "2. Deformation of Continuous Media",
+        "3. Rheological Behavior of Fluids",
+        "4. Surface Tension in Fluid Mechanics",
+        "5. Flow Visualization"
+      ],
+      "creator_url": "https://www.youtube.com/@BarryBelmont"
+    },
+    {
+      "id": "PLD0444BD542B4D7D9",
+      "title": "Biomedical Animation by wehi.tv",
+      "category": "Science education & collections",
+      "source": "Earlier saved video links",
+      "status": "verified public",
+      "url": "https://www.youtube.com/playlist?list=PLD0444BD542B4D7D9",
+      "owner": "WEHImovies",
+      "description": "Biomedical animations from WEHI-TV.",
+      "visibility": {
+        "unlisted": false,
+        "noindex": false
+      },
+      "description_kind": "Creator description · paraphrased",
+      "count": 87,
+      "updated": "Aug 10, 2026",
+      "examples": [
+        "DNA animation (2002-2014) by Drew Berry and Etsuko Uno wehi.tv #ScienceArt",
+        "Malaria Lifecycle – no narration (2016) by Drew Berry wehi.tv",
+        "DNA Break Repair by Homologous Recombination (2024) Drew Berry wehi.tv",
+        "Why Women Are Stripey",
+        "Molecular animation – Tech Talk by Drew Berry wehi.tv (2022)"
+      ],
+      "creator_url": "https://www.youtube.com/@WEHImovies"
     }
   ]
 }
