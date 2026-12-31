@@ -1419,6 +1419,12 @@
           "title": "Molecular motion notebook",
           "url": "motion-notebook.html",
           "summary": "Watch dopaminequinone close its ring and pass a hydrogen, atom by atom."
+        },
+        {
+          "key": "erp-brain-response-statistics",
+          "title": "Full ERP Statistics of One Brain",
+          "url": "erp-brain-response-statistics.html",
+          "summary": "19 scalp sites, three sessions: response shapes, single-trial jitter, drift and response times."
         }
       ]
     },
