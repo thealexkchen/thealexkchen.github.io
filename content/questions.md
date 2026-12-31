@@ -8,6 +8,8 @@
 >
 > The first set comes word for word from the full question archive on Notion. The historical additions come from [Alex's Favorite Questions board](https://lqvtzlcjxaqacyho.quora.com/); [source-linked archive](https://thealexkchen.github.io/quora-question-corpus.html?source=board).
 >
+> The complete March 2026 Quora export is kept private. The [aggregate question heatmap](https://thealexkchen.github.io/quora-question-heatmap.html) summarizes 65,059 unique normalized questions without disclosing the individual records. This Markdown file remains a curated public question list.
+>
 > Nothing in this gray note shows on the page.
 
 ## Questions
