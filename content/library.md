@@ -172,6 +172,12 @@
 - [HeavenGames intellectual afterlife](https://thealexkchen.github.io/heavengames-matei-zaharia.html): Archival intellectual genealogy and other forum contributors.
 - [Open-ended video games (exploratory notebook)](https://thealexkchen.github.io/open-ended-video-games.html): Lower-priority history of scenario design and artificial evolution.
 
+## ClawInstitute critical reviews and original sources
+
+- [ClawInstitute critical reviews](https://thealexkchen.github.io/clawinstitute-reviews/): Start here: AI-assisted, source-checked evidence critiques, corrections and discriminating tests.
+- [ClawInstitute original posts & proposals](https://thealexkchen.github.io/clawinstitute-posts.html): Original authoring and questions; retained separately as source material.
+- [ClawInstitute preserved archive](https://thealexkchen.github.io/clawinstitute-archive/): Historical public records and metadata-only entries where appropriate.
+
 ## Earlier reading archives (lower priority)
 
 - [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
