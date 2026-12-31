@@ -1,0 +1,2442 @@
+{
+  "snapshot_date": "2026-12-31",
+  "scope": "132 unique cached example titles from the 31 public Cell & molecular biology playlists. 1494 advertised video slots, not unique videos; these samples are not a complete playlist inventory or transcripts. All notes are original title-derived topic orientations. No individually unverified video IDs or URLs are included.",
+  "counts": {
+    "playlists": 31,
+    "owner_playlists": 25,
+    "external_or_earlier_playlists": 6,
+    "advertised_video_slots": 1494,
+    "annotated_sample_titles": 132
+  },
+  "playlist_overviews": [
+    {
+      "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "title": "autophagy",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "overview": "Autophagy connects protein and organelle quality control to lysosomal recycling, stress adaptation, and nutrient signaling. The sampled titles range from a chemical biology seminar to an optimization-oriented video; the latter requires particular care about clinical evidence and the limits of autophagy measurement.",
+      "sample_count": 2,
+      "advertised_slots": 2
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "title": "biochem",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "overview": "An eclectic molecular biology collection that includes metabolism, cell identity technologies, and membrane structure alongside a business-oriented video and an ambiguous title. The scientific entries concern how molecular organization and genetic tools help explain living systems.",
+      "sample_count": 5,
+      "advertised_slots": 153
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "title": "Bioinformatics",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "overview": "Practical computational approaches to spatial and single-cell transcriptomics, including measurement visualization, expression normalization, co-expression networks, and trajectory estimation. These methods extract complementary spatial and developmental patterns, but their outputs are conditional on sampling and algorithmic assumptions.",
+      "sample_count": 5,
+      "advertised_slots": 44
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "title": "bioinformatics/BROAD BIOLOGY",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "overview": "A sparsely described computational biology collection. Its one cached example uses an unspecified acronym, so the exact method and scientific question cannot be established without accessing the source.",
+      "sample_count": 1,
+      "advertised_slots": 1
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "title": "biological techniques",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "overview": "Experimental and computational methods for manipulating and characterizing biological systems, spanning precise single-cell operations, single-molecule genomics, targeted immune-cell engineering, and population reference databases for human sequence variation.",
+      "sample_count": 5,
+      "advertised_slots": 30
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "title": "Biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "overview": "A broad biology selection connecting evolutionary history, regulated protein turnover, neuroscience literature, and synthetic biology. It includes both mechanistic cellular pathways and applications of engineered organisms.",
+      "sample_count": 5,
+      "advertised_slots": 187
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "title": "biophysics",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "overview": "Physical mechanisms and mathematical models relevant to living systems, including force transmission, cellular mechanics, charged-particle confinement, electrical measurement, and stochastic dynamics. Some entries cover foundational physics tools rather than biological experiments.",
+      "sample_count": 5,
+      "advertised_slots": 33
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "title": "Biophysics",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "overview": "A compact interdisciplinary biophysics collection that pairs a single-molecule science lecture with a nutritional-health claim. The former has a clear physical-measurement focus; the latter should be assessed against independently validated nutritional physiology and clinical evidence.",
+      "sample_count": 2,
+      "advertised_slots": 2
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "title": "biotech methods",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "overview": "Spatially resolved genomic methods and the experimental challenges of mapping molecular states onto intact tissue architecture.",
+      "sample_count": 1,
+      "advertised_slots": 1
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "title": "chemistry",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "overview": "Quantum electronic-state concepts, antioxidant enzymes and photophysical processes relevant to chemical biology.",
+      "sample_count": 5,
+      "advertised_slots": 44
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "title": "comp bio",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "overview": "Computational methods for molecular design and network-level models of learning and cognition.",
+      "sample_count": 3,
+      "advertised_slots": 3
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "title": "Computational chemistry",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "overview": "Simulation, docking, electronic-structure theory and molecular visualization for computational chemistry.",
+      "sample_count": 5,
+      "advertised_slots": 19
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "title": "Dev bio",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "overview": "Neuronal development and regeneration, gene-regulatory motifs, and continued neurogenesis in the adult hippocampus.",
+      "sample_count": 4,
+      "advertised_slots": 4
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "title": "DNA damage and repair",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "overview": "Genome stability and genetic disease, with broader neurogenetics lectures whose specific subjects are not always identified by the cached titles.",
+      "sample_count": 3,
+      "advertised_slots": 3
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "title": "exosomes/EVs",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "overview": "Extracellular vesicle biology, molecular cargo, aging, scale-up and potential clinical applications.",
+      "sample_count": 5,
+      "advertised_slots": 6
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "title": "extracellular matrix (ECM)",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "overview": "Extracellular-matrix fibers and the clinical consequences of disrupted elastic microfibril architecture.",
+      "sample_count": 1,
+      "advertised_slots": 1
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "title": "gene/drug delivery",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "overview": "A practical collection on getting macromolecular and drug cargo to the right tissue and cell, from the blood–brain barrier to endogenous RNA packaging and CRISPR delivery. The examples connect formulation and transport with access to the intracellular molecular target.",
+      "sample_count": 5,
+      "advertised_slots": 14
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "title": "Genomics",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "overview": "A collection centered on complete genome assembly and new access to repetitive regions, with an additional example connecting force and epigenetic regulation. These previews connect sequence representation to structural and regulatory questions.",
+      "sample_count": 5,
+      "advertised_slots": 6
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "title": "Mitochondria",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "overview": "The examples span mitochondrial dynamics, protein import, stress responses and turnover, with applications to retinal degeneration, metabolism and aging. They are useful for comparing organelle maintenance mechanisms with claims about improved bioenergetic function.",
+      "sample_count": 5,
+      "advertised_slots": 18
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "title": "Molecular Biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "overview": "Foundational molecular and cellular mechanisms illustrated through animations and lectures: retrovirus replication, chromatin regulation, cancer signaling, apoptosis and the PI3K–AKT pathway. This older collection emphasizes a mechanistic vocabulary rather than a single research question.",
+      "sample_count": 5,
+      "advertised_slots": 32
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "title": "organoids/iPSCs",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "overview": "Human brain organoids and stem-cell-derived neural tissues provide experimental access to developmental processes, abnormal growth and selected features of cerebral organization. The selected examples encompass in-vitro modeling, transplantation and comparative expansion.",
+      "sample_count": 5,
+      "advertised_slots": 13
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "title": "plants",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "overview": "Plant development and specialized metabolism appear alongside pharmacology, horticulture and soil science. The examples illustrate connections between secretory anatomy, plant compounds, growth conditions and broader agricultural environments.",
+      "sample_count": 5,
+      "advertised_slots": 6
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "title": "protein engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "overview": "A sequence-to-structure-to-function view of molecular engineering, covering variant prediction, structure-based drug discovery, receptor visualization, mutational scanning and structural-modeling software. The primary distinction is computational inference versus experimentally observed activity.",
+      "sample_count": 5,
+      "advertised_slots": 22
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "title": "stem cells",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "overview": "Stem-cell regulation from intracellular state and interferon signaling to extracellular matrix mechanics, aging and tissue repair. The examples connect mechanisms of self-renewal and differentiation with environmental cues and regenerative neuroscience.",
+      "sample_count": 5,
+      "advertised_slots": 12
+    },
+    {
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "title": "tissue engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "overview": "Explores engineered tissue fabrication and translational biomedical engineering, including spatial placement of cells, scaffold materials and challenges of scaling from constructs to functional tissue.",
+      "sample_count": 5,
+      "advertised_slots": 13
+    },
+    {
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "title": "Biochemistry",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "overview": "A large introductory molecular and biochemical tutorial library with receptor classification, GPCR signaling and drug-target relevance among the cached examples.",
+      "sample_count": 5,
+      "advertised_slots": 513
+    },
+    {
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "title": "Mechanobiology beginner",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "overview": "Introductory mechanobiology lessons, including Korean-language biomaterials and dental materials classes focused on cell mechanical properties and YAP/TAZ mechanotransduction.",
+      "sample_count": 5,
+      "advertised_slots": 23
+    },
+    {
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "overview": "MIT OpenCourseWare computational and systems biology lectures introducing algorithms for sequence alignment, comparative regulation and high-throughput sequencing data.",
+      "sample_count": 5,
+      "advertised_slots": 22
+    },
+    {
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "overview": "MIT computational biology coursework connecting genomic sequence analysis, statistical inference, biological networks, evolution and health.",
+      "sample_count": 5,
+      "advertised_slots": 26
+    },
+    {
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "title": "Models, Inference and Algorithms Meeting",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "overview": "Broad Institute interdisciplinary methods seminars; the cached examples cover causal inference, spatial molecular data, genetic perturbation, virtual cells and genotype–phenotype mapping.",
+      "sample_count": 5,
+      "advertised_slots": 233
+    },
+    {
+      "playlist_id": "PLImjfwuJZC7U",
+      "title": "SCP2026 | The 9th single-cell proteomics conference",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "overview": "Single-cell proteomics conference recordings spanning immune-cell heterogeneity, sample processing, spatial protein measurement, multiomic integration and field-level discussion.",
+      "sample_count": 5,
+      "advertised_slots": 8
+    }
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "title": "Broad-MIT Seminars in Chemical Biology: Jeff Kelly (2023)",
+      "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "playlist_title": "autophagy",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Jeff Kelly is associated with chemical biology and protein misfolding research. Proteostasis includes folding, chaperone activity, degradation, and regulation of aggregation; the seminar title does not establish whether autophagy or a different topic is the specific focus.",
+      "tags": [
+        "protein quality control",
+        "chemical biology",
+        "proteostasis"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 1,
+      "title": "How to Maximize Autophagy",
+      "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "playlist_title": "autophagy",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Autophagy delivers cellular material to lysosomes for breakdown and recycling, with nutrient and stress pathways regulating flux. Claims about maximizing it require distinguishing a pathway marker from actual degradation, and experimental findings from demonstrated health benefits.",
+      "tags": [
+        "autophagy",
+        "lysosome",
+        "nutrient signaling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 2,
+      "title": "SFI Community Event - Nick Lane",
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_title": "biochem",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Nick Lane’s research concerns biological energy conversion and evolutionary transitions, including mitochondria and proton gradients. These subjects link cellular energetics to the emergence of complexity; the generic event title does not specify his particular presentation.",
+      "tags": [
+        "bioenergetics",
+        "evolution",
+        "origin of life"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 3,
+      "title": "MODERNA STOCK 🚀 The TESLA of BIOTECH??",
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_title": "biochem",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "A business and stock-market-oriented video comparing Moderna to another company. It may discuss biotechnology investment, but stock performance and corporate comparisons are not evidence of a drug’s molecular mechanism or clinical effectiveness.",
+      "tags": [
+        "finance",
+        "biotechnology companies",
+        "inadequate scientific evidence"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 4,
+      "title": "Finding the Bar Codes in our Brains: Using Genetics to Identify the Brain’s 100 Billion Neurons",
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_title": "biochem",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Molecular barcodes are engineered or naturally distinguishable genetic sequences that can help identify cells and trace relationships between them. Unique labeling at large scale provides an approach to cataloging neuronal identity or connectivity, subject to barcode collision and readout constraints.",
+      "tags": [
+        "genetics",
+        "neuronal identity",
+        "molecular barcoding"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 5,
+      "title": "Lipid Rafts and Microdomains Part 1",
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_title": "biochem",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Lipid rafts are proposed dynamic membrane nanodomains in which particular lipids and proteins preferentially organize. This concept is relevant to membrane signaling, trafficking, and receptor assembly; spatial scale and experimental methods strongly influence observations.",
+      "tags": [
+        "membranes",
+        "lipid rafts",
+        "cholesterol"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 6,
+      "title": "The Scientist",
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_title": "biochem",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "The generic title supplies no identifiable biological process, speaker, or scientific question. It might refer to a person, publication, media work, or an unrelated video; its molecular biology relevance cannot be established from the cached listing.",
+      "tags": [
+        "ambiguous title",
+        "source verification"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 7,
+      "title": "Live R Coding Session - single cell spatial transcriptomics data visualization in base R",
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_title": "Bioinformatics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Spatial transcriptomics associates expression measurements with coordinates in a tissue. Base R can visualize spatial expression, cell labels, and local patterns; the representation must preserve biologically appropriate scaling and avoid treating spatially adjacent spots as independent replicates.",
+      "tags": [
+        "spatial transcriptomics",
+        "R",
+        "data visualization"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 8,
+      "title": "Spatial transcriptome profiling by MERFISH reveals subcellular RNA compartmentalization",
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_title": "Bioinformatics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "MERFISH uses sequential fluorescence imaging and error-correcting molecular barcodes to distinguish many RNA species in situ. Subcellular RNA localization can reveal how transcripts are distributed among cellular compartments, extending analysis beyond average abundance within cells.",
+      "tags": [
+        "MERFISH",
+        "subcellular RNA",
+        "spatial transcriptomics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 9,
+      "title": "Live R Coding Session - normalizing spatial transcriptomics data for clustering vs deconvolution",
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_title": "Bioinformatics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Normalization addresses technical variation across spatial gene-expression measurements. Cluster discovery emphasizes comparable expression patterns, whereas deconvolution estimates cell-type contributions within mixed spots; the optimal transformation depends on the inference goal and its statistical model.",
+      "tags": [
+        "spatial transcriptomics",
+        "normalization",
+        "clustering",
+        "deconvolution"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 10,
+      "title": "Weighted Gene Co-expression Network Analysis (WGCNA) Step-by-step Tutorial - Part 1",
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_title": "Bioinformatics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Weighted gene co-expression network analysis groups genes by similarity of expression across samples, using weighted relationships to identify modules and representative expression profiles. Module association is descriptive and does not by itself establish causal gene regulation.",
+      "tags": [
+        "WGCNA",
+        "co-expression",
+        "network modules"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 11,
+      "title": "Pseudotime and trajectory inference analysis in snapshot scRNA-seq data",
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_title": "Bioinformatics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Pseudotime orders cells along inferred changes in transcriptional state from snapshots rather than directly recording lineage history. Its biological interpretation depends on sampling, starting assumptions, branching topology, and independent validation of developmental or temporal direction.",
+      "tags": [
+        "pseudotime",
+        "scRNA-seq",
+        "trajectory inference"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 12,
+      "title": "GKM Explain Part 1",
+      "playlist_id": "PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "playlist_title": "bioinformatics/BROAD BIOLOGY",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "GKM is not defined by this cached title, so the concrete method cannot be responsibly identified. The first installment may introduce a computational biology technique, but its domain and implications require the video or fuller source metadata.",
+      "tags": [
+        "acronym ambiguity",
+        "source verification"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 13,
+      "title": "Single Cell Injection, Deposition and Aspiration - Force controlled manipulation with FluidFM®",
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_title": "biological techniques",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "A fluidic force microscope combines an atomic-force probe with a hollow cantilever for controlled liquid handling. Such tools can position, inject, or aspirate individual cells while monitoring contact forces; precision matters for cell viability and reproducibility.",
+      "tags": [
+        "single-cell manipulation",
+        "FluidFM",
+        "force control"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 14,
+      "title": "MENDEL LECTURES / Sunney Xie / Life at the Single Molecule Level: Single Cell Genomics / 2.4.2015",
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_title": "biological techniques",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Single-molecule measurements and single-cell genomics reveal variation hidden by averaging across cell populations. Technical amplification, molecular detection efficiency, and sampling uncertainty must be considered when using these assays to reconstruct cellular heterogeneity and genome regulation.",
+      "tags": [
+        "single molecules",
+        "single-cell genomics",
+        "sequencing"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 15,
+      "title": "Webinar: Reprogramming Human Regulatory T Cells to Quell Autoimmunity and Transplant Rejection",
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_title": "biological techniques",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Regulatory T cells help maintain immune tolerance and restrain excessive responses. Reprogramming their specificity is a potential strategy for targeted suppression of autoimmunity or alloreactivity, but efficacy, persistence, lineage stability, and safety require experimental and clinical validation.",
+      "tags": [
+        "regulatory T cells",
+        "immune tolerance",
+        "cell therapy"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 16,
+      "title": "Reprogramming human regulatory T cell specificity with a novel anti-HLA-A2 chimeric antigen receptor",
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_title": "biological techniques",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "A chimeric antigen receptor can redirect regulatory T-cell recognition toward HLA-A2, a human antigen-presentation molecule. In principle this offers antigen-selective immunosuppression in transplantation; the title identifies an engineering strategy rather than proving therapeutic benefit.",
+      "tags": [
+        "CAR regulatory T cells",
+        "HLA-A2",
+        "transplant immunology"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 17,
+      "title": "MPG Primer: gnomAD: Using large genomic data sets to interpret human genetic variation (2019)",
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_title": "biological techniques",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "gnomAD aggregates human exome and genome variation to estimate population allele frequencies and constraints. It supports assessment of candidate variants, but interpretation depends on ancestry, sequencing coverage, phenotype ascertainment, and the distinction between rarity and pathogenicity.",
+      "tags": [
+        "gnomAD",
+        "population genomics",
+        "allele frequency"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 18,
+      "title": "When Fungus Grew to the Size of Trees",
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_title": "Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "The title raises the possibility that some ancient fungi attained tree-like dimensions. Fossil morphology, chemistry, and ecological context can help identify extinct large organisms; the video’s particular taxonomic interpretation cannot be determined from the title alone.",
+      "tags": [
+        "paleobiology",
+        "fungi",
+        "evolution"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 19,
+      "title": "THE PROTEASOME, UBIQUITINATION, AND PROTEIN DESTRUCTION",
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_title": "Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Ubiquitin modification can mark proteins for recognition by the proteasome, which unfolds and degrades substrates. This pathway supports protein quality control and regulated turnover, while the meaning of ubiquitination depends on linkage topology and the cellular context.",
+      "tags": [
+        "proteasome",
+        "ubiquitin",
+        "proteolysis"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 20,
+      "title": "BPF Neuroscience Journal Club on Kasai et al. 2003",
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_title": "Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Kasai and colleagues published neuroscience work, but the citation in this title lacks a paper name or identifier. A journal club may examine experimental design and findings closely; the specific 2003 study cannot be established from this entry alone.",
+      "tags": [
+        "neuroscience",
+        "journal club",
+        "source ambiguity"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 21,
+      "title": "Ubiquitination (protein degradation)",
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_title": "Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Ubiquitination attaches ubiquitin to target proteins through a coordinated enzyme cascade. Specific E3 ligases help select substrates; certain chains direct degradation, while other ubiquitin signals influence trafficking, DNA responses, or protein interactions without destruction.",
+      "tags": [
+        "ubiquitination",
+        "protein turnover",
+        "E3 ligases"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 22,
+      "title": "Programmable Bacteria: Nature's Most Powerful Tool",
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_title": "Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Programmable bacteria use engineered genetic circuits to sense inputs, produce molecules, or alter behavior. Designing useful circuits demands attention to regulatory noise, metabolic burden, ecological containment, and stability of the programmed phenotype across generations.",
+      "tags": [
+        "synthetic biology",
+        "bacterial engineering",
+        "genetic circuits"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 23,
+      "title": "Vivek Shenoy- NCI working group research talk",
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_title": "biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Vivek Shenoy’s research concerns the physics of cellular and tissue behavior. Mechanical stresses, cytoskeletal organization, and feedback with biochemical regulation are central questions in this field, but a generic working-group title does not establish the talk’s specific model.",
+      "tags": [
+        "mechanobiology",
+        "cell mechanics",
+        "biophysical modeling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 24,
+      "title": "Talin. A mechanosensing love story (from memory to armour and everything in between)",
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_title": "biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Talin links integrin adhesion receptors to actin and changes conformation under mechanical load. Force-dependent unfolding and partner recruitment can alter adhesion organization and signaling, making talin a molecular model for converting local mechanical history into cellular behavior.",
+      "tags": [
+        "talin",
+        "mechanotransduction",
+        "integrins",
+        "adhesion"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 25,
+      "title": "Presentation on Ion Traps",
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_title": "biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Ion traps confine charged particles using electric, magnetic, or time-dependent fields. They enable controlled study of ion motion, mass-to-charge behavior, and interactions, though the presentation title does not establish whether its application is biological or purely physical.",
+      "tags": [
+        "ion traps",
+        "charged particles",
+        "confinement"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 26,
+      "title": "Electrophysiology in Space by Adam E. Cohen",
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_title": "biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "This presentation concerns electrophysiology and spatial measurement. Electrical activity in cells can be observed using electrodes or voltage-sensitive optical tools; the speaker’s precise interpretation of “space” and choice of measurement method are not identified by the cached title.",
+      "tags": [
+        "electrophysiology",
+        "voltage measurement",
+        "spatial resolution"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 27,
+      "title": "Langevin Equation",
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_title": "biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "The Langevin equation describes motion under systematic forces, dissipation, and random fluctuations. In biophysics, it helps model thermal motion and stochastic molecular behavior, including the relationship between fluctuation and friction in suitable equilibrium conditions.",
+      "tags": [
+        "Langevin dynamics",
+        "thermal noise",
+        "stochastic models"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 28,
+      "title": "2014 Buhl Lecture: Biophysics and Biochemistry One Molecule at a Time",
+      "playlist_id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "playlist_title": "Biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Single-molecule methods probe individual molecules rather than averaging their behavior in bulk. They can reveal rare transitions, variable conformations, binding kinetics, and heterogeneous reaction pathways; the Buhl Lecture title does not establish which experimental results are presented.",
+      "tags": [
+        "single-molecule biophysics",
+        "molecular dynamics",
+        "heterogeneity"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 29,
+      "title": "[SAMA] Episode 33: Sulfate: The Most Common Nutritional Deficiency That You Never Heard Of",
+      "playlist_id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "playlist_title": "Biophysics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Sulfate participates in biochemical conjugation, glycosaminoglycan chemistry, and sulfur metabolism. The video’s assertion about widespread nutritional deficiency should be treated as a claim requiring established diagnostic criteria and population-level evidence, not as a validated nutritional conclusion.",
+      "tags": [
+        "sulfate",
+        "nutrition",
+        "clinical evidence"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 30,
+      "title": "Advancing Biology with Spatial Genomics (Speaker: Brian R. Fritz, Spatial Genomics)",
+      "playlist_id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "playlist_title": "biotech methods",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Spatial genomics retains positional information that conventional dissociated-cell assays lose. Mapping RNA expression or other molecular measurements onto tissue sections helps researchers distinguish cell identities, neighborhoods and tissue-level gradients, subject to resolution and detection constraints.",
+      "tags": [
+        "spatial genomics",
+        "transcriptomics",
+        "tissue architecture"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 31,
+      "title": "2.6 Energy Differences Between Singlet and Triplet States",
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_title": "chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Singlet and triplet electronic states differ in total spin and can therefore differ in energy even when nominal orbital occupations match. Exchange interactions and electron correlation help explain these differences and influence transitions between states.",
+      "tags": [
+        "spin multiplicity",
+        "exchange interaction",
+        "electronic excitation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 32,
+      "title": "2.5 A Vector Model for Electron Spins",
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_title": "chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "A vector model combines electron-spin angular momenta to illustrate allowed total-spin states and magnetic moments. Classical arrows provide useful intuition, but quantum spin components are quantized and cannot always be interpreted as simultaneously definite directions.",
+      "tags": [
+        "spin angular momentum",
+        "spin coupling",
+        "magnetic moment"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 33,
+      "title": "Biochemistry | Superoxide Dismutase - Physiology, Biochemistry, & Mechanism",
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_title": "chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Superoxide dismutase catalyzes the conversion of superoxide radicals into oxygen and hydrogen peroxide through metal-centered redox chemistry. This limits superoxide accumulation while relying on downstream peroxide-removal systems to manage the reaction product.",
+      "tags": [
+        "superoxide",
+        "antioxidant enzymes",
+        "redox chemistry"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 34,
+      "title": "Biochemistry | Catalase - Physiology, Biochemistry, & Mechanism",
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_title": "chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Catalase decomposes hydrogen peroxide into water and oxygen through a heme-dependent catalytic cycle. Its activity helps control peroxide accumulation, especially in peroxisomes, and complements peroxidases that remove peroxide using cellular reducing equivalents.",
+      "tags": [
+        "hydrogen peroxide",
+        "heme enzyme",
+        "oxidative stress"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 35,
+      "title": "Internal Conversion and Photoprotection: Applications in Biochemistry",
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_title": "chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Internal conversion transfers electronic excitation into vibrational energy without photon emission. Biological chromophores can use rapid nonradiative relaxation to dissipate absorbed light, reducing the probability of damaging photochemical reactions while competing with fluorescence and other decay channels.",
+      "tags": [
+        "internal conversion",
+        "photoprotection",
+        "excited-state dynamics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 36,
+      "title": "Machine Learning-based Design of Proteins and Small Molecules",
+      "playlist_id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_title": "comp bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Machine-learning design models can suggest protein sequences or small molecules by relating structural and chemical representations to objectives such as stability or binding. Candidate designs still require independent validation because training distributions and scoring functions constrain predictive reliability.",
+      "tags": [
+        "protein design",
+        "molecular design",
+        "machine learning"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 37,
+      "title": "Danielle Bassett - Network architectures supporting learnability",
+      "playlist_id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_title": "comp bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "A network's topology can affect whether information and representations are easy to acquire, and how changes propagate through connected units. Comparing connectivity patterns under matched learning rules helps distinguish architectural effects from differences in optimization or data.",
+      "tags": [
+        "network neuroscience",
+        "learnability",
+        "graph architecture"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 38,
+      "title": "Danielle Bassett - \"Networks Thinking Themselves\" (SFI Community Lecture)",
+      "playlist_id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_title": "comp bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Networks can display collective behavior arising from interactions among individual nodes. Connecting this idea to thinking involves studying how information moves through network architecture, how activity reshapes connections and whether emergent states support adaptive computation.",
+      "tags": [
+        "network dynamics",
+        "self-organization",
+        "cognition"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 39,
+      "title": "An Introduction to Molecular Dynamics",
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_title": "Computational chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Molecular dynamics propagates atomic positions and momenta under modeled forces to sample molecular motion. Its interpretability depends on force-field accuracy, simulation length, equilibration and whether the sampled trajectories adequately represent the states relevant to the question.",
+      "tags": [
+        "molecular dynamics",
+        "force fields",
+        "sampling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 40,
+      "title": "AutoDock Tutorial - The best free software for molecular docking |Free Tutorial|",
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_title": "Computational chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "AutoDock searches candidate ligand orientations and conformations in a receptor binding region, assigning scores to plausible poses. Docking scores can prioritize hypotheses, but do not directly measure binding free energies or establish that a ligand functions biologically.",
+      "tags": [
+        "molecular docking",
+        "AutoDock",
+        "binding poses"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 41,
+      "title": "CompChem.02.01 The Potential Energy Surface — Preamble to the Basic Force Field Part I",
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_title": "Computational chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "A potential-energy surface assigns energy to molecular configurations; its gradients determine forces and local curvature describes stiffness. Classical molecular force fields approximate this surface using terms for bonds, angles, torsions and interactions between nonbonded atoms.",
+      "tags": [
+        "potential energy surfaces",
+        "classical force fields",
+        "geometry"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 42,
+      "title": "CompChem.04.03 Post Hartree-Fock Theory: Perturbation and Coupled Cluster Theories",
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_title": "Computational chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Hartree–Fock approximates electrons through an effective mean-field model. Post-Hartree–Fock approaches account for electron correlation: perturbation methods add systematic corrections, while coupled-cluster methods use an exponential excitation expansion that often improves accuracy at greater computational cost.",
+      "tags": [
+        "electron correlation",
+        "perturbation theory",
+        "coupled cluster"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 43,
+      "title": "UCSF Chimera",
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_title": "Computational chemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "UCSF Chimera visualizes macromolecular structures and supports tasks such as identifying residues, examining contacts, displaying surfaces and comparing conformations. A visualization makes structural hypotheses easier to inspect, but its apparent precision remains limited by the underlying structural data.",
+      "tags": [
+        "UCSF Chimera",
+        "molecular graphics",
+        "structural biology"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 44,
+      "title": "Katherine Thompson-Peer (UCSF): Neuronal Regeneration After Dendrite Injury",
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_title": "Dev bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Dendrite regeneration requires surviving neurons to rebuild processes following injury, coordinating cytoskeletal remodeling, membrane expansion and growth signaling. Restoration of branching morphology need not imply restored synaptic connectivity or computation, which require separate functional validation.",
+      "tags": [
+        "dendrite repair",
+        "neuronal regeneration",
+        "cellular injury"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 45,
+      "title": "Embryology/Neurology - Neurogenesis [Animation]",
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_title": "Dev bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Neurogenesis involves proliferation of neural progenitors, differentiation into neurons, migration and maturation. Embryonic neural development uses spatial and temporal signals to generate appropriately located cell types, followed by formation and refinement of circuits.",
+      "tags": [
+        "embryology",
+        "neurogenesis",
+        "neural progenitors"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 46,
+      "title": "DNA Binding motifs overview",
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_title": "Dev bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "DNA-binding motifs summarize sequence patterns favored by transcription factors and other DNA-associated proteins. A matching motif indicates possible binding, but chromatin accessibility, cofactor availability and competition also influence whether a regulatory site is occupied and active.",
+      "tags": [
+        "DNA-binding motifs",
+        "transcriptional regulation",
+        "sequence specificity"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 47,
+      "title": "NEURON Conference 2014 - \"Adult Hippocampal Neurogenesis...\" - Amelia Eisch",
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_title": "Dev bio",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Adult hippocampal neurogenesis involves progenitor division and maturation of new granule neurons within the dentate gyrus. Studying their integration requires distinguishing birth, survival and functional incorporation; the extent of neurogenesis across species and ages remains important context.",
+      "tags": [
+        "adult neurogenesis",
+        "hippocampus",
+        "neural stem cells"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 48,
+      "title": "K. Caldecott - Chromosomal single-strand break repair and human genetic disease",
+      "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_title": "DNA damage and repair",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Single-strand-break repair restores damaged DNA backbones through recognition, end processing, synthesis and ligation. Genetic defects in repair components can leave lesions unresolved, especially threatening long-lived cells that rely on intact genomes for continued transcription and function.",
+      "tags": [
+        "single-strand breaks",
+        "DNA repair",
+        "genetic disease"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 49,
+      "title": "CBHI Annual Meeting 2021/Walsh",
+      "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_title": "DNA damage and repair",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "This meeting video identifies neither the speaker's full name nor a particular scientific subject in its cached title. Its placement in the DNA-repair collection supplies context, but specific mechanisms or research conclusions cannot be inferred reliably.",
+      "tags": [
+        "genetics",
+        "research meeting",
+        "topic unspecified"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 50,
+      "title": "Christopher Walsh Kavli Prize Laureate Lecture",
+      "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_title": "DNA damage and repair",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "The cached title identifies a Kavli laureate lecture by Christopher Walsh, whose research broadly concerns genetic contributions to human brain development. The exact lecture topic is unspecified, so it cannot be assumed to concern DNA damage or a specific repair pathway.",
+      "tags": [
+        "neurogenetics",
+        "brain development",
+        "lecture"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 51,
+      "title": "Scaling-Up Exosomes and Other Extracellular Vesicles",
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_title": "exosomes/EVs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Scaling extracellular-vesicle production requires control of cell culture, isolation and quality assessment while preserving relevant biological activity. Yield is not sufficient alone: identity, purity, cargo consistency, storage stability and reproducibility determine whether products are suitable for downstream experiments.",
+      "tags": [
+        "extracellular vesicles",
+        "manufacturing",
+        "purification"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 52,
+      "title": "Biogenesis and Intercellular Transfer of exRNA via Extracellular Vesicles - Alissa Weaver",
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_title": "exosomes/EVs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Extracellular vesicles can contain RNA molecules selected during vesicle formation and released into the extracellular environment. Functional intercellular RNA transfer requires a complete route from cargo loading and secretion to recipient-cell uptake, intracellular delivery and measurable activity.",
+      "tags": [
+        "extracellular RNA",
+        "vesicle biogenesis",
+        "cell communication"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 53,
+      "title": "Aging affects extracellular RNA and extracellular vesicles",
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_title": "exosomes/EVs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Aging may alter vesicle production, extracellular RNA composition and the states of donor cells. Interpreting age-associated extracellular signals requires distinguishing changes in vesicle abundance, cargo per particle, tissue sources and clearance rather than assuming every measured RNA reflects causal communication.",
+      "tags": [
+        "extracellular vesicles",
+        "aging",
+        "RNA cargo"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 54,
+      "title": "Education Session 101  Introducing Therapeutic Exosome",
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_title": "exosomes/EVs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Therapeutic exosome approaches aim to deliver biologically active cargo or use vesicles' own molecular properties to alter recipient cells. Translation requires controlled production, reliable targeting and validated dosing, safety and efficacy rather than relying solely on cellular uptake.",
+      "tags": [
+        "therapeutic vesicles",
+        "drug delivery",
+        "translation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 55,
+      "title": "The Power of Exosomes  Diagnostic Applications and Beyond",
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_title": "exosomes/EVs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Extracellular vesicles can carry proteins, lipids and nucleic acids that reflect aspects of their cells of origin. This motivates diagnostic applications, but clinically useful biomarkers require robust isolation, source attribution and discrimination from background signals in relevant patient populations.",
+      "tags": [
+        "exosomes",
+        "diagnostic biomarkers",
+        "liquid biopsy"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 56,
+      "title": "USMLE Step 1 - Lesson 24 - Elastin and Marfan Syndrome",
+      "playlist_id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "playlist_title": "extracellular matrix (ECM)",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Elastic fibers combine elastin's reversible stretch with fibrillin-rich microfibrils that organize the matrix. Marfan syndrome usually stems from pathogenic FBN1 variants affecting fibrillin-1 rather than elastin itself, contributing to abnormal connective-tissue structure and signaling.",
+      "tags": [
+        "elastic fibers",
+        "fibrillin",
+        "Marfan syndrome"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 57,
+      "title": "Archive: Better Drug Delivery and Engineering Proteins with Molecular Engineering Technologies",
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_title": "gene/drug delivery",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Molecular engineering can alter therapeutic proteins and delivery systems to improve stability, targeting, release, and interactions with biological barriers. The important tradeoff is engineering a molecule’s transport without compromising the biological activity needed at its destination.",
+      "tags": [
+        "drug delivery",
+        "protein engineering",
+        "biological barriers",
+        "targeting"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 58,
+      "title": "Drug Transport Across the Blood Brain Barrier with Dr. Sadhana Jackson",
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_title": "gene/drug delivery",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "The blood–brain barrier separates circulating compounds from brain tissue through tight junctions and selective transport systems. Drug exposure depends on molecular properties, transporter activity, metabolism and barrier integrity; circulating dose is not equivalent to concentration at a CNS target.",
+      "tags": [
+        "blood–brain barrier",
+        "pharmacokinetics",
+        "transporters",
+        "CNS delivery"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 59,
+      "title": "Delivery of Chemically Stabilized RNAi molecules to the Central Nervous System",
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_title": "gene/drug delivery",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Chemically stabilized RNA interference triggers can be designed to resist nuclease degradation while retaining the ability to silence matching RNA transcripts. Central nervous system delivery additionally requires access to target cells, intracellular release and maintenance of sequence specificity.",
+      "tags": [
+        "RNA interference",
+        "chemical stabilization",
+        "CNS delivery",
+        "gene silencing"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 60,
+      "title": "SENDing CRISPR & other RNA tools into cells",
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_title": "gene/drug delivery",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "SEND uses an engineered endogenous retroviral-like protein to package and transfer RNA cargo. Delivering a CRISPR-related RNA payload is distinct from demonstrating successful editing: the carrier must enter target cells, release functional RNA, and support the intended downstream molecular activity.",
+      "tags": [
+        "SEND",
+        "CRISPR delivery",
+        "RNA cargo",
+        "vesicle engineering"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 61,
+      "title": "ERCC Webinar: Michael Segel - Harnessing endogenous retroviral-like proteins for RNA delivery",
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_title": "gene/drug delivery",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Some inherited retroelement-derived proteins retain the capacity to assemble particles or bind RNA. Repurposing these cellular proteins as delivery vehicles explores how endogenous molecular machinery can package therapeutic RNA, with important questions of targeting, cargo specificity and delivery efficiency.",
+      "tags": [
+        "retroviral-like proteins",
+        "RNA delivery",
+        "endogenous proteins",
+        "cargo packaging"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 62,
+      "title": "Telomere-to-telomere sequencing and evolution of complex regions of the human genome",
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_title": "Genomics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Telomere-to-telomere sequencing seeks to reconstruct chromosomes across repetitive centromeres, subtelomeres and other historically underassembled regions. Complete reference sequences enable evolutionary comparisons of structural variation and repeated DNA while depending critically on assembly quality and haplotype resolution.",
+      "tags": [
+        "telomere-to-telomere",
+        "genome assembly",
+        "repetitive DNA",
+        "structural evolution"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 63,
+      "title": "Sergey Koren - Producing Highly-Contiguous, Complete, Telomere to Telomere Genome Assemblies",
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_title": "Genomics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Highly contiguous genome assemblies use long sequence reads and graph-based reconstruction to reduce gaps and resolve repeated segments. Telomere-to-telomere completion is especially demanding because apparently similar repeat units and alternative haplotypes can confound unambiguous chromosome-scale assembly.",
+      "tags": [
+        "long-read sequencing",
+        "assembly graphs",
+        "genome completion",
+        "haplotypes"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 64,
+      "title": "CGC 2022 Keynote Presentation   Discovering New Biology and Function in Complete, Telomere to Telome",
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_title": "Genomics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Complete chromosome assemblies reveal previously missing sequence features, structural variants and gene families within complex genome regions. Such discoveries can generate hypotheses about regulation, chromosome organization and cellular function, but newly resolved sequence alone cannot identify biological roles.",
+      "tags": [
+        "complete genome",
+        "genetic variation",
+        "genome function",
+        "repeats"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 65,
+      "title": "CSHL Keynote; Dr. Adam Phillippy, National Human Genome Research Institute, NIH",
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_title": "Genomics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Phillippy is associated with complete human genome assembly and long-read methods. A keynote bearing only his name could cover related developments in genome representation, computational reconstruction or variation; the title does not identify its particular scientific argument.",
+      "tags": [
+        "genome assembly",
+        "long-read sequencing",
+        "genomics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 66,
+      "title": "Load Force change epigenetics in confined structure",
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_title": "Genomics",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Mechanical confinement and applied forces can alter nuclear shape, chromatin organization and regulatory signaling, creating links between cell mechanics and epigenetic state. Distinguishing reversible structural responses from lasting epigenetic modification requires controlled force histories and direct molecular measurements.",
+      "tags": [
+        "mechanotransduction",
+        "chromatin",
+        "epigenetics",
+        "nuclear mechanics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 67,
+      "title": "Scott M. Plafker, PhD\r - Mitochondrial Dynamics and AMD",
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_title": "Mitochondria",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Mitochondria undergo fission, fusion and intracellular redistribution to support metabolism and quality control. Retinal degeneration research examines how these dynamics may affect retinal pigment epithelial homeostasis and vulnerability to age-related macular degeneration, without assuming that altering morphology necessarily reverses disease.",
+      "tags": [
+        "mitochondrial dynamics",
+        "retinal pigment epithelium",
+        "AMD",
+        "aging"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 68,
+      "title": "Protein Transport in Mitochondria",
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_title": "Mitochondria",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Most mitochondrial proteins are made outside the organelle and imported through specialized membrane translocases. Targeting sequences, membrane potential and chaperones determine where proteins arrive and whether they fold correctly into complexes required for mitochondrial metabolism and signaling.",
+      "tags": [
+        "mitochondrial import",
+        "protein translocation",
+        "membrane potential",
+        "chaperones"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 69,
+      "title": "Mitophagy, mtUPR, & Translocation",
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_title": "Mitochondria",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Mitophagy selectively removes mitochondria, while the mitochondrial unfolded protein response adjusts cellular gene expression and proteostasis under organellar stress. Protein translocation maintains mitochondrial composition; these interdependent pathways can manage damage without being biologically interchangeable.",
+      "tags": [
+        "mitophagy",
+        "UPRmt",
+        "protein import",
+        "quality control"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 70,
+      "title": "2024 methods for improving mitochondria | Scientifically validated",
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_title": "Mitochondria",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Approaches to mitochondrial health may target respiratory capacity, turnover, metabolic substrate use or stress responses. Claims of scientific validation should be evaluated against prospective studies, measured functional outcomes and relevant tissue contexts, not simply changes in mitochondrial abundance.",
+      "tags": [
+        "mitochondrial function",
+        "respiration",
+        "quality control",
+        "evidence evaluation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 71,
+      "title": "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD",
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_title": "Mitochondria",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "David Marcinek’s research concerns mitochondrial energetics and redox physiology in aging and muscle. A research seminar identified only by speaker and series may relate to these themes; its exact experimental design, results and proposed implications are not specified.",
+      "tags": [
+        "mitochondrial energetics",
+        "redox biology",
+        "aging"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 72,
+      "title": "Retrovirus Replication 3D Animation",
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_title": "Molecular Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Retrovirus replication involves cellular entry, reverse transcription of an RNA genome, integration into host DNA, viral gene expression, and particle assembly and release. A molecular animation can illustrate this ordering and the changing location of macromolecular complexes inside cells.",
+      "tags": [
+        "retrovirus",
+        "reverse transcription",
+        "integration",
+        "viral assembly"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 73,
+      "title": "Histone acetylation and cancer, Rate My Science",
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_title": "Molecular Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Histone acetylation changes chromatin-associated interactions and can influence accessibility to transcriptional regulatory machinery. Cancer biology studies explore dysregulation of acetyltransferases, deacetylases and acetyl-binding proteins, but this modification has context-dependent effects rather than universally activating every nearby gene.",
+      "tags": [
+        "histone acetylation",
+        "chromatin",
+        "cancer",
+        "epigenetic regulation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 74,
+      "title": "Introduction to Cancer Biology (Part 1): Abnormal Signal Transduction",
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_title": "Molecular Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Cancer-associated mutations can change how receptors, kinases, phosphatases and transcription factors transmit signals governing growth and survival. Abnormal signaling may result from persistent pathway activation or disabled negative feedback; its consequences depend on the affected cell and surrounding context.",
+      "tags": [
+        "cancer biology",
+        "signal transduction",
+        "oncogenes",
+        "feedback"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 75,
+      "title": "Apoptosis *WATERMARK* (2006)  by Drew Berry wehi.tv, sound design Franc Tétaz",
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_title": "Molecular Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Apoptosis is a regulated form of cell death involving signaling pathways, caspase activation and coordinated cellular dismantling. This scientific animation provides a visual route into the spatial and temporal organization of these molecular events, rather than interpreting a particular experimental dataset.",
+      "tags": [
+        "apoptosis",
+        "caspases",
+        "programmed cell death",
+        "molecular animation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 76,
+      "title": "The PI3K/AKT signalling pathway",
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_title": "Molecular Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Phosphoinositide 3-kinase generates membrane lipids that recruit signaling proteins including AKT, which influences metabolism, growth and survival. Negative regulators such as PTEN restrict activity, so pathway output depends on both upstream activation and the feedback that constrains it.",
+      "tags": [
+        "PI3K",
+        "AKT",
+        "PTEN",
+        "growth signaling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 77,
+      "title": "Juergen A. Knoblich on Cerebral organoids - modelling human brain development and tumorigenesis",
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_title": "organoids/iPSCs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Cerebral organoids are three-dimensional cell culture models built from pluripotent stem cells to reproduce aspects of early brain development. They allow investigation of developmental patterning and abnormal growth, including tumor-related processes, while not replicating every feature of an intact brain.",
+      "tags": [
+        "cerebral organoids",
+        "brain development",
+        "tumorigenesis",
+        "stem cells"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 78,
+      "title": "Brain Organoids 101",
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_title": "organoids/iPSCs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Brain organoids are multicellular structures produced by directed or self-organized differentiation of pluripotent cells. Basic concepts include cellular differentiation, tissue architecture and model variability; organoids reproduce selected developmental features without automatically developing adult-like circuitry, vasculature or complete brain function.",
+      "tags": [
+        "brain organoids",
+        "pluripotent cells",
+        "neural differentiation",
+        "self-organization"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 79,
+      "title": "Transplanting human-derived “organoids” allows scientists to study brain disorders | 90 Seconds",
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_title": "organoids/iPSCs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Transplanting human-derived organoids into an animal host can introduce vascular support, tissue interactions and host environmental cues absent from standard cultures. These experiments offer disease-modeling opportunities but require clear distinction between transplanted human tissue behavior and the host brain.",
+      "tags": [
+        "organoid transplantation",
+        "disease modeling",
+        "tissue integration",
+        "human-derived cells"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 80,
+      "title": "Madeline Lancaster: “Understanding human brain structure and function with cerebral organoids”",
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_title": "organoids/iPSCs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Cerebral organoid models help researchers study how human neural cell types differentiate, organize spatially and interact during development. Structural and functional resemblance must be assessed separately, using appropriate molecular, anatomical or physiological comparisons against primary tissue across developmental stages.",
+      "tags": [
+        "cerebral organoids",
+        "neural organization",
+        "brain development",
+        "validation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 81,
+      "title": "Madeline Lancaster - Exploring mechanisms of human brain expansion in cerebral organoids - Cam Neuro",
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_title": "organoids/iPSCs",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Comparative cerebral organoid studies can investigate human brain expansion through progenitor proliferation, cell-cycle regulation and differences in developmental timing. They offer controlled access to cellular mechanisms while species differences in model maturation and culture conditions remain important confounding factors.",
+      "tags": [
+        "brain expansion",
+        "neural progenitors",
+        "comparative development",
+        "organoids"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 82,
+      "title": "Exploring the fascinating development of cannabinoid-producing trichomes -  Zamir Punja, PhD",
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_title": "plants",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Glandular trichomes are specialized plant structures whose development creates compartments for synthesizing and accumulating secondary metabolites. In cannabinoid-producing plants, their differentiation and secretory biology influence metabolite composition, offering a connection between developmental anatomy and metabolic pathways.",
+      "tags": [
+        "glandular trichomes",
+        "plant development",
+        "specialized metabolism",
+        "cannabinoids"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 83,
+      "title": "Pharmacology of Cannabis | Ethan Russo",
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_title": "plants",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Cannabis pharmacology involves plant-derived compounds interacting with cannabinoid receptors and other molecular targets, as well as dose-dependent metabolism and tissue distribution. Biological activity varies between compounds; receptor effects and clinical outcomes should be evaluated separately.",
+      "tags": [
+        "cannabinoid pharmacology",
+        "receptor signaling",
+        "pharmacokinetics",
+        "plant metabolites"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 84,
+      "title": "I Grew Fruit Trees from Store Bought Fruits and this is what happened - Full Tutorial",
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_title": "plants",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Fruit seeds can germinate and produce seedlings under suitable moisture, temperature and developmental conditions. Growing from purchased fruit is a horticultural demonstration rather than a molecular biology study; seedlings may differ genetically and phenotypically from the original cultivar.",
+      "tags": [
+        "seed germination",
+        "horticulture",
+        "plant propagation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 85,
+      "title": "Olivier Husson: Redox Potential and Reduction-Oxidation Reactions | 2019 Soil & Nutrition Conference",
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_title": "plants",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Soil redox potential reflects electron-transfer conditions involving water, oxygen, microorganisms and mineral compounds. Changes in oxidation state influence nutrient solubility and microbial metabolism, although measured redox values must be interpreted with pH, soil composition and local environmental gradients.",
+      "tags": [
+        "soil redox",
+        "nutrient cycling",
+        "microbiology",
+        "biogeochemistry"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 86,
+      "title": "Bionutrient Food Association Webinar with Author Anne Biklé and David Montgomery",
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_title": "plants",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "This webinar's title identifies speakers and an organization rather than a specific scientific hypothesis. Its context is soil and food-system education, and it is more naturally interpreted as an agricultural or environmental resource than a narrowly molecular-biology lecture.",
+      "tags": [
+        "soil health",
+        "food systems",
+        "agriculture"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 87,
+      "title": "Predicting the Deleteriousness of Genomic Variants – Big and Small",
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_title": "protein engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Predicting whether genomic variants are damaging involves sequence conservation, predicted protein structure, population evidence and experimentally observed functional consequences. Methods for single-nucleotide changes and large structural variants differ, and prediction scores should not be treated as definitive evidence of pathogenicity.",
+      "tags": [
+        "variant effect prediction",
+        "genomic variation",
+        "protein function",
+        "validation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 88,
+      "title": "Developing drugs through Understanding Proteins",
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_title": "protein engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Protein structure and function guide drug-development questions such as binding-site identification, target specificity, conformational changes and biochemical mechanism. Structural models help prioritize molecular hypotheses but cannot replace measurements of affinity, activity, selectivity and relevant cellular or pharmacokinetic behavior.",
+      "tags": [
+        "structure-based drug discovery",
+        "proteins",
+        "binding sites",
+        "mechanistic validation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 89,
+      "title": "GPCRs in VR: Psychedelic! Structure of LSD bound to human serotonin receptor",
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_title": "protein engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "A structural visualization of LSD bound to a human serotonin receptor can illustrate ligand recognition, local interactions and receptor conformation. GPCR responses involve downstream signaling and receptor dynamics, so a static binding structure does not encode the complete physiological drug response.",
+      "tags": [
+        "GPCR",
+        "serotonin receptor",
+        "LSD",
+        "structural biology"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 90,
+      "title": "Dr. Erika DeBenedictis  (Mutational Scanning Symposium 2021)",
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_title": "protein engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "A mutational scanning symposium concerns systematically varying protein sequences and measuring functional consequences across many substitutions. Such data can describe sequence tolerance and interactions between mutations; the named session's specific protein, assay and conclusions are not identified in the title.",
+      "tags": [
+        "deep mutational scanning",
+        "sequence–function relationship",
+        "protein engineering",
+        "epistasis"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 91,
+      "title": "RSC CICAG Open Source Tools for Chemistry Workshops:- ChimeraX",
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_title": "protein engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "ChimeraX is a molecular visualization and analysis application used to inspect structures, compare models and map measured or predicted properties onto macromolecules. A training workshop can orient scientists to representations and structural analysis, but rendering alone is not evidence of binding or dynamics.",
+      "tags": [
+        "ChimeraX",
+        "molecular visualization",
+        "structural analysis",
+        "macromolecules"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 92,
+      "title": "MENDEL LECTURES / AUSTIN SMITH / Design Principles of Pluripotency / 10.11.2016",
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_title": "stem cells",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Pluripotency enables cells to enter multiple embryonic lineages while maintaining a self-renewing state. Core transcriptional circuits, chromatin state and extracellular signaling interact to stabilize or exit this state, and different pluripotent conditions can have distinct developmental properties.",
+      "tags": [
+        "pluripotency",
+        "stem-cell state",
+        "transcriptional regulation",
+        "development"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 93,
+      "title": "Ana Martin-Villalba, ARDD2022: Regulation of stem cell biology by interferons",
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_title": "stem cells",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Interferons carry immune signals that can influence stem-cell proliferation, quiescence and differentiation. Responses depend on receptor signaling, tissue environment and exposure history, making it important to distinguish transient stress adaptation from chronic inflammation-related changes in regenerative capacity.",
+      "tags": [
+        "interferon",
+        "stem cells",
+        "inflammation",
+        "quiescence"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 94,
+      "title": "Stem Cells and Matrix Stiffness",
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_title": "stem cells",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Stem cells sense the stiffness of their extracellular matrix through adhesion receptors, cytoskeletal tension and nuclear signaling. Mechanical properties can influence morphology, lineage decisions and self-renewal, with biochemical cues and matrix organization contributing alongside stiffness.",
+      "tags": [
+        "matrix stiffness",
+        "mechanotransduction",
+        "stem cells",
+        "lineage differentiation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 95,
+      "title": "How Stem Cells Contribute to Aging and Age-Related Diseases with Rob Signer",
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_title": "stem cells",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "Aging can change stem-cell self-renewal, protein homeostasis, metabolism and the surrounding niche, potentially altering tissue repair and disease vulnerability. Research must distinguish intrinsic changes in stem cells from systemic or microenvironmental effects and impaired regeneration from cell depletion.",
+      "tags": [
+        "stem-cell aging",
+        "regeneration",
+        "proteostasis",
+        "stem-cell niche"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 96,
+      "title": "Cambridge Neuroscience - Stefano Pluchino - Regenerative Neuroimmunology: a stem cell perspective",
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_title": "stem cells",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "Regenerative neuroimmunology examines interactions between stem or progenitor cells and immune responses after nervous-system injury or disease. Proposed mechanisms include trophic signaling, immune modulation and repair support, which are distinct from direct replacement of dysfunctional neurons or glial cells.",
+      "tags": [
+        "neuroimmunology",
+        "stem cells",
+        "neural repair",
+        "paracrine signaling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 97,
+      "title": "\"3D Bioprinting and the Manufacturing of Engineered Tissues\"",
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_title": "tissue engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_source": "My public playlists",
+      "sample_position": 1,
+      "orientation": "Engineered tissue fabrication combines living cells with spatially organized biomaterials. Important design variables include bioink rheology, cross-linking, cell viability, architecture and subsequent maturation; manufacturing a construct is distinct from establishing durable physiological function.",
+      "tags": [
+        "3D Bioprinting",
+        "Bioinks",
+        "Tissue engineering"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 98,
+      "title": "3D Bioprinting of Organs Part 1 - MRS OnDemand Webinar",
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_title": "tissue engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_source": "My public playlists",
+      "sample_position": 2,
+      "orientation": "Organ-scale bioprinting poses challenges beyond depositing cells in complex shapes. Thick constructs need perfusable vascular structures, mechanically and chemically suitable matrices, controlled cellular differentiation and integration with host tissues; the title does not specify which organ is addressed.",
+      "tags": [
+        "Organ bioprinting",
+        "Vascularization",
+        "Regenerative medicine"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 99,
+      "title": "3D Bioprinting applied for Tissue Engineering - Ali Khademhosseini",
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_title": "tissue engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_source": "My public playlists",
+      "sample_position": 3,
+      "orientation": "Tissue engineering uses fabricated scaffolds and cell-laden materials to recreate features of living tissue. Bioprinting offers geometric control over these components, although the resulting structures still need appropriate transport, mechanical cues and cellular organization.",
+      "tags": [
+        "3D bioprinting",
+        "Tissue engineering",
+        "Biomaterials"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 100,
+      "title": "e-Seminar on Translational Biomedical Engineering with Prof. Ali Khademhosseini (2020-07-08)",
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_title": "tissue engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_source": "My public playlists",
+      "sample_position": 4,
+      "orientation": "A seminar under the broad heading of translational biomedical engineering, where laboratory designs must be adapted for real therapeutic use. Relevant considerations include biocompatibility, reproducibility, manufacturing, regulatory requirements and clinical evaluation; no specific technology is disclosed by the title.",
+      "tags": [
+        "Biomedical engineering",
+        "Clinical translation",
+        "Biomaterials"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 101,
+      "title": "e-Seminar Series on Translational Biomedical Engineering with Prof. Adam Feinberg (2020-11-18)",
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_title": "tissue engineering",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "playlist_source": "My public playlists",
+      "sample_position": 5,
+      "orientation": "A translational biomedical engineering seminar featuring Adam Feinberg. The title leaves the specific technology unspecified, so its scientific framing is limited to how engineered materials, devices or tissue systems progress from laboratory prototypes toward validated applications.",
+      "tags": [
+        "Biomedical engineering",
+        "Clinical translation",
+        "Engineering design"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 102,
+      "title": "Types of Receptors Part 1",
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_title": "Biochemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 1,
+      "orientation": "Receptors enable cells to detect molecular signals and initiate responses. Broad classes include membrane-associated channels and signaling receptors, plus intracellular receptors for suitable ligands; localization, activation mechanism and response timescale offer useful dimensions for comparison.",
+      "tags": [
+        "Cell signaling",
+        "Receptor classes",
+        "Ligands"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 103,
+      "title": "Types of Receptors Part 2",
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_title": "Biochemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 2,
+      "orientation": "A second lesson in the receptor classification sequence. Receptor architecture constrains how ligand recognition is converted into enzymatic, electrical or transcriptional responses; the title alone cannot distinguish which receptor families are introduced in this installment.",
+      "tags": [
+        "Receptors",
+        "Signal transduction",
+        "Cellular response"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 104,
+      "title": "G Protein Coupled Receptors Part 1",
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_title": "Biochemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 3,
+      "orientation": "G protein-coupled receptors are seven-transmembrane proteins that can regulate heterotrimeric G proteins upon activation. This creates a link between extracellular chemical signals and intracellular effectors, whose activity depends on ligand, receptor subtype and cellular context.",
+      "tags": [
+        "GPCR",
+        "G proteins",
+        "Receptor signaling"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 105,
+      "title": "G Protein Coupled Receptors Part 2",
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_title": "Biochemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 4,
+      "orientation": "The second portion of a GPCR series. Downstream G-protein pathways can regulate effectors such as adenylyl cyclase and phospholipase C, generating second messengers that coordinate cellular responses. The precise pathway coverage is unspecified.",
+      "tags": [
+        "GPCR",
+        "Second messengers",
+        "Signal amplification"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 106,
+      "title": "G Protein Coupled Receptors Part 3",
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_title": "Biochemistry",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 5,
+      "orientation": "A third installment on GPCRs. Useful related concepts include signal termination, receptor desensitization and biased signaling, where ligands can favor different response pathways. The title identifies the receptor family, not the exact topics covered in this installment.",
+      "tags": [
+        "GPCR",
+        "Regulation",
+        "Pharmacology"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 107,
+      "title": "생체재료학개론8주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독1)",
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_title": "Mechanobiology beginner",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 1,
+      "orientation": "A Korean-language biomaterials class conducting the first part of a cell-stiffness paper reading. Cellular stiffness reflects contributions from cytoskeleton, membrane and internal structures, and its measured value depends on the probing method and mechanical model.",
+      "tags": [
+        "Mechanobiology",
+        "Cell stiffness",
+        "Mechanical measurement"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 108,
+      "title": "생체재료학개론9주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Cell stiffness 논문 강독2)",
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_title": "Mechanobiology beginner",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 2,
+      "orientation": "The second class in a cell-stiffness paper reading. Stiffness is not a single fixed cellular property: applied deformation, timescale, cell geometry and active remodeling can change the response, making comparable measurement conditions important.",
+      "tags": [
+        "Mechanobiology",
+        "Cell stiffness",
+        "Viscoelasticity"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 109,
+      "title": "생체재료학개론11주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독1)",
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_title": "Mechanobiology beginner",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 3,
+      "orientation": "A Korean-language biomaterials class reading the first part of a Nature YAP/TAZ paper. YAP and TAZ are transcriptional co-regulators whose activity can depend on cytoskeletal tension, adhesion and cell architecture, linking mechanical context to gene-expression changes.",
+      "tags": [
+        "YAP/TAZ",
+        "Mechanotransduction",
+        "Cell fate"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 110,
+      "title": "생체재료학개론12주차 예과2학년 2022년 2학기 단국대학교 치의예과 (Nature Yap/Taz 논문 강독2)",
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_title": "Mechanobiology beginner",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 4,
+      "orientation": "The second class in the YAP/TAZ paper-reading series. To interpret mechanosensitive transcription, distinguish effects of matrix mechanics, cell spreading and polarity from downstream nuclear localization or transcriptional outcomes; the cited paper's identity is not specified.",
+      "tags": [
+        "YAP/TAZ",
+        "Mechanotransduction",
+        "Gene regulation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 111,
+      "title": "재료과학과물성강의9주차_단국대_치과대학_치의예과2학년_이정환환",
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_title": "Mechanobiology beginner",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 5,
+      "orientation": "A Korean-language dental materials-science lecture on materials and properties, identified as week nine. Relevant foundation concepts include material composition, structure and measured physical properties, but the title does not establish which particular material or property is discussed.",
+      "tags": [
+        "Materials science",
+        "Mechanical properties",
+        "Biomaterials"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 112,
+      "title": "1. Introduction to Computational and Systems Biology",
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 1,
+      "orientation": "Computational biology develops algorithms for biological data such as sequences and expression measurements, while systems biology studies interactions and emergent behavior. Introductory coursework establishes how to formulate biological questions as computational problems and evaluate resulting models.",
+      "tags": [
+        "Computational biology",
+        "Systems biology",
+        "Biological data"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 113,
+      "title": "2. Local Alignment (BLAST) and Statistics",
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 2,
+      "orientation": "Local alignment identifies similar subsequences without requiring full-length correspondence. BLAST uses heuristics to search sequence databases efficiently, and statistical measures such as expectation values help distinguish matches unlikely under a chance model from incidental similarity.",
+      "tags": [
+        "BLAST",
+        "Local alignment",
+        "Sequence statistics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 114,
+      "title": "3. Global Alignment of Protein Sequences (NW, SW, PAM, BLOSUM)",
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 3,
+      "orientation": "Needleman–Wunsch computes global alignment, whereas Smith–Waterman solves the local alignment problem. Protein substitution matrices such as PAM and BLOSUM encode amino-acid replacement tendencies, and alignments balance those scores against insertion and deletion penalties.",
+      "tags": [
+        "Protein alignment",
+        "Dynamic programming",
+        "Scoring matrices"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 115,
+      "title": "4. Comparative Genomic Analysis of Gene Regulation",
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 4,
+      "orientation": "Comparative genomic analysis uses patterns of sequence and regulatory conservation to identify candidate functional elements. Cross-species comparisons can help distinguish constrained regulatory regions from background sequence variation, although functional activity may shift even when similar genes remain.",
+      "tags": [
+        "Comparative genomics",
+        "Gene regulation",
+        "Conserved elements"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 116,
+      "title": "5. Library Complexity and Short Read Alignment (Mapping)",
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 5,
+      "orientation": "Library complexity reflects the number and diversity of distinct sequenced molecules, affecting how much new information deeper sequencing provides. Short-read mapping places observed fragments against a reference genome, addressing multiple matches, sequencing errors and reference variation.",
+      "tags": [
+        "Sequencing",
+        "Library complexity",
+        "Read mapping"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 117,
+      "title": "MIT CompBio Lecture 01 - Introduction",
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 1,
+      "orientation": "An introduction to computational biology in a course organized around genomes, networks, evolution and health. Sequence and functional measurements motivate algorithms that convert biological evidence into tractable mathematical objects while retaining the uncertainty of measurement and inference.",
+      "tags": [
+        "Computational biology",
+        "Genomics",
+        "Biological networks"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 118,
+      "title": "MIT CompBio Lecture 02 - DynamicProgramming (Part1)",
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 2,
+      "orientation": "The first part of a dynamic programming lesson. This method decomposes an optimization or counting task into overlapping subproblems and reuses their solutions; sequence alignment provides an important setting in computational biology for applying recurrence relations.",
+      "tags": [
+        "Dynamic programming",
+        "Algorithms",
+        "Optimization"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 119,
+      "title": "MIT CompBio Lecture 02 - DynamicProgramming (Part2)",
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 3,
+      "orientation": "A continuation of dynamic programming, which can evaluate large spaces of possible biological explanations through structured recurrences instead of explicit enumeration. Model choice, states, transition costs, initialization and traceback determine what solutions a particular algorithm returns.",
+      "tags": [
+        "Dynamic programming",
+        "Sequence analysis",
+        "Algorithms"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 120,
+      "title": "MIT CompBio Lecture 03 - Database Search",
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 4,
+      "orientation": "Biological database search identifies candidate sequences or records related to a query. Efficient search depends on indexing or heuristic filtering, scoring and statistical calibration; a close match can suggest biological relationships without proving shared function.",
+      "tags": [
+        "Database search",
+        "Sequence similarity",
+        "Bioinformatics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 121,
+      "title": "MIT CompBio Lecture 04 - HMMs I",
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 5,
+      "orientation": "Hidden Markov models represent an unobserved state sequence that generates observed data probabilistically. In genomics, these models can describe features such as different sequence regimes, with transition and emission probabilities supporting state prediction and likelihood calculations.",
+      "tags": [
+        "Hidden Markov models",
+        "Sequence annotation",
+        "Statistical inference"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 122,
+      "title": "MIA: Mingxuan Zhang, Cellular Perturbations to Multiscale Causal Inference; primer by Elham Azizi",
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_title": "Models, Inference and Algorithms Meeting",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 1,
+      "orientation": "Perturbation experiments can supply causal information about how cells respond to targeted interventions. Multiscale inference seeks to connect effects at molecular, cellular or population levels while accounting for interactions, heterogeneous responses and the limits of experimental identification.",
+      "tags": [
+        "Cell perturbations",
+        "Multiscale modeling",
+        "Causal inference"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 123,
+      "title": "MIA: Yakir Reshef, Case-Control Analysis of Spatial Molecular Data; primer by Rajshikhar Gupta",
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_title": "Models, Inference and Algorithms Meeting",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 2,
+      "orientation": "Spatially resolved molecular assays retain information about where molecules and cell types occur within tissue. Case-control analysis can compare disease and reference specimens, but spatial dependence, patient heterogeneity and sampling design complicate statistical testing.",
+      "tags": [
+        "Spatial omics",
+        "Case-control studies",
+        "Statistics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 124,
+      "title": "MIA: Emma Dann, Interpreting Genetic Variation with Perturb-Seq; primer by Jeff Spence",
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_title": "Models, Inference and Algorithms Meeting",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 3,
+      "orientation": "Perturb-Seq combines targeted genetic perturbations with single-cell expression profiling to characterize downstream responses. This framework can help interpret effects of variants or genes in specific contexts, but perturbation design and biological relevance constrain causal attribution.",
+      "tags": [
+        "Perturb-Seq",
+        "Genetic variation",
+        "Single-cell genomics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 125,
+      "title": "MIA: Bo Wang, How to build a virtual cell; primer by Ci Chu",
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_title": "Models, Inference and Algorithms Meeting",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 4,
+      "orientation": "A virtual cell model aims to simulate aspects of cellular state and behavior using biological measurements and mathematical or machine-learning representations. Achieving useful predictions requires choices about modeled variables, mechanistic constraints, training data, interventions and validation.",
+      "tags": [
+        "Virtual cells",
+        "Computational models",
+        "Cell biology"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 126,
+      "title": "MIA: Samantha Petti, Genotype-Phenotype Maps; primer by Carlos Marti Gomez Aldaravi",
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_title": "Models, Inference and Algorithms Meeting",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "playlist_source": "Earlier saved video links",
+      "sample_position": 5,
+      "orientation": "A genotype–phenotype map connects genetic differences to observable biological traits. These relationships may involve nonlinear interactions, environmental dependence and shared pathways, so modeling typically requires distinguishing statistical predictability from the mechanism linking a sequence change to a trait.",
+      "tags": [
+        "Genotype-phenotype maps",
+        "Genetic interactions",
+        "Prediction"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 127,
+      "title": "Single-cell proteomics reveals cell-type-specific functional coordination in PBMCs | Luke Khoury",
+      "playlist_id": "PLImjfwuJZC7U",
+      "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 1,
+      "orientation": "Peripheral blood mononuclear cells contain diverse immune cell types whose protein abundances and activity relationships may differ. Single-cell proteomics can examine this variation rather than averaging across the mixture, with the stated topic emphasizing coordination within particular cell types.",
+      "tags": [
+        "Single-cell proteomics",
+        "PBMCs",
+        "Cell heterogeneity"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 128,
+      "title": "Single-cell proteomics panel discussion: Ophir Shalem, Manu Leonetti, Nikolai Slavov l SCP2026",
+      "playlist_id": "PLImjfwuJZC7U",
+      "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 2,
+      "orientation": "A multi-expert discussion about measurement of proteins at single-cell resolution. Important field-wide challenges include sensitivity, protein coverage, sample preparation, throughput, calibration and reproducibility; the title does not establish the panelists' specific agreements or conclusions.",
+      "tags": [
+        "Single-cell proteomics",
+        "Panel discussion",
+        "Measurement technologies"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 129,
+      "title": "Automated acoustic levitation system for single-cell processing |  Prof. Yu (Tom) Gao | SCP2026",
+      "playlist_id": "PLImjfwuJZC7U",
+      "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 3,
+      "orientation": "Acoustic levitation uses sound-generated forces to suspend small samples without direct contact, offering a potential route to reduced losses and contamination during single-cell preparation. Automation raises questions about precision, droplet handling, throughput and compatibility with downstream measurements.",
+      "tags": [
+        "Acoustic levitation",
+        "Sample preparation",
+        "Single-cell proteomics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 130,
+      "title": "In situ Single-Molecule Proteomics: Expansion Microscopy & Edman Degradation | Sara Tavana | SCP2026",
+      "playlist_id": "PLImjfwuJZC7U",
+      "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 4,
+      "orientation": "Expansion microscopy physically enlarges preserved specimens to separate densely packed molecular features, while Edman degradation sequentially removes and identifies terminal amino acids. Combining these ideas aims toward protein characterization within spatial context at very small scales.",
+      "tags": [
+        "Single-molecule proteomics",
+        "Expansion microscopy",
+        "Edman degradation"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    },
+    {
+      "index": 131,
+      "title": "Integrating single-cell transcriptomics, histone PTM profiling, and proteomics | Ronnie Cutler",
+      "playlist_id": "PLImjfwuJZC7U",
+      "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "playlist_source": "Saved from other creators",
+      "sample_position": 5,
+      "orientation": "Integrating transcriptomics, histone post-translational modification profiling and proteomics connects gene expression, chromatin-associated regulation and protein-level cellular states. Such integration requires attention to shared cell identity, measurement sparsity, batch effects and mismatched molecular timescales.",
+      "tags": [
+        "Multiomics",
+        "Histone modifications",
+        "Single-cell proteomics"
+      ],
+      "evidence_basis": "Public playlist title only; title-derived conceptual orientation, not transcript or confirmed video summary"
+    }
+  ]
+}
