@@ -85,7 +85,7 @@
 - [Thomas Varley Research Explorer](https://thealexkchen.github.io/thomas-varley-research-explorer.html): Source-linked information dynamics and emergence.
 - [Mathematical operators and diversity](https://thealexkchen.github.io/operator-diversity-research-map.html): Spectra, response operators, modal diversity and resilience.
 - [Epiplexity and learnable novelty](https://thealexkchen.github.io/epiplexity.html): Exploratory surprise and prediction laboratory.
-- [Grace and adaptive responsiveness](https://thealexkchen.github.io/grace.html): Research notebook distinguishing practiced motion and fresh context.
+- [Grace and adaptive responsiveness](https://thealexkchen.github.io/grace.html): Practiced movement, fresh responses, cellular repair and control; the Fedichevian answer links grace to recovery, resilience and critical slowing. [Fedichevian answer](https://thealexkchen.github.io/grace.html#fedichev).
 
 ## Molecular structures, epistasis & chemical damage
 
