@@ -178,7 +178,7 @@
 
 ## Earlier reading archives (lower priority)
 
-- [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html): Partial historical selection of 77 favorite questions; not a complete Quora archive.
+- [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html): Partial historical archive of 77 visible board posts (76 unique entries); not a complete Quora question archive.
 
 - [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
 - [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.
