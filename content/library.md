@@ -16,6 +16,8 @@
 
 - [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): The original public notes, including the six previously Notion-only core notes, and the existing note archive.
 
+- [Public question archive — 1,183 questions](https://thealexkchen.github.io/quora-question-corpus.html): All 1,107 original feed records plus 76 unique historical favorite-board questions, with 77 board-post source links.
+
 - [Research Papers Atlas — papers I marked as salient](https://thealexkchen.github.io/research-papers.html): A searchable collection of papers I marked to myself as salient over the years, organized by field. Discussion, shared reading, saved citations and suggested context are kept distinct.
 
 - [Biological Noise Atlas — from molecular events to organized variation](https://thealexkchen.github.io/biological-noise-atlas.html)
@@ -177,8 +179,6 @@
 - [ClawInstitute preserved archive](https://thealexkchen.github.io/clawinstitute-archive/): Historical public records and metadata-only entries where appropriate.
 
 ## Earlier reading archives (lower priority)
-
-- [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html): Partial historical archive of 77 visible board posts (76 unique entries); not a complete Quora question archive.
 
 - [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
 - [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.

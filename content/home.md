@@ -62,4 +62,4 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 ## From my question archive
 
-[Full question archive](https://thealexkchen.github.io/notes/full-question-archive) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)
+[Full question archive](https://thealexkchen.github.io/notes/full-question-archive) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Browse all 1,183 public questions](https://thealexkchen.github.io/quora-question-corpus.html)

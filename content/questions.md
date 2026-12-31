@@ -6,7 +6,7 @@
 > - To take a question out, delete its line. To add one, add a line
 > - To take the button off the site, delete the `## Questions` line and everything under it
 >
-> The first set comes word for word from the full question archive on Notion. The historical additions come from [Alex's Favorite Questions board](https://lqvtzlcjxaqacyho.quora.com/); [source-linked archive](https://thealexkchen.github.io/quora-favorite-questions.html).
+> The first set comes word for word from the full question archive on Notion. The historical additions come from [Alex's Favorite Questions board](https://lqvtzlcjxaqacyho.quora.com/); [source-linked archive](https://thealexkchen.github.io/quora-question-corpus.html?source=board).
 >
 > Nothing in this gray note shows on the page.
 
