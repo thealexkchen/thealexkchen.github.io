@@ -967,7 +967,12 @@
     "channel": "Alon Lab",
     "duration": "1:31:34",
     "position": 75,
-    "annotation": null
+    "annotation": {
+      "topic": "Damage accumulation",
+      "explanation": "A saturable repair model contrasts damage production with a removal process that has finite capacity. If damage rises beyond the range where clearance can keep up, nonlinear acceleration and heterogeneity may emerge.",
+      "caveat": "A model is not proof of the mechanism or parameter values in a particular organism; fit longitudinal data and compare alternative models.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "2atrQGvDlms",
@@ -975,7 +980,12 @@
     "channel": "Foresight Institute",
     "duration": "16:40",
     "position": 76,
-    "annotation": null
+    "annotation": {
+      "topic": "Skin-aging biotechnology",
+      "explanation": "The title is a company progress report on skin-aging products. A useful review lens is to separate molecular target engagement and changes in model systems from placebo-controlled clinical endpoints.",
+      "caveat": "Company reports may have commercial incentives; check independent validation, sample sizes, adverse events and meaningful skin outcomes.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "txGfEiR6oF0",
@@ -983,7 +993,12 @@
     "channel": "Docere Clinics: Harry Adelson, N.D.",
     "duration": "2:36",
     "position": 77,
-    "annotation": null
+    "annotation": {
+      "topic": "Clinical intervention context",
+      "explanation": "Fluoroscopy provides real-time X-ray imaging to localize instruments in clinical procedures; the video title concerns a stem-cell injection demonstration. It illustrates procedure context rather than establishing therapeutic benefit.",
+      "caveat": "Do not use as a self-treatment guide. Procedure accuracy is distinct from efficacy and safety of a cell product.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "tCuwiZfEMfs",
@@ -991,7 +1006,12 @@
     "channel": "ARDD",
     "duration": "23:01",
     "position": 78,
-    "annotation": null
+    "annotation": {
+      "topic": "Longevity pharmacology",
+      "explanation": "Longevity pharmacology examines compounds that alter lifespan or age-associated processes across models. Translational evaluation requires exposure, mechanism, adverse effects and clinically interpretable endpoints.",
+      "caveat": "Lifespan extension in animals is not evidence of human lifespan extension or a recommendation for treatment.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "hqbbpuLCNK8",
@@ -999,7 +1019,12 @@
     "channel": "Foresight Institute",
     "duration": "1:25:49",
     "position": 79,
-    "annotation": null
+    "annotation": {
+      "topic": "Healthspan practices",
+      "explanation": "This discussion concerns diet, supplements and lifestyle practices proposed to extend healthspan. Compare mechanistic plausibility, population associations and controlled human intervention data as separate evidence levels.",
+      "caveat": "Avoid treating talk recommendations as medical advice; selection effects, confounding and interactions can materially change conclusions.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "6tGwXaWeE2k",
@@ -1007,7 +1032,12 @@
     "channel": "American Chemical Society",
     "duration": "31:22",
     "position": 80,
-    "annotation": null
+    "annotation": {
+      "topic": "Microplastic detection",
+      "explanation": "Detecting micro- and nanoplastics in tissues requires controlling contamination, validating polymer identity and quantifying recovery for different particle sizes. Distinguish particle counts, mass and chemical signals.",
+      "caveat": "Detection alone does not establish harmful exposure thresholds or causality. Blank controls and orthogonal methods are essential.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "hwu_W_lJJPk",
@@ -1015,7 +1045,12 @@
     "channel": "Saketh Nimmagadda",
     "duration": "55:39",
     "position": 81,
-    "annotation": null
+    "annotation": {
+      "topic": "Computer vision and aging",
+      "explanation": "Computer vision may quantify visual phenotypes, tissue morphology or longitudinal image features as candidate aging measurements. Such models can reveal patterns but can also exploit acquisition artifacts.",
+      "caveat": "Validate across devices, lighting, demographics and held-out cohorts; predictions about age do not demonstrate an intervention changes aging.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "NGrYzOKGBXA",
@@ -1023,7 +1058,12 @@
     "channel": "Conquer Aging Or Die Trying! Mike Lustgarten, PhD",
     "duration": "15:25",
     "position": 82,
-    "annotation": null
+    "annotation": {
+      "topic": "Endotoxin and aging",
+      "explanation": "Lipopolysaccharide (LPS) is an outer-membrane component of Gram-negative organisms and can activate innate immune pathways. Aging-associated barrier changes and other factors may affect circulating markers.",
+      "caveat": "LPS measurements have assay and contamination challenges; avoid inferring a supplement effect or clinical benefit from associations alone.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "zz4YVJ4aRfg",
@@ -1031,7 +1071,12 @@
     "channel": "FoundMyFitness",
     "duration": "47:43",
     "position": 83,
-    "annotation": null
+    "annotation": {
+      "topic": "Sulforaphane",
+      "explanation": "Sulforaphane is an isothiocyanate studied in relation to NRF2-linked stress response and other pathways. Evidence ranges from cell and animal studies to selected human biomarker trials.",
+      "caveat": "Clinical disease, mortality and healthy-aging outcomes cannot be inferred uniformly from pathway activation or observational evidence.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "JJvPArB3JEo",
@@ -1039,7 +1084,12 @@
     "channel": "José Luis Ricón",
     "duration": "20:55",
     "position": 84,
-    "annotation": null
+    "annotation": {
+      "topic": "Immune aging",
+      "explanation": "Immunosenescence involves changes in immune-cell composition, repertoire, signaling and responses with age. It overlaps with chronic inflammation but can alter different immune functions in distinct directions.",
+      "caveat": "Age-associated immune changes vary by infection history, tissues and population; immune activation is not always beneficial.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "_uW1EkDzWRA",
@@ -1047,7 +1097,12 @@
     "channel": "jeffteeters",
     "duration": "11:13",
     "position": 85,
-    "annotation": null
+    "annotation": {
+      "topic": "Caloric restriction interview",
+      "explanation": "The title indicates an interview excerpt drawn from a CR-IV collection, potentially documenting an individual's experience or perspective on restriction. Personal reports are useful qualitative context.",
+      "caveat": "The clip's exact claims are not verified; individual experience is not evidence of clinical efficacy or a reason to adopt restriction.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "oid4qETzkAY",
@@ -1055,7 +1110,12 @@
     "channel": "Neural Academy",
     "duration": "12:37",
     "position": 86,
-    "annotation": null
+    "annotation": {
+      "topic": "Proteostasis",
+      "explanation": "Ubiquitin chains can mark substrates for regulated degradation, with the 26S proteasome unfolding and proteolyzing many tagged proteins. Deubiquitinases and chaperones help regulate access and timing.",
+      "caveat": "Not all ubiquitination signals degradation, and not all damaged proteins are proteasome substrates; autophagy and other pathways also matter.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "8h656t1DlVU",
@@ -1063,7 +1123,12 @@
     "channel": "Science Communication Lab",
     "duration": "36:12",
     "position": 87,
-    "annotation": null
+    "annotation": {
+      "topic": "Dendrite repair",
+      "explanation": "After dendritic injury, neurons may regrow or remodel processes through coordinated cytoskeletal and cellular responses. Studying these responses can separate regeneration of receptive structures from axon repair.",
+      "caveat": "The magnitude and mechanism of recovery depend on species, age and injury model; anatomical regrowth does not guarantee restored synaptic function.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "ZGsmQBNmQrM",
@@ -1071,7 +1136,12 @@
     "channel": "Science Communication Lab",
     "duration": "34:05",
     "position": 88,
-    "annotation": null
+    "annotation": {
+      "topic": "Anesthesia dynamics",
+      "explanation": "General anesthesia changes oscillatory and network dynamics in a drug- and state-dependent manner. EEG patterns can provide mechanistic and clinical information about changes in arousal and connectivity.",
+      "caveat": "An EEG pattern is not a universal consciousness measure; drugs, age and artifacts alter signatures.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "0p5E8ySQqIU",
@@ -1079,7 +1149,12 @@
     "channel": "Lifespan Research Institute",
     "duration": "9:42",
     "position": 89,
-    "annotation": null
+    "annotation": {
+      "topic": "Stem-cell aging",
+      "explanation": "Stem cell exhaustion refers to declines in regenerative capacity that can arise from cell-intrinsic alterations, DNA damage, senescence and changes in the surrounding niche. Mechanisms differ across tissues.",
+      "caveat": "Stem cell counts alone do not measure regenerative function; animal rescue experiments are not equivalent to human rejuvenation.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "jC84kJa_Vbk",

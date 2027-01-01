@@ -1695,7 +1695,12 @@
     "channel": "Steve Brunton",
     "duration": "2:38",
     "position": 131,
-    "annotation": null
+    "annotation": {
+      "topic": "Symbolic modeling and control",
+      "explanation": "Language models can translate a verbal description into candidate differential equations or constraints, while Collimator can simulate and analyze the resulting dynamical system. The important distinction is between producing a syntactically valid model and identifying its parameters or verifying stability.",
+      "caveat": "Check dimensions, equilibrium behavior, model identifiability and closed-loop responses before trusting generated equations.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "THIIk7LR9_8",
@@ -1703,7 +1708,12 @@
     "channel": "MITCBMM",
     "duration": "27:07",
     "position": 132,
-    "annotation": null
+    "annotation": {
+      "topic": "Attention and associative memory",
+      "explanation": "Sparse distributed memory retrieves patterns by similarity to a query in a high-dimensional address space. Transformer attention instead weights value vectors by query–key similarities; the comparison exposes shared mechanisms of content-addressed retrieval.",
+      "caveat": "A formal approximation under chosen distributions does not imply that all transformer memories behave as sparse distributed memory.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "HKJB0Bjo6tQ",
@@ -1711,7 +1721,12 @@
     "channel": "Steve Brunton",
     "duration": "24:08",
     "position": 133,
-    "annotation": null
+    "annotation": {
+      "topic": "Scientific machine learning",
+      "explanation": "Interpretable discovery seeks concise governing relationships from data rather than simply predicting future observations. Candidate symbolic expressions, sparse regressions and latent variables can be evaluated for generalization to unseen regimes.",
+      "caveat": "Check units, hidden confounders, identifiability and extrapolation against independently measured trajectories.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "IvEQCGYhKJI",
@@ -1719,7 +1734,12 @@
     "channel": "IARAI Research",
     "duration": "1:13:05",
     "position": 134,
-    "annotation": null
+    "annotation": {
+      "topic": "Geometric graph learning",
+      "explanation": "Graph diffusion uses a Laplacian-like operator to propagate node features; discretized PDEs connect this process to continuous geometry and curvature. Learned anisotropic diffusion can retain direction-dependent information rather than averaging all neighbors uniformly.",
+      "caveat": "Diffusion can lose information by oversmoothing; a graph approximation need not faithfully recover continuum geometry.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "jU7KyZn_hBc",
@@ -1727,7 +1747,12 @@
     "channel": "Pim de Haan",
     "duration": "2:00:05",
     "position": 135,
-    "annotation": null
+    "annotation": {
+      "topic": "Category theory",
+      "explanation": "A category organizes objects and composable arrows, with associative composition and identity arrows. A functor maps objects and arrows while preserving that structure, giving a disciplined way to translate representations.",
+      "caveat": "A useful categorical model must specify what the objects and arrows mean, not just name them.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "pCu1gKd3PDk",
@@ -1735,7 +1760,12 @@
     "channel": "Topos Institute",
     "duration": "1:05:36",
     "position": 136,
-    "annotation": null
+    "annotation": {
+      "topic": "Categorical causality",
+      "explanation": "Compositional system diagrams can express how subsystems are wired and how local stochastic or causal mechanisms combine. The categorical viewpoint helps distinguish a modular causal structure from a joint association.",
+      "caveat": "Causal claims still require intervention or defensible structural assumptions.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "p4iRU4pBkCo",
@@ -1743,7 +1773,12 @@
     "channel": "Pim de Haan",
     "duration": "2:00:45",
     "position": 137,
-    "annotation": null
+    "annotation": {
+      "topic": "Lenses and differentiation",
+      "explanation": "A lens pairs a forward map with a backward operation that transports information in the opposite direction; compositional optics offer abstractions for dataflow. Reverse-mode differentiation composes local pullbacks to propagate a loss derivative.",
+      "caveat": "A general lens is not automatically a differentiable map; the backward operation and required laws must be defined.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "uaQAoTFQebY",
@@ -1751,7 +1786,12 @@
     "channel": "Paolo Perrone",
     "duration": "1:18:20",
     "position": 138,
-    "annotation": null
+    "annotation": {
+      "topic": "Markov categories",
+      "explanation": "Markov categories make stochastic maps composable and formalize copying and discarding, enabling graphical reasoning about conditional independence. Deterministic maps sit inside the framework as special cases.",
+      "caveat": "Disintegration or conditioning may require assumptions on the spaces involved; existence is not automatic.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "chR2jEYeT1M",
@@ -1759,7 +1799,12 @@
     "channel": "Workshop in Geometric Topology",
     "duration": "1:00:41",
     "position": 139,
-    "annotation": null
+    "annotation": {
+      "topic": "Applied topology",
+      "explanation": "This lecture belongs to a series on using topological invariants and structures to model applied problems. Examples of the general toolkit include homology, filtrations and connectivity across spatial scales.",
+      "caveat": "The exact third-lecture topics require the recording or lecture notes; invariants depend on the representation and sampling.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "xpqf7XeYvvc",
@@ -1767,7 +1812,12 @@
     "channel": "GeoTopCPH",
     "duration": "55:47",
     "position": 140,
-    "annotation": null
+    "annotation": {
+      "topic": "Applied algebraic topology",
+      "explanation": "Ghrist’s lecture series motivates translating geometric or network data into topological objects, such as simplicial complexes, then reasoning about their connected components and holes. This can make robust coarse structure visible despite local coordinate noise.",
+      "caveat": "Specific lecture contents have not been verified; topology loses metric information unless explicitly retained.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "YLXAF8IB9Ng",
@@ -1775,7 +1825,12 @@
     "channel": "Applied Algebraic Topology Network",
     "duration": "10:52",
     "position": 141,
-    "annotation": null
+    "annotation": {
+      "topic": "Simplicial complexes",
+      "explanation": "A Čech simplex requires a common intersection of balls around every vertex; a Vietoris–Rips simplex requires all pairwise distances to pass a threshold. Rips complexes are convenient from distance matrices, while Čech complexes relate directly to unions of balls through the nerve theorem.",
+      "caveat": "Scale conventions differ by a factor of two and higher-order intersections are not implied by pairwise overlaps in all spaces.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "pJyFg9NF7LQ",
@@ -1783,7 +1838,12 @@
     "channel": "2.5K",
     "duration": "1:28:14",
     "position": 142,
-    "annotation": null
+    "annotation": {
+      "topic": "GNN bottlenecks",
+      "explanation": "Oversquashing occurs when information from many distant nodes must pass through too few intermediate edges or feature coordinates. Graph curvature offers a way to identify neighborhoods and bottlenecks where long-range communication may be particularly constrained.",
+      "caveat": "Curvature is a diagnostic, not proof of causal gains from rewiring; test task-specific information and robustness.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "11f8Bvy9zVc",
@@ -1791,7 +1851,12 @@
     "channel": "John Tan Chong Min",
     "duration": "1:10:47",
     "position": 143,
-    "annotation": null
+    "annotation": {
+      "topic": "Neural sheaf diffusion",
+      "explanation": "A sheaf associates a vector space to each graph node and maps local features to shared edge spaces. The resulting sheaf Laplacian can reconcile or preserve heterogeneous representations more flexibly than averaging node values.",
+      "caveat": "Learned restriction maps are not necessarily physically meaningful transport laws; compare against ordinary diffusion baselines.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "LeeUzusWz5g",
@@ -1799,7 +1864,12 @@
     "channel": "UCL Centre for Artificial Intelligence",
     "duration": "54:28",
     "position": 144,
-    "annotation": null
+    "annotation": {
+      "topic": "Geometric deep learning",
+      "explanation": "Symmetry and invariance organize networks on graphs, meshes, groups and other non-Euclidean structures. Equivariant architectures encode how features should transform under changes of coordinates or graph relabeling.",
+      "caveat": "Equivariance alone does not guarantee good generalization; the selected symmetry must fit the data-generating process.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "P5mlg91as1c",
@@ -1807,7 +1877,12 @@
     "channel": "Artificial Intelligence - All in One",
     "duration": "13:40",
     "position": 145,
-    "annotation": null
+    "annotation": {
+      "topic": "Singular value decomposition",
+      "explanation": "SVD factors a matrix as UΣVᵀ and ranks orthogonal input/output directions by singular value. Truncating the decomposition gives a best low-rank approximation in Frobenius norm and helps reveal dominant transformations.",
+      "caveat": "Singular directions need not be causal factors, and near-degenerate singular values make individual vectors unstable.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "agshrU5fE_0",
@@ -1815,7 +1890,12 @@
     "channel": "2K",
     "duration": "1:25:56",
     "position": 146,
-    "annotation": null
+    "annotation": {
+      "topic": "Laplacian and shape",
+      "explanation": "The Laplacian encodes local variation on surfaces, and its eigenfunctions provide multiscale descriptions of shape. Applications include smoothing, spectral matching, segmentation and geometric feature learning.",
+      "caveat": "Discretization, boundary conditions, mesh quality and isospectral ambiguity affect the interpretation.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "MtJJGrCaLbI",
@@ -1823,7 +1903,12 @@
     "channel": "Richard Southwell",
     "duration": "33:47",
     "position": 147,
-    "annotation": null
+    "annotation": {
+      "topic": "Category theory basics",
+      "explanation": "Thinking in terms of objects and arrows emphasizes relationships and composition rather than the internal representation of objects. This language can unify familiar functions, transformations and mappings between systems.",
+      "caveat": "Everyday metaphors introduce the intuition, but verify identities and composition laws when applying formal categories.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "EyBDtUtyshk",
@@ -1831,7 +1916,12 @@
     "channel": "Mathemaniac",
     "duration": "40:45",
     "position": 148,
-    "annotation": null
+    "annotation": {
+      "topic": "Complex analysis",
+      "explanation": "Cauchy's theorem constrains contour integrals of holomorphic functions, while the residue theorem computes integrals from isolated singularities. The local Laurent coefficient of order −1 controls each residue contribution.",
+      "caveat": "The contour must meet analyticity and orientation assumptions; branch cuts and singularities on the path require separate treatment.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "jislSWNBJ-4",
@@ -1839,7 +1929,12 @@
     "channel": "1.2K",
     "duration": "15:07",
     "position": 149,
-    "annotation": null
+    "annotation": {
+      "topic": "Scanning probe microscopy",
+      "explanation": "Scanning tunneling microscopy measures tunneling current, while atomic-force microscopy infers interactions from probe deflection or oscillation. Both can map nanoscale structure, though image contrast depends on the measurement interaction.",
+      "caveat": "An atomic-scale image is not a direct photograph; tip shape, surface chemistry and operating mode affect apparent features.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "1l411zv5iFA",
@@ -1847,7 +1942,12 @@
     "channel": "Lemmaxiom",
     "duration": "23:38",
     "position": 150,
-    "annotation": null
+    "annotation": {
+      "topic": "Complex-valued functions",
+      "explanation": "Complex functions transform a two-dimensional domain into a two-dimensional codomain, so phase-based color and magnitude-based brightness can display the mapping without requiring four spatial dimensions. Winding and singularities can emerge in domain coloring.",
+      "caveat": "Color palettes and magnitude mapping can conceal discontinuities or exaggerate changes; distinguish phase from amplitude.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "Yt-SBT7nNfU",
@@ -1855,7 +1955,12 @@
     "channel": "But Why?",
     "duration": "14:28",
     "position": 151,
-    "annotation": null
+    "annotation": {
+      "topic": "Stellar evolution",
+      "explanation": "A massive stellar core can collapse when pressure support fails, producing extreme density, neutrino emission and in many cases a shock-driven supernova. Core bounce, neutrino transport and multidimensional turbulence are central to current explosion models.",
+      "caveat": "A single schematic does not cover all progenitor masses, failed explosions or compact-remnant outcomes.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "UPhaYex4zZk",
@@ -1863,7 +1968,12 @@
     "channel": "10K",
     "duration": "27:59",
     "position": 152,
-    "annotation": null
+    "annotation": {
+      "topic": "Transformers",
+      "explanation": "A transformer builds token representations by computing attention weights between queries and keys, combining corresponding values, then applying feedforward transformations. Positional information and repeated layers allow contextual computation.",
+      "caveat": "Attention weights alone are not a faithful causal explanation of an output; evaluate interventions on internal representations.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "U330QePdJJ0",
@@ -1871,7 +1981,12 @@
     "channel": "BSS Physics School",
     "duration": "1:41:52",
     "position": 153,
-    "annotation": null
+    "annotation": {
+      "topic": "Topological insulators",
+      "explanation": "A topological insulator has a gapped bulk electronic structure with boundary states protected under specified symmetries. Applications often exploit robust surface transport or spin–orbit coupling.",
+      "caveat": "Real disorder, symmetry breaking, bulk carriers and finite temperature can limit the idealized protection.",
+      "basis": "Title-based study note; general subject-matter context, not a transcript summary."
+    }
   },
   {
     "id": "AXZ9EyfGmXk",
