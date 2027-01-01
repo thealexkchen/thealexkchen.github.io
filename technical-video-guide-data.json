@@ -2228,7 +2228,12 @@
     "channel": "NanoBio Node",
     "duration": "1:07:44",
     "position": 172,
-    "annotation": null
+    "annotation": {
+      "topic": "Plasmonic resonances and engineered media",
+      "explanation": "Optical fields can drive collective electron motion at metal interfaces, producing localized or propagating surface plasmons. Metamaterials instead engineer effective electromagnetic response using subwavelength structure; resonant absorption, dispersion and near-field enhancement are separate observables.",
+      "caveat": "The effective-medium description requires a suitable wavelength-to-feature-size ratio; loss, geometry and polarization limit attainable enhancement.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "_Z9R-uwU2Yc",
@@ -2288,7 +2293,12 @@
     "channel": "Foresight Institute",
     "duration": "50:13",
     "position": 177,
-    "annotation": null
+    "annotation": {
+      "topic": "Kinetic control in polymer nanoparticles",
+      "explanation": "Responsive polymer particles can associate and fuse into structures whose formation depends on collision and relaxation times, not only equilibrium free energies. Fielden's related research investigates how kinetic differences between particle populations select fusion pathways.",
+      "caveat": "The 2025 related paper is not evidence that every mechanism was presented in this earlier talk. Compare size distributions, time-resolved imaging and controls for nonspecific aggregation.",
+      "basis": "Title plus creator's research publication: https://www.nature.com/articles/s41467-025-66827-0; not transcript-reviewed"
+    }
   },
   {
     "id": "ZWBIgZU933A",
@@ -2296,7 +2306,12 @@
     "channel": "TCBG UIUCTalk",
     "duration": "1:13:33",
     "position": 178,
-    "annotation": null
+    "annotation": {
+      "topic": "Molecular self-assembly (speaker context)",
+      "explanation": "Giovanni M. Pavan studies molecular materials, including simulations of self-assembly and molecular exchange. A useful reading question is how the reduced coordinates used to describe an aggregate capture the collective events rather than just the final morphology.",
+      "caveat": "The title gives only the speaker and date; precise seminar topic and claims remain unverified. This is background, not a talk summary.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "t1PEhjyzxLA",
@@ -2304,7 +2319,12 @@
     "channel": "ritvikmath",
     "duration": "25:52",
     "position": 179,
-    "annotation": null
+    "annotation": {
+      "topic": "Nonparametric density estimation",
+      "explanation": "Kernel density estimation replaces each observed point with a smooth normalized kernel and sums their contributions. Bandwidth regulates variance versus smoothing bias, and the method becomes expensive and statistically fragile in high-dimensional spaces.",
+      "caveat": "Check boundary effects, units and held-out likelihood; density modes are not guaranteed to equal true clusters.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "EauDdCzxphE",
@@ -2312,7 +2332,12 @@
     "channel": "Gabe Khan",
     "duration": "18:15",
     "position": 180,
-    "annotation": null
+    "annotation": {
+      "topic": "Optimal transport and information geometry",
+      "explanation": "Optimal transport compares probability measures through the cost of moving mass, while information geometry studies distances and curvature on statistical models such as Fisher information. They provide different ways to reason about distributions rather than individual observations.",
+      "caveat": "A transport map depends on the chosen ground cost; KL and Fisher metrics encode different assumptions. A visually pleasant embedding is not proof of a meaningful cost.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "vALCJJs9Dtw",
@@ -2320,7 +2345,12 @@
     "channel": "Michael Frank",
     "duration": "24:24",
     "position": 181,
-    "annotation": null
+    "annotation": {
+      "topic": "Reversible computing",
+      "explanation": "CMOS circuits dissipate energy when charging and discharging capacitance, and logical information loss has a thermodynamic lower bound. Adiabatic switching tries to recover energy by controlling transitions slowly; logical and physical reversibility are related but distinct.",
+      "caveat": "Compare total energy at equal throughput including leakage, clock infrastructure, error correction and control. Ideal reversible gates do not imply zero practical dissipation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "SpltxX_LZWs",
@@ -2328,7 +2358,12 @@
     "channel": "17K",
     "duration": "27:56",
     "position": 182,
-    "annotation": null
+    "annotation": {
+      "topic": "Nonlinear planar dynamics",
+      "explanation": "Poincaré–Bendixson constrains limit sets of planar autonomous flows, under boundedness and regularity conditions and excluding equilibria from the relevant limit set. Reduced glycolysis models can display limit cycles when production and inhibition generate feedback.",
+      "caveat": "A planar demonstration is not a proof for high-dimensional biochemical networks. Check invariant region, equilibria, stability and parameter dependence.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "au1j4K9BoiM",
@@ -2336,7 +2371,12 @@
     "channel": "ritvikmath",
     "duration": "13:59",
     "position": 183,
-    "annotation": null
+    "annotation": {
+      "topic": "Probability and expectation integrals",
+      "explanation": "An integral against a probability density computes an expected quantity, E[f(X)] = ∫ f(x)p(x)dx, linking moment estimates, marginalization and Bayesian predictions. Numerical integration or sampling can become difficult when probability concentrates in a narrow region.",
+      "caveat": "Title alone does not identify the lecturer's exact integral. This is study context; distinguish normalized density from unnormalized weights and check convergence.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "aTnq5fHi25s",
@@ -2344,7 +2384,12 @@
     "channel": "mrcove1",
     "duration": "1:22:36",
     "position": 184,
-    "annotation": null
+    "annotation": {
+      "topic": "Melatonin and biomolecular condensates",
+      "explanation": "Liquid–liquid phase separation describes coexistence of dense and dilute molecular phases; interaction strengths, concentration and solvent can alter condensate formation. A proposed melatonin connection needs distinct evidence for direct effects on phase behavior versus indirect cellular effects.",
+      "caveat": "A speaker's mechanistic hypothesis is not a validated treatment. Require phase diagrams, concentration dependence, independent replication and biological controls.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "YxXyN2ifK8A",
@@ -2352,7 +2397,12 @@
     "channel": "udiprod",
     "duration": "11:41",
     "position": 185,
-    "annotation": null
+    "annotation": {
+      "topic": "Tensor representations",
+      "explanation": "Tensors extend scalars, vectors and matrices to indexed multilinear objects, with basis-dependent components and transformation rules. Contractions sum shared indices; outer products preserve separate factors and may generate higher-order interaction structure.",
+      "caveat": "Distinguish arbitrary multidimensional arrays from tensors with prescribed coordinate transformation. The visualization is an aid, not the invariant object itself.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "V9ZYDCnItr0",
@@ -2360,7 +2410,12 @@
     "channel": "43K",
     "duration": "5:55",
     "position": 186,
-    "annotation": null
+    "annotation": {
+      "topic": "Spatial convolution in neural networks",
+      "explanation": "A 3×3 convolution combines nearby activations with shared learned weights, controlling receptive field and parameter count. Stacking small kernels can cover larger neighborhoods while introducing nonlinear transformations between layers.",
+      "caveat": "Compare receptive field, dilation, stride and computational cost; a fixed 3×3 is not universally optimal or rotation-equivariant.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "YV9D3TWY5Zo",
@@ -2368,7 +2423,12 @@
     "channel": "DigitalSreeni",
     "duration": "17:39",
     "position": 187,
-    "annotation": null
+    "annotation": {
+      "topic": "Variational autoencoders",
+      "explanation": "A VAE encodes input into a latent distribution and decodes samples; its ELBO balances reconstruction likelihood against a KL regularization toward a prior. This turns a latent space into a generative model rather than just a deterministic bottleneck.",
+      "caveat": "A smooth-looking interpolation need not respect the data manifold; assess held-out likelihood, posterior collapse and decoder assumptions.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "LioOvUZ1MiM",
@@ -2376,7 +2436,12 @@
     "channel": "213K",
     "duration": "8:35",
     "position": 188,
-    "annotation": null
+    "annotation": {
+      "topic": "Kalman filtering",
+      "explanation": "A linear state-space model predicts a state and covariance, then incorporates noisy observations using a gain determined by model and measurement uncertainty. The innovation residual provides a principled correction and diagnostic.",
+      "caveat": "The exact Gaussian posterior relies on linear dynamics and observation assumptions; check covariance calibration and model mismatch.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "vcGpD7nZ3UM",
@@ -2384,7 +2449,12 @@
     "channel": "Juan MR Parrondo",
     "duration": "59:59",
     "position": 189,
-    "annotation": null
+    "annotation": {
+      "topic": "Stochastic differential equations",
+      "explanation": "An SDE combines deterministic drift with stochastic increments, usually scaled like the square root of a time step for Brownian noise. Itô and Stratonovich interpretations can differ when noise amplitude depends on state.",
+      "caveat": "White noise is an idealization; finite-step simulations and numerical schemes can distort stationary distributions. Check time-step dependence and ensemble statistics.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "94EQpJ4d6YY",
@@ -2392,7 +2462,12 @@
     "channel": "Dialect",
     "duration": "23:08",
     "position": 190,
-    "annotation": null
+    "annotation": {
+      "topic": "Relativistic kinematics and waves",
+      "explanation": "The video title frames Lorentz contraction through superposition. Interference and phase patterns can offer intuition for moving wave systems, while special relativity formally relates measurements with Lorentz transformations and relativity of simultaneity.",
+      "caveat": "A wave model must derive invariant light speed and Lorentz symmetry rather than assume them. Length contraction is frame-dependent measurement, not a generic material deformation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "WLxTBAc9bUE",
@@ -2400,7 +2475,12 @@
     "channel": "IWAI",
     "duration": "1:04:32",
     "position": 191,
-    "annotation": null
+    "annotation": {
+      "topic": "Deep active inference",
+      "explanation": "Active inference models actions and beliefs under a generative model, with policies selected using expected free energy-like objectives. Learned neural networks can approximate state inference and longer-horizon control in complex observation spaces.",
+      "caveat": "Compare with model-based RL and calibrated predictive baselines; a successful simulated agent does not establish that biological neural circuits implement the algorithm.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "R0cK3YcV7Fs",
@@ -2408,7 +2488,12 @@
     "channel": "50K",
     "duration": "37:25",
     "position": 192,
-    "annotation": null
+    "annotation": {
+      "topic": "Solitons and nonlinear waves",
+      "explanation": "Solitons are localized traveling wave solutions in which nonlinearity balances dispersion; KdV and nonlinear Schrödinger equations are canonical examples. Their interactions and stability distinguish them from arbitrary propagating pulses.",
+      "caveat": "Exact soliton properties depend on the equation and boundary conditions. A solitary pulse is not necessarily integrable or collision-preserving.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Qd7j34zVpPo",
@@ -2416,7 +2501,12 @@
     "channel": "UC Irvine School of Physical Sciences",
     "duration": "41:18",
     "position": 193,
-    "annotation": null
+    "annotation": {
+      "topic": "Disordered systems and spin glasses",
+      "explanation": "Spin glasses contain competing interactions and quenched disorder, producing frustrated configurations and rugged energy landscapes. Their conceptual connections to complexity include multiple metastable states and difficult sampling.",
+      "caveat": "An analogy to optimization or brain dynamics needs a defined Hamiltonian, couplings and measured observables. Does not prove real neural systems are spin glasses.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "ZgEMv-t1B_g",
@@ -2424,7 +2514,12 @@
     "channel": "3K",
     "duration": "24:28",
     "position": 194,
-    "annotation": null
+    "annotation": {
+      "topic": "Atomistic message passing",
+      "explanation": "In graph neural potentials, atoms exchange information through local neighbor features that can encode geometry. An energy model may yield forces via gradients and should respect translations, rotations and permutations as appropriate.",
+      "caveat": "Test held-out conformers, chemical families, long-range effects and energy/force consistency; low random-split error does not ensure accurate reaction paths.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "KHVR587oW8I",
@@ -2432,7 +2527,12 @@
     "channel": "Artem Kirsanov",
     "duration": "26:24",
     "position": 195,
-    "annotation": null
+    "annotation": {
+      "topic": "Conditional probability and inference",
+      "explanation": "Probability equations connect joint, marginal and conditional distributions, enabling evidence updates and expectations. A particularly useful study exercise is deriving Bayes' rule from the two factorizations of a joint distribution.",
+      "caveat": "The title is too broad to identify the exact equation. Do not treat this note as a transcript; check support, normalization and calibration when applying it.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "U5vG4GRbRGU",
@@ -2440,7 +2540,12 @@
     "channel": "Ethan Smith",
     "duration": "1:05:50",
     "position": 196,
-    "annotation": null
+    "annotation": {
+      "topic": "Latent-space geometry",
+      "explanation": "A representation can map structured observations into continuous coordinates; nearby locations may share features, and traversals reveal what the decoder does between observations. Such spaces enable interpolation, clustering and comparisons of encoded variability.",
+      "caveat": "Distance and interpolation depend on training objective, coordinate choice and decoder; actual latent semantics must be verified against observed features. Specific lecture claims unverified.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "jvPPXbo87ds",
@@ -2448,7 +2553,12 @@
     "channel": "Freya Holmér",
     "duration": "1:13:50",
     "position": 197,
-    "annotation": null
+    "annotation": {
+      "topic": "Spline continuity and smoothness",
+      "explanation": "Piecewise polynomial curves can meet with positional continuity C0, matching first derivatives C1 or matching higher derivatives C2. Geometric continuity allows reparameterizations, so smooth tangents and curvature are not identical to equal derivative magnitudes.",
+      "caveat": "Evaluate knots and parameterization; numeric derivative continuity does not guarantee smooth perception or bounded curvature everywhere.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "MgsoEfEX2Wg",
@@ -2456,7 +2566,12 @@
     "channel": " Lucy Lai",
     "duration": "52:21",
     "position": 198,
-    "annotation": null
+    "annotation": {
+      "topic": "Decision policies under cognitive resource constraints",
+      "explanation": "The creator's defense description emphasizes computational modeling, human experiments and rat brain studies to explain repeated choices and chunking. Policy compression offers a formal tradeoff between expected reward and the information needed to specify context-dependent actions.",
+      "caveat": "Model fit and novel prediction should be separated; a compressed policy can trade fidelity for efficiency. Measurements in rodents and humans are distinct.",
+      "basis": "Creator description and research page https://lucylai.com/research.html; not transcript-reviewed"
+    }
   },
   {
     "id": "-OjAQDYYAro",
@@ -2464,7 +2579,12 @@
     "channel": "RiskByNumbers",
     "duration": "10:38",
     "position": 199,
-    "annotation": null
+    "annotation": {
+      "topic": "Jensen's inequality and nonlinear aggregation",
+      "explanation": "For convex f, applying f to an average gives at most the average of f applied to each observation; the ordering reverses for concave f. This explains why a mean input can misrepresent expected nonlinear outcomes.",
+      "caveat": "The direction depends on convexity over the support; nonlinearities that change curvature require local analysis. Averages are useful when the desired statistic is actually linear.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "tGnoQ6Jqx34",

@@ -1214,7 +1214,12 @@
     "channel": "American Experience | PBS",
     "duration": "1:53:12",
     "position": 94,
-    "annotation": null
+    "annotation": {
+      "topic": "Industrialization and distribution",
+      "explanation": "PBS's documentary concerns the Gilded Age, when rapid industrial accumulation, urban growth and labor organization reshaped American society. It is useful for comparing technological expansion with political, institutional and distributional consequences.",
+      "caveat": "Documentaries select episodes and perspectives. Cross-check dates, primary records and evidence about wealth, labor and political institutions.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "UWnDCYQBCds",
@@ -1222,7 +1227,12 @@
     "channel": "Taylor Lorenz",
     "duration": "29:39",
     "position": 95,
-    "annotation": null
+    "annotation": {
+      "topic": "Political journalism and institutional change",
+      "explanation": "The title frames young technology workers' involvement in a government restructuring effort. Read it as an account of personnel, incentives, institutional authority and contested public administration rather than a psychological ranking of individuals.",
+      "caveat": "Verify assertions against public records and statements, separate reporting from editorial framing, and avoid inferring private motives.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "cWQ7oIJ5Uxs",
@@ -1230,7 +1240,12 @@
     "channel": "Underworld",
     "duration": "18:41",
     "position": 96,
-    "annotation": null
+    "annotation": {
+      "topic": "Industrial material flows",
+      "explanation": "Large mines illustrate the coupling among ore grade, excavation volume, infrastructure, water use, energy demand and commodity markets. Scale can be represented in mass moved, output, area or value, which produce different rankings.",
+      "caveat": "Video's ranking date and metric need verification; large output does not automatically imply the largest environmental footprint.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "kgSMRmW2frA",
@@ -1238,7 +1253,12 @@
     "channel": "Gary Explains",
     "duration": "25:03",
     "position": 97,
-    "annotation": null
+    "annotation": {
+      "topic": "LLM scale versus usefulness",
+      "explanation": "Parameter count affects capacity, but training data, optimization, token budget, architecture and inference algorithm also shape performance. Model size is not a direct measure of reasoning quality or compute needed for a specific task.",
+      "caveat": "Compare fixed evaluation tasks, context windows, quantization, latency, memory and training budget; avoid declaring a size threshold from cherry-picked examples.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "T_sy3dLwHkc",
@@ -1246,7 +1266,12 @@
     "channel": "LockPickingLawyer",
     "duration": "3:04",
     "position": 98,
-    "annotation": null
+    "annotation": {
+      "topic": "Lock security education",
+      "explanation": "The title presents a perspective on physical lock security. A useful takeaway is that security depends on threat model, design quality and independent assessment, not brand claims.",
+      "caveat": "This is a conceptual security note; no lock-picking instructions or methods. Evaluate locks using authorized security professionals and standardized tests.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "XQf75xh3Gcc",
@@ -1254,7 +1279,12 @@
     "channel": "Espen Kraft",
     "duration": "22:32",
     "position": 99,
-    "annotation": null
+    "annotation": {
+      "topic": "Sound synthesis fundamentals",
+      "explanation": "Electronic synthesizers are instruments whose sound is shaped by signal sources, filtering, envelopes and modulation. Understanding the relationships provides intuition for timbre and articulation.",
+      "caveat": "Analog and digital instruments use different implementations; this is a broad conceptual note, not music reproduction, patches, or a recreation of any piece.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "1sDBruay100",
@@ -1262,7 +1292,12 @@
     "channel": "Brain Station Advanced",
     "duration": "8:49",
     "position": 100,
-    "annotation": null
+    "annotation": {
+      "topic": "Linear algebra and eigenmodes",
+      "explanation": "For a linear operator A, an eigenvector v is a nonzero direction satisfying Av = λv; eigenvalues describe scaling in those directions. In mechanical or dynamical systems, this can distinguish stable decay, oscillations or dominant responses depending on the operator.",
+      "caveat": "A matrix need not be diagonalizable or have a complete real eigenbasis; near-degenerate and non-normal systems require care.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "R5-s6O8qyvE",
@@ -1270,7 +1305,12 @@
     "channel": "NASA Goddard",
     "duration": "5:27",
     "position": 101,
-    "annotation": null
+    "annotation": {
+      "topic": "Ocean circulation and visualization",
+      "explanation": "Large-scale ocean currents transport heat and tracers via wind forcing, density stratification and interaction with the rotating Earth. NASA's visualization is a useful way to see coherent structures and eddies at multiple spatial scales.",
+      "caveat": "A plotted streamline or particle path is derived from a chosen time-dependent velocity product and is not a raw underwater photograph. Compare resolution and circulation timescales.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "P3x5mga3zhU",
@@ -1278,7 +1318,12 @@
     "channel": "BBC News",
     "duration": "3:02",
     "position": 102,
-    "annotation": null
+    "annotation": {
+      "topic": "Urban animal behavior",
+      "explanation": "Social media footage of balcony birds illustrates how individual behavior and opportunistic urban adaptation become visible through human observation. Vocalization, feeding history and habituation can influence repeated visits.",
+      "caveat": "Viral footage is strongly selected and does not represent a systematic behavioral sample. Do not infer wild population preferences from a single balcony.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "MEXVKR5GnQ8",
@@ -1286,7 +1331,12 @@
     "channel": "Terra Mater",
     "duration": "5:31",
     "position": 103,
-    "annotation": null
+    "annotation": {
+      "topic": "Cockatoo urban ecology",
+      "explanation": "Urban cockatoos demonstrate flexible foraging and social learning alongside interactions with human structures. The documentary is a way to see ecology as behavior embedded in a built environment.",
+      "caveat": "Distinguish individual observations from controlled studies of learning and transmission. Avoid feeding or disturbance advice and do not anthropomorphize footage.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "aFwuucck7a8",
@@ -1294,7 +1344,12 @@
     "channel": "Active Inference Institute",
     "duration": "1:52:12",
     "position": 104,
-    "annotation": null
+    "annotation": {
+      "topic": "Canalization and cognitive flexibility",
+      "explanation": "The Deep CANALs framework draws on deep learning to distinguish potential rigidity in belief representations and their inference dynamics. This is relevant to the tradeoff between persistent organization and plasticity in cognitive models.",
+      "caveat": "The framework is theoretical; analogies to optimization landscapes do not establish clinical efficacy or a person's diagnosis.",
+      "basis": "Creator institute listing and primary article https://pubmed.ncbi.nlm.nih.gov/38533457/; not transcript-reviewed"
+    }
   },
   {
     "id": "8SD-GAC8NYk",
@@ -1302,7 +1357,12 @@
     "channel": "Godot Engine",
     "duration": "22:37",
     "position": 105,
-    "annotation": null
+    "annotation": {
+      "topic": "Software collaboration visualization",
+      "explanation": "Gource turns version-control history into a spatial animation of files, directories and contributor activity. For Godot, it can expose periods of codebase growth and collaboration without reducing the project to raw commit counts.",
+      "caveat": "Commit paths and timestamps are not independent measures of engineering value; history rewrites, merges and attribution choices change the visualization.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "3__HO-akNC8",
@@ -1310,7 +1370,12 @@
     "channel": "Wendover Productions",
     "duration": "23:20",
     "position": 106,
-    "annotation": null
+    "annotation": {
+      "topic": "AI data centers and grid constraints",
+      "explanation": "Data centers add concentrated loads that can require new generation, substations and transmission capacity, while grid reliability depends on when and where demand occurs. Power in MW differs from total energy consumed over a year.",
+      "caveat": "Verify regional grid and actual project data; distinguish prospective connections from operating capacity, and avoid treating one source of demand as the sole reason for grid constraints.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "RgL7zeWt2p4",
@@ -1318,7 +1383,12 @@
     "channel": "Distro's Projects",
     "duration": "16:54",
     "position": 107,
-    "annotation": null
+    "annotation": {
+      "topic": "Open-source distribution history",
+      "explanation": "Ubuntu's history can illuminate how packaging, desktop strategy, governance and commercial support affect ecosystem adoption. Competition among distributions depends on user needs and software compatibility, not simply technical quality.",
+      "caveat": "A rise-and-fall narrative depends on audience and metric; compare desktop, server and cloud adoption and distinguish opinion from measured usage.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "BVap0MdbCZg",

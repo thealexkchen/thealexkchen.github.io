@@ -1357,7 +1357,12 @@
     "channel": "Riordan Clinic",
     "duration": "57:00",
     "position": 105,
-    "annotation": null
+    "annotation": {
+      "topic": "Mesenchymal stromal cells",
+      "explanation": "Mesenchymal stromal cells can interact with surrounding tissue through secreted factors and immune-modulatory signals. A clinic lecture may discuss regenerative hypotheses, but cell source, manufacturing, potency assays and route matter for the actual biological intervention.",
+      "caveat": "Do not equate preclinical paracrine effects with safe or effective human treatments; examine trial controls, adverse events and independently replicated outcomes.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "DLrZb4bCm0o",
@@ -1365,7 +1370,12 @@
     "channel": "Bulletproof",
     "duration": "3:50",
     "position": 106,
-    "annotation": null
+    "annotation": {
+      "topic": "Stem-cell claims and biohacking",
+      "explanation": "Stem-cell approaches span transplanted cells, tissue-specific regeneration and proposed secreted-product interventions. Distinguish cells that integrate into damaged tissues from signals that may alter inflammatory or growth responses.",
+      "caveat": "This is a promotional/conversational context, not independently validated anti-aging evidence. Avoid clinical or self-experimentation recommendations.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Sq7uVZ_0D3U",
@@ -1373,7 +1383,12 @@
     "channel": "FoundMyFitness",
     "duration": "1:08:22",
     "position": 107,
-    "annotation": null
+    "annotation": {
+      "topic": "Alzheimer's intervention claims",
+      "explanation": "Alzheimer's disease involves multiple biological processes including amyloid, tau, synaptic loss, inflammation and vascular factors. Multicomponent intervention proposals are challenging to evaluate because changing several variables simultaneously obscures which are responsible for outcomes.",
+      "caveat": "Claims of prevention or reversal require controlled human trials, predeclared cognitive endpoints, blinded assessment and durable functional follow-up. Anecdotes or uncontrolled case series are insufficient.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "pPHX0liYcqs",
@@ -1381,7 +1396,12 @@
     "channel": "Ocular Therapies",
     "duration": "8:15",
     "position": 108,
-    "annotation": null
+    "annotation": {
+      "topic": "Retinal lipofuscin and photooxidation",
+      "explanation": "Retinal pigment epithelial cells accumulate poorly degraded lysosomal material including bisretinoids such as A2E. Light-driven photochemistry and lysosomal dysfunction are plausible routes from accumulated material to cellular stress.",
+      "caveat": "Different lipofuscin constituents and experimental light doses matter; fluorescent burden is not identical to toxicity, and cell culture does not establish human disease causality.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "GFA2q-tS5hk",
@@ -1389,7 +1409,12 @@
     "channel": "telexlr8",
     "duration": "1:33:05",
     "position": 109,
-    "annotation": null
+    "annotation": {
+      "topic": "Connectomics infrastructure",
+      "explanation": "A connectome observatory would require image acquisition, volume registration, segmentation and synapse validation at scales large enough to reconstruct circuit connectivity. Electron microscopy reveals anatomical adjacency and synaptic structure, with different limitations from physiology.",
+      "caveat": "A connectome is not a complete functional or cognitive simulation. Assess tissue preparation artifacts, segmentation mistakes, missed synapses and sampling costs.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "4sFpJF0dp8Y",
@@ -1397,7 +1422,12 @@
     "channel": "Broad Institute",
     "duration": "1:05:01",
     "position": 110,
-    "annotation": null
+    "annotation": {
+      "topic": "Bioelectric regulation and cancer models",
+      "explanation": "Membrane voltage patterns and intercellular electrical coupling interact with signaling and gene regulation in some developmental and cancer-model systems. A useful question is whether a electrical-state intervention changes cell behavior causally rather than merely correlating with it.",
+      "caveat": "Cell, organoid and animal evidence cannot automatically transfer to clinical cancer treatment. Require blinded controls, direct voltage measurements, and mechanistic checks.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "t3uQDL-GdLM",
@@ -1405,7 +1435,12 @@
     "channel": "Broad Institute",
     "duration": "41:45",
     "position": 111,
-    "annotation": null
+    "annotation": {
+      "topic": "Molecular dynamics visualization",
+      "explanation": "Protein dynamics can be communicated through aligned structures, conformational ensembles, modes and trajectory animations. Choice of coordinate frame and motion representation determines which correlated rearrangements are apparent.",
+      "caveat": "A rendering is not a measured trajectory by itself; distinguish crystallographic structures, conformer predictions, MD sampling and illustrative interpolation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "O1qMMSuYsNM",
@@ -1413,7 +1448,12 @@
     "channel": "Santa Fe Institute",
     "duration": "57:26",
     "position": 112,
-    "annotation": null
+    "annotation": {
+      "topic": "Complex systems inference",
+      "explanation": "Reverse engineering complexity asks how observed collective patterns arise from interactions and constraints. Models with different microscopic rules can yield similar macroscopic statistics, so perturbation and multiscale observations help distinguish alternatives.",
+      "caveat": "The title alone does not establish the speaker's precise examples. Predictive validation and identifiability matter more than reproducing a visually similar pattern.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "LDJjqY4H3Cc",
@@ -1421,7 +1461,12 @@
     "channel": "AncestryFoundation",
     "duration": "44:17",
     "position": 113,
-    "annotation": null
+    "annotation": {
+      "topic": "Oxidative stress and carbohydrate metabolism",
+      "explanation": "Oxidative stress involves imbalance among reactive species, metabolic production and protective/repair pathways. Glucose metabolism can alter redox cofactors and substrate flux, but effects vary by tissue, nutrient state and metabolic regulation.",
+      "caveat": "Separate biochemical mechanisms from ancestral-diet interpretations and human outcome claims. Controlled metabolic experiments are needed; no dietary prescription is inferred.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "zx-QrilOoSM",
@@ -1429,7 +1474,12 @@
     "channel": "JumpstartMD",
     "duration": "58:42",
     "position": 114,
-    "annotation": null
+    "annotation": {
+      "topic": "Metabolic syndrome",
+      "explanation": "Metabolic syndrome groups cardiometabolic risk factors including abnormal glucose regulation, blood pressure, triglycerides, HDL and central adiposity; thresholds differ across definitions. These correlated markers do not imply one universal causal mechanism.",
+      "caveat": "The video is an educational talk, not a patient-specific diagnosis or treatment plan. Evaluate causal claims with longitudinal and randomized evidence.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "i32e0Tb_gOw",
@@ -1437,7 +1487,12 @@
     "channel": "Chris Masterjohn, PhD",
     "duration": "23:42",
     "position": 115,
-    "annotation": null
+    "annotation": {
+      "topic": "Ketone body energetics",
+      "explanation": "Ketone bodies are produced primarily in the liver under some metabolic conditions and can be converted by other tissues into acetyl-CoA for oxidation. Substrate delivery, mitochondrial capacity and redox state regulate utilization.",
+      "caveat": "A tissue's capacity to use ketones does not establish a health advantage of increasing them. Distinguish controlled physiology from clinical claims.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "68TCOC-DhAE",
@@ -1445,7 +1500,12 @@
     "channel": "Low Carb Down Under",
     "duration": "23:21",
     "position": 116,
-    "annotation": null
+    "annotation": {
+      "topic": "Human fasting physiology and ketosis",
+      "explanation": "Ketosis can occur under carbohydrate restriction or prolonged fasting, when hepatic ketogenesis supplies circulating alternative fuels. It is distinct from uncontrolled ketoacidosis and depends on endocrine and nutritional context.",
+      "caveat": "The title suggests an evolutionary or dietary argument; treat this as physiology context, not evidence for a particular diet or intervention.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "BwsU7nafC_g",
@@ -1453,7 +1513,12 @@
     "channel": "University of California Television (UCTV)",
     "duration": "58:43",
     "position": 117,
-    "annotation": null
+    "annotation": {
+      "topic": "Molecular chemistry of aging",
+      "explanation": "Aging-related changes include oxidative and carbonyl modifications, altered protein turnover, and changes to repair and quality-control pathways. Chemistry can help distinguish irreversible accumulated damage from reversible cellular regulation.",
+      "caveat": "The broad lecture title does not identify exact mechanisms or experimental claims. Distinguish a chemical model from measured longitudinal human outcomes.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "LIwIolAw75k",
