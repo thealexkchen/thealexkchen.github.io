@@ -1032,7 +1032,12 @@
     "channel": "Wes Roth",
     "duration": "24:34",
     "position": 80,
-    "annotation": null
+    "annotation": {
+      "topic": "Internet authenticity",
+      "explanation": "Generative systems can increase the volume of synthetic text and images until provenance and authenticity become costly to evaluate. A dark-forest analogy describes movement toward smaller trusted communities when public channels become noisy or adversarial.",
+      "caveat": "This is a scenario, not proof that the Internet is disappearing; distinguish verified humans from valuable synthetic content and avoid equating authorship with truth.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "m8VSYcLqaLQ",
@@ -1040,7 +1045,12 @@
     "channel": "Theo - t3․gg",
     "duration": "44:42",
     "position": 81,
-    "annotation": null
+    "annotation": {
+      "topic": "Software engineering agents",
+      "explanation": "An evaluation of autonomous coding agents should compare complete tasks, including failure recovery, repository understanding, tests and human review. A carefully measured demonstration can be more informative than a polished demo.",
+      "caveat": "Check the specific agent version, repo complexity, task sampling and actual accepted changes; speed without correctness is not productivity.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "tGguw5UCgco",
@@ -1048,7 +1058,12 @@
     "channel": "Microbehunter",
     "duration": "1:20:11",
     "position": 82,
-    "annotation": null
+    "annotation": {
+      "topic": "Food microstructure",
+      "explanation": "Microscopy can reveal fiber alignment, pores and phase-separated components in plant-based meat analogues. Such morphology helps explain how processing changes texture and moisture retention.",
+      "caveat": "A visual appearance is not a nutritional or safety assay; sample preparation and magnification can distort apparent structure.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "1QC9X_QW52k",
@@ -1056,7 +1071,12 @@
     "channel": "Explorist",
     "duration": "56:10",
     "position": 83,
-    "annotation": null
+    "annotation": {
+      "topic": "Semiconductor industry history",
+      "explanation": "NVIDIA's growth illustrates the interaction between GPU architecture, parallel programming ecosystems and expanding markets for graphics and machine learning. The documentary format can help contextualize how technical infrastructure and business strategy evolved together.",
+      "caveat": "Dates, valuations and market share are time-sensitive; separate historical facts from claims about future dominance.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "ffWWpjEJ28A",
@@ -1064,7 +1084,12 @@
     "channel": "Finxter AI Nuggets",
     "duration": "29:11",
     "position": 84,
-    "annotation": null
+    "annotation": {
+      "topic": "Economics of attention",
+      "explanation": "Hours spent with digital products can be treated as a finite resource that supports advertising, recommendations and subscription businesses. Attention-hours invite comparisons of engagement with revenue and opportunity cost.",
+      "caveat": "The title's magnitude is not evidence; total time can double-count simultaneous activity and says little about benefit or satisfaction.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "RSFEclhlBRc",
@@ -1072,7 +1097,12 @@
     "channel": "Manifold",
     "duration": "1:00:19",
     "position": 85,
-    "annotation": null
+    "annotation": {
+      "topic": "AI evaluation & forecasting",
+      "explanation": "Situational awareness in AI refers to behavior that reflects facts about the system's role, environment or available resources. A serious evaluation distinguishes recognition of test-like scenarios from robust task-grounded reasoning under changed conditions.",
+      "caveat": "The episode title does not establish a particular capability or model result; seek transparent evaluations and controls.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "AQL6qcGqQ0Y",
@@ -1080,7 +1110,12 @@
     "channel": "AwakenTheWorldFilm",
     "duration": "1:10:27",
     "position": 86,
-    "annotation": null
+    "annotation": {
+      "topic": "Contemplative philosophy",
+      "explanation": "This film concerns samadhi, a term used in several contemplative traditions for forms of meditative absorption or concentration. It is best approached as an artistic and philosophical account of experience.",
+      "caveat": "Do not treat a subjective narrative or metaphysical interpretation as a neurological mechanism or clinical outcome.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "5eqRuVp65eY",
@@ -1088,7 +1123,12 @@
     "channel": "Welch Labs",
     "duration": "24:07",
     "position": 87,
-    "annotation": null
+    "annotation": {
+      "topic": "AI capability boundaries",
+      "explanation": "A claimed capability threshold invites the question of whether limitation comes from training data, model architecture, inference budget, evaluation design or environment. Distinguish brittle benchmark failure from impossibility in principle.",
+      "caveat": "The unnamed line cannot be inferred reliably from the title; inspect the original experiment and replication before attributing causes.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "0gPh18vRghQ",
@@ -1096,7 +1136,12 @@
     "channel": "AI with Hai",
     "duration": "24:10",
     "position": 88,
-    "annotation": null
+    "annotation": {
+      "topic": "Structured extraction & automation",
+      "explanation": "LLM-assisted data extraction separates retrieving authorized web content from parsing it into a defined schema, for example with typed model outputs. Validation compares extracted fields against the source and records missing or uncertain values.",
+      "caveat": "Access permissions, robots policies, privacy, data licensing and platform limits apply; no extraction system can reliably parse every website.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "U5vG4GRbRGU",
@@ -1104,7 +1149,12 @@
     "channel": "Ethan Smith",
     "duration": "1:05:50",
     "position": 89,
-    "annotation": null
+    "annotation": {
+      "topic": "Latent representations",
+      "explanation": "Latent-space exploration compares the geometry of learned representations and examines how changing coordinates changes model output. A useful distinction is between interpolation within training support and extrapolation across poorly constrained regions.",
+      "caveat": "Distances and axes in a latent space depend on representation, scaling and training; apparent semantic structure can be projection-dependent.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "MgsoEfEX2Wg",
@@ -1112,7 +1162,12 @@
     "channel": " Lucy Lai",
     "duration": "52:21",
     "position": 90,
-    "annotation": null
+    "annotation": {
+      "topic": "Resource-bounded decision making",
+      "explanation": "Lai's defense concerns computational constraints on learning and choice: compressed policies can reduce cognitive cost while preserving reward, and habitual choices or action chunks can emerge from limited resources. The research links models to human experiments and animal neuroscience.",
+      "caveat": "Behavioral signatures can have multiple explanations; test effects of resource constraints and link neural findings to the same predictions.",
+      "basis": "Creator description and research page: https://lucylai.com/research.html ; not a transcript summary"
+    }
   },
   {
     "id": "Wolz97xv_R8",
@@ -1120,7 +1175,12 @@
     "channel": "Manifold",
     "duration": "59:51",
     "position": 91,
-    "annotation": null
+    "annotation": {
+      "topic": "China & contemporary society",
+      "explanation": "A firsthand reflection on Shanghai can illuminate how urban infrastructure, technological adoption and everyday norms appear to an observer. Compare individual experience with broader evidence and perspectives.",
+      "caveat": "One person's observation in a major city is not representative of the entire country; the specific 2024 context matters.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "K8o6n-AVqMw",
@@ -1128,7 +1188,12 @@
     "channel": "Jordan B Peterson",
     "duration": "57:25",
     "position": 92,
-    "annotation": null
+    "annotation": {
+      "topic": "Political psychology & public commentary",
+      "explanation": "The title frames a psychological interpretation of a public political figure. Such commentary can compare public communication, decision-making patterns and rhetoric with explicit psychological constructs.",
+      "caveat": "Public behavior does not suffice for a clinical diagnosis or reliable personality score. Separate documented observations from speculative interpretations.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "52GoRYP1les",
@@ -1136,7 +1201,12 @@
     "channel": "Xprocess",
     "duration": "8:40",
     "position": 93,
-    "annotation": null
+    "annotation": {
+      "topic": "Semiconductor fabrication",
+      "explanation": "Silicon wafers begin with purification and controlled crystal growth, followed by slicing and polishing to create uniform substrates. Integrated circuits require additional patterning, deposition and material-removal stages far beyond producing the wafer itself.",
+      "caveat": "Wafer quality, crystal defects, process control and fabrication yield matter; sand is not directly transformed into working chips in one step.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "yjpYzFtxfjU",

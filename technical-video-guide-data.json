@@ -1994,7 +1994,12 @@
     "channel": "Topological quantum matter  - Weizmann online",
     "duration": "18:30",
     "position": 154,
-    "annotation": null
+    "annotation": {
+      "topic": "Topological condensed matter",
+      "explanation": "A topological insulator is insulating in the bulk but supports boundary states protected by a band-topological invariant and relevant symmetry. Experimental probes such as ARPES and transport distinguish surface dispersion from bulk conduction.",
+      "caveat": "A conducting surface alone does not establish topology; use symmetry, band connectivity and bulk-gap evidence.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "HGEEXp_vzBg",
@@ -2002,7 +2007,12 @@
     "channel": "hu-po",
     "duration": "1:52:59",
     "position": 155,
-    "annotation": null
+    "annotation": {
+      "topic": "Superconductivity claims",
+      "explanation": "Room-temperature, ambient-pressure superconductivity would combine a zero-resistance state with magnetic flux expulsion without extreme compression. The title is a claim-oriented entry point, not a confirmed material discovery.",
+      "caveat": "Check independent replication, Meissner response, four-terminal transport, sample phase purity and pressure; partial levitation alone is inadequate.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "NtBh3x3lgxQ",
@@ -2010,7 +2020,12 @@
     "channel": "Jos Thijssen",
     "duration": "49:40",
     "position": 156,
-    "annotation": null
+    "annotation": {
+      "topic": "Statistical mechanics",
+      "explanation": "A cluster expansion represents a configuration-dependent energy or free-energy contribution as a sum over local groups, from individual sites to pairs and higher-order clusters. In lattice materials this lets a fitted effective Hamiltonian predict configurations beyond the original calculations.",
+      "caveat": "The precise expansion depends on context; inspect basis, truncation, training coverage and out-of-sample errors.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "rNX1LopFFLA",
@@ -2018,7 +2033,12 @@
     "channel": "allen institute",
     "duration": "1:30:56",
     "position": 157,
-    "annotation": null
+    "annotation": {
+      "topic": "Single-cell transcriptomics",
+      "explanation": "The Allen Cell Types Database enables comparisons of cell-type gene expression in a common atlas framework. Transcriptomic clusters can be related to morphology and electrophysiology where matched modalities exist.",
+      "caveat": "Gene detection is not absolute protein concentration; dissociation, sequencing depth, species and region affect cell-type comparisons.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "w0Pn0Izz0Ec",
@@ -2026,7 +2046,12 @@
     "channel": "Laboratory of Neuroinformatics, Nencki Institute",
     "duration": "47:27",
     "position": 158,
-    "annotation": null
+    "annotation": {
+      "topic": "Computational neuroscience",
+      "explanation": "Compartmental nerve-cell models combine morphology, channel kinetics, membrane capacitance and axial resistance. Robustness asks whether fitted behavior persists across parameter perturbations and experimental targets rather than merely fitting one trace.",
+      "caveat": "Multiple parameter combinations can yield similar firing; test held-out protocols and report parameter nonidentifiability.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "ecdBDAfzHBM",
@@ -2034,7 +2059,12 @@
     "channel": "Foresight Institute",
     "duration": "1:10:07",
     "position": 159,
-    "annotation": null
+    "annotation": {
+      "topic": "Programmable chemistry",
+      "explanation": "Cronin's chemputer translates chemical procedures into reusable executable operations on modular laboratory hardware. A formal notion of operational universality concerns describing chemical procedures with a programmable instruction language rather than a universal guarantee of successful synthesis.",
+      "caveat": "Hardware compatibility, chemical scope, reagent availability, reaction validation, and error handling remain empirical constraints.",
+      "basis": "Related official laboratory research: https://www.chem.gla.ac.uk/cronin/news/unlocking-the-potential-of-chemputation-achieving-universality-in-chemical-synthesis/ ; not a transcript summary"
+    }
   },
   {
     "id": "jWivz6KidkI",
@@ -2042,7 +2072,12 @@
     "channel": "Protocol Labs",
     "duration": "31:12",
     "position": 160,
-    "annotation": null
+    "annotation": {
+      "topic": "Mechanism design & philanthropy",
+      "explanation": "The Survival and Flourishing Fund's S-Process combines funding simulation with structured deliberation among recommenders and funders. It makes marginal judgments and competing funding allocations comparable while retaining human review.",
+      "caveat": "An allocation procedure does not eliminate value disagreements or calibration errors; examine how recommendations and marginal benefit estimates change.",
+      "basis": "Official process description: https://survivalandflourishing.fund/s-process ; not a transcript summary"
+    }
   },
   {
     "id": "TvFvL_sMg4g",
@@ -2050,7 +2085,12 @@
     "channel": "247K",
     "duration": "23:38",
     "position": 161,
-    "annotation": null
+    "annotation": {
+      "topic": "Differential geometry",
+      "explanation": "Christoffel symbols express how coordinate basis vectors change from point to point. They supply the correction terms in covariant derivatives and the geodesic equation, even in flat space expressed in curved coordinates.",
+      "caveat": "Christoffel symbols are not tensors; nonzero symbols alone do not imply intrinsic curvature.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "dlWSa3Ftsfw",
@@ -2058,7 +2098,12 @@
     "channel": "Ariel Rokem",
     "duration": "1:08:16",
     "position": 162,
-    "annotation": null
+    "annotation": {
+      "topic": "Data-driven dynamical systems",
+      "explanation": "Dynamic mode decomposition fits a linear evolution operator between time-shifted snapshot matrices. Its eigenvalues encode estimated growth or decay and oscillation, while dynamic modes describe coherent spatial patterns.",
+      "caveat": "A finite-data DMD fit is not automatically a true nonlinear Koopman spectrum; sampling, rank, noise and held-out forecasting matter.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "neiJ1SLMrfM",
@@ -2066,7 +2111,12 @@
     "channel": "Dialect",
     "duration": "21:42",
     "position": 163,
-    "annotation": null
+    "annotation": {
+      "topic": "Relativity",
+      "explanation": "The spacetime metric determines invariant intervals, proper time and the null cones that constrain causal propagation. Metric components change with coordinates even when the underlying geometry is unchanged.",
+      "caveat": "Specify metric signature and units; distinguish coordinate distances, proper distances and curvature.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "n2y7n6jw5d0",
@@ -2074,7 +2124,12 @@
     "channel": "Zach Star",
     "duration": "20:25",
     "position": 164,
-    "annotation": null
+    "annotation": {
+      "topic": "Integral transforms",
+      "explanation": "The Laplace transform maps a time signal into coefficients of complex exponential weighting, making derivatives algebraic under appropriate initial conditions. Poles can indicate modes and their decay or growth in linear systems.",
+      "caveat": "Convergence region and initial conditions matter; pole interpretation can fail under cancellation or poorly specified models.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "5P7I-xPq8u8",
@@ -2082,7 +2137,12 @@
     "channel": "Arxiv Insights",
     "duration": "19:50",
     "position": 165,
-    "annotation": null
+    "annotation": {
+      "topic": "Reinforcement learning",
+      "explanation": "Policy gradients differentiate expected reward with respect to parameters of a stochastic policy. Sampling trajectories estimates the gradient; a baseline can reduce variance without changing its expectation under standard assumptions.",
+      "caveat": "Sample inefficiency, reward misspecification and high estimator variance can dominate; compare seeds and environment held-outs.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "FycOHebcOhs",
@@ -2090,7 +2150,12 @@
     "channel": "Prof Nicolas",
     "duration": "18:41",
     "position": 166,
-    "annotation": null
+    "annotation": {
+      "topic": "Quantum chemistry",
+      "explanation": "Transition-state optimization searches for a stationary point with one negative Hessian eigenvalue, rather than an energy minimum. Inspect the imaginary vibrational mode and follow the reaction coordinate to test which endpoints it connects.",
+      "caveat": "One imaginary frequency is necessary for an ordinary first-order saddle but insufficient to establish the intended reaction; require converged gradients and endpoints.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "NlU1m-OfumE",
@@ -2098,7 +2163,12 @@
     "channel": "16K",
     "duration": "1:15:09",
     "position": 167,
-    "annotation": null
+    "annotation": {
+      "topic": "Discrete geometry",
+      "explanation": "Discrete curvature assigns geometric bending or intrinsic angle defect to meshes in ways that approximate smooth curvature as resolution improves. For triangular surfaces, vertex angle defects and edge-based bending descriptions represent different geometrical quantities.",
+      "caveat": "Mesh quality, boundaries and refinement matter; distinguish intrinsic Gaussian curvature from extrinsic mean curvature.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "u7Dvb_a1D-0",
@@ -2106,7 +2176,12 @@
     "channel": "Jay Alammar",
     "duration": "19:28",
     "position": 168,
-    "annotation": null
+    "annotation": {
+      "topic": "Representation comparison",
+      "explanation": "Canonical correlation analysis finds pairs of linear combinations of two representation matrices that maximize their correlation. In neural networks, this compares subspaces even when individual units have rotated or reordered.",
+      "caveat": "High CCA similarity does not establish identical causal computations; sample size, dimensionality and held-out data affect the estimate.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "rOPz6yhypwo",
@@ -2114,7 +2189,12 @@
     "channel": "Earth Species Project (ESP)",
     "duration": "1:02:55",
     "position": 169,
-    "annotation": null
+    "annotation": {
+      "topic": "Bioacoustics & machine learning",
+      "explanation": "Acoustic recordings can be represented as spectrograms or learned embeddings, with models detecting, classifying or clustering vocalizations. The difficult step is connecting statistical regularity to animal behavior, environmental context and communication.",
+      "caveat": "Validate across individuals, sites, recording equipment and background noise; clustering calls alone does not decode semantic content.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "L6CqqlILBCI",
@@ -2122,7 +2202,12 @@
     "channel": "The Alan Turing Institute",
     "duration": "1:40:43",
     "position": 170,
-    "annotation": null
+    "annotation": {
+      "topic": "Network science",
+      "explanation": "Network analysis replaces a collection of isolated entities with nodes and edges; community structure, centrality, motifs and diffusion characterize different features. An equivalent degree distribution can coexist with very different mesoscopic organization.",
+      "caveat": "Choose edge definitions and null models deliberately; correlations with dynamics depend on weights, geometry and process.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "W3EwICLYw6Q",
@@ -2130,7 +2215,12 @@
     "channel": "Blue Brain Project - EPFL",
     "duration": "51:57",
     "position": 171,
-    "annotation": null
+    "annotation": {
+      "topic": "Human cortical neuronal diversity",
+      "explanation": "The talk's public chapter description connects human cortical layer expansion, neuron morphology, synaptic input and cognition, moving from tissue dimensions to cell-level measures and gene expression. It is useful for distinguishing cellular complexity from aggregate brain size.",
+      "caveat": "Within-sample associations between cognition and dendritic measures do not prove a direct causal molecular mechanism; examine donor number and sampling.",
+      "basis": "Public video description and chapter list: https://www.youtube.com/watch?v=W3EwICLYw6Q ; not a transcript summary"
+    }
   },
   {
     "id": "kcjRDTJD9QM",
@@ -2146,7 +2236,12 @@
     "channel": "Tianqiao & Chrissy Chen Institute",
     "duration": "29:19",
     "position": 173,
-    "annotation": null
+    "annotation": {
+      "topic": "Distributional reinforcement learning",
+      "explanation": "Dabney and colleagues proposed that dopamine-cell response diversity encodes aspects of the distribution of possible future rewards, not only average value. Their mouse recordings tested predicted relationships between reward-response reversal points and asymmetric prediction-error scaling.",
+      "caveat": "The evidence is from a particular task and cell population; alternative biological sources of heterogeneity and generalization remain empirical questions.",
+      "basis": "Primary study: https://www.nature.com/articles/s41586-019-1924-6 ; not a transcript summary"
+    }
   },
   {
     "id": "YjVuJjmgclU",
@@ -2154,7 +2249,12 @@
     "channel": "MarbleScience",
     "duration": "8:34",
     "position": 174,
-    "annotation": null
+    "annotation": {
+      "topic": "Probabilistic decoding",
+      "explanation": "Softmax transforms logits into probabilities; dividing logits by a positive temperature changes their concentration. Lower temperature sharpens probability differences, whereas higher temperature flattens them.",
+      "caveat": "Temperature alters sampling behavior, not the model's factual knowledge; calibrated confidence and randomness are different.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "6GgGHVAyclc",
@@ -2162,7 +2262,12 @@
     "channel": "Nucleate",
     "duration": "57:42",
     "position": 175,
-    "annotation": null
+    "annotation": {
+      "topic": "Chemputation & discovery",
+      "explanation": "Programmable experiments make synthesis routes and measurements reusable as machine-executable procedures. A closed-loop discovery workflow can use measured outcomes to choose what to attempt next, rather than only predict molecular properties.",
+      "caveat": "Automation is not validation of a drug lead; distinguish physical synthesis, analytical identity, assay reproducibility and later biological evaluation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "b7OIbMCIfs4",
@@ -2170,7 +2275,12 @@
     "channel": "Richard Behiel",
     "duration": "1:09:42",
     "position": 176,
-    "annotation": null
+    "annotation": {
+      "topic": "Spinors & symmetry",
+      "explanation": "Spinors represent rotational symmetry differently from ordinary vectors: for spin one-half the relevant SU(2) representation changes sign under a 2π rotation and returns after 4π. The global sign becomes observable only through relative phase in suitable interference.",
+      "caveat": "Do not interpret spin as a tiny classical object literally rotating; the representation and measurement context must be specified.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "_XnEDflNwCI",
