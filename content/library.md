@@ -103,6 +103,8 @@
 
 ## Cortical function, neurons & brain preservation
 
+- [EEG Signal Quality Atlas](https://thealexkchen.github.io/eeg-signal-quality-atlas.html): Electrode coupling, static charge through hair, motion artifacts, spectrum, ERP quality and wearable validation.
+
 - [Dendritic research collection — geometry, molecular localization, plasticity and computation](https://thealexkchen.github.io/dendritic-research-path.html): A coherent path connecting 13 complementary explorers, including source-specific evidence and the three-paper computation guide.
 
 
