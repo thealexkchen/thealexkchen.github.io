@@ -1,23 +1,23 @@
 {
   "snapshot_date": "2026-12-31",
-  "built_at_utc": "2027-01-01T01:10:53Z",
+  "built_at_utc": "2027-01-01T13:09:44Z",
   "scope": "One-at-a-time biology playlist inventory. Every recovered position is retained; public item details require independently verified public and playable watch metadata. Original annotations are creator-description-informed or explicitly title-derived; no transcripts watched or downloaded. The prior cached guide is separate.",
   "counts": {
     "playlists": 31,
     "snapshot_advertised_slots": 1494,
-    "completed_inventories": 1,
-    "recovered_slots_completed_inventories": 18,
-    "unique_verified_public_video_ids": 17,
-    "annotated_memberships": 17,
-    "description_informed_memberships": 14,
+    "completed_inventories": 2,
+    "recovered_slots_completed_inventories": 20,
+    "unique_verified_public_video_ids": 19,
+    "annotated_memberships": 19,
+    "description_informed_memberships": 16,
     "cached_guide_sample_titles": 132,
     "inventory_states": {
-      "complete": 1,
-      "not_started": 30
+      "complete": 2,
+      "not_started": 29
     },
     "membership_status_counts": {
       "not_public": 1,
-      "verified_public": 17
+      "verified_public": 19
     }
   },
   "playlists": [
@@ -518,11 +518,144 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
       "source": "My public playlists",
       "advertised_slots_snapshot": 2,
-      "inventory_state": "not_started",
-      "current_advertised_slots": null,
-      "recovered_slots": 0,
-      "unresolved_advertised_slots": null,
-      "memberships": []
+      "inventory_state": "complete",
+      "current_advertised_slots": 2,
+      "recovered_slots": 2,
+      "unresolved_advertised_slots": 0,
+      "memberships": [
+        {
+          "position": 1,
+          "status": "verified_public",
+          "video_id": "eDf3tU9e7uI",
+          "title": "Broad-MIT Seminars in Chemical Biology: Jeff Kelly (2023)",
+          "channel": "Broad Institute",
+          "duration_seconds": 3472,
+          "publish_date": "2023-02-23T07:40:52-08:00",
+          "source_url": "https://www.youtube.com/watch?v=eDf3tU9e7uI",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Kelly contrasts kinetic stabilization of transthyretin with approaches to increase lysosomal degradation capacity independent of mTOR inhibition. Clinical evidence for a specific transthyretin stabilizer is distinct from exploratory worm and neuronal models of degrading protein aggregates; evaluate flux, substrate identity and translational endpoints separately.",
+          "tags": [
+            "proteostasis",
+            "lysosomal flux",
+            "amyloid",
+            "transthyretin",
+            "tau"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 2,
+          "status": "verified_public",
+          "video_id": "nX3jbXF4nMY",
+          "title": "How to Maximize Autophagy",
+          "channel": "Long Story Short",
+          "duration_seconds": 1824,
+          "publish_date": "2022-09-07T13:24:20-07:00",
+          "source_url": "https://www.youtube.com/watch?v=nX3jbXF4nMY",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "ar",
+              "kind": "asr"
+            },
+            {
+              "language_code": "bn",
+              "kind": "asr"
+            },
+            {
+              "language_code": "nl",
+              "kind": "asr"
+            },
+            {
+              "language_code": "en",
+              "kind": "asr"
+            },
+            {
+              "language_code": "fr",
+              "kind": "asr"
+            },
+            {
+              "language_code": "de",
+              "kind": "asr"
+            },
+            {
+              "language_code": "iw",
+              "kind": "asr"
+            },
+            {
+              "language_code": "hi",
+              "kind": "asr"
+            },
+            {
+              "language_code": "id",
+              "kind": "asr"
+            },
+            {
+              "language_code": "it",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ja",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ko",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ml",
+              "kind": "asr"
+            },
+            {
+              "language_code": "pl",
+              "kind": "asr"
+            },
+            {
+              "language_code": "pt",
+              "kind": "asr"
+            },
+            {
+              "language_code": "pa",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ru",
+              "kind": "asr"
+            },
+            {
+              "language_code": "es",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ta",
+              "kind": "asr"
+            },
+            {
+              "language_code": "te",
+              "kind": "asr"
+            },
+            {
+              "language_code": "uk",
+              "kind": "asr"
+            }
+          ],
+          "summary": "The presenter discusses nutrient-responsive macroautophagy and chaperone-mediated autophagy, highlighting distinct mechanisms of lysosomal degradation. Fasting timing claims should not be treated as universal human thresholds; tissue-specific autophagic flux requires validated measurement, not inference from elapsed time or symptoms.",
+          "tags": [
+            "autophagy",
+            "lysosomes",
+            "nutrient sensing",
+            "evidence limits"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ],
+      "expanded_unavailable_view": false
     },
     {
       "order": 3,
@@ -1120,6 +1253,32 @@
           "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
           "playlist_title": "Mitochondria",
           "position": 18,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "eDf3tU9e7uI",
+      "title": "Broad-MIT Seminars in Chemical Biology: Jeff Kelly (2023)",
+      "source_url": "https://www.youtube.com/watch?v=eDf3tU9e7uI",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+          "playlist_title": "autophagy",
+          "position": 1,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "nX3jbXF4nMY",
+      "title": "How to Maximize Autophagy",
+      "source_url": "https://www.youtube.com/watch?v=nX3jbXF4nMY",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+          "playlist_title": "autophagy",
+          "position": 2,
           "summary_basis": "Creator-description-informed original brief"
         }
       ]
