@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "ErfnhcEV1O8",
+    "title": "A Short Introduction to Entropy, Cross-Entropy and KL-Divergence",
+    "channel": "Aurélien Géron",
+    "duration": "10:41",
+    "position": 1,
+    "annotation": {
+      "topic": "Information theory",
+      "explanation": "Entropy H(P) measures uncertainty in a distribution; cross-entropy H(P,Q) measures coding cost using Q when observations come from P; KL divergence is H(P,Q)−H(P). The three quantities are related, not interchangeable.",
+      "caveat": "Use a two-outcome Bernoulli example with P fixed and Q varied. KL is nonnegative and asymmetric; it is not a distance metric.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "Y1egnoCWgUg",
+    "title": "Karl Friston: Active inference and artificial curiosity",
+    "channel": "Psychology at the University of Edinburgh",
+    "duration": "57:41",
+    "position": 2,
+    "annotation": {
+      "topic": "Active inference",
+      "explanation": "Friston's framework links perception/action to variational free-energy minimization under a generative model. Expected free energy can distinguish preferences and information-seeking actions, motivating curiosity.",
+      "caveat": "Distinguish a mathematical objective from empirical identification of a biological mechanism; compare to reward-seeking, Bayesian exploration and experimental behavior.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "kvDBJC_akyg",
+    "title": "The Evolution Of CPU Processing Power Part 2: Rise Of The x86",
+    "channel": "New Mind",
+    "duration": "22:06",
+    "position": 3,
+    "annotation": {
+      "topic": "Processor architecture",
+      "explanation": "The history of x86 processing power involves ISA compatibility, microarchitecture, pipelining, superscalar execution, cache hierarchy and manufacturing. Performance is not just clock speed.",
+      "caveat": "Compare latency, throughput, workload, power and memory behavior rather than assuming increased transistor counts translate uniformly.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "qgJUKXRl1AA",
+    "title": "Microplastics from 3D printing (Fluorescence Microscopy detection of Fluo Filament Microparticles)",
+    "channel": "Vittorio Saggiomo",
+    "duration": "7:19",
+    "position": 4,
+    "annotation": {
+      "topic": "Environmental microscopy",
+      "explanation": "Fluorescence in polymer filament can aid detection of particles released during 3D printing. The measurement requires excitation/emission specificity, imaging and counting.",
+      "caveat": "Fluorescence does not identify polymer by itself; include blanks, contamination controls, mass calibration and independent spectroscopic verification.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "4Bdc55j80l8",
+    "title": "Illustrated Guide to Transformers Neural Network: A step by step explanation",
+    "channel": "The AI Hacker",
+    "duration": "15:01",
+    "position": 5,
+    "annotation": {
+      "topic": "Transformers",
+      "explanation": "Self-attention constructs weighted combinations of value vectors using query/key similarities. Multi-head attention permits multiple subspace-specific relations; residual layers and normalization stabilize information flow.",
+      "caveat": "Attention weights are not necessarily causal explanations. Inspect dimensions, masking, positional encoding and computational cost.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "EPa98fyxZ-s",
+    "title": "NLP: Implementing BERT and Transformers from Scratch",
+    "channel": "Mark Saroufim",
+    "duration": "2:40:52",
+    "position": 6,
+    "annotation": {
+      "topic": "Transformer implementation",
+      "explanation": "Implementing BERT involves tokenization, embeddings, attention, feed-forward layers, masked token objectives and optimization. Building the modules makes shape and masking assumptions visible.",
+      "caveat": "Assess the implementation with unit tests, padding masks and known examples; BERT's bidirectional encoder differs from a causal language generator.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "41Clrh6nv1s",
+    "title": "How I Would Learn Data Science in 2021 (What Has Changed?)",
+    "channel": "Ken Jee",
+    "duration": "9:09",
+    "position": 7,
+    "annotation": {
+      "topic": "Data science learning",
+      "explanation": "A historical 2021 learning roadmap can be evaluated through the enduring sequence: statistics, programming, exploratory visualization, measurement validity and model evaluation.",
+      "caveat": "Specific software and hiring expectations age; prioritize dataset construction, reproducibility and held-out validation over library memorization.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "XoefjJdFq6k",
+    "title": "Navier Stokes Equation | A Million-Dollar Question in Fluid Mechanics",
+    "channel": "Aleph 0",
+    "duration": "7:07",
+    "position": 8,
+    "annotation": {
+      "topic": "Fluid mechanics",
+      "explanation": "Navier–Stokes couples acceleration, pressure, viscosity and incompressibility; its nonlinear advection term couples spatial scales. The Clay question concerns existence and smoothness in a precise 3D incompressible setting.",
+      "caveat": "A stable numerical solution to a finite grid problem is not a theorem about all smooth continuum initial conditions.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "K38wVcdNuFc",
+    "title": "Lecture 50 — SVD Example and Conclusion | Stanford University",
+    "channel": "Artificial Intelligence - All in One",
+    "duration": "11:59",
+    "position": 9,
+    "annotation": {
+      "topic": "Linear algebra",
+      "explanation": "SVD factorizes a rectangular matrix A into UΣVᵀ, revealing orthogonal input/output directions and singular strengths. Truncation gives the best low-rank approximation under common norms.",
+      "caveat": "Different scaling and centering choices alter components. SVD is not automatically PCA without the covariance/centered-data interpretation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "rmkjnfMvjv4",
+    "title": "Me and My Markov Blanket",
+    "channel": "Santa Fe Institute",
+    "duration": "1:34:17",
+    "position": 10,
+    "annotation": {
+      "topic": "Markov blankets",
+      "explanation": "A Markov blanket conditionally separates internal and external variables, given a designated boundary. It is a probabilistic graphical-model concept sometimes applied to organisms and cognitive systems.",
+      "caveat": "A statistical conditional independence does not imply a literal anatomical membrane or agency; test the factorization and possible dynamical violations.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "ybsFIoALnlw",
+    "title": "Scale-Specific Network Geometry",
+    "channel": "Andrés Gómez Emilsson",
+    "duration": "26:32",
+    "position": 11,
+    "annotation": {
+      "topic": "Network geometry",
+      "explanation": "Scale-specific geometry asks how the apparent structure changes with resolution, neighborhoods and coarse-graining. Graph distance, embedding, curvature and modularity can describe different aspects.",
+      "caveat": "Check whether an inferred geometry survives changes in sampling density, distance metric and graph construction.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "dUU6ZsJlZKQ",
+    "title": "Cyber Python 2077 - Using computer vision to read and walk from Cyberpunk 2077 map",
+    "channel": "sentdex",
+    "duration": "33:51",
+    "position": 12,
+    "annotation": {
+      "topic": "Computer vision",
+      "explanation": "The project uses visual interpretation of a game map as a navigation problem, illustrating image recognition, coordinate transforms, policy logic and feedback.",
+      "caveat": "Validate movement against game state; visual prediction and actual control are different. Avoid extrapolating a game experiment to real-world navigation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "bJLcIBixGj8",
+    "title": "The OTHER AI Alignment Problem: Mesa-Optimizers and Inner Alignment",
+    "channel": "Robert Miles AI Safety ",
+    "duration": "23:24",
+    "position": 13,
+    "annotation": {
+      "topic": "AI alignment",
+      "explanation": "Inner alignment concerns whether a learned system optimizes a target compatible with the training objective instead of a different internal objective. Mesa-optimization is a formal concern, not a demonstrated universal property.",
+      "caveat": "Differentiate observed generalization failures, inferred search procedures and speculative objectives. Evaluate under distribution shift.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "8XJes6XFjxM",
+    "title": "The Unreasonable Effectiveness of Spectral Graph Theory: A Confluence of Algorithms, Geometry & ...",
+    "channel": "Simons Institute for the Theory of Computing",
+    "duration": "56:25",
+    "position": 14,
+    "annotation": {
+      "topic": "Spectral graph theory",
+      "explanation": "Laplacian eigenvectors describe smooth variation on graph topology. Spectral quantities support graph partitioning, random walks, embeddings and efficient numerical algorithms.",
+      "caveat": "The graph Laplacian, physical stiffness matrix and adjacency spectra differ. Boundary and weight definitions matter.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "CDMQR422LGM",
+    "title": "Daniel Spielman “Miracles of Algebraic Graph Theory”",
+    "channel": "Joint Mathematics Meetings",
+    "duration": "52:41",
+    "position": 15,
+    "annotation": {
+      "topic": "Algebraic graph theory",
+      "explanation": "Spielman's work connects graph Laplacians, effective resistance, sparsification and numerical linear algebra. Sparse spectral approximations preserve quadratic forms within controlled tolerances.",
+      "caveat": "Preserving a graph's Laplacian behavior does not guarantee preservation of nonlinear mechanics, directed flows or every local pattern.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "vFXfAKDsRPQ",
+    "title": "Waterloo Brain Day Lectures 2018 - Olaf Sporns (Indiana University Bloomington)",
+    "channel": "CTNWaterloo",
+    "duration": "1:10:32",
+    "position": 16,
+    "annotation": {
+      "topic": "Connectomics",
+      "explanation": "Sporns' network-neuroscience program distinguishes anatomical structural networks, statistical functional coupling and graph models of brain dynamics.",
+      "caveat": "Parcellation, preprocessing and measurement modality determine graph topology. Functional correlations are not necessarily causal edges.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "56IIrBZy9Rc",
+    "title": "Formal Methods for the Informal Engineer: Tutorial #1 - The Z3 Theorem Prover",
+    "channel": "Broad Institute",
+    "duration": "2:48:13",
+    "position": 17,
+    "annotation": {
+      "topic": "Formal verification",
+      "explanation": "Z3 is a satisfiability-modulo-theories solver; specify constraints and ask for satisfying assignments or unsatisfiability. This is useful for checking invariants and counterexamples.",
+      "caveat": "A solver proves facts about the encoded model, not necessarily the actual software or biology. Ensure the translation and assumptions are correct.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "gEAovkNHnD8",
+    "title": "Learning How Psychedelics Affect The Brain With The Wisdom Virtual Reality Experience",
+    "channel": "vrgamerdude",
+    "duration": "7:00",
+    "position": 18,
+    "annotation": {
+      "topic": "Neuroscience visualization",
+      "explanation": "The video demonstrates a virtual reality presentation about psychedelic effects on brain activity. An immersive representation may build spatial intuition about networks.",
+      "caveat": "Illustrated changes are not independent neuroimaging data or clinical evidence; distinguish educational simulation from observed signal.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "6QizMOa4ZJM",
+    "title": "Kernel Flux Technical Presentation - Photonics West 2021",
+    "channel": "Kernel Neurotech",
+    "duration": "22:27",
+    "position": 19,
+    "annotation": {
+      "topic": "Neuroimaging instrumentation",
+      "explanation": "Kernel Flux is an optically pumped magnetometer-based brain measurement platform. Distinguish the acquisition physics from the processing required to infer neural sources.",
+      "caveat": "A commercial technical presentation is not an independent accuracy comparison; look for shielding, motion sensitivity, field noise and validation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "TDcTNjYwG6E",
+    "title": "Expeditions Kickoff Meeting",
+    "channel": "Armando Solar-Lezama",
+    "duration": "2:54:45",
+    "position": 20,
+    "annotation": {
+      "topic": "Research program",
+      "explanation": "The kickoff-meeting title alone does not establish its technical content. Use it as a reference for the announced research collaboration and seek the speaker agenda before summarizing individual claims.",
+      "caveat": "No topic-specific claims are attributed without checking the talk itself.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "1z1MHiHiYuM",
+    "title": "ActInf Livestream #018.0 ~ The predictive global neuronal workspace: A formal act inf model",
+    "channel": "Active Inference Institute",
+    "duration": "1:24:06",
+    "position": 21,
+    "annotation": {
+      "topic": "Predictive global workspace",
+      "explanation": "The topic connects global neuronal workspace models with active inference: local representations, prediction and broader availability of information may be formalized probabilistically.",
+      "caveat": "A model demonstrating global broadcast is not proof of consciousness. Compare alternative architectures and predictions on behavioral/neural data.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "mTtDfKgLm54",
+    "title": "01 – History and resources",
+    "channel": "Alfredo Canziani (冷在)",
+    "duration": "50:18",
+    "position": 22,
+    "annotation": {
+      "topic": "Machine learning foundations",
+      "explanation": "The lecture's title indicates course history and references. It provides a place to orient a learner among prior methods and relevant materials rather than a standalone formal theorem.",
+      "caveat": "Retrieve the course syllabus/description to locate its exact scope; do not infer lecture topics solely from the title.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "njatNunHC_o",
+    "title": "Intro to Spectral Graph Theory",
+    "channel": "Giancarlos Ortega Marcelino",
+    "duration": "3:00",
+    "position": 23,
+    "annotation": {
+      "topic": "Spectral graph theory",
+      "explanation": "Graph Laplacians encode differences between neighboring values; low eigenvalues reveal slowly varying graph signals and connectivity structure.",
+      "caveat": "Disconnected components create zero modes. Normalized and unnormalized Laplacians need not yield equivalent eigenvectors.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "3IS7UhNMQ3U",
+    "title": "Stanford CS224W: ML with Graphs | 2021 | Lecture 2.1 - Traditional Feature-based Methods: Node",
+    "channel": "164K",
+    "duration": "27:30",
+    "position": 24,
+    "annotation": {
+      "topic": "Graph machine learning",
+      "explanation": "Traditional node features include degree, centrality, clustering and neighborhood statistics. They can be used as supervised inputs independent of graph neural networks.",
+      "caveat": "Prevent label leakage and evaluate graph splits carefully; structural features can reflect sampling artifacts.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "DkZOl4g-yBc",
+    "title": "CSL seminar: Shixiang Shane Gu",
+    "channel": "MIT Improbable AI Group",
+    "duration": "54:51",
+    "position": 25,
+    "annotation": {
+      "topic": "Reinforcement learning seminar",
+      "explanation": "Shixiang Shane Gu's talk is a named seminar; the title alone does not identify which research results are presented. Related areas include reinforcement learning and information-theoretic approaches.",
+      "caveat": "Do not attribute a specific RL algorithm or result until the abstract or transcript is verified.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "uk6nUkd6yQo",
+    "title": "8 1 W2 L5 P1 Introduction to Wavelets 12 40",
+    "channel": "Science Port",
+    "duration": "12:41",
+    "position": 26,
+    "annotation": {
+      "topic": "Wavelets",
+      "explanation": "Wavelets localize signal structure in both position/time and spatial frequency/scale. Unlike a global Fourier basis, a wavelet representation can isolate transients and hierarchical details.",
+      "caveat": "Mother wavelet choice, boundary extension, scale normalization and redundancy influence apparent structure.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "nf3OBHAAUAs",
+    "title": "NAISys 2020: Sparsity in the Neocortex, and its Implications for Machine Learning Poster Walkthrough",
+    "channel": "Numenta",
+    "duration": "6:43",
+    "position": 27,
+    "annotation": {
+      "topic": "Sparse representations",
+      "explanation": "The poster addresses sparse activity in neocortex and possible machine-learning implications. Sparse signals may reduce interference, computation and representational overlap.",
+      "caveat": "Neuron activity sparsity is not synonymous with sparse anatomical connectivity or weight matrices; test task performance and energy independently.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "2QKnMQz7_mg",
+    "title": "[Discrete Mathematics] Minimal Cuts",
+    "channel": "38K",
+    "duration": "12:33",
+    "position": 28,
+    "annotation": {
+      "topic": "Graph cuts",
+      "explanation": "A cut separates vertices into groups; minimal cuts optimize an edge-cost separation under prescribed constraints. The max-flow/min-cut duality applies in appropriate flow networks.",
+      "caveat": "A minimum-cost partition can be trivial or unbalanced. Specify terminals, capacities, graph direction and the objective.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "IuXsG3sN3zY",
+    "title": "07 – Unsupervised learning: autoencoding the targets",
+    "channel": "Alfredo Canziani (冷在)",
+    "duration": "56:42",
+    "position": 29,
+    "annotation": {
+      "topic": "Representation learning",
+      "explanation": "Autoencoding reconstructs inputs through bottleneck or structured latent features; target representations can be learned without external labels.",
+      "caveat": "Reconstruction quality alone does not guarantee semantic or task-relevant latents; compare transfer and out-of-distribution performance.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "eJeJWWEo7cE",
+    "title": "05.2 – But what are these EBMs used for?",
+    "channel": "Alfredo Canziani (冷在)",
+    "duration": "10:42",
+    "position": 30,
+    "annotation": {
+      "topic": "Energy-based models",
+      "explanation": "An energy function scores compatibility of configurations; low energy denotes preferred states in the model. Training and inference can involve normalization or contrastive methods.",
+      "caveat": "An energy score is not necessarily a physical energy or calibrated probability. Assess sampling, partition function and training objective.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "Vb-7px7n3cw",
+    "title": "2021 Global Biofoundries Alliance Webinar Series January 27, 2021",
+    "channel": "Global Biofoundries Alliance",
+    "duration": "1:02:27",
+    "position": 31,
+    "annotation": {
+      "topic": "Biofoundries",
+      "explanation": "Biofoundries combine standardized laboratory automation, design-build-test-learn cycles and data provenance. The webinar is a venue for shared infrastructure and research methods.",
+      "caveat": "Automation improves throughput only if experimental controls, sample identity and assay sensitivity are maintained.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "10cVVHKCRWw",
+    "title": "No Turning Back: The Nonequilibrium Statistical Thermodynamics of becoming (and remaining) Life-Like",
+    "channel": "Jeremy England ",
+    "duration": "1:04:01",
+    "position": 32,
+    "annotation": {
+      "topic": "Nonequilibrium thermodynamics",
+      "explanation": "Living-like systems dissipate energy and can exhibit emergent organization under driving. England discusses connections between nonequilibrium thermodynamics and physical conditions for living-like behavior.",
+      "caveat": "Dissipation is neither sufficient for biological life nor evidence of adaptation in every driven system; distinguish models from organismal measurements.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "a-wydhEuAm0",
+    "title": "The intuition behind the Hamiltonian Monte Carlo algorithm",
+    "channel": "73K",
+    "duration": "32:09",
+    "position": 33,
+    "annotation": {
+      "topic": "MCMC",
+      "explanation": "Hamiltonian Monte Carlo uses gradients and auxiliary momenta to propose distant correlated moves while approximately conserving Hamiltonian energy, with acceptance correction.",
+      "caveat": "Step size, path length and mass matrix matter; diagnose divergences and convergence. HMC does not solve multimodality automatically.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "U561HGMWjcw",
+    "title": "An introduction to the Random Walk Metropolis algorithm",
+    "channel": "69K",
+    "duration": "11:28",
+    "position": 34,
+    "annotation": {
+      "topic": "MCMC",
+      "explanation": "Random-walk Metropolis proposes a nearby state and accepts based on target density ratios for symmetric proposals. It illustrates detailed balance and sampling rather than optimization.",
+      "caveat": "Small proposals mix slowly; large proposals reject often. Use effective sample size and multiple-chain convergence diagnostics.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "05r-FLGtsEQ",
+    "title": "Frances Arnold: New enzymes by evolution",
+    "channel": "MoleCluesTV",
+    "duration": "38:39",
+    "position": 35,
+    "annotation": {
+      "topic": "Directed evolution",
+      "explanation": "Frances Arnold's strategy uses repeated mutagenesis and selection/screening to discover enzymes with desired activity. It exploits fitness landscapes without needing total structural understanding in advance.",
+      "caveat": "Assay selection can favor proxy traits; compare activity, stability, selectivity and expression under intended conditions.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "RCZzkG0Z7Yo",
+    "title": "Molecular dynamics of intrinsically-disordered proteins",
+    "channel": "Sumit Basu",
+    "duration": "1:15:59",
+    "position": 36,
+    "annotation": {
+      "topic": "Molecular dynamics",
+      "explanation": "Intrinsically disordered proteins lack one dominant folded structure and require ensemble descriptions. MD must sample broad conformational distributions and transient interactions.",
+      "caveat": "Force fields, solvent and sampling can bias compactness or disorder; compare SAXS, NMR and multiple trajectories rather than just RMSD.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "ZCA1v0JgJRE",
+    "title": "Peering Inside The Human Brain - Neuroimaging at UCI",
+    "channel": "UCI Charlie Dunlop School of Biological Sciences",
+    "duration": "44:54",
+    "position": 37,
+    "annotation": {
+      "topic": "Human neuroimaging",
+      "explanation": "Neuroimaging can measure distinct properties: anatomical structure, hemodynamic responses, diffusion contrast or electrophysiology. The talk's exact methodology should be checked in its description.",
+      "caveat": "Spatial maps are not direct molecular or cellular inventories; interpret spatial and temporal resolution and preprocessing.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "GIcfXpFVaO8",
+    "title": "Frances Arnold: Biological Design by Evolution",
+    "channel": "MoleCluesTV",
+    "duration": "54:00",
+    "position": 38,
+    "annotation": {
+      "topic": "Biological design",
+      "explanation": "Directed evolution and engineering can produce molecular function through iteration; genotype changes map onto multidimensional phenotypic landscapes.",
+      "caveat": "Selection is conditional on assay/environment, and tradeoffs or epistasis can break simple additive predictions.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "2Kv6KwADn7Q",
+    "title": "1,000,000x Magnification with Atomic Force Microscope",
+    "channel": "Breaking Taps",
+    "duration": "22:40",
+    "position": 39,
+    "annotation": {
+      "topic": "Atomic force microscopy",
+      "explanation": "AFM measures probe–surface forces to infer topography at very small scales. Extreme magnification is visually striking but is not itself a measure of spatial resolution.",
+      "caveat": "Calibrate tip size, feedback response and noise; sample preparation and contact can alter features.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "J0Yzmb_PY3Y",
+    "title": "39 - The gamma distribution - an introduction",
+    "channel": "252K",
+    "duration": "17:28",
+    "position": 40,
+    "annotation": {
+      "topic": "Probability distributions",
+      "explanation": "The gamma distribution is positive-valued, often parameterized by shape and scale or shape and rate. Exponential waiting time is a special case; sums of independent exponentials yield integer-shape gamma distributions.",
+      "caveat": "Distinguish rate versus scale conventions. Real waiting times may not be independent or identically distributed.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
+  },
+  {
+    "id": "X5umNQDqfqQ",
+    "title": "\"The universe as balls and springs: molecular dynamics in Python\" - Lily Wang (PyCon AU 2019)",
+    "channel": "PyCon AU",
+    "duration": "30:54",
+    "position": 41,
+    "annotation": null
+  },
+  {
+    "id": "f_EiqCIklIU",
+    "title": "Jarrod McClean - Physical simulation through a quantum computational lens",
+    "channel": "Joshuah Heath",
+    "duration": "58:16",
+    "position": 42,
+    "annotation": null
+  },
+  {
+    "id": "p_c7Pi-SogI",
+    "title": "Predictability Maximization Empowerment As An Intelligence Measure - Shane Gu, Google",
+    "channel": "RE•WORK",
+    "duration": "16:14",
+    "position": 43,
+    "annotation": null
+  },
+  {
+    "id": "FAiiXp9IoBk",
+    "title": "Steve Simon - Topological Quantum Computing (Part 1) - CSSQI 2012",
+    "channel": "Institute for Quantum Computing",
+    "duration": "51:07",
+    "position": 44,
+    "annotation": null
+  },
+  {
+    "id": "hfaZwgk_iS0",
+    "title": "#49 - Meta-Gradients in RL - Dr. Tom Zahavy (DeepMind)",
+    "channel": "Machine Learning Street Talk",
+    "duration": "1:25:20",
+    "position": 45,
+    "annotation": null
+  },
+  {
+    "id": "0Zq1PbPpLug",
+    "title": "Francesco Locatello (Amazon) - Towards Causal Representation Learning",
+    "channel": "MaLGa - Machine Learning Genoa Center",
+    "duration": "54:37",
+    "position": 46,
+    "annotation": null
+  },
+  {
+    "id": "rKZJ0TJWvTk",
+    "title": "Yoshua Bengio Guest Talk - Towards Causal Representation Learning",
+    "channel": "36K",
+    "duration": "1:31:00",
+    "position": 47,
+    "annotation": null
+  },
+  {
+    "id": "UbOlhhpNj-A",
+    "title": "t-SNE Cluster Labeling | scRNA-Seq Analysis in Seurat",
+    "channel": "math et al",
+    "duration": "5:42",
+    "position": 48,
+    "annotation": null
+  },
+  {
+    "id": "sBdRkj7x1aY",
+    "title": "Hacking structural biology with Python and pandas (Christopher Ing)",
+    "channel": "PyCon Canada",
+    "duration": "29:53",
+    "position": 49,
+    "annotation": null
+  },
+  {
+    "id": "oGUppb7b4K8",
+    "title": "History of Assyria  - Episode I: The Early Kings (2500 - 1365 BCE)",
+    "channel": "History with Cy",
+    "duration": "20:22",
+    "position": 50,
+    "annotation": null
+  },
+  {
+    "id": "VJDGeFIGRss",
+    "title": "2021 CNS Tutorial SA5: Day 01 | From synapses to behavior",
+    "channel": "allen institute",
+    "duration": "3:07:22",
+    "position": 51,
+    "annotation": null
+  },
+  {
+    "id": "S_gwYj1Q-44",
+    "title": "Deep RL Bootcamp  Lecture 4A: Policy Gradients",
+    "channel": "AI Prism",
+    "duration": "53:56",
+    "position": 52,
+    "annotation": null
+  },
+  {
+    "id": "bDIJqcX4RFQ",
+    "title": "Thomas Yeo: Human brain network organization across different timescales",
+    "channel": "snac",
+    "duration": "1:26:54",
+    "position": 53,
+    "annotation": null
+  },
+  {
+    "id": "LPILtK-53m8",
+    "title": "MAE5790-24 Hénon map",
+    "channel": "17K",
+    "duration": "51:24",
+    "position": 54,
+    "annotation": null
+  },
+  {
+    "id": "0Ey02HT_1Ho",
+    "title": "Reinforcement Learning with sparse rewards",
+    "channel": "Arxiv Insights",
+    "duration": "16:01",
+    "position": 55,
+    "annotation": null
+  },
+  {
+    "id": "3t5L1tAROro",
+    "title": "Convex Optimization for Finance",
+    "channel": "Quantopian",
+    "duration": "1:03:26",
+    "position": 56,
+    "annotation": null
+  },
+  {
+    "id": "yQwJiFFIgjA",
+    "title": "Reinforcement Learning: Thompson Sampling & The Multi Armed Bandit Problem - Part 01",
+    "channel": "20K",
+    "duration": "16:37",
+    "position": 57,
+    "annotation": null
+  },
+  {
+    "id": "dgtfW5xy7To",
+    "title": "W. Bialek - Towards a renormalization group for networks of neurons",
+    "channel": "Département de Physique de l'ENS",
+    "duration": "1:14:35",
+    "position": 58,
+    "annotation": null
+  },
+  {
+    "id": "BML1YHZpx2o",
+    "title": "QBayLogic - CPU vs FPGA explained in a short animation",
+    "channel": "QBayLogic",
+    "duration": "0:24",
+    "position": 59,
+    "annotation": null
+  },
+  {
+    "id": "0iqz4tcKN58",
+    "title": "Q-Learning: Model Free Reinforcement Learning and Temporal Difference Learning",
+    "channel": "185K",
+    "duration": "35:35",
+    "position": 60,
+    "annotation": null
+  },
+  {
+    "id": "NSuTaeW6Orc",
+    "title": "Statistical Rethinking 2022 Lecture 06 - Good & Bad Controls",
+    "channel": "29K",
+    "duration": "1:27:59",
+    "position": 61,
+    "annotation": null
+  },
+  {
+    "id": "2Jwnf6blm0I",
+    "title": "[H3 Chemistry] Assigning R/S configuration to two molecules",
+    "channel": "Wee Chorng Shin",
+    "duration": "18:46",
+    "position": 62,
+    "annotation": null
+  },
+  {
+    "id": "KNPYUVmY3NM",
+    "title": "Science Before Statistics: Causal Inference",
+    "channel": "Richard McElreath",
+    "duration": "3:02:04",
+    "position": 63,
+    "annotation": null
+  },
+  {
+    "id": "Ln7cUKVnk_w",
+    "title": "Game Theory 12.2 The Core (Solution to n-Person Game)",
+    "channel": "2.2K",
+    "duration": "24:14",
+    "position": 64,
+    "annotation": null
+  },
+  {
+    "id": "Hwsgjh57lMQ",
+    "title": "(AGT4E7) [Game Theory] Core",
+    "channel": "13K",
+    "duration": "12:11",
+    "position": 65,
+    "annotation": null
+  },
+  {
+    "id": "DW_-I8UuU6I",
+    "title": "GTO-7-04: The Core",
+    "channel": "38K",
+    "duration": "14:43",
+    "position": 66,
+    "annotation": null
+  },
+  {
+    "id": "38yOWMMCeMk",
+    "title": "Tech talk: A practical introduction to Bayesian hierarchical modelling",
+    "channel": "Faculty",
+    "duration": "52:50",
+    "position": 67,
+    "annotation": null
+  },
+  {
+    "id": "C3p2wI4RAi8",
+    "title": "Importance Sampling",
+    "channel": "Mutual Information",
+    "duration": "12:46",
+    "position": 68,
+    "annotation": null
+  },
+  {
+    "id": "XElfPKCG69o",
+    "title": "John Harte, \"Maximum Entropy is a Foundation for Complexity Science\" ~ Stanford Complexity",
+    "channel": "Stanford Complexity Group",
+    "duration": "25:32",
+    "position": 69,
+    "annotation": null
+  },
+  {
+    "id": "9r7FIXEAGvs",
+    "title": "Shannon Entropy and Information Gain",
+    "channel": "Luis Serrano Academy",
+    "duration": "21:16",
+    "position": 70,
+    "annotation": null
+  },
+  {
+    "id": "VQoyypYTz2U",
+    "title": "All about AI Accelerators: GPU, TPU, Dataflow, Near-Memory, Optical, Neuromorphic & more (w/ Author)",
+    "channel": "Yannic Kilcher",
+    "duration": "1:02:35",
+    "position": 71,
+    "annotation": null
+  },
+  {
+    "id": "u0_X2hX6DWE",
+    "title": "Jensen's Inequality",
+    "channel": "Mutual Information",
+    "duration": "6:57",
+    "position": 72,
+    "annotation": null
+  },
+  {
+    "id": "XqsSB_vpHLs",
+    "title": "Granger causality (prediction)",
+    "channel": "Mike X Cohen",
+    "duration": "32:17",
+    "position": 73,
+    "annotation": null
+  },
+  {
+    "id": "8Xw_Y19qCe0",
+    "title": "Erik Hoel \"Quantifying emergence and reduction\"",
+    "channel": "Network Science Institute",
+    "duration": "1:02:03",
+    "position": 74,
+    "annotation": null
+  },
+  {
+    "id": "KkR24ieh5Ow",
+    "title": "#033 Karl Friston - The Free Energy Principle",
+    "channel": "Machine Learning Street Talk",
+    "duration": "1:51:25",
+    "position": 75,
+    "annotation": null
+  },
+  {
+    "id": "rwdduHEiZ-o",
+    "title": "MIT.nano Seminar Series: Prof. Ron Naaman",
+    "channel": "MIT.nano",
+    "duration": "1:02:21",
+    "position": 76,
+    "annotation": null
+  },
+  {
+    "id": "FIr6rOD_kcU",
+    "title": "Chiral Induced Spin Selectivity (CISS): Brock University CHEM 7P95 Seminar",
+    "channel": "Josh Clarke",
+    "duration": "1:04:23",
+    "position": 77,
+    "annotation": null
+  },
+  {
+    "id": "Odgg-IXwkwI",
+    "title": "How the Spin of an Electron Affects the Atom It's In - Spin-Orbit Coupling (Fine Structure): Parth G",
+    "channel": "Parth G",
+    "duration": "10:32",
+    "position": 78,
+    "annotation": null
+  },
+  {
+    "id": "M7yh0To6Wbs",
+    "title": "How MRI Works - Part 2 - The Spin Echo",
+    "channel": "thePIRL",
+    "duration": "39:26",
+    "position": 79,
+    "annotation": null
+  },
+  {
+    "id": "85tQj-qu2kY",
+    "title": "3.3 Vibronic Coupling",
+    "channel": "9K",
+    "duration": "7:20",
+    "position": 80,
+    "annotation": null
+  },
+  {
+    "id": "8wTWj6s5uaE",
+    "title": "L32A Vibronic Coupling",
+    "channel": "Emily Tsui",
+    "duration": "9:45",
+    "position": 81,
+    "annotation": null
+  },
+  {
+    "id": "mf_zFHxiY28",
+    "title": "The Franck-Condon principle",
+    "channel": "CHEM4432",
+    "duration": "10:31",
+    "position": 82,
+    "annotation": null
+  },
+  {
+    "id": "gbSQkrs49ss",
+    "title": "The Photochemistry of Photodynamic (anti-cancer) Therapy: Singlet Oxygen, Reactive Oxygen Species",
+    "channel": "René M. Williams",
+    "duration": "1:04:55",
+    "position": 83,
+    "annotation": null
+  },
+  {
+    "id": "fbLgFrlTnGU",
+    "title": "What are Diffusion Models?",
+    "channel": "Ari Seff",
+    "duration": "15:28",
+    "position": 84,
+    "annotation": null
+  },
+  {
+    "id": "fyOA2nbjVVQ",
+    "title": "Prospect Theory (Yale)",
+    "channel": "Sumflows",
+    "duration": "14:58",
+    "position": 85,
+    "annotation": null
+  },
+  {
+    "id": "Sl-qgzF70IM",
+    "title": "Prospect Theory: An Overview",
+    "channel": "Ashley Hodgson",
+    "duration": "13:14",
+    "position": 86,
+    "annotation": null
+  },
+  {
+    "id": "mgXSevZmjPc",
+    "title": "The Fourier Series and Fourier Transform Demystified",
+    "channel": "Up and Atom",
+    "duration": "14:48",
+    "position": 87,
+    "annotation": null
+  },
+  {
+    "id": "jnxqHcObNK4",
+    "title": "Wavelets: a mathematical microscope",
+    "channel": "Artem Kirsanov",
+    "duration": "34:29",
+    "position": 88,
+    "annotation": null
+  },
+  {
+    "id": "OVsZJLtzNsw",
+    "title": "Sleep EEG Multitaper Tutorial: An Introduction to Spectral Analysis (Part 1 of 3)",
+    "channel": "Prerau Lab",
+    "duration": "16:33",
+    "position": 89,
+    "annotation": null
+  },
+  {
+    "id": "6qTD7qtHius",
+    "title": "Sleep EEG Multitaper Tutorial: Methods of Spectral Estimation (Part 2 of 3)",
+    "channel": "Prerau Lab",
+    "duration": "16:17",
+    "position": 90,
+    "annotation": null
+  },
+  {
+    "id": "Wu4cB9qbrBk",
+    "title": "174N. Shot noise, burst noise, flicker(1/f) noise, avalanche noise",
+    "channel": "24K",
+    "duration": "39:45",
+    "position": 91,
+    "annotation": null
+  },
+  {
+    "id": "focIC0v5Rds",
+    "title": "Finding Causal Relationships: Granger Causality vs. Transfer Entropy",
+    "channel": "Rami Khushaba",
+    "duration": "50:28",
+    "position": 92,
+    "annotation": null
+  },
+  {
+    "id": "dYvgbgEjwLs",
+    "title": "RNA-Seq: Introduction and Processing FASTQ files for analysis - Pine Biotech",
+    "channel": "OmicsLogic",
+    "duration": "22:20",
+    "position": 93,
+    "annotation": null
+  },
+  {
+    "id": "yGwy2WyQCQE",
+    "title": "Lyapunov's Fractal (that Lyapunov knew nothing about) #SoME2",
+    "channel": "Desdenova",
+    "duration": "24:42",
+    "position": 94,
+    "annotation": null
+  },
+  {
+    "id": "0OQ7BhlfAJY",
+    "title": "Renormalization: The Art of Erasing Infinity",
+    "channel": "ZAP Physics",
+    "duration": "20:55",
+    "position": 95,
+    "annotation": null
+  },
+  {
+    "id": "Rm11UeGwGgk",
+    "title": "Lecture 07: Foundation Models (FSDL 2022)",
+    "channel": "7.5K",
+    "duration": "1:00:02",
+    "position": 96,
+    "annotation": null
+  },
+  {
+    "id": "XP20N8ZwvM0",
+    "title": "Day3: Gabor Csanyi - First Principles Molecular Dynamics on a Large Scale",
+    "channel": "ICTP-EAIFR",
+    "duration": "1:07:46",
+    "position": 97,
+    "annotation": null
+  },
+  {
+    "id": "HSZPMU1KaOo",
+    "title": "Distinguished Seminar in Computational Science and Engineering: Gábor Csányi, 3/31/2022",
+    "channel": "MIT CCSE",
+    "duration": "1:03:15",
+    "position": 98,
+    "annotation": null
+  },
+  {
+    "id": "k63qGsH1jLo",
+    "title": "Distilling the Knowledge in a Neural Network",
+    "channel": "Kapil Sachdeva",
+    "duration": "19:05",
+    "position": 99,
+    "annotation": null
+  },
+  {
+    "id": "9_eZHt2qJs4",
+    "title": "KL Divergence - CLEARLY EXPLAINED!",
+    "channel": "39K",
+    "duration": "11:35",
+    "position": 100,
+    "annotation": null
+  },
+  {
+    "id": "erVacDY441U",
+    "title": "Logarithmic nature of the brain 💡",
+    "channel": "Artem Kirsanov",
+    "duration": "17:27",
+    "position": 101,
+    "annotation": null
+  },
+  {
+    "id": "ScduwntrMzc",
+    "title": "Likelihood | Log likelihood | Sufficiency | Multiple parameters",
+    "channel": "zedstatistics",
+    "duration": "28:24",
+    "position": 102,
+    "annotation": null
+  },
+  {
+    "id": "ipb2MhSRGdw",
+    "title": "Data Science - Part XII - Ridge Regression, LASSO, and Elastic Nets",
+    "channel": "Derek Kane",
+    "duration": "1:04:53",
+    "position": 103,
+    "annotation": null
+  },
+  {
+    "id": "Y66Y6ksLP6Y",
+    "title": "The applications of hyperbolic trig | Why do we even care about these things?",
+    "channel": "Zach Star",
+    "duration": "14:45",
+    "position": 104,
+    "annotation": null
+  },
+  {
+    "id": "lveOu7jLNh0",
+    "title": "Lagrangian Coherent Structures (LCS) in unsteady fluids with Finite Time Lyapunov Exponents (FTLE)",
+    "channel": "42K",
+    "duration": "45:53",
+    "position": 105,
+    "annotation": null
+  },
+  {
+    "id": "GaXfqoLR_yI",
+    "title": "Robust, Interpretable Statistical Models: Sparse Regression with the LASSO",
+    "channel": "55K",
+    "duration": "27:58",
+    "position": 106,
+    "annotation": null
+  },
+  {
+    "id": "_f8zeEI0oys",
+    "title": "What is Quantum Tunnelling?",
+    "channel": "Physics Explained",
+    "duration": "40:06",
+    "position": 107,
+    "annotation": null
+  },
+  {
+    "id": "j5soqexrwqY",
+    "title": "Spinors for Beginners 1: Introduction (Overview + Table of Contents for video series)",
+    "channel": "347K",
+    "duration": "18:59",
+    "position": 108,
+    "annotation": null
+  },
+  {
+    "id": "nR4uE1fdmD0",
+    "title": "Renormalization: Coarse Graining I: Clustering Algorithms",
+    "channel": "5.7K",
+    "duration": "8:35",
+    "position": 109,
+    "annotation": null
+  },
+  {
+    "id": "w-81YkbVazc",
+    "title": "Marco Lin: Sense-making in stereo",
+    "channel": "CLEA, Free University of Brussels (VUB)",
+    "duration": "3:17:03",
+    "position": 110,
+    "annotation": null
+  },
+  {
+    "id": "b_UvVjWydfo",
+    "title": "Open for (neuro)science tutorials: Introduction to the Allen Brain Map",
+    "channel": "allen institute",
+    "duration": "58:06",
+    "position": 111,
+    "annotation": null
+  },
+  {
+    "id": "6tHs6_l2hSY",
+    "title": "Broad-MIT Seminar Series in Chemical Biology: David Liu (2022)",
+    "channel": "Broad Institute",
+    "duration": "1:09:47",
+    "position": 112,
+    "annotation": null
+  },
+  {
+    "id": "hBgEaTFxAJg",
+    "title": "Broad-MIT Seminars in Chemical Biology: Stuart Schreiber (2019)",
+    "channel": "Broad Institute",
+    "duration": "1:12:49",
+    "position": 113,
+    "annotation": null
+  },
+  {
+    "id": "ytbYRIN0N4g",
+    "title": "Softmax Function Explained In Depth with 3D Visuals",
+    "channel": "63K",
+    "duration": "17:39",
+    "position": 114,
+    "annotation": null
+  },
+  {
+    "id": "WIlLlKoTU9o",
+    "title": "Mustafa Hajij (07/07/21): Cell Complex Neural Networks",
+    "channel": "Applied Algebraic Topology Network",
+    "duration": "46:29",
+    "position": 115,
+    "annotation": null
+  },
+  {
+    "id": "lKdPKxJeJVM",
+    "title": "Mustafa Hajij (7/27/22): A unifying deep learning framework with higher order attention networks",
+    "channel": "Mathematical AI for Molecular Sciences",
+    "duration": "51:58",
+    "position": 116,
+    "annotation": null
+  },
+  {
+    "id": "zpDdvI95igc",
+    "title": "Understanding over-squashing and bottlenecks on graphs via curvature | Ricci Flow | Paper Explained",
+    "channel": "Aleksa Gordić - The AI Epiphany",
+    "duration": "52:38",
+    "position": 117,
+    "annotation": null
+  },
+  {
+    "id": "SIHirU11jqI",
+    "title": "Guo-Wei Wei (4/28/2023): Persistent Topological Laplacians",
+    "channel": "Applied Algebraic Topology Network",
+    "duration": "59:31",
+    "position": 118,
+    "annotation": null
+  },
+  {
+    "id": "C7yW6brH7h0",
+    "title": "Liquid Crystals pt1 Definitions",
+    "channel": "Patrick Shamberger",
+    "duration": "26:56",
+    "position": 119,
+    "annotation": null
+  },
+  {
+    "id": "grAiuM6tZuA",
+    "title": "Edge Cuts and Edge Connectivity | Graph Theory",
+    "channel": "30K",
+    "duration": "9:36",
+    "position": 120,
+    "annotation": null
+  },
+  {
+    "id": "hjesn5pCEYc",
+    "title": "Attention is all you need (Transformer) - Model explanation (including math), Inference and Training",
+    "channel": "Umar Jamil",
+    "duration": "49:57",
+    "position": 121,
+    "annotation": null
+  },
+  {
+    "id": "bb_JKLS8h4A",
+    "title": "Michael Bronstein (5/17/23): Physics-Inspired Graph Neural Networks",
+    "channel": "Applied Algebraic Topology Network",
+    "duration": "1:02:00",
+    "position": 122,
+    "annotation": null
+  },
+  {
+    "id": "yEmuc4Pmf0M",
+    "title": "Robert Ghrist (8/29/21): Laplacians and Network Sheaves",
+    "channel": "3.6K",
+    "duration": "48:05",
+    "position": 123,
+    "annotation": null
+  },
+  {
+    "id": "MyFrMFab6bo",
+    "title": "LLM Foundations (LLM Bootcamp)",
+    "channel": "The Full Stack",
+    "duration": "47:48",
+    "position": 124,
+    "annotation": null
+  },
+  {
+    "id": "mii-xFaPCrA",
+    "title": "LLaMa GPTQ 4-Bit Quantization. Billions of Parameters Made Smaller and Smarter. How Does it Work?",
+    "channel": "AemonAlgiz",
+    "duration": "11:03",
+    "position": 125,
+    "annotation": null
+  },
+  {
+    "id": "_zuAg9oNifw",
+    "title": "Computational General Relativity: Live with Jonathan Gorard",
+    "channel": "Wolfram",
+    "duration": "1:46:06",
+    "position": 126,
+    "annotation": null
+  },
+  {
+    "id": "VB9uV-x0gtg",
+    "title": "Shapley Additive Explanations (SHAP)",
+    "channel": "KIE",
+    "duration": "11:52",
+    "position": 127,
+    "annotation": null
+  },
+  {
+    "id": "HCd-leV8OkU",
+    "title": "Kalman Filter for Beginners Explained: Recursive Filters & MATLAB | Part 1",
+    "channel": "206K",
+    "duration": "49:10",
+    "position": 128,
+    "annotation": null
+  },
+  {
+    "id": "w6Pw4MOzMuo",
+    "title": "ICLR 2021 Keynote - \"Geometric Deep Learning: The Erlangen Programme of ML\" - M Bronstein",
+    "channel": "Michael Bronstein",
+    "duration": "38:27",
+    "position": 129,
+    "annotation": null
+  },
+  {
+    "id": "N67GABKImZA",
+    "title": "Introduction to Topological Deep Learning",
+    "channel": "Mathilde Papillon",
+    "duration": "45:45",
+    "position": 130,
+    "annotation": null
+  },
+  {
+    "id": "IPQaJbWlUAo",
+    "title": "🤯🤯🤯 Integrating GPT-4 into Collimator.ai for Symbolic Modeling and Control** 🔥🔥🔥",
+    "channel": "Steve Brunton",
+    "duration": "2:38",
+    "position": 131,
+    "annotation": null
+  },
+  {
+    "id": "THIIk7LR9_8",
+    "title": "Attention Approximates Sparse Distributed Memory",
+    "channel": "MITCBMM",
+    "duration": "27:07",
+    "position": 132,
+    "annotation": null
+  },
+  {
+    "id": "HKJB0Bjo6tQ",
+    "title": "Interpretable Deep Learning for New Physics Discovery",
+    "channel": "Steve Brunton",
+    "duration": "24:08",
+    "position": 133,
+    "annotation": null
+  },
+  {
+    "id": "IvEQCGYhKJI",
+    "title": "Neural diffusion PDEs, differential geometry, and graph neural networks - Michael Bronstein",
+    "channel": "IARAI Research",
+    "duration": "1:13:05",
+    "position": 134,
+    "annotation": null
+  },
+  {
+    "id": "jU7KyZn_hBc",
+    "title": "Categories for AI 2: Essential building blocks: Categories and Functors - Petar Veličković",
+    "channel": "Pim de Haan",
+    "duration": "2:00:05",
+    "position": 135,
+    "annotation": null
+  },
+  {
+    "id": "pCu1gKd3PDk",
+    "title": "Taco Cohen: \"Categorical Causality & Systems Theory\"",
+    "channel": "Topos Institute",
+    "duration": "1:05:36",
+    "position": 136,
+    "annotation": null
+  },
+  {
+    "id": "p4iRU4pBkCo",
+    "title": "Categories for AI 3: Categorical Dataflow: Optics and Lenses as data structures for backpropagation",
+    "channel": "Pim de Haan",
+    "duration": "2:00:45",
+    "position": 137,
+    "annotation": null
+  },
+  {
+    "id": "uaQAoTFQebY",
+    "title": "Introduction to Markov categories - Paolo Perrone",
+    "channel": "Paolo Perrone",
+    "duration": "1:18:20",
+    "position": 138,
+    "annotation": null
+  },
+  {
+    "id": "chR2jEYeT1M",
+    "title": "Robert Ghrist, Lecture 3: Topology Applied III",
+    "channel": "Workshop in Geometric Topology",
+    "duration": "1:00:41",
+    "position": 139,
+    "annotation": null
+  },
+  {
+    "id": "xpqf7XeYvvc",
+    "title": "Lecture 1/3 by Robert Ghrist @YTM 2022",
+    "channel": "GeoTopCPH",
+    "duration": "55:47",
+    "position": 140,
+    "annotation": null
+  },
+  {
+    "id": "YLXAF8IB9Ng",
+    "title": "What is the difference between Vietoris-Rips and Cech complexes?",
+    "channel": "Applied Algebraic Topology Network",
+    "duration": "10:52",
+    "position": 141,
+    "annotation": null
+  },
+  {
+    "id": "pJyFg9NF7LQ",
+    "title": "Lecture 8: Curvature & Oversquashing in GNNs - Francesco Di Giovanni",
+    "channel": "2.5K",
+    "duration": "1:28:14",
+    "position": 142,
+    "annotation": null
+  },
+  {
+    "id": "11f8Bvy9zVc",
+    "title": "Neural Sheaf Diffusion: Graphs X Topology",
+    "channel": "John Tan Chong Min",
+    "duration": "1:10:47",
+    "position": 143,
+    "annotation": null
+  },
+  {
+    "id": "LeeUzusWz5g",
+    "title": "Geometric Deep Learning: Past, Present, And Future, by Michael Bronstein",
+    "channel": "UCL Centre for Artificial Intelligence",
+    "duration": "54:28",
+    "position": 144,
+    "annotation": null
+  },
+  {
+    "id": "P5mlg91as1c",
+    "title": "Lecture 47 — Singular Value Decomposition | Stanford University",
+    "channel": "Artificial Intelligence - All in One",
+    "duration": "13:40",
+    "position": 145,
+    "annotation": null
+  },
+  {
+    "id": "agshrU5fE_0",
+    "title": "Shape Analysis (Lecture 15): Applications of the Laplacian in graphics, vision, and learning",
+    "channel": "2K",
+    "duration": "1:25:56",
+    "position": 146,
+    "annotation": null
+  },
+  {
+    "id": "MtJJGrCaLbI",
+    "title": "Category Theory For Beginners: Everyday Language",
+    "channel": "Richard Southwell",
+    "duration": "33:47",
+    "position": 147,
+    "annotation": null
+  },
+  {
+    "id": "EyBDtUtyshk",
+    "title": "Complex integration, Cauchy and residue theorems | Essence of Complex Analysis #6",
+    "channel": "Mathemaniac",
+    "duration": "40:45",
+    "position": 148,
+    "annotation": null
+  },
+  {
+    "id": "jislSWNBJ-4",
+    "title": "Scanning Probe Microscopy: Seeing Atoms - Nanotechnology and Nanomaterials 3, René M. Williams, UvA.",
+    "channel": "1.2K",
+    "duration": "15:07",
+    "position": 149,
+    "annotation": null
+  },
+  {
+    "id": "1l411zv5iFA",
+    "title": "Visualizing Complex-Valued Functions",
+    "channel": "Lemmaxiom",
+    "duration": "23:38",
+    "position": 150,
+    "annotation": null
+  },
+  {
+    "id": "Yt-SBT7nNfU",
+    "title": "A Detailed Breakdown of Core Collapse Supernovae",
+    "channel": "But Why?",
+    "duration": "14:28",
+    "position": 151,
+    "annotation": null
+  },
+  {
+    "id": "UPhaYex4zZk",
+    "title": "Transformers, Simply Explained | Deep Learning",
+    "channel": "10K",
+    "duration": "27:59",
+    "position": 152,
+    "annotation": null
+  },
+  {
+    "id": "U330QePdJJ0",
+    "title": "Topological insulators - applications I -- Liang Fu",
+    "channel": "BSS Physics School",
+    "duration": "1:41:52",
+    "position": 153,
+    "annotation": null
+  },
+  {
+    "id": "AXZ9EyfGmXk",
+    "title": "TOPOLOGICAL INSULATORS - EXPERIMENTS",
+    "channel": "Topological quantum matter  - Weizmann online",
+    "duration": "18:30",
+    "position": 154,
+    "annotation": null
+  },
+  {
+    "id": "HGEEXp_vzBg",
+    "title": "Room-Temperature Ambient-Pressure Superconductor",
+    "channel": "hu-po",
+    "duration": "1:52:59",
+    "position": 155,
+    "annotation": null
+  },
+  {
+    "id": "NtBh3x3lgxQ",
+    "title": "The cluster expansion",
+    "channel": "Jos Thijssen",
+    "duration": "49:40",
+    "position": 156,
+    "annotation": null
+  },
+  {
+    "id": "rNX1LopFFLA",
+    "title": "Open for (neuro)science tutorials: Allen Cell Types Database - Transcriptomics",
+    "channel": "allen institute",
+    "duration": "1:30:56",
+    "position": 157,
+    "annotation": null
+  },
+  {
+    "id": "w0Pn0Izz0Ec",
+    "title": "3 3  Peter Jedlicka   Building consistent and robust models of nerve cells",
+    "channel": "Laboratory of Neuroinformatics, Nencki Institute",
+    "duration": "47:27",
+    "position": 158,
+    "annotation": null
+  },
+  {
+    "id": "ecdBDAfzHBM",
+    "title": "The First Programmable Turing Complete Chemical Computer | Lee Cronin, University of Glasgow",
+    "channel": "Foresight Institute",
+    "duration": "1:10:07",
+    "position": 159,
+    "annotation": null
+  },
+  {
+    "id": "jWivz6KidkI",
+    "title": "S-process funding - Andrew Critch",
+    "channel": "Protocol Labs",
+    "duration": "31:12",
+    "position": 160,
+    "annotation": null
+  },
+  {
+    "id": "TvFvL_sMg4g",
+    "title": "Conceptualizing the Christoffel Symbols: An Adventure in Curvilinear Coordinates",
+    "channel": "247K",
+    "duration": "23:38",
+    "position": 161,
+    "annotation": null
+  },
+  {
+    "id": "dlWSa3Ftsfw",
+    "title": "Bing Brunton - Neurohackweek - Dynamic Mode Decomposition",
+    "channel": "Ariel Rokem",
+    "duration": "1:08:16",
+    "position": 162,
+    "annotation": null
+  },
+  {
+    "id": "neiJ1SLMrfM",
+    "title": "The Spacetime Metric",
+    "channel": "Dialect",
+    "duration": "21:42",
+    "position": 163,
+    "annotation": null
+  },
+  {
+    "id": "n2y7n6jw5d0",
+    "title": "What does the Laplace Transform really tell us? A visual explanation (plus applications)",
+    "channel": "Zach Star",
+    "duration": "20:25",
+    "position": 164,
+    "annotation": null
+  },
+  {
+    "id": "5P7I-xPq8u8",
+    "title": "An introduction to Policy Gradient methods - Deep Reinforcement Learning",
+    "channel": "Arxiv Insights",
+    "duration": "19:50",
+    "position": 165,
+    "annotation": null
+  },
+  {
+    "id": "FycOHebcOhs",
+    "title": "Finding Transition States in ORCA (Part I)",
+    "channel": "Prof Nicolas",
+    "duration": "18:41",
+    "position": 166,
+    "annotation": null
+  },
+  {
+    "id": "NlU1m-OfumE",
+    "title": "Lecture 16: Discrete Curvature I (Discrete Differential Geometry)",
+    "channel": "16K",
+    "duration": "1:15:09",
+    "position": 167,
+    "annotation": null
+  },
+  {
+    "id": "u7Dvb_a1D-0",
+    "title": "Inspecting Neural Networks with CCA - A Gentle Intro (Explainable AI for Deep Learning)",
+    "channel": "Jay Alammar",
+    "duration": "19:28",
+    "position": 168,
+    "annotation": null
+  },
+  {
+    "id": "rOPz6yhypwo",
+    "title": "Interspecies.IO Machine Learning & Bioacoustics Workshop with Peter Bermant",
+    "channel": "Earth Species Project (ESP)",
+    "duration": "1:02:55",
+    "position": 169,
+    "annotation": null
+  },
+  {
+    "id": "L6CqqlILBCI",
+    "title": "A gentle introduction to network science: Dr Renaud Lambiotte, University of Oxford",
+    "channel": "The Alan Turing Institute",
+    "duration": "1:40:43",
+    "position": 170,
+    "annotation": null
+  },
+  {
+    "id": "W3EwICLYw6Q",
+    "title": "Cortical neuronal diversity supporting human cognition",
+    "channel": "Blue Brain Project - EPFL",
+    "duration": "51:57",
+    "position": 171,
+    "annotation": null
+  },
+  {
+    "id": "kcjRDTJD9QM",
+    "title": "Plasmonics and Metamaterials",
+    "channel": "NanoBio Node",
+    "duration": "1:07:44",
+    "position": 172,
+    "annotation": null
+  },
+  {
+    "id": "_Z9R-uwU2Yc",
+    "title": "JNS Lecture: Will Dabney. \"A Distributional Code for Value in Dopamine-Based Reinforcement Learning\"",
+    "channel": "Tianqiao & Chrissy Chen Institute",
+    "duration": "29:19",
+    "position": 173,
+    "annotation": null
+  },
+  {
+    "id": "YjVuJjmgclU",
+    "title": "Softmax - What is the Temperature of an AI??",
+    "channel": "MarbleScience",
+    "duration": "8:34",
+    "position": 174,
+    "annotation": null
+  },
+  {
+    "id": "6GgGHVAyclc",
+    "title": "Spotlight Talk: Drug Discovery using Chemputation by Lee Cronin",
+    "channel": "Nucleate",
+    "duration": "57:42",
+    "position": 175,
+    "annotation": null
+  },
+  {
+    "id": "b7OIbMCIfs4",
+    "title": "The Mystery of Spinors",
+    "channel": "Richard Behiel",
+    "duration": "1:09:42",
+    "position": 176,
+    "annotation": null
+  },
+  {
+    "id": "_XnEDflNwCI",
+    "title": "Stephen Fielden | Controlled Fusion of Polymer Nanoparticles",
+    "channel": "Foresight Institute",
+    "duration": "50:13",
+    "position": 177,
+    "annotation": null
+  },
+  {
+    "id": "ZWBIgZU933A",
+    "title": "Giovanni M Pavan 2024 03 11",
+    "channel": "TCBG UIUCTalk",
+    "duration": "1:13:33",
+    "position": 178,
+    "annotation": null
+  },
+  {
+    "id": "t1PEhjyzxLA",
+    "title": "Kernel Density Estimation : Data Science Concepts",
+    "channel": "ritvikmath",
+    "duration": "25:52",
+    "position": 179,
+    "annotation": null
+  },
+  {
+    "id": "EauDdCzxphE",
+    "title": "Optimal Transport and Information Geometry for  Machine Learning and Data Science",
+    "channel": "Gabe Khan",
+    "duration": "18:15",
+    "position": 180,
+    "annotation": null
+  },
+  {
+    "id": "vALCJJs9Dtw",
+    "title": "Limits of CMOS and Prospects for Adiabatic Reversible CMOS",
+    "channel": "Michael Frank",
+    "duration": "24:24",
+    "position": 181,
+    "annotation": null
+  },
+  {
+    "id": "SpltxX_LZWs",
+    "title": "Poincaré-Bendixson Theorem: Worked Examples (Glycolysis) | Limit Cycles Part 3",
+    "channel": "17K",
+    "duration": "27:56",
+    "position": 182,
+    "annotation": null
+  },
+  {
+    "id": "au1j4K9BoiM",
+    "title": "The Most Important Integral in Data Science",
+    "channel": "ritvikmath",
+    "duration": "13:59",
+    "position": 183,
+    "annotation": null
+  },
+  {
+    "id": "aTnq5fHi25s",
+    "title": "Doris Loh - Melatonin and Phase Separation",
+    "channel": "mrcove1",
+    "duration": "1:22:36",
+    "position": 184,
+    "annotation": null
+  },
+  {
+    "id": "YxXyN2ifK8A",
+    "title": "Visualization of tensors  - part 1",
+    "channel": "udiprod",
+    "duration": "11:41",
+    "position": 185,
+    "annotation": null
+  },
+  {
+    "id": "V9ZYDCnItr0",
+    "title": "Kernel Size and Why Everyone Loves 3x3 - Neural Network Convolution",
+    "channel": "43K",
+    "duration": "5:55",
+    "position": 186,
+    "annotation": null
+  },
+  {
+    "id": "YV9D3TWY5Zo",
+    "title": "178 - An introduction to variational autoencoders (VAE)",
+    "channel": "DigitalSreeni",
+    "duration": "17:39",
+    "position": 187,
+    "annotation": null
+  },
+  {
+    "id": "LioOvUZ1MiM",
+    "title": "Kalman Filter - Part 1",
+    "channel": "213K",
+    "duration": "8:35",
+    "position": 188,
+    "annotation": null
+  },
+  {
+    "id": "vcGpD7nZ3UM",
+    "title": "Lesson 6 (1/5). Stochastic differential equations. Part 1",
+    "channel": "Juan MR Parrondo",
+    "duration": "59:59",
+    "position": 189,
+    "annotation": null
+  },
+  {
+    "id": "94EQpJ4d6YY",
+    "title": "How Superposition Causes Length Contraction -- And Explains the Principle of Relativity",
+    "channel": "Dialect",
+    "duration": "23:08",
+    "position": 190,
+    "annotation": null
+  },
+  {
+    "id": "WLxTBAc9bUE",
+    "title": "IWAI 2023 - Noor Sajid - Tutorial on Deep Active Inference",
+    "channel": "IWAI",
+    "duration": "1:04:32",
+    "position": 191,
+    "annotation": null
+  },
+  {
+    "id": "R0cK3YcV7Fs",
+    "title": "Lecture 1 - Introduction to Solitons",
+    "channel": "50K",
+    "duration": "37:25",
+    "position": 192,
+    "annotation": null
+  },
+  {
+    "id": "Qd7j34zVpPo",
+    "title": "Breakfast Lecture Series: Spin Glasses and Complexity by Charles Newman",
+    "channel": "UC Irvine School of Physical Sciences",
+    "duration": "41:18",
+    "position": 193,
+    "annotation": null
+  },
+  {
+    "id": "ZgEMv-t1B_g",
+    "title": "Mihail Bogojeski - Message passing neural networks for atomistic systems: Molecules - IPAM at UCLA",
+    "channel": "3K",
+    "duration": "24:28",
+    "position": 194,
+    "annotation": null
+  },
+  {
+    "id": "KHVR587oW8I",
+    "title": "The Key Equation Behind Probability",
+    "channel": "Artem Kirsanov",
+    "duration": "26:24",
+    "position": 195,
+    "annotation": null
+  },
+  {
+    "id": "U5vG4GRbRGU",
+    "title": "Ethan Smith Walk Through Latent Space lecture at MIT 2024",
+    "channel": "Ethan Smith",
+    "duration": "1:05:50",
+    "position": 196,
+    "annotation": null
+  },
+  {
+    "id": "jvPPXbo87ds",
+    "title": "The Continuity of Splines",
+    "channel": "Freya Holmér",
+    "duration": "1:13:50",
+    "position": 197,
+    "annotation": null
+  },
+  {
+    "id": "MgsoEfEX2Wg",
+    "title": "Harvard Neuroscience PhD Thesis Defense | Lucy Lai",
+    "channel": " Lucy Lai",
+    "duration": "52:21",
+    "position": 198,
+    "annotation": null
+  },
+  {
+    "id": "-OjAQDYYAro",
+    "title": "Why Averages Are (Almost) Always Wrong: Jensen's Inequality and the Flaw of Averages",
+    "channel": "RiskByNumbers",
+    "duration": "10:38",
+    "position": 199,
+    "annotation": null
+  },
+  {
+    "id": "tGnoQ6Jqx34",
+    "title": "Instability is All You Need: The Surprising Dynamics of Learning in Deep Models",
+    "channel": "Mind Foundry",
+    "duration": "31:50",
+    "position": 200,
+    "annotation": null
+  },
+  {
+    "id": "1sDBruay100",
+    "title": "No One Taught Eigenvalues & EigenVectors Like This",
+    "channel": "Brain Station Advanced",
+    "duration": "8:49",
+    "position": 201,
+    "annotation": null
+  },
+  {
+    "id": "Evua529dAgc",
+    "title": "Traditional sampling techniques (grid vs random vs sobol vs latin hypercube)",
+    "channel": "26K",
+    "duration": "16:26",
+    "position": 202,
+    "annotation": null
+  },
+  {
+    "id": "kDW3Iw-Oe4s",
+    "title": "Stress-strain curves and modulus of elasticity",
+    "channel": "27K",
+    "duration": "9:52",
+    "position": 203,
+    "annotation": null
+  },
+  {
+    "id": "72-lcTwM2II",
+    "title": "Visual Algebra, Lecture 5.2: Five features of group actions",
+    "channel": "566",
+    "duration": "41:30",
+    "position": 204,
+    "annotation": null
+  },
+  {
+    "id": "zquAOOjG2iI",
+    "title": "31. Gaussian Processes",
+    "channel": "Taylor Sparks",
+    "duration": "20:29",
+    "position": 205,
+    "annotation": null
+  },
+  {
+    "id": "Zjo1ACFm5WI",
+    "title": "Weird spaces where 𝜋 = 4",
+    "channel": "Abide By Reason",
+    "duration": "13:35",
+    "position": 206,
+    "annotation": null
+  },
+  {
+    "id": "Dn0ZZRVuJcU",
+    "title": "The Meaning of the Metric Tensor",
+    "channel": "Dialect",
+    "duration": "19:22",
+    "position": 207,
+    "annotation": null
+  },
+  {
+    "id": "tCsl6ZcY9ag",
+    "title": "The Physics Of Dissonance",
+    "channel": "minutephysics",
+    "duration": "27:58",
+    "position": 208,
+    "annotation": null
+  },
+  {
+    "id": "hCQCP-5g5bo",
+    "title": "I Saved a PNG Image To A Bird",
+    "channel": "Benn Jordan",
+    "duration": "30:53",
+    "position": 209,
+    "annotation": null
+  },
+  {
+    "id": "qpyRz5lkRjE",
+    "title": "how do hackers exploit buffers that are too small?",
+    "channel": "Low Level",
+    "duration": "8:25",
+    "position": 210,
+    "annotation": null
+  },
+  {
+    "id": "ihtAijebU-M",
+    "title": "new attack leaks secrets using RAM as a radio",
+    "channel": "Low Level",
+    "duration": "8:01",
+    "position": 211,
+    "annotation": null
+  },
+  {
+    "id": "R0uMcXsfo2o",
+    "title": "The physics behind diffusion models",
+    "channel": "151K",
+    "duration": "20:28",
+    "position": 212,
+    "annotation": null
+  },
+  {
+    "id": "LxuNC3I7Fxg",
+    "title": "It's Time to Say Goodbye to Hard (equivariance) Constraints - Andrew Gordon Wilson",
+    "channel": "LoG Meetup NYC",
+    "duration": "42:18",
+    "position": 213,
+    "annotation": null
+  }
+]

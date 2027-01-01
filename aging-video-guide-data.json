@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "E7aOYdeBGyM",
+    "title": "Epigenetics Podcast #120 - H3K36me3, H4K16ac and Cryptic Transcription in Aging with Weiwei Dang",
+    "channel": "Active Motif",
+    "duration": "56:18",
+    "position": 1,
+    "annotation": {
+      "topic": "Chromatin & transcriptional fidelity",
+      "explanation": "Histone H3K36 trimethylation and H4K16 acetylation are linked to gene-body chromatin organization and transcriptional regulation. Age-associated cryptic initiation illustrates loss of transcript fidelity, distinct from expression noise or aberrant splicing.",
+      "caveat": "Check organism, chromatin mapping depth, strand specificity, and whether interventions rescue both cryptic transcripts and physiological function.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "zo90ssA0wgg",
+    "title": "Imaging Structure/Function of Retinal Cells in Normal and Diseased Eyes, Donald T. Miller, PhD | UCI",
+    "channel": "UCI School of Medicine",
+    "duration": "1:27:37",
+    "position": 2,
+    "annotation": {
+      "topic": "Retinal imaging",
+      "explanation": "High-resolution retinal imaging links structure with visual function. Different modalities can observe retinal layers, photoreceptor organization, or physiological signals; monitor spatial and temporal resolution.",
+      "caveat": "Retinal structure alone does not establish functional preservation. Relate imaging to independent clinical or physiological measurements.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "IfSCUOVnfs4",
+    "title": "Aging, Mitochondria, and the Heart - Dr. Antentor Hinton, Jr.",
+    "channel": "Vincere Bio",
+    "duration": "48:46",
+    "position": 3,
+    "annotation": {
+      "topic": "Mitochondria & heart",
+      "explanation": "Cardiomyocytes rely heavily on mitochondrial ATP and organelle quality control. Cristae morphology, dynamics, respiration and oxidative stress provide distinct readouts that may change with age.",
+      "caveat": "Mitochondrial shape is not directly bioenergetic efficiency; test oxygen consumption, membrane potential, metabolic context and independent tissue function.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "jf4Wfpi82ec",
+    "title": "John Speakman at ARDD2023: Stepping stones towards anti-ageing drug discovery",
+    "channel": "ARDD",
+    "duration": "21:32",
+    "position": 4,
+    "annotation": {
+      "topic": "Drug discovery & translation",
+      "explanation": "John Speakman's topic concerns translating aging biology into intervention discovery. A sequence of target selection, model testing, dose-response, safety and independent human endpoints is crucial.",
+      "caveat": "Lifespan differences in laboratory animals do not establish human healthspan benefit, and biomarker changes are not proof of slower aging.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "ge3PEDufp4o",
+    "title": "mtDNA as Parkinson's Biomarker - Dr. Laurie Sanders",
+    "channel": "Vincere Bio",
+    "duration": "1:00:58",
+    "position": 5,
+    "annotation": {
+      "topic": "Mitochondrial DNA",
+      "explanation": "mtDNA damage, copy number and circulating DNA are different candidate Parkinson's biomarkers. A useful biomarker must capture a biological process beyond ordinary variation.",
+      "caveat": "Distinguish tissue-derived signals from mixed blood populations; require longitudinal validation, characteristic specificity and assay reproducibility.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "vWNlmN7O7Es",
+    "title": "Liesbeth Veenhoff at ARDD2023: Poor old Pores; Surveillance of the intrinsically disordered ...",
+    "channel": "ARDD",
+    "duration": "22:48",
+    "position": 6,
+    "annotation": {
+      "topic": "Nuclear pore quality control",
+      "explanation": "Nuclear pore complexes contain intrinsically disordered FG-repeat proteins that help control nucleocytoplasmic transport. Aging can affect maintenance and permeability; surveillance of disordered components is mechanistically interesting.",
+      "caveat": "Measure transport function, pore composition and protein turnover separately. A pore defect need not be the sole cause of aging.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "z3xeVWuFhTU",
+    "title": "Professor Tamara Isakova - The FGF23 & Klotho axis – the need for a fine balance",
+    "channel": "At the Limits - Leading Medical Education",
+    "duration": "24:25",
+    "position": 7,
+    "annotation": {
+      "topic": "FGF23–Klotho",
+      "explanation": "FGF23 and Klotho participate in phosphate regulation and endocrine signaling. The axis is tightly coupled to kidney function and mineral metabolism.",
+      "caveat": "Increasing or decreasing one component is not universally beneficial. Clinical contexts differ; mechanistic and intervention evidence must remain separate.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "2lIae5CU7t8",
+    "title": "WEP 2023 Keynote | George Church: From the Atom to the Atmosphere (yoctograms to exagrams)",
+    "channel": "KAUST Enrichment Programs ",
+    "duration": "58:53",
+    "position": 8,
+    "annotation": {
+      "topic": "Biotechnology scaling",
+      "explanation": "George Church's keynote title emphasizes biological engineering over many orders of magnitude, linking molecular tools to organismal and environmental capacities.",
+      "caveat": "Do not conflate speculative scalability with achieved industrial or clinical performance; inspect physical, computational and ecological constraints.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "lm4G-rcZSZE",
+    "title": "Ep 3- Klotho Protein: Extend Lifespan and Increase IQ",
+    "channel": "GeneHub",
+    "duration": "13:10",
+    "position": 9,
+    "annotation": {
+      "topic": "Klotho & cognition",
+      "explanation": "The title suggests relationships among Klotho, longevity and cognition. The scientifically meaningful distinction is between genotype, circulating protein, tissue signaling and measured cognitive outcomes.",
+      "caveat": "Neither lifespan extension nor an increase in intelligence in humans follows automatically from animal or association studies; the title overstates what is established.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "iM-OxH0KP90",
+    "title": "Kelsey Moody from Ichor Life Sciences at ARDD2023: Tales of the molecular garbageman",
+    "channel": "ARDD",
+    "duration": "20:36",
+    "position": 10,
+    "annotation": {
+      "topic": "Proteostasis & repair",
+      "explanation": "Molecular 'garbageman' is a useful lens for protein quality control: ubiquitination, chaperones, proteasomal degradation and autophagy remove or remodel heterogeneous substrates.",
+      "caveat": "Removal of a damaged species can be helpful or harmful depending on essential-protein turnover and pathway selectivity; actual talk details need verification.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "khiHXdjpy_M",
+    "title": "Tony Wyss-Coray PhD - Systemic regulation of brain aging and neurodegeneration",
+    "channel": "UCSD Shiley-Marcos ADRC",
+    "duration": "50:12",
+    "position": 11,
+    "annotation": {
+      "topic": "Brain aging",
+      "explanation": "Wyss-Coray's research program investigates how systemic factors, including age-dependent peripheral signals, influence brain cells and neurodegeneration.",
+      "caveat": "Animal circulation experiments and human associations differ. Identify specific causal mediators and controls rather than treating young blood as a validated therapy.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "TnVG3mPeti0",
+    "title": "Dr. Sandra Kaufmann \"Winning the Glycation Battle\" & Bill Faloon \"A Brief Update on Age Reversal\"",
+    "channel": "Perpetual Life",
+    "duration": "1:29:19",
+    "position": 12,
+    "annotation": {
+      "topic": "Glycation & age claims",
+      "explanation": "Glycation products arise through nonenzymatic protein and other biomolecule chemistry; different carbonyls, adducts and crosslinks have different reactivity, repair and persistence.",
+      "caveat": "Promotional age-reversal claims are not clinical evidence. Measure authentic adducts, competing pathways and functional outcomes; no intervention advice is inferred.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "-TdH2asymdA",
+    "title": "Dr Andre Nussenzweig: Mechanisms that Maintain Genome Stability.",
+    "channel": "CRUK RadNet City of London",
+    "duration": "1:05:30",
+    "position": 13,
+    "annotation": {
+      "topic": "Genome stability",
+      "explanation": "Genome maintenance depends on lesion sensing, repair, chromatin context, checkpoint control and repair-pathway choice. The Nussenzweig presentation is pertinent to age-dependent damage and repair capacity.",
+      "caveat": "DNA-break counts alone do not measure repair fidelity; distinguish lesion type, repair kinetics, chromosome alterations and survival.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "bVK2MYocJPU",
+    "title": "Aging reversed? Testing the information theory of aging.",
+    "channel": "The Sheekey Science Show",
+    "duration": "13:22",
+    "position": 14,
+    "annotation": {
+      "topic": "Epigenetic aging",
+      "explanation": "The information theory of aging proposes that age-associated dysregulation of epigenetic state may drive decline; partial restoration experiments test causal links.",
+      "caveat": "Clock changes, cellular reprogramming and organism-level rejuvenation are distinct. Evaluate controls, alternate explanations, cancer risk and long-term effects.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "GS5MQvAPzzo",
+    "title": "Spatial single-cell metabolomics reveals metabolic cell states | Dr. Theodore Alexandrov | SCP2022",
+    "channel": "Nikolai Slavov",
+    "duration": "43:27",
+    "position": 15,
+    "annotation": {
+      "topic": "Spatial metabolomics",
+      "explanation": "Spatial single-cell metabolomics uses chemical imaging and statistical assignment to distinguish metabolic states across cells and tissue regions. It complements transcriptomics because metabolites integrate flux and localization.",
+      "caveat": "Ion suppression, fragmentation, sampling depth and annotation uncertainty can distort maps; intensities are not absolute concentrations without standards.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "aXdEPiFlqH8",
+    "title": "My Anti-Aging Protocol Broke a World Record...",
+    "channel": "Bryan Johnson",
+    "duration": "1:44:49",
+    "position": 16,
+    "annotation": {
+      "topic": "Personal biomarker claims",
+      "explanation": "This is an individual self-tracking report, useful as an example of dense longitudinal measurement rather than a controlled trial.",
+      "caveat": "Multiple simultaneous changes, regression to the mean, measurement error and selective reporting prevent causal inference. Do not treat records or clocks as proof of health benefit.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "SzDmDEB2jMA",
+    "title": "Duncan Ross PhD: Advancements in Kimera Exosome Characterization",
+    "channel": "Kimera Exosomes",
+    "duration": "42:50",
+    "position": 17,
+    "annotation": {
+      "topic": "Extracellular vesicles",
+      "explanation": "Exosome characterization needs particle size and count, morphology, cargo, membrane markers, sample purity and functional controls. Commercial products may contain mixtures of extracellular particles.",
+      "caveat": "Verify orthogonal methods and distinguish EV identity, purity, activity, and clinical benefit. A manufacturer presentation is not independent validation.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "KCUYbtsNAK4",
+    "title": "REVERSING AGE WITH PARTIAL CELLULAR RE-PROGRAMMING- YURI DEIGIN- CO-FOUNDER: YOUTH BIO THERAPEUTICS",
+    "channel": "Ones Changing The World - 1CW",
+    "duration": "45:40",
+    "position": 18,
+    "annotation": {
+      "topic": "Partial reprogramming",
+      "explanation": "Transient expression of reprogramming factors is studied to shift cell states without complete dedifferentiation. The hard problem is finding safe timing, tissue-specific response and preservation of function.",
+      "caveat": "No assumption of routine human rejuvenation. Assess stability, malignancy, cell identity, dosage and independent functional outcomes.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "JQOjh_mseLU",
+    "title": "Alexander Fedintsev | Longevity Blindspots @ Vision Weekend France 2022",
+    "channel": "Foresight Institute",
+    "duration": "26:29",
+    "position": 19,
+    "annotation": {
+      "topic": "Longevity blindspots",
+      "explanation": "This talk's framing emphasizes overlooked mechanisms or biases in longevity research. It invites mapping which biological damage processes are measured, which are not, and what constraints limit experiments.",
+      "caveat": "Specific claims need talk-level evidence; a neglected target is not necessarily important or tractable.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "-bOTIKEBG54",
+    "title": "Dr. Raul Mostoslavsky - SIRT6 and The Hallmarks of Aging",
+    "channel": "InsideTracker",
+    "duration": "1:00:26",
+    "position": 20,
+    "annotation": {
+      "topic": "SIRT6 & aging mechanisms",
+      "explanation": "SIRT6 is an NAD-dependent enzyme implicated in chromatin regulation, DNA repair and metabolism. These functions connect molecular maintenance with organismal aging across experimental models.",
+      "caveat": "Perturbations can have tissue-specific, dose-dependent effects. Model findings don't establish a safe person-specific therapeutic strategy.",
+      "basis": "Public title and general scientific study context; not a transcript summary or medical advice"
+    }
+  },
+  {
+    "id": "9qOQGBVedAQ",
+    "title": "Dr. Eric Verdin on Ketogenic Diet Longevity, Beta-Hydroxybutyrate, HDAC Inhibitors & NAD+",
+    "channel": "FoundMyFitness",
+    "duration": "54:55",
+    "position": 21,
+    "annotation": null
+  },
+  {
+    "id": "a9EyTkS0LS0",
+    "title": "Nelly Olova - Partial Reprogramming - Curing Aging 2022",
+    "channel": "Curing Aging",
+    "duration": "1:15:15",
+    "position": 22,
+    "annotation": null
+  },
+  {
+    "id": "ueIjgbZpoqA",
+    "title": "I JUST DID STEM CELL THERAPY:  Was It Worth It? [2022]",
+    "channel": "Lance Hitchings",
+    "duration": "26:06",
+    "position": 23,
+    "annotation": null
+  },
+  {
+    "id": "SL7F6LRJ_Ao",
+    "title": "Hack Your Genome Workshop",
+    "channel": "just-dna-seq",
+    "duration": "4:12:21",
+    "position": 24,
+    "annotation": null
+  },
+  {
+    "id": "pNMyfuqnVVY",
+    "title": "Ask Me Anything about MitoSENS - Dr. Amutha Boominathan and Michael Rae",
+    "channel": "SENS Research Foundation",
+    "duration": "21:51",
+    "position": 25,
+    "annotation": null
+  },
+  {
+    "id": "kuwNUSIGm5A",
+    "title": "Dr. Jonathan Clark - Ending Aging Forum 2022",
+    "channel": "SENS Research Foundation",
+    "duration": "55:03",
+    "position": 26,
+    "annotation": null
+  },
+  {
+    "id": "5eQi4NFH7mk",
+    "title": "Dr. Andrei Gudkov - Ending Aging Forum 2022",
+    "channel": "SENS Research Foundation",
+    "duration": "1:04:38",
+    "position": 27,
+    "annotation": null
+  },
+  {
+    "id": "Ps2_YwuleH4",
+    "title": "Tilman Grune, PhD - Ending Aging Forum 2022",
+    "channel": "SENS Research Foundation",
+    "duration": "30:06",
+    "position": 28,
+    "annotation": null
+  },
+  {
+    "id": "yi1h3ZHPLJU",
+    "title": "Jean Hébert, PhD - Ending Aging Forum 2022",
+    "channel": "SENS Research Foundation",
+    "duration": "1:05:35",
+    "position": 29,
+    "annotation": null
+  },
+  {
+    "id": "UOkPm86xSGU",
+    "title": "Ana Martin-Villalba, ARDD2022: Regulation of stem cell biology by interferons",
+    "channel": "ARDD",
+    "duration": "20:06",
+    "position": 30,
+    "annotation": null
+  },
+  {
+    "id": "1PPXm3l0fEk",
+    "title": "GDF11:  Moving the Longevity Needle? [2022]",
+    "channel": "Lance Hitchings",
+    "duration": "19:30",
+    "position": 31,
+    "annotation": null
+  },
+  {
+    "id": "F_3p81GmHEg",
+    "title": "A typical Blueprint morning / Nov 2021",
+    "channel": "Bryan Johnson",
+    "duration": "37:25",
+    "position": 32,
+    "annotation": null
+  },
+  {
+    "id": "M4tyBn5zpSk",
+    "title": "Professor Alice Cheng - SGLT inhibitors - are there no therapeutic limits",
+    "channel": "At the Limits - Leading Medical Education",
+    "duration": "26:50",
+    "position": 33,
+    "annotation": null
+  },
+  {
+    "id": "HUooI74dhEM",
+    "title": "Tristan Robert's AMA on minicircle DNA for gene therapy in mammals",
+    "channel": "ResearchHub",
+    "duration": "1:03:08",
+    "position": 34,
+    "annotation": null
+  },
+  {
+    "id": "JUZBOueVkEM",
+    "title": "Mikhail Shchepinov presenting at Undoing Aging 2019",
+    "channel": "Undoing Aging",
+    "duration": "30:53",
+    "position": 35,
+    "annotation": null
+  },
+  {
+    "id": "O1M3-AOGY0k",
+    "title": "Vera Gorbunova at ARDD2022: Mechanisms of longevity and epigenome stability",
+    "channel": "ARDD",
+    "duration": "28:57",
+    "position": 36,
+    "annotation": null
+  },
+  {
+    "id": "kpfB_I6QZ1w",
+    "title": "Biomarkers of Aging",
+    "channel": "Labroots",
+    "duration": "1:01:02",
+    "position": 37,
+    "annotation": null
+  },
+  {
+    "id": "9pXE6W2cS4c",
+    "title": "Webinar: Reprogramming Human Regulatory T Cells to Quell Autoimmunity and Transplant Rejection",
+    "channel": "Human Islet Research Network",
+    "duration": "56:16",
+    "position": 38,
+    "annotation": null
+  },
+  {
+    "id": "RL5Z_-7k6uU",
+    "title": "Can Proteasome Upregulation Extend Health and Lifespan?",
+    "channel": "UT Health San Antonio Sam & Ann Barshop Institute",
+    "duration": "15:21",
+    "position": 39,
+    "annotation": null
+  },
+  {
+    "id": "l412xsAeUPM",
+    "title": "Growth Hormone and Aging; What Have We Learned? - Andrzej Bartke, PhD",
+    "channel": "UT Health San Antonio Sam & Ann Barshop Institute",
+    "duration": "1:18:03",
+    "position": 40,
+    "annotation": null
+  },
+  {
+    "id": "81UnFyIu4XI",
+    "title": "Exosmes and Regenerative Medicine",
+    "channel": "Regenerative Solutions of NJ",
+    "duration": "24:00",
+    "position": 41,
+    "annotation": null
+  },
+  {
+    "id": "zbiznTepHuY",
+    "title": "Exosomes   The New Frontier",
+    "channel": "AM Medical LLC",
+    "duration": "37:49",
+    "position": 42,
+    "annotation": null
+  },
+  {
+    "id": "BX6j2UlTSrM",
+    "title": "What complexity tells us about aging.",
+    "channel": "The Sheekey Science Show",
+    "duration": "13:07",
+    "position": 43,
+    "annotation": null
+  },
+  {
+    "id": "5YV_iKnzDRg",
+    "title": "Sunlight: Optimize Health and Immunity (Light Therapy and Melatonin)",
+    "channel": "MedCram - Medical Lectures Explained CLEARLY",
+    "duration": "1:56:10",
+    "position": 44,
+    "annotation": null
+  },
+  {
+    "id": "3R_WicUe1Jo",
+    "title": "2021 Science Writers' Boot Camp | Aging at Cell Resolution",
+    "channel": "Johns Hopkins Medicine",
+    "duration": "22:05",
+    "position": 45,
+    "annotation": null
+  },
+  {
+    "id": "eidXVj9Zz_g",
+    "title": "Partial reprogramming, a brief history",
+    "channel": "Yuri Deigin",
+    "duration": "34:24",
+    "position": 46,
+    "annotation": null
+  },
+  {
+    "id": "1Y74pN7rWbg",
+    "title": "Long Term Partial Reprogramming Effects On Aging | Review By Modern Healthspan",
+    "channel": "Modern Healthspan",
+    "duration": "7:34",
+    "position": 47,
+    "annotation": null
+  },
+  {
+    "id": "JV1bVT9IdhQ",
+    "title": "2022.03.11 Seminar - Jude Phillip, Johns Hopkins University",
+    "channel": "Columbia BME",
+    "duration": "1:02:11",
+    "position": 48,
+    "annotation": null
+  },
+  {
+    "id": "yWx77ARQ9lo",
+    "title": "NMN Resveratrol Trial Six Months' Result | Reverse Aging??",
+    "channel": "Modern Healthspan",
+    "duration": "13:41",
+    "position": 49,
+    "annotation": null
+  },
+  {
+    "id": "sSalzECNfuA",
+    "title": "TILDA Webinar: Steve Horvath - DNA Methylation Studies of Ageing in Different Mammals'",
+    "channel": "The Irish Longitudinal Study on Ageing - TILDA",
+    "duration": "1:01:12",
+    "position": 50,
+    "annotation": null
+  },
+  {
+    "id": "9w_IULVdu4Y",
+    "title": "Suresh Rattan presents at ARDD 2021",
+    "channel": "ARDD",
+    "duration": "16:55",
+    "position": 51,
+    "annotation": null
+  },
+  {
+    "id": "1UuxYYYjoFg",
+    "title": "The UAB Nathan Shock Center: Comparative (Bio)Energetics of Aging",
+    "channel": "American Aging Association",
+    "duration": "19:22",
+    "position": 52,
+    "annotation": null
+  },
+  {
+    "id": "dVnH7wKV3G4",
+    "title": "Collin Ewald presents at ARDD 2021",
+    "channel": "ARDD",
+    "duration": "21:38",
+    "position": 53,
+    "annotation": null
+  },
+  {
+    "id": "49A0CUY-If8",
+    "title": "Jan Vijg presents at ARDD 2021",
+    "channel": "ARDD",
+    "duration": "23:22",
+    "position": 54,
+    "annotation": null
+  },
+  {
+    "id": "qyJpXw6PK3I",
+    "title": "UW NSC Geroscience Symposium (10/1/2021) Part 1",
+    "channel": "HALO Institute",
+    "duration": "3:35:51",
+    "position": 55,
+    "annotation": null
+  },
+  {
+    "id": "rQmqVVmMB3k",
+    "title": "The $100 Billion Dollar Ingredient making your Food Toxic",
+    "channel": "Joseph Everett - WIL",
+    "duration": "28:21",
+    "position": 56,
+    "annotation": null
+  },
+  {
+    "id": "T1ACcAwn18Q",
+    "title": "NAD and NAD precursors: help or hype? | Peter Attia, M.D. & Matt Kaeberlein, Ph.D.",
+    "channel": "Peter Attia MD",
+    "duration": "16:38",
+    "position": 57,
+    "annotation": null
+  },
+  {
+    "id": "_EgfN8b1PhA",
+    "title": "What have worms ever done for you? Insights into ageing from C. elegans | Assoc Prof Jan Gruber",
+    "channel": "NUS Medicine",
+    "duration": "1:07:30",
+    "position": 58,
+    "annotation": null
+  },
+  {
+    "id": "tHO8BlVN8rw",
+    "title": "Deconstructing the Epigenetic Ageing Clock | Dr Morgan Levine",
+    "channel": "NUS Medicine",
+    "duration": "1:03:23",
+    "position": 59,
+    "annotation": null
+  },
+  {
+    "id": "_Rg7WlJlxUE",
+    "title": "AGE Presents: Holly Van Remmen - Mitochondria, Oxidative Stress, and Aging",
+    "channel": "American Aging Association",
+    "duration": "45:52",
+    "position": 60,
+    "annotation": null
+  },
+  {
+    "id": "Dgj8JHOO4Uc",
+    "title": "Transcriptomic aging clock measures more than just age | Lifespan News Extra",
+    "channel": "Lifespan Research Institute",
+    "duration": "1:46",
+    "position": 61,
+    "annotation": null
+  },
+  {
+    "id": "t3e24vYjiks",
+    "title": "Health & Successful Aging w/ PROFESSOR BRIAN KENNEDY",
+    "channel": "Dr Brad Stanfield",
+    "duration": "1:01:30",
+    "position": 62,
+    "annotation": null
+  },
+  {
+    "id": "sDPnGT005Kk",
+    "title": "Dr. Leon Peshkin: anti-aging research - germline reset & scalable pharmacology platform",
+    "channel": "BioInnoMED IG",
+    "duration": "27:15",
+    "position": 63,
+    "annotation": null
+  },
+  {
+    "id": "nSfGAF5iZB4",
+    "title": "1.2. Promoting longevity by improving genome stability (Vera Gorbunova)",
+    "channel": "HealesMovies",
+    "duration": "19:13",
+    "position": 64,
+    "annotation": null
+  },
+  {
+    "id": "fJrK-zD-gus",
+    "title": "2018 Demystifying Medicine: Use of induced pluripotent stem cells (iPSC) for regenerative medicine",
+    "channel": "NIH VideoCast",
+    "duration": "1:32:40",
+    "position": 65,
+    "annotation": null
+  },
+  {
+    "id": "4dsZEZcjr1c",
+    "title": "Dr. Kevin Perrott, CEO/founder of OpenCures & Dr. Dayan Goodenowe, CEO/founder of Prodrome Sciences",
+    "channel": "Brent Nally",
+    "duration": "2:06:26",
+    "position": 66,
+    "annotation": null
+  },
+  {
+    "id": "zAmzg2ZaaHE",
+    "title": "Young Blood for Old Brains",
+    "channel": "NIH VideoCast",
+    "duration": "59:41",
+    "position": 67,
+    "annotation": null
+  },
+  {
+    "id": "wCZ1VEmVjVo",
+    "title": "What is Jacobian? | The right way of thinking derivatives and integrals",
+    "channel": "Mathemaniac",
+    "duration": "27:14",
+    "position": 68,
+    "annotation": null
+  },
+  {
+    "id": "ePgjaszVcXY",
+    "title": "Aging industry blindspots | S Arrison, 100 Plus Capital, K Pfleger, AgingBiotech.info, M West, AgeX",
+    "channel": "Foresight Institute",
+    "duration": "1:29:26",
+    "position": 69,
+    "annotation": null
+  },
+  {
+    "id": "3s31WctpHSM",
+    "title": "Brain Cell Replacement to Beat Aging | Jean M. Hebert, Albert Einstein School of Medicine",
+    "channel": "Foresight Institute",
+    "duration": "1:02:28",
+    "position": 70,
+    "annotation": null
+  },
+  {
+    "id": "i4tfE-8IBoA",
+    "title": "Jonathan Clark | A New Perspective on the Changes in Tendon Collagen Crosslinking With Age",
+    "channel": "Lifespan Research Institute",
+    "duration": "27:38",
+    "position": 71,
+    "annotation": null
+  },
+  {
+    "id": "8tqYVpC4I1M",
+    "title": "A Mechanism for Health Impacts of Electromagnetic Fields | Martin Pall",
+    "channel": "Society for Scientific Exploration",
+    "duration": "45:38",
+    "position": 72,
+    "annotation": null
+  },
+  {
+    "id": "X9w6yacig_0",
+    "title": "Gordan Lauc | Glycans to Prevent Age-Related Diseases",
+    "channel": "Lifespan Research Institute",
+    "duration": "34:28",
+    "position": 73,
+    "annotation": null
+  },
+  {
+    "id": "VFVd_J3CFI4",
+    "title": "TAME & Biomarker Q&A with Nir Barzilai, Institute for Aging Research",
+    "channel": "Foresight Institute",
+    "duration": "1:00:03",
+    "position": 74,
+    "annotation": null
+  },
+  {
+    "id": "0NM7cSc26bA",
+    "title": "Systems Medicine  2019 Lecture 6 - Aging and the saturation of damage removal",
+    "channel": "Alon Lab",
+    "duration": "1:31:34",
+    "position": 75,
+    "annotation": null
+  },
+  {
+    "id": "2atrQGvDlms",
+    "title": "OneSkin Progress Report | Carolina Reis, CEO Oneskin",
+    "channel": "Foresight Institute",
+    "duration": "16:40",
+    "position": 76,
+    "annotation": null
+  },
+  {
+    "id": "txGfEiR6oF0",
+    "title": "Introduction to fluoroscopic guided injection of stem cells by Harry Adelson, N.D.",
+    "channel": "Docere Clinics: Harry Adelson, N.D.",
+    "duration": "2:36",
+    "position": 77,
+    "annotation": null
+  },
+  {
+    "id": "tCuwiZfEMfs",
+    "title": "João Pedro de Magalhães - Longevity Pharmacology Comes of Age",
+    "channel": "ARDD",
+    "duration": "23:01",
+    "position": 78,
+    "annotation": null
+  },
+  {
+    "id": "hqbbpuLCNK8",
+    "title": "Health Extension Biohacking: Diet, Supplements, Lifestyle | Creon Levit, John Furber",
+    "channel": "Foresight Institute",
+    "duration": "1:25:49",
+    "position": 79,
+    "annotation": null
+  },
+  {
+    "id": "6tGwXaWeE2k",
+    "title": "Micro- and nanoplastics detectable in human tissues",
+    "channel": "American Chemical Society",
+    "duration": "31:22",
+    "position": 80,
+    "annotation": null
+  },
+  {
+    "id": "hwu_W_lJJPk",
+    "title": "Ben Blue Q&A - Computer Vision & Anti-Aging",
+    "channel": "Saketh Nimmagadda",
+    "duration": "55:39",
+    "position": 81,
+    "annotation": null
+  },
+  {
+    "id": "NGrYzOKGBXA",
+    "title": "LPS Increases During Aging: Besides Calorie Restriction, What Else Can Reduce It?",
+    "channel": "Conquer Aging Or Die Trying! Mike Lustgarten, PhD",
+    "duration": "15:25",
+    "position": 82,
+    "annotation": null
+  },
+  {
+    "id": "zz4YVJ4aRfg",
+    "title": "Sulforaphane and Its Effects on Cancer, Mortality, Aging, Brain and Behavior, Heart Disease & More",
+    "channel": "FoundMyFitness",
+    "duration": "47:43",
+    "position": 83,
+    "annotation": null
+  },
+  {
+    "id": "JJvPArB3JEo",
+    "title": "Immunosenescence: a review, making of",
+    "channel": "José Luis Ricón",
+    "duration": "20:55",
+    "position": 84,
+    "annotation": null
+  },
+  {
+    "id": "_uW1EkDzWRA",
+    "title": "CR-IV sample clip: April Smith interview.",
+    "channel": "jeffteeters",
+    "duration": "11:13",
+    "position": 85,
+    "annotation": null
+  },
+  {
+    "id": "oid4qETzkAY",
+    "title": "THE PROTEASOME, UBIQUITINATION, AND PROTEIN DESTRUCTION",
+    "channel": "Neural Academy",
+    "duration": "12:37",
+    "position": 86,
+    "annotation": null
+  },
+  {
+    "id": "8h656t1DlVU",
+    "title": "Katherine Thompson-Peer (UCSF): Neuronal Regeneration After Dendrite Injury",
+    "channel": "Science Communication Lab",
+    "duration": "36:12",
+    "position": 87,
+    "annotation": null
+  },
+  {
+    "id": "ZGsmQBNmQrM",
+    "title": "Emery Brown (Harvard Med., MIT) 2: The Dynamics of the Brain under Anesthesia",
+    "channel": "Science Communication Lab",
+    "duration": "34:05",
+    "position": 88,
+    "annotation": null
+  },
+  {
+    "id": "0p5E8ySQqIU",
+    "title": "The Hallmarks of Aging: Stem Cell Exhaustion | LifeXtenShow",
+    "channel": "Lifespan Research Institute",
+    "duration": "9:42",
+    "position": 89,
+    "annotation": null
+  },
+  {
+    "id": "jC84kJa_Vbk",
+    "title": "Nintil live: Systematising breakthroughs",
+    "channel": "José Luis Ricón",
+    "duration": "1:21:11",
+    "position": 90,
+    "annotation": null
+  },
+  {
+    "id": "0Rem33IdHOM",
+    "title": "OneSkin Company Showcase",
+    "channel": "Longevity Leaders",
+    "duration": "12:49",
+    "position": 91,
+    "annotation": null
+  },
+  {
+    "id": "5xlSa817mbY",
+    "title": "Morgan Levine | Aging Clocks",
+    "channel": "Lifespan Research Institute",
+    "duration": "16:50",
+    "position": 92,
+    "annotation": null
+  },
+  {
+    "id": "Ngyi5foAAnQ",
+    "title": "Peter Fedichev - Quantifying Aging in Large Scale Human Studies (Gero)",
+    "channel": "Science, Technology & the Future",
+    "duration": "11:02",
+    "position": 93,
+    "annotation": null
+  },
+  {
+    "id": "skxDUHUX6P0",
+    "title": "Josh Ketner, founder of Dream Body Clinic, discusses my Mesenchymal Stem Cell Treatment",
+    "channel": "Brent Nally",
+    "duration": "28:54",
+    "position": 94,
+    "annotation": null
+  },
+  {
+    "id": "ggLd_s1PttU",
+    "title": "Dr. Hanadie Yousef, Co-Founder/CEO of Juvena Therapeutics which offers vital regeneration therapy",
+    "channel": "Brent Nally",
+    "duration": "15:09",
+    "position": 95,
+    "annotation": null
+  },
+  {
+    "id": "QAwb6XhmZFs",
+    "title": "Immortality – How to get there | Michael Johnson",
+    "channel": "Supertribe",
+    "duration": "30:18",
+    "position": 96,
+    "annotation": null
+  },
+  {
+    "id": "HmLLo0WC5xg",
+    "title": "SFI Community Event - Nick Lane",
+    "channel": "Santa Fe Institute",
+    "duration": "1:19:28",
+    "position": 97,
+    "annotation": null
+  },
+  {
+    "id": "A33la0dx5LE",
+    "title": "BioEssays: Peptidylprolylisomerases, Protein Folders, or Scaffolders?",
+    "channel": "WBLifeSciences",
+    "duration": "3:23",
+    "position": 98,
+    "annotation": null
+  },
+  {
+    "id": "xzdAsZ2964U",
+    "title": "BioEssays: Ancient Evolutionary Constraints Determine Mitochondrial ROS Formation",
+    "channel": "WBLifeSciences",
+    "duration": "11:43",
+    "position": 99,
+    "annotation": null
+  },
+  {
+    "id": "8hs2n7U7J-k",
+    "title": "Optimizing Biological Age - Dr. Michael Lustgarten",
+    "channel": "Conquer Aging Or Die Trying! Mike Lustgarten, PhD",
+    "duration": "1:53:47",
+    "position": 100,
+    "annotation": null
+  },
+  {
+    "id": "pW6Q02rcWtA",
+    "title": "March 2020 Journal Club Meeting",
+    "channel": "Carboncopies Foundation",
+    "duration": "48:03",
+    "position": 101,
+    "annotation": null
+  },
+  {
+    "id": "mhHFtp2c3jc",
+    "title": "20 INSANE Details in Red Dead Redemption 2 (Part 1)",
+    "channel": "o Knightz o",
+    "duration": "13:36",
+    "position": 102,
+    "annotation": null
+  },
+  {
+    "id": "pHnPinYI2Yc",
+    "title": "Chris A. Knobbe - Omega-6 Apocalypse: From Heart Disease to Cancer and Macular Degeneration - AHS19",
+    "channel": "AncestryFoundation",
+    "duration": "38:53",
+    "position": 103,
+    "annotation": null
+  },
+  {
+    "id": "r49fl59mFtU",
+    "title": "How to find the microplastics in your seafood",
+    "channel": "Verge Science",
+    "duration": "7:19",
+    "position": 104,
+    "annotation": null
+  },
+  {
+    "id": "cLKOddCPs9I",
+    "title": "Golden Cells and Mesenchymal Molecules – Neil Riordan, PhD",
+    "channel": "Riordan Clinic",
+    "duration": "57:00",
+    "position": 105,
+    "annotation": null
+  },
+  {
+    "id": "DLrZb4bCm0o",
+    "title": "Father of Biohacking: Dave Asprey - Going Deep With Stem Cells",
+    "channel": "Bulletproof",
+    "duration": "3:50",
+    "position": 106,
+    "annotation": null
+  },
+  {
+    "id": "Sq7uVZ_0D3U",
+    "title": "Dr. Dale Bredesen on Preventing and Reversing Alzheimer's Disease",
+    "channel": "FoundMyFitness",
+    "duration": "1:08:22",
+    "position": 107,
+    "annotation": null
+  },
+  {
+    "id": "pPHX0liYcqs",
+    "title": "Why is lipofuscin in the retinal pigment epithelium toxic?",
+    "channel": "Ocular Therapies",
+    "duration": "8:15",
+    "position": 108,
+    "annotation": null
+  },
+  {
+    "id": "GFA2q-tS5hk",
+    "title": "v1 - Ken Hayworth on How to create a Connectome Observatory of the mouse brain and beyond",
+    "channel": "telexlr8",
+    "duration": "1:33:05",
+    "position": 109,
+    "annotation": null
+  },
+  {
+    "id": "4sFpJF0dp8Y",
+    "title": "CHArT Seminar Series: Bioelectrical signals reveal, induce, and normalize cancer",
+    "channel": "Broad Institute",
+    "duration": "1:05:01",
+    "position": 110,
+    "annotation": null
+  },
+  {
+    "id": "t3uQDL-GdLM",
+    "title": "Gaël McGill: Visualizing Protein Dynamics",
+    "channel": "Broad Institute",
+    "duration": "41:45",
+    "position": 111,
+    "annotation": null
+  },
+  {
+    "id": "O1qMMSuYsNM",
+    "title": "Reverse Engineering Complexity",
+    "channel": "Santa Fe Institute",
+    "duration": "57:26",
+    "position": 112,
+    "annotation": null
+  },
+  {
+    "id": "LDJjqY4H3Cc",
+    "title": "AHS12 Chris Masterjohn — Oxidative Stress & Carbohydrate Intolerance: An Ancestral Perspective",
+    "channel": "AncestryFoundation",
+    "duration": "44:17",
+    "position": 113,
+    "annotation": null
+  },
+  {
+    "id": "zx-QrilOoSM",
+    "title": "Robert Lustig - What is Metabolic Syndrome Anyway?",
+    "channel": "JumpstartMD",
+    "duration": "58:42",
+    "position": 114,
+    "annotation": null
+  },
+  {
+    "id": "i32e0Tb_gOw",
+    "title": "This is How We Burn Ketones for Energy | MWM 2.33",
+    "channel": "Chris Masterjohn, PhD",
+    "duration": "23:42",
+    "position": 115,
+    "annotation": null
+  },
+  {
+    "id": "68TCOC-DhAE",
+    "title": "L. Amber O'Hearn - 'Ketosis Without Starvation: The Human Advantage'",
+    "channel": "Low Carb Down Under",
+    "duration": "23:21",
+    "position": 116,
+    "annotation": null
+  },
+  {
+    "id": "BwsU7nafC_g",
+    "title": "Aging and Rejuvenation: Chemistry and Biochemistry at Work",
+    "channel": "University of California Television (UCTV)",
+    "duration": "58:43",
+    "position": 117,
+    "annotation": null
+  },
+  {
+    "id": "LIwIolAw75k",
+    "title": "Bioengineer Genesis Explains His Methods of Anti-Aging - HTS 06",
+    "channel": "Healthy Talk Show",
+    "duration": "2:12:21",
+    "position": 118,
+    "annotation": null
+  },
+  {
+    "id": "4-9S8M78iRY",
+    "title": "AHS18 Michael Rose - Evolutionary Biology of Diet, Aging, and Mismatch.",
+    "channel": "AncestryFoundation",
+    "duration": "35:10",
+    "position": 119,
+    "annotation": null
+  },
+  {
+    "id": "Dqf-2hHVw4E",
+    "title": "Asus 2-in-1 Q325UA (Zenbook Flip S UX370UA) - Disassembly",
+    "channel": "Kiet",
+    "duration": "3:06",
+    "position": 120,
+    "annotation": null
+  },
+  {
+    "id": "cvHiA3J1AVE",
+    "title": "A Twist of Fate - Generating New Neocortical Neurons - Jean Hébert",
+    "channel": "SENS Research Foundation",
+    "duration": "26:23",
+    "position": 121,
+    "annotation": null
+  },
+  {
+    "id": "BN5SLeN9Mvs",
+    "title": "SENS5 - Neuron replacement in the neocortex",
+    "channel": "SENS Research Foundation",
+    "duration": "24:39",
+    "position": 122,
+    "annotation": null
+  },
+  {
+    "id": "g3I3b3WpCwU",
+    "title": "[SAMA] Episode 33: Sulfate: The Most Common Nutritional Deficiency That You Never Heard Of",
+    "channel": "Spooky2 Rife",
+    "duration": "1:19:44",
+    "position": 123,
+    "annotation": null
+  },
+  {
+    "id": "yxLV0bVysnk",
+    "title": "Robert Byrd Lectures His Colleagues On Timbuktu",
+    "channel": "scalespa9",
+    "duration": "3:46",
+    "position": 124,
+    "annotation": null
+  },
+  {
+    "id": "5u4D46ZiJl8",
+    "title": "SENS5 - Clearance of Pathological Tau Protein with Immunotherapy",
+    "channel": "SENS Research Foundation",
+    "duration": "34:44",
+    "position": 125,
+    "annotation": null
+  },
+  {
+    "id": "Lrnc6q0MVyI",
+    "title": "Hot Topic in Biochemistry: Transcriptional control of glyoxalase 1 by nrf2 by Paul Thornalley",
+    "channel": "Biochemical Society",
+    "duration": "6:26",
+    "position": 126,
+    "annotation": null
+  },
+  {
+    "id": "lnGK0auyj1Y",
+    "title": "SENS5 - Increased damage to proteins in ageing",
+    "channel": "SENS Research Foundation",
+    "duration": "27:58",
+    "position": 127,
+    "annotation": null
+  }
+]
