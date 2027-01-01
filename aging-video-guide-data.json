@@ -395,7 +395,12 @@
     "channel": "Lance Hitchings",
     "duration": "19:30",
     "position": 31,
-    "annotation": null
+    "annotation": {
+      "topic": "Circulating factors",
+      "explanation": "GDF11 has been investigated in aging and tissue regeneration, with competing reports of its effects and relationship to GDF8. The mechanistic question is how ligand concentration, receptor signaling and tissue context affect outcomes.",
+      "caveat": "A title from 2022 is not sufficient for a current efficacy claim; distinguish animal experiments, assay specificity and human clinical validation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "F_3p81GmHEg",
@@ -403,7 +408,12 @@
     "channel": "Bryan Johnson",
     "duration": "37:25",
     "position": 32,
-    "annotation": null
+    "annotation": {
+      "topic": "Personal tracking",
+      "explanation": "A dated personal-routine video illustrates a self-monitoring approach to health, including the challenge of linking repeated measurements to many simultaneous changes.",
+      "caveat": "An individual's routine is not a controlled study and cannot establish efficacy or safety for others.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "M4tyBn5zpSk",
@@ -411,7 +421,12 @@
     "channel": "At the Limits - Leading Medical Education",
     "duration": "26:50",
     "position": 33,
-    "annotation": null
+    "annotation": {
+      "topic": "Metabolic pharmacology",
+      "explanation": "SGLT inhibition changes renal glucose and sodium handling. Its effects illustrate that metabolic, renal and cardiovascular endpoints are not interchangeable.",
+      "caveat": "The lecture title cannot establish a therapeutic recommendation or identify a particular patient population; clinical decisions require current guidance.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "HUooI74dhEM",
@@ -419,7 +434,12 @@
     "channel": "ResearchHub",
     "duration": "1:03:08",
     "position": 34,
-    "annotation": null
+    "annotation": {
+      "topic": "Gene delivery",
+      "explanation": "Minicircle DNA is a nonviral expression construct with reduced plasmid-backbone sequence relative to common bacterial plasmids. Its design raises questions about delivery, expression persistence and immune response.",
+      "caveat": "A gene-delivery strategy is not proof of successful tissue delivery, durability or safety; the AMA's specific claims are unverified.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "JUZBOueVkEM",
@@ -427,7 +447,12 @@
     "channel": "Undoing Aging",
     "duration": "30:53",
     "position": 35,
-    "annotation": null
+    "annotation": {
+      "topic": "Aging intervention research",
+      "explanation": "This archived conference presentation is a lead for studying proposed interventions targeting age-associated molecular damage. Evaluate chemistry, exposure, target engagement and biological outcomes separately.",
+      "caveat": "The title does not identify the specific intervention or reported findings; consult the original talk and papers before attributing claims.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "O1M3-AOGY0k",
@@ -435,7 +460,12 @@
     "channel": "ARDD",
     "duration": "28:57",
     "position": 36,
-    "annotation": null
+    "annotation": {
+      "topic": "Genome stability",
+      "explanation": "Longevity research can compare chromatin maintenance, genome repair and epigenetic stability across species and cellular states. Such comparisons help generate hypotheses about mechanisms of durable tissue function.",
+      "caveat": "Species differences, developmental state and assay definitions complicate extrapolation to human aging.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "kpfB_I6QZ1w",
@@ -443,7 +473,12 @@
     "channel": "Labroots",
     "duration": "1:01:02",
     "position": 37,
-    "annotation": null
+    "annotation": {
+      "topic": "Biomarker validation",
+      "explanation": "Aging biomarkers may measure chronological-age association, physiological condition, molecular damage or future disease risk. A useful biomarker must be reproducible and informative for a defined outcome.",
+      "caveat": "A change in an age estimate is not necessarily rejuvenation or a validated surrogate for clinical benefit.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "9pXE6W2cS4c",
@@ -451,7 +486,12 @@
     "channel": "Human Islet Research Network",
     "duration": "56:16",
     "position": 38,
-    "annotation": null
+    "annotation": {
+      "topic": "Immune regulation",
+      "explanation": "Regulatory T cells suppress inappropriate immune responses and help maintain tolerance. Reprogramming strategies study how phenotype stability, antigen specificity and tissue context affect that function.",
+      "caveat": "Cell-based approaches require careful validation of identity, persistence, off-target immunosuppression and clinical safety.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "RL5Z_-7k6uU",
@@ -459,7 +499,12 @@
     "channel": "UT Health San Antonio Sam & Ann Barshop Institute",
     "duration": "15:21",
     "position": 39,
-    "annotation": null
+    "annotation": {
+      "topic": "Proteostasis",
+      "explanation": "Proteasomes degrade selected intracellular proteins, and their regulation may affect damage accumulation and proteotoxic stress. Increased capacity is meaningful only if the relevant substrates are recognized, ubiquitinated and processed.",
+      "caveat": "More degradation is not always beneficial; distinguish protein quality control, toxicity and lifespan in controlled models.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "l412xsAeUPM",
@@ -467,7 +512,12 @@
     "channel": "UT Health San Antonio Sam & Ann Barshop Institute",
     "duration": "1:18:03",
     "position": 40,
-    "annotation": null
+    "annotation": {
+      "topic": "Endocrine aging",
+      "explanation": "Growth-hormone signaling connects growth, metabolism and long-term tissue maintenance. Animal genetics can reveal tradeoffs between developmental growth and adult physiology.",
+      "caveat": "Lifespan results in selected animal models do not justify changing hormone treatment in humans.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "81UnFyIu4XI",
@@ -475,7 +525,12 @@
     "channel": "Regenerative Solutions of NJ",
     "duration": "24:00",
     "position": 41,
-    "annotation": null
+    "annotation": {
+      "topic": "Extracellular vesicles",
+      "explanation": "Extracellular vesicles can carry proteins, lipids and RNA associated with cell signaling. Regenerative medicine research explores whether defined vesicle preparations affect recipient-cell responses.",
+      "caveat": "Distinguish purified, characterized vesicles from heterogeneous preparations; evidence for a biological effect is not proof of a safe treatment.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "zbiznTepHuY",
@@ -483,7 +538,12 @@
     "channel": "AM Medical LLC",
     "duration": "37:49",
     "position": 42,
-    "annotation": null
+    "annotation": {
+      "topic": "Extracellular vesicles",
+      "explanation": "Exosome studies investigate vesicles originating from multivesicular endosomes and their potential roles in intercellular communication. Isolation and cargo attribution are central challenges.",
+      "caveat": "The title does not establish a tested intervention; avoid assuming all extracellular vesicles have endosomal origin or therapeutic efficacy.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "BX6j2UlTSrM",
@@ -491,7 +551,12 @@
     "channel": "The Sheekey Science Show",
     "duration": "13:07",
     "position": 43,
-    "annotation": null
+    "annotation": {
+      "topic": "Complex systems and aging",
+      "explanation": "Aging can be framed as changes in interacting feedback loops, robustness and recovery across scales. Network complexity helps distinguish loss of adaptive organization from simply increasing molecular noise.",
+      "caveat": "Complexity metrics are not interchangeable; measured recovery and functional outcomes should accompany network summaries.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "5YV_iKnzDRg",
@@ -499,7 +564,12 @@
     "channel": "MedCram - Medical Lectures Explained CLEARLY",
     "duration": "1:56:10",
     "position": 44,
-    "annotation": null
+    "annotation": {
+      "topic": "Circadian physiology",
+      "explanation": "Light is a major input to circadian timing via retinal pathways, and timing-dependent exposure influences melatonin rhythms. Light-related interventions need separate treatment of visual, circadian and nonvisual effects.",
+      "caveat": "The title alone cannot establish clinical benefit or a safe exposure protocol; ultraviolet exposure and visible-light signaling are distinct.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "3R_WicUe1Jo",
@@ -507,7 +577,12 @@
     "channel": "Johns Hopkins Medicine",
     "duration": "22:05",
     "position": 45,
-    "annotation": null
+    "annotation": {
+      "topic": "Single-cell aging",
+      "explanation": "Single-cell and spatial approaches separate changing cell-type proportions from molecular state changes inside cells. This can reveal aging patterns obscured by bulk tissue averages.",
+      "caveat": "Dissociation, dropout, batch effects and sampling of tissues are important confounders; observational signatures do not prove causality.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "eidXVj9Zz_g",

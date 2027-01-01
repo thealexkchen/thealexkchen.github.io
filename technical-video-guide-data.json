@@ -850,7 +850,12 @@
     "channel": "38K",
     "duration": "14:43",
     "position": 66,
-    "annotation": null
+    "annotation": {
+      "topic": "Game theory",
+      "explanation": "The core of a cooperative game consists of feasible payoff allocations that no coalition can improve upon by breaking away. For transferable utility, each coalition must receive at least its characteristic value in total.",
+      "caveat": "The core may be empty; it is not the same concept as Nash equilibrium.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "38yOWMMCeMk",
@@ -858,7 +863,12 @@
     "channel": "Faculty",
     "duration": "52:50",
     "position": 67,
-    "annotation": null
+    "annotation": {
+      "topic": "Bayesian inference",
+      "explanation": "Hierarchical models share information across groups through a distribution of group-level parameters. Partial pooling balances noisy local estimates against the population-level distribution.",
+      "caveat": "Check prior sensitivity, identifiability, posterior predictive checks and sampling diagnostics.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "C3p2wI4RAi8",
@@ -866,7 +876,12 @@
     "channel": "Mutual Information",
     "duration": "12:46",
     "position": 68,
-    "annotation": null
+    "annotation": {
+      "topic": "Monte Carlo sampling",
+      "explanation": "Importance sampling estimates an expectation under a target distribution using samples from a proposal, weighted by the target-to-proposal density ratio. It can concentrate numerical effort on rare but consequential regions.",
+      "caveat": "Poor proposal overlap leads to extreme weights and low effective sample size; finite samples need not capture rare events.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "XElfPKCG69o",
@@ -874,7 +889,12 @@
     "channel": "Stanford Complexity Group",
     "duration": "25:32",
     "position": 69,
-    "annotation": null
+    "annotation": {
+      "topic": "Maximum entropy",
+      "explanation": "Maximum entropy infers the least committed distribution relative to a reference measure subject to specified constraints. In ecology, constraints on abundance and energy can generate testable distributional predictions.",
+      "caveat": "Results depend on constraints and reference measure; a fit does not establish a dynamical mechanism.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "9r7FIXEAGvs",
@@ -882,7 +902,12 @@
     "channel": "Luis Serrano Academy",
     "duration": "21:16",
     "position": 70,
-    "annotation": null
+    "annotation": {
+      "topic": "Information theory",
+      "explanation": "Shannon entropy measures uncertainty before observing an outcome; expected information gain measures the reduction in uncertainty after a measurement or split. This makes experiment selection a comparison of expected posterior distributions.",
+      "caveat": "Entropy reduction is relative to the modeled alternatives, not necessarily improved accuracy when the true alternative is missing.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "VQoyypYTz2U",
@@ -890,7 +915,12 @@
     "channel": "Yannic Kilcher",
     "duration": "1:02:35",
     "position": 71,
-    "annotation": null
+    "annotation": {
+      "topic": "Computing architecture",
+      "explanation": "Accelerator designs trade off arithmetic throughput, data movement, precision, memory locality and programmability. Dataflow accelerators, optical and neuromorphic systems illustrate differing computational substrates.",
+      "caveat": "Peak operations per second are not directly comparable across precisions or workloads; benchmark end-to-end latency, energy and accuracy.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "u0_X2hX6DWE",
@@ -898,7 +928,12 @@
     "channel": "Mutual Information",
     "duration": "6:57",
     "position": 72,
-    "annotation": null
+    "annotation": {
+      "topic": "Convex analysis",
+      "explanation": "Jensen's inequality states that a convex function of an average is no larger than the corresponding average of function values. It explains why variability can matter even when mean input is unchanged.",
+      "caveat": "For concave functions the inequality reverses; equality and strictness depend on the function and distribution.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "XqsSB_vpHLs",
@@ -906,7 +941,12 @@
     "channel": "Mike X Cohen",
     "duration": "32:17",
     "position": 73,
-    "annotation": null
+    "annotation": {
+      "topic": "Time-series inference",
+      "explanation": "Granger causality asks whether past measurements of one variable improve forecasts of another beyond its own history and other included predictors. It is directed predictive information conditioned on a model.",
+      "caveat": "Confounding, sampling times, omitted variables and nonstationarity can create misleading predictive direction.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "8Xw_Y19qCe0",
@@ -914,7 +954,12 @@
     "channel": "Network Science Institute",
     "duration": "1:02:03",
     "position": 74,
-    "annotation": null
+    "annotation": {
+      "topic": "Causal emergence",
+      "explanation": "Effective-information approaches compare causal input-output distributions at different coarse-graining scales. A macro-description may discard noisy distinctions while retaining more informative interventions.",
+      "caveat": "Specify intervention distribution, coarse-graining map and noise model; informational improvement is not a new physical force.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "KkR24ieh5Ow",
@@ -922,7 +967,12 @@
     "channel": "Machine Learning Street Talk",
     "duration": "1:51:25",
     "position": 75,
-    "annotation": null
+    "annotation": {
+      "topic": "Free energy principle",
+      "explanation": "Variational free energy is a bound on surprise under a generative model; minimizing it relates inference to prediction and uncertainty. Active inference extends this framework to action selection under preferences and expected observations.",
+      "caveat": "Mathematical identities do not by themselves validate a particular neural implementation or account of consciousness.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "rwdduHEiZ-o",
@@ -930,7 +980,12 @@
     "channel": "MIT.nano",
     "duration": "1:02:21",
     "position": 76,
-    "annotation": null
+    "annotation": {
+      "topic": "Spin-dependent transport",
+      "explanation": "Ron Naaman's research includes chiral-induced spin selectivity: spin-dependent electron transmission associated with molecular handedness. Relevant experiments compare chirality, magnetization and transport geometry.",
+      "caveat": "The seminar title alone does not specify its experiment or conclusion; separate measured spin polarization from proposed microscopic explanations.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "FIr6rOD_kcU",
@@ -938,7 +993,12 @@
     "channel": "Josh Clarke",
     "duration": "1:04:23",
     "position": 77,
-    "annotation": null
+    "annotation": {
+      "topic": "Chirality and spin",
+      "explanation": "CISS concerns differences in electron transmission for opposite spin orientations through chiral molecular systems, often studied using self-assembled layers or chiral molecules. It connects molecular structure to spin transport.",
+      "caveat": "Controls must distinguish chirality-dependent effects from contact, magnetic and electrochemical artifacts; mechanistic interpretation remains system-dependent.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "Odgg-IXwkwI",
@@ -946,7 +1006,12 @@
     "channel": "Parth G",
     "duration": "10:32",
     "position": 78,
-    "annotation": null
+    "annotation": {
+      "topic": "Atomic spectroscopy",
+      "explanation": "Spin-orbit coupling links electron spin angular momentum with orbital angular momentum, splitting otherwise degenerate atomic levels. Spectral fine structure offers evidence of this interaction.",
+      "caveat": "The simple atomic L·S description has limits in strong fields, multielectron atoms and molecules.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "M7yh0To6Wbs",
@@ -954,7 +1019,12 @@
     "channel": "thePIRL",
     "duration": "39:26",
     "position": 79,
-    "annotation": null
+    "annotation": {
+      "topic": "MRI physics",
+      "explanation": "A spin echo uses a refocusing pulse to reverse dephasing from static frequency offsets. Signal decay over echo time retains sensitivity to transverse relaxation that cannot be refocused.",
+      "caveat": "T2, T2* and diffusion-related signal loss are distinct; imperfect pulses and field variation affect measurements.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "85tQj-qu2kY",
@@ -962,7 +1032,12 @@
     "channel": "9K",
     "duration": "7:20",
     "position": 80,
-    "annotation": null
+    "annotation": {
+      "topic": "Molecular spectroscopy",
+      "explanation": "Vibronic coupling describes interaction between electronic states and nuclear vibrational coordinates. Nuclear motion can modify electronic energies, transition intensities and pathways between states.",
+      "caveat": "Do not equate a vibrational frequency with an electronic transition rate; the relevant couplings and state symmetries matter.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "8wTWj6s5uaE",
@@ -970,7 +1045,12 @@
     "channel": "Emily Tsui",
     "duration": "9:45",
     "position": 81,
-    "annotation": null
+    "annotation": {
+      "topic": "Electronic-nuclear coupling",
+      "explanation": "When electronic states depend strongly on nuclear displacement, the independent-electronic and vibrational picture may break down. Vibronic Hamiltonians represent diagonal and off-diagonal changes along vibrational modes.",
+      "caveat": "The lecture title does not identify a specific approximation; check coordinate conventions and electronic-state basis.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "mf_zFHxiY28",
@@ -978,7 +1058,12 @@
     "channel": "CHEM4432",
     "duration": "10:31",
     "position": 82,
-    "annotation": null
+    "annotation": {
+      "topic": "Photophysics",
+      "explanation": "The Franck–Condon principle treats electronic excitation as fast compared with nuclear rearrangement, so transitions begin at nearly fixed nuclear geometry. Vibrational overlap then shapes spectral intensities.",
+      "caveat": "Electronic selection rules and non-Condon effects can modify the simplest overlap-based intensity prediction.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "gbSQkrs49ss",
@@ -986,7 +1071,12 @@
     "channel": "René M. Williams",
     "duration": "1:04:55",
     "position": 83,
-    "annotation": null
+    "annotation": {
+      "topic": "Photochemistry",
+      "explanation": "Photoexcited sensitizers can transfer energy to oxygen to form singlet oxygen or undergo electron-transfer reactions producing radicals. These pathways motivate photodynamic therapy research.",
+      "caveat": "Photochemical yield is not clinical effectiveness; oxygen access, sensitizer localization, illumination and tissue damage must be tested separately.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "fbLgFrlTnGU",
@@ -994,7 +1084,12 @@
     "channel": "Ari Seff",
     "duration": "15:28",
     "position": 84,
-    "annotation": null
+    "annotation": {
+      "topic": "Generative modeling",
+      "explanation": "Diffusion models learn to reverse a progressive noise process, typically using a denoising prediction network. Sampling integrates or approximates a reverse stochastic or deterministic evolution from noise.",
+      "caveat": "Generative plausibility does not guarantee physical validity, correct probabilities or novelty.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "fyOA2nbjVVQ",
@@ -1002,7 +1097,12 @@
     "channel": "Sumflows",
     "duration": "14:58",
     "position": 85,
-    "annotation": null
+    "annotation": {
+      "topic": "Decision science",
+      "explanation": "Prospect theory models choices using a reference-dependent value function and nonlinear weighting of probabilities. Equal expected monetary values may be perceived differently depending on framing, gains and losses.",
+      "caveat": "It is a descriptive model, not a universal rule for rational choice or individual prediction.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "Sl-qgzF70IM",

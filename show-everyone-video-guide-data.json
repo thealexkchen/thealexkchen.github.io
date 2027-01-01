@@ -395,7 +395,12 @@
     "channel": "The Psychedelic Scientist",
     "duration": "8:31",
     "position": 31,
-    "annotation": null
+    "annotation": {
+      "topic": "Consciousness hypotheses",
+      "explanation": "The entropic-brain hypothesis relates altered states to greater diversity or complexity in some measured neural signals. It motivates comparisons between signal statistics, behavioral flexibility and subjective reports.",
+      "caveat": "Signal entropy is not a direct measure of intelligence or consciousness; drug-state and measurement confounds need controls.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "YC76uS_onVM",
@@ -403,7 +408,12 @@
     "channel": "naomi rose",
     "duration": "15:33",
     "position": 32,
-    "annotation": null
+    "annotation": {
+      "topic": "Motivation and belief",
+      "explanation": "The title concerns manifestation and goal-directed beliefs. A useful naturalistic distinction separates attention, expectation, motivation and behavioral change from claims that intention itself alters external events.",
+      "caveat": "The law of attraction is not established physics or a reliable causal mechanism; no transcript claims are inferred.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "y-gLRg5wVvE",
@@ -411,7 +421,12 @@
     "channel": "naomi rose",
     "duration": "17:23",
     "position": 33,
-    "annotation": null
+    "annotation": {
+      "topic": "Goal pursuit",
+      "explanation": "This manifestation-themed video invites comparison of intention, feedback and behavior with personal interpretations of success and failure. Changing strategy after setbacks can be tested independently of metaphysical claims.",
+      "caveat": "Do not interpret someone else's choices or chance events as proof of manifestation; the title alone establishes no evidence.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "xPqg_cnCWXg",
@@ -419,7 +434,12 @@
     "channel": "Roxy Talks - Manifest Your Dreams",
     "duration": "16:31",
     "position": 34,
-    "annotation": null
+    "annotation": {
+      "topic": "Relationships and beliefs",
+      "explanation": "The title refers to manifestation centered on a specific person. Expectations may influence one's own communication and interpretation of interactions.",
+      "caveat": "Other people retain independent agency and consent; thoughts cannot reliably control another person.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "zRAgDevw_yA",
@@ -427,7 +447,12 @@
     "channel": "Roxy Talks - Manifest Your Dreams",
     "duration": "14:25",
     "position": 35,
-    "annotation": null
+    "annotation": {
+      "topic": "Self-talk",
+      "explanation": "Affirmations can be studied as self-directed speech, attention and motivation. Their meaning and behavioral effects depend on context and credibility.",
+      "caveat": "No evidence from the title supports claims of directly controlling reality; distinguish self-talk from external causation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "ZsW0LCPPWHU",
@@ -435,7 +460,12 @@
     "channel": "10K",
     "duration": "41:48",
     "position": 36,
-    "annotation": null
+    "annotation": {
+      "topic": "Reinforcement learning",
+      "explanation": "Maximum-entropy reinforcement learning optimizes expected rewards while also rewarding policy entropy. The temperature controls a tradeoff between exploration and exploitation and can support diverse viable behaviors.",
+      "caveat": "Entropy regularization is not necessarily novelty search, and a high-entropy policy can still be ineffective.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "FDE7l2ijt1w",
@@ -443,7 +473,12 @@
     "channel": "Lex Clips",
     "duration": "7:48",
     "position": 37,
-    "annotation": null
+    "annotation": {
+      "topic": "Identity and agency",
+      "explanation": "The interview title suggests advice on authenticity and maintaining one's own values. A useful framework separates stable commitments from openness to feedback and changing goals.",
+      "caveat": "This is a thematic note based on the title, not a claim about either speaker's detailed advice.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "zmRTC6xhis4",
@@ -451,7 +486,12 @@
     "channel": "Waking Cosmos",
     "duration": "29:37",
     "position": 38,
-    "annotation": null
+    "annotation": {
+      "topic": "Philosophy of simulation",
+      "explanation": "Simulation arguments examine whether observed reality might arise within a computational substrate, and what assumptions make such hypotheses plausible. They overlap with questions about epistemic access and testability.",
+      "caveat": "A plausible thought experiment is not empirical evidence that reality is simulated.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "4zFB5TvqodQ",
@@ -459,7 +499,12 @@
     "channel": "Josie Kins",
     "duration": "20:41",
     "position": 39,
-    "annotation": null
+    "annotation": {
+      "topic": "Subjective experience",
+      "explanation": "The title describes reported entities in DMT experiences. Such reports can be investigated through phenomenology, cultural expectations and neurobiology.",
+      "caveat": "Reports do not establish externally existing entities; this annotation does not recommend a substance or infer the video's contents.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "RCZzkG0Z7Yo",
@@ -467,7 +512,12 @@
     "channel": "Sumit Basu",
     "duration": "1:15:59",
     "position": 40,
-    "annotation": null
+    "annotation": {
+      "topic": "Protein dynamics",
+      "explanation": "Intrinsically disordered proteins occupy ensembles rather than a single persistent folded structure. Molecular dynamics can characterize transient contacts, compaction and conformational heterogeneity.",
+      "caveat": "Force-field bias, water model and incomplete sampling can distort an ensemble; validate with experimental constraints such as NMR or SAXS.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "uVCbjehiwqo",
