@@ -265,7 +265,12 @@
     "channel": "FoundMyFitness",
     "duration": "54:55",
     "position": 21,
-    "annotation": null
+    "annotation": {
+      "topic": "Metabolism & chromatin",
+      "explanation": "Beta-hydroxybutyrate is a ketone body that also participates in cellular signaling; this research area connects metabolic state, histone regulation and NAD-dependent enzymes. The mechanistic pathways need not track one another across tissues.",
+      "caveat": "Distinguish experimental concentrations, organism and controlled human endpoints; the title does not justify dietary or treatment advice.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "a9EyTkS0LS0",
@@ -273,7 +278,12 @@
     "channel": "Curing Aging",
     "duration": "1:15:15",
     "position": 22,
-    "annotation": null
+    "annotation": {
+      "topic": "Epigenetic reprogramming",
+      "explanation": "Partial reprogramming aims to alter selected cell-state features while preserving differentiated identity. The key distinction is between molecular markers that become more youthful and demonstrated long-term restoration of tissue function.",
+      "caveat": "Evaluate delivery, cell-type specificity, duration, loss of identity and tumor risk; animal findings do not establish clinical efficacy.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "ueIjgbZpoqA",
@@ -281,7 +291,12 @@
     "channel": "Lance Hitchings",
     "duration": "26:06",
     "position": 23,
-    "annotation": null
+    "annotation": {
+      "topic": "Stem cell therapy testimony",
+      "explanation": "A personal account of a stem-cell intervention can describe experience and perceived changes. Such reporting can suggest questions for systematic evaluation but cannot establish treatment benefit.",
+      "caveat": "Without blinded controls, baseline measurement, adverse-event surveillance and follow-up, perceived improvement cannot establish effectiveness.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "SL7F6LRJ_Ao",
@@ -289,7 +304,12 @@
     "channel": "just-dna-seq",
     "duration": "4:12:21",
     "position": 24,
-    "annotation": null
+    "annotation": {
+      "topic": "Personal genomics",
+      "explanation": "Genome interpretation connects sequence variants with reference annotations, variant frequency and evidence about phenotype. Different types of evidence answer different questions about function and risk.",
+      "caveat": "A variant annotation is not a diagnosis; ancestry, penetrance, validation and clinical context matter, and raw genetic data require privacy protection.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "pNMyfuqnVVY",
@@ -297,7 +317,12 @@
     "channel": "SENS Research Foundation",
     "duration": "21:51",
     "position": 25,
-    "annotation": null
+    "annotation": {
+      "topic": "Mitochondrial repair",
+      "explanation": "MitoSENS is associated with strategies for reducing the consequences of mitochondrial genetic damage, including relocating or compensating for mitochondrial gene function. The challenge is preserving protein targeting, assembly and respiratory activity.",
+      "caveat": "Separate a proposed repair architecture from measured complementation in cells or organisms; the title does not establish success.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "kuwNUSIGm5A",
@@ -305,7 +330,12 @@
     "channel": "SENS Research Foundation",
     "duration": "55:03",
     "position": 26,
-    "annotation": null
+    "annotation": {
+      "topic": "Aging research forum",
+      "explanation": "The speaker's title identifies an aging-research presentation but does not state its topic. A useful reading approach is to identify the particular damage process or intervention, and then trace how the evidence connects molecular measurements to function.",
+      "caveat": "No specific claim about the talk is recoverable from this title alone; obtain the original recording or conference abstract before summarizing results.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "5eQi4NFH7mk",
@@ -313,7 +343,12 @@
     "channel": "SENS Research Foundation",
     "duration": "1:04:38",
     "position": 27,
-    "annotation": null
+    "annotation": {
+      "topic": "Genome maintenance & aging",
+      "explanation": "Gudkov's wider research context includes genome damage, stress responses and cellular senescence. Aging studies in these areas need to distinguish adaptive damage responses from the consequences of their chronic persistence.",
+      "caveat": "The conference title does not specify his findings; this is background context, not a summary of the presentation.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "Ps2_YwuleH4",
@@ -321,7 +356,12 @@
     "channel": "SENS Research Foundation",
     "duration": "30:06",
     "position": 28,
-    "annotation": null
+    "annotation": {
+      "topic": "Proteostasis & aging",
+      "explanation": "Grune's broader research area includes oxidative protein damage and protein quality control. Proteolysis, damage formation and protein turnover can be analyzed separately rather than treating damaged-protein abundance as a single rate.",
+      "caveat": "The forum title does not specify the experimental system or conclusions; verify the talk itself before attributing a particular result.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "yi1h3ZHPLJU",
@@ -329,7 +369,12 @@
     "channel": "SENS Research Foundation",
     "duration": "1:05:35",
     "position": 29,
-    "annotation": null
+    "annotation": {
+      "topic": "Tissue replacement research",
+      "explanation": "Hébert's broader research interests include cellular replacement and repair of the aging brain. A major conceptual challenge is restoring functionality while preserving existing circuit organization and learned information.",
+      "caveat": "This is general research context, not verified content of the forum talk; distinguish cell engraftment from integrated functional recovery.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "UOkPm86xSGU",
@@ -337,7 +382,12 @@
     "channel": "ARDD",
     "duration": "20:06",
     "position": 30,
-    "annotation": null
+    "annotation": {
+      "topic": "Stem-cell regulation & inflammation",
+      "explanation": "Interferons are cytokine signals that can alter proliferation, survival and differentiation depending on the responding cell and exposure history. Their relationship to stem-cell quiescence is especially relevant to regeneration.",
+      "caveat": "Separate acute immune signaling from chronic exposure, and stem-cell markers from measured long-term tissue regeneration; no therapeutic recommendation.",
+      "basis": "Public title and general study context; not a transcript summary; not clinical advice"
+    }
   },
   {
     "id": "1PPXm3l0fEk",

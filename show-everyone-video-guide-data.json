@@ -265,7 +265,12 @@
     "channel": "EEGeducation",
     "duration": "9:46",
     "position": 21,
-    "annotation": null
+    "annotation": {
+      "topic": "EEG neurofeedback",
+      "explanation": "Neurofeedback returns a measured EEG-derived feature to a participant, creating a feedback loop in which they may learn to influence that feature. Examples include band power or ratios of oscillatory activity.",
+      "caveat": "Signal artifacts, expectancy and task engagement can mimic improvements; compare against credible sham and assess independently measured outcomes.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "YUXZlohpqKg",
@@ -273,7 +278,12 @@
     "channel": "Cody Rall MD with Techforpsych",
     "duration": "30:13",
     "position": 22,
-    "annotation": null
+    "annotation": {
+      "topic": "Consumer neurotechnology",
+      "explanation": "This historical device roundup spans different sensing modalities, including electrical, optical and sleep-oriented measurements. The useful comparison is what each device measures and how reliably the measurement supports a specific question.",
+      "caveat": "A 2021 review is not current availability or clinical validation; consumer signals and medical-grade instruments are not interchangeable.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "6eA_JIDzza0",
@@ -281,7 +291,12 @@
     "channel": "ColdFusion",
     "duration": "12:15",
     "position": 23,
-    "annotation": null
+    "annotation": {
+      "topic": "Neurotechnology reporting",
+      "explanation": "This video is framed around employee accounts of the development of a brain–computer interface company. It is useful as an example of the organizational and engineering challenges behind experimental medical devices.",
+      "caveat": "Separate firsthand accounts, journalistic evidence and company statements; this title alone does not verify any allegation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "5-IZZxyb1GI",
@@ -289,7 +304,12 @@
     "channel": "True Story Documentary Channel",
     "duration": "1:32:40",
     "position": 24,
-    "annotation": null
+    "annotation": {
+      "topic": "Macroeconomic history",
+      "explanation": "Japan's asset-price boom and subsequent long adjustment involved credit conditions, monetary policy, property and equity prices, and banking-sector balance sheets. A single policy narrative can obscure interacting mechanisms.",
+      "caveat": "Compare the timeline of monetary policy and asset prices with independent economic data; the title's causal framing is not proof.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "4lQqrB3cZ6k",
@@ -297,7 +317,12 @@
     "channel": "Philosophies for Life",
     "duration": "26:04",
     "position": 25,
-    "annotation": null
+    "annotation": {
+      "topic": "Nietzsche & self-cultivation",
+      "explanation": "Nietzsche's writing explores self-overcoming, inherited values and the creation of meaning, rather than simply becoming exceptional by external standards. A modern explainer can be read as an interpretation of those themes.",
+      "caveat": "Distinguish philosophical arguments and historical text from motivational advice; this title does not establish Nietzsche's exact interpretation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "0OIZMGEQ298",
@@ -305,7 +330,12 @@
     "channel": "Philosophies for Life",
     "duration": "18:08",
     "position": 26,
-    "annotation": null
+    "annotation": {
+      "topic": "Philosophy of self",
+      "explanation": "Nietzsche challenges the idea of a fixed self that is discovered independently of one's actions, drives and values. Self-formation may be understood as a process of interpretation and transformation.",
+      "caveat": "A modern existential framing is interpretive; read the original texts before assigning a precise doctrine to Nietzsche.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "tLAZvESoVgI",
@@ -313,7 +343,12 @@
     "channel": "Einzelgänger",
     "duration": "13:14",
     "position": 27,
-    "annotation": null
+    "annotation": {
+      "topic": "Daoist philosophy",
+      "explanation": "Wu wei is often translated as non-forcing or action without unnecessary effort, rather than inactivity. It highlights the fit between an action and surrounding conditions.",
+      "caveat": "This is a philosophical interpretation, not evidence for a psychological intervention; distinguish effortless expertise from avoidance.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "vCyWHtraa0Y",
@@ -321,7 +356,12 @@
     "channel": "The Transformative Technology Conference",
     "duration": "29:31",
     "position": 28,
-    "annotation": null
+    "annotation": {
+      "topic": "Ultrasonic neuromodulation",
+      "explanation": "Focused ultrasound can deliver mechanical energy to tissue and is being studied for neural modulation. Proposed effects depend on acoustic coupling, tissue exposure and biological response.",
+      "caveat": "Claims about consciousness require controlled outcomes, validated exposure measurements and safety monitoring; not a guide to performing stimulation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "6QizMOa4ZJM",
@@ -329,7 +369,12 @@
     "channel": "Kernel Neurotech",
     "duration": "22:27",
     "position": 29,
-    "annotation": null
+    "annotation": {
+      "topic": "Optical neural sensing",
+      "explanation": "Optical neurotechnology uses light interacting with tissue to estimate physiological changes. Technical presentations can clarify the tradeoffs among sensing depth, spatial resolution, temporal resolution and sampling.",
+      "caveat": "Avoid equating hemodynamic or optical contrast with direct electrical spiking; evaluate the measurement modality and independent validation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "ThDYazipjSI",
@@ -337,7 +382,12 @@
     "channel": "melodysheep",
     "duration": "38:00",
     "position": 30,
-    "annotation": null
+    "annotation": {
+      "topic": "Speculative astrobiology",
+      "explanation": "A multimedia exploration of possible extraterrestrial life can make hypotheses about metabolism and environmental constraints tangible. The imaginative examples should be treated as thought experiments, not observed organisms.",
+      "caveat": "Separate known requirements of Earth organisms from speculative alternative biochemistry; the artistic presentation is not empirical evidence.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "2bvO2gdTBac",

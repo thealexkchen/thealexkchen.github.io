@@ -525,7 +525,12 @@
     "channel": "PyCon AU",
     "duration": "30:54",
     "position": 41,
-    "annotation": null
+    "annotation": {
+      "topic": "Molecular dynamics",
+      "explanation": "A molecular mechanics model can approximate atoms as masses connected by bonded and nonbonded interactions. Integrating Newton's equations yields trajectories from which one can estimate conformational fluctuations and correlations.",
+      "caveat": "Compare energy drift at two integration time steps; classical force fields generally cannot describe bond-breaking chemistry.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "f_EiqCIklIU",
@@ -533,7 +538,12 @@
     "channel": "Joshuah Heath",
     "duration": "58:16",
     "position": 42,
-    "annotation": null
+    "annotation": {
+      "topic": "Quantum simulation",
+      "explanation": "Quantum algorithms attempt to represent and evolve quantum states without explicitly storing every amplitude of the full Hilbert space. The interesting comparison is accuracy and computational resources for a physically meaningful observable, not qubit count alone.",
+      "caveat": "Distinguish state preparation, Hamiltonian simulation and measurement cost; this title alone does not establish a practical advantage.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "p_c7Pi-SogI",
@@ -541,7 +551,12 @@
     "channel": "RE•WORK",
     "duration": "16:14",
     "position": 43,
-    "annotation": null
+    "annotation": {
+      "topic": "Empowerment & agency",
+      "explanation": "Empowerment quantifies potential control over future observations, often via the channel capacity from actions to future states. Predictability and distinguishable consequences can make controllable environments valuable even without external reward.",
+      "caveat": "Compare an agent in a deterministic corridor with one in stochastic surroundings; high empowerment is not equivalent to intelligence or task success.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "FAiiXp9IoBk",
@@ -549,7 +564,12 @@
     "channel": "Institute for Quantum Computing",
     "duration": "51:07",
     "position": 44,
-    "annotation": null
+    "annotation": {
+      "topic": "Topological quantum computing",
+      "explanation": "Topological quantum information encodes operations through collective properties of quasiparticles and braiding. The goal is to make certain logical operations insensitive to small local perturbations.",
+      "caveat": "The protection depends on physical realization, finite temperature, and error mechanisms; mathematical braiding alone is not a device demonstration.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "hfaZwgk_iS0",
@@ -557,7 +577,12 @@
     "channel": "Machine Learning Street Talk",
     "duration": "1:25:20",
     "position": 45,
-    "annotation": null
+    "annotation": {
+      "topic": "Meta-gradients in reinforcement learning",
+      "explanation": "Meta-gradient methods differentiate a later learning objective through an earlier update to adjust learning hyperparameters. This can adapt discounting, bootstrapping or auxiliary objectives to the current learning regime.",
+      "caveat": "Distinguish ordinary policy gradients from gradients through the learning algorithm; compare adaptation against tuned fixed hyperparameters on unseen tasks.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "0Zq1PbPpLug",
@@ -565,7 +590,12 @@
     "channel": "MaLGa - Machine Learning Genoa Center",
     "duration": "54:37",
     "position": 46,
-    "annotation": null
+    "annotation": {
+      "topic": "Causal representation learning",
+      "explanation": "Causal representation learning aims to recover latent variables that correspond to mechanisms rather than arbitrary observational correlations. Interventions and changes across environments can help constrain otherwise nonidentifiable decompositions.",
+      "caveat": "Ask whether the latent variables remain stable under intervention; observational reconstruction alone does not identify causal variables.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "rKZJ0TJWvTk",
@@ -573,7 +603,12 @@
     "channel": "36K",
     "duration": "1:31:00",
     "position": 47,
-    "annotation": null
+    "annotation": {
+      "topic": "Causal representation learning",
+      "explanation": "Learning a representation that supports counterfactual reasoning requires separating stable mechanisms from environment-dependent correlations. This talk's general subject connects distribution shift, invariance and causal abstraction.",
+      "caveat": "A latent factor may predict an outcome while failing to support intervention; compare test environments with intentionally changed mechanisms.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "UbOlhhpNj-A",
@@ -581,7 +616,12 @@
     "channel": "math et al",
     "duration": "5:42",
     "position": 48,
-    "annotation": null
+    "annotation": {
+      "topic": "Single-cell transcriptomics",
+      "explanation": "t-SNE embeds high-dimensional expression profiles into a small display while emphasizing local neighborhood relationships. Cluster identities require independent biological evidence, such as marker expression patterns.",
+      "caveat": "Do not infer global distances or cell-type abundance from island spacing or area; compare clustering in original or PCA space.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "sBdRkj7x1aY",
@@ -589,7 +629,12 @@
     "channel": "PyCon Canada",
     "duration": "29:53",
     "position": 49,
-    "annotation": null
+    "annotation": {
+      "topic": "Structural bioinformatics",
+      "explanation": "Python and pandas can join protein structural annotations with residue-level measurements and organize large batches of structures. Useful operations include mapping chain and residue IDs, filtering contacts, and validating coordinate provenance.",
+      "caveat": "Verify insertion codes, alternate conformations, missing residues, units, and chain equivalence before aggregating structural metrics.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "oGUppb7b4K8",
@@ -597,7 +642,12 @@
     "channel": "History with Cy",
     "duration": "20:22",
     "position": 50,
-    "annotation": null
+    "annotation": {
+      "topic": "Ancient history",
+      "explanation": "The early Assyrian kingdoms developed through changing trade networks, urban institutions and regional political power. The period precedes the later Neo-Assyrian imperial expansion, making chronological distinctions especially important.",
+      "caveat": "Compare archaeological and textual evidence; surviving royal inscriptions reflect selective perspectives, not complete population histories.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "VJDGeFIGRss",
@@ -605,7 +655,12 @@
     "channel": "allen institute",
     "duration": "3:07:22",
     "position": 51,
-    "annotation": null
+    "annotation": {
+      "topic": "Computational neuroscience",
+      "explanation": "A multiscale model links synaptic interactions to activity in neuronal populations and behavioral observables. This hierarchy lets researchers separate local biophysics from network-level emergent responses.",
+      "caveat": "Identify which observables actually constrain parameters at each scale; multiple microscopic models can fit the same behavior.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "S_gwYj1Q-44",
@@ -613,7 +668,12 @@
     "channel": "AI Prism",
     "duration": "53:56",
     "position": 52,
-    "annotation": null
+    "annotation": {
+      "topic": "Policy-gradient reinforcement learning",
+      "explanation": "Policy gradients optimize expected return by differentiating the probability of chosen actions under a stochastic policy. Baselines can reduce estimator variance without changing the expected policy gradient when constructed appropriately.",
+      "caveat": "Compare Monte Carlo returns with actor–critic estimates, and evaluate variance across random seeds rather than a single learning curve.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "bDIJqcX4RFQ",
@@ -621,7 +681,12 @@
     "channel": "snac",
     "duration": "1:26:54",
     "position": 53,
-    "annotation": null
+    "annotation": {
+      "topic": "Brain network dynamics",
+      "explanation": "Functional connectivity depends on the timescale over which activity covaries. Relatively slow fluctuations may reveal large-scale systems while shorter-scale measurements capture transient interactions.",
+      "caveat": "Compare recording modalities, window lengths and nuisance regressors; functional connectivity is not proof of anatomical or directed causal connectivity.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "LPILtK-53m8",
@@ -629,7 +694,12 @@
     "channel": "17K",
     "duration": "51:24",
     "position": 54,
-    "annotation": null
+    "annotation": {
+      "topic": "Nonlinear dynamics",
+      "explanation": "The Hénon map is a discrete two-dimensional nonlinear dynamical system exhibiting fixed points, periodic regimes and chaotic attractors for different parameters. It is an accessible example of stretching and folding in phase space.",
+      "caveat": "Estimate Lyapunov exponents using nearby trajectories and multiple initial conditions; a complicated transient does not by itself demonstrate chaos.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "0Ey02HT_1Ho",
@@ -637,7 +707,12 @@
     "channel": "Arxiv Insights",
     "duration": "16:01",
     "position": 55,
-    "annotation": null
+    "annotation": {
+      "topic": "Sparse-reward reinforcement learning",
+      "explanation": "When useful rewards occur rarely, exploration and long-horizon credit assignment dominate learning difficulty. Hierarchical policies, hindsight relabeling and intrinsic objectives can address different parts of that difficulty.",
+      "caveat": "Compare sample efficiency against a baseline using identical interaction budgets; a shaped reward may change the task rather than solve the original one.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "3t5L1tAROro",
@@ -645,7 +720,12 @@
     "channel": "Quantopian",
     "duration": "1:03:26",
     "position": 56,
-    "annotation": null
+    "annotation": {
+      "topic": "Convex optimization",
+      "explanation": "Convex portfolio models balance predicted return, risk and constraints, often using a positive semidefinite covariance matrix. Convexity provides strong optimization guarantees under the model assumptions.",
+      "caveat": "Out-of-sample prediction error, covariance estimation, transaction costs and concentration can dominate any mathematical optimum; not investment advice.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "yQwJiFFIgjA",
@@ -653,7 +733,12 @@
     "channel": "20K",
     "duration": "16:37",
     "position": 57,
-    "annotation": null
+    "annotation": {
+      "topic": "Bandit algorithms",
+      "explanation": "Thompson sampling draws plausible reward parameters from a posterior and acts according to that sampled model. This balances information gathering and exploitation through uncertainty rather than a fixed exploration probability.",
+      "caveat": "Compare cumulative regret across repeated environments; a misspecified prior or nonstationary reward process can degrade performance.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "dgtfW5xy7To",
@@ -661,7 +746,12 @@
     "channel": "Département de Physique de l'ENS",
     "duration": "1:14:35",
     "position": 58,
-    "annotation": null
+    "annotation": {
+      "topic": "Neural coarse-graining",
+      "explanation": "Renormalization-inspired analysis groups variables and examines how statistical structure changes with scale. Neural population data provide an opportunity to test whether correlations, variances and dynamics exhibit systematic scaling.",
+      "caveat": "Compare against shuffled and correlation-matched nulls; apparent power laws over limited scales do not prove criticality.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "BML1YHZpx2o",
@@ -669,7 +759,12 @@
     "channel": "QBayLogic",
     "duration": "0:24",
     "position": 59,
-    "annotation": null
+    "annotation": {
+      "topic": "Computer architecture",
+      "explanation": "A CPU executes instructions on flexible general-purpose hardware, whereas an FPGA configures logic and interconnect to implement custom parallel pipelines. Suitability depends on data movement, latency, precision, and utilization.",
+      "caveat": "Compare end-to-end throughput and energy for the same workload, including transfers and development overhead.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "0iqz4tcKN58",
@@ -677,7 +772,12 @@
     "channel": "185K",
     "duration": "35:35",
     "position": 60,
-    "annotation": null
+    "annotation": {
+      "topic": "Temporal-difference learning",
+      "explanation": "Q-learning updates action values toward a reward plus a discounted estimate of the best next-state value. Unlike Monte Carlo methods, temporal-difference updates bootstrap before an entire episode ends.",
+      "caveat": "Distinguish tabular convergence assumptions from function approximation; off-policy learning with bootstrapping can become unstable.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "NSuTaeW6Orc",
@@ -685,7 +785,12 @@
     "channel": "29K",
     "duration": "1:27:59",
     "position": 61,
-    "annotation": null
+    "annotation": {
+      "topic": "Causal controls",
+      "explanation": "A covariate can block confounding, block a causal mediation pathway, or open a collider path depending on the causal graph. Choosing controls by predictive association alone can create rather than remove bias.",
+      "caveat": "Draw the directed acyclic graph first; adjustment sets for total effects differ from those for direct effects.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "2Jwnf6blm0I",
@@ -693,7 +798,12 @@
     "channel": "Wee Chorng Shin",
     "duration": "18:46",
     "position": 62,
-    "annotation": null
+    "annotation": {
+      "topic": "Stereochemistry",
+      "explanation": "R/S nomenclature uses Cahn–Ingold–Prelog priority rules and the spatial orientation of substituents around a stereogenic center. The lowest-priority group is oriented away before reading the rotation of the other three.",
+      "caveat": "Check isotope and multiple-bond priority conventions; an R label does not imply positive optical rotation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "KNPYUVmY3NM",
@@ -701,7 +811,12 @@
     "channel": "Richard McElreath",
     "duration": "3:02:04",
     "position": 63,
-    "annotation": null
+    "annotation": {
+      "topic": "Causal inference",
+      "explanation": "A causal estimand specifies which intervention and outcome contrast the scientific question concerns. A statistical model estimates that contrast only under a defensible identification strategy.",
+      "caveat": "Separate randomized, observational and mechanistic evidence; a narrow confidence interval does not repair a biased estimand.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "Ln7cUKVnk_w",
@@ -709,7 +824,12 @@
     "channel": "2.2K",
     "duration": "24:14",
     "position": 64,
-    "annotation": null
+    "annotation": {
+      "topic": "Cooperative game theory",
+      "explanation": "The core consists of feasible allocations for which no coalition can secure a better total payoff by leaving the grand coalition. It captures coalition stability rather than individual best responses.",
+      "caveat": "Check whether the core is empty and whether transferable utility assumptions hold; the core need not select a unique allocation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "Hwsgjh57lMQ",
@@ -717,7 +837,12 @@
     "channel": "13K",
     "duration": "12:11",
     "position": 65,
-    "annotation": null
+    "annotation": {
+      "topic": "Coalitional stability",
+      "explanation": "Core membership can be tested by checking efficiency and coalition rationality constraints. Different allocation rules, such as the Shapley value, need not generate core allocations in general games.",
+      "caveat": "Construct a three-player example and compare the core inequalities with the Shapley allocation; stability and fairness are distinct.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "DW_-I8UuU6I",
