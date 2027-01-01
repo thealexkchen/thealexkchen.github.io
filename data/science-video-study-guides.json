@@ -1,0 +1,1728 @@
+{
+  "schema": 1,
+  "last_updated": "2027-01-01",
+  "source": "Public playlist directory snapshot 2026-12-31; public watch-page metadata and original study notes.",
+  "scope": "138 catalog playlists; existing guides linked instead of duplicated. Count gaps and unavailable or nonpublic items excluded. No video/audio/transcript retrieved.",
+  "playlists": [
+    {
+      "id": "PLS0Z3q_IH63IHT1J25rjOqcPbUvOB22bj",
+      "title": "Neuroscience",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IHT1J25rjOqcPbUvOB22bj",
+      "advertised": 224,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Idmyli_7KIhYNuZohM_SN1",
+      "title": "BCIs",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Idmyli_7KIhYNuZohM_SN1",
+      "advertised": 67,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IrwcJL_yUP8a_ASnrmupAn",
+      "title": "Glymphatic",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IrwcJL_yUP8a_ASnrmupAn",
+      "advertised": 4,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LyXAhFC3EwCvL5EVwQ2Oua",
+      "title": "Brain aging",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LyXAhFC3EwCvL5EVwQ2Oua",
+      "advertised": 6,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLcUOaumHwiZ0",
+      "title": "Tfus",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLcUOaumHwiZ0",
+      "advertised": 5,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63J3uOIuVPxHGmfOXW8xgA9H",
+      "title": "tFUS",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J3uOIuVPxHGmfOXW8xgA9H",
+      "advertised": 4,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IagoDyVeV9Bv3zuXYiCzNU",
+      "title": "Neuromorphic computing",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IagoDyVeV9Bv3zuXYiCzNU",
+      "advertised": 4,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JweAk5gUSk1-PfDliaNy3k",
+      "title": "Intelligence",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JweAk5gUSk1-PfDliaNy3k",
+      "advertised": 1,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IuayBSvNNpbDR2QMJ9Uo48",
+      "title": "autism",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IuayBSvNNpbDR2QMJ9Uo48",
+      "advertised": 4,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jw15dmg8lf9vF6nAelrxMv",
+      "title": "Creativity",
+      "category": "Neuroscience & cognition",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jw15dmg8lf9vF6nAelrxMv",
+      "advertised": 1,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "title": "autophagy",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "advertised": 2,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "title": "biochem",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "advertised": 153,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "title": "Bioinformatics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "advertised": 44,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "title": "bioinformatics/BROAD BIOLOGY",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "advertised": 1,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "title": "biological techniques",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "advertised": 30,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "title": "Biology",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "advertised": 187,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "title": "biophysics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "advertised": 33,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "title": "Biophysics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "advertised": 2,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "title": "biotech methods",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "advertised": 1,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "title": "chemistry",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "advertised": 44,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "title": "comp bio",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "advertised": 3,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "title": "Computational chemistry",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "advertised": 19,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "title": "Dev bio",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "advertised": 4,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "title": "DNA damage and repair",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "advertised": 3,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "title": "exosomes/EVs",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "advertised": 6,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "title": "extracellular matrix (ECM)",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "advertised": 1,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "title": "gene/drug delivery",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "advertised": 14,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "title": "Genomics",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "advertised": 6,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "title": "Mitochondria",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "advertised": 18,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "title": "Molecular Biology",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "advertised": 32,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "title": "organoids/iPSCs",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "advertised": 13,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "title": "plants",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "advertised": 6,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "title": "protein engineering",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "advertised": 22,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "title": "stem cells",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "advertised": 12,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "title": "tissue engineering",
+      "category": "Cell & molecular biology",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "advertised": 13,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IAph94K6MCE2FKdBB6i50C",
+      "title": "!!!!!!Aging",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IAph94K6MCE2FKdBB6i50C",
+      "advertised": 138,
+      "guide": "aging-video-guide.html",
+      "state": "existing",
+      "coverage": "127 recovered entries annotated",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LoW8nVHFySSYjrBAuHXxUf",
+      "title": "aging INTERVENTIONS",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LoW8nVHFySSYjrBAuHXxUf",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IrKiFF0RrwpnfVMrdNr7Jd",
+      "title": "Aging LESS TECHNICAL",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IrKiFF0RrwpnfVMrdNr7Jd",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LmLSLa0ivWM2scdGKHwMvw",
+      "title": "biohackers",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LmLSLa0ivWM2scdGKHwMvw",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L9HxnOimgQ50LYtlYSnBcP",
+      "title": "health",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9HxnOimgQ50LYtlYSnBcP",
+      "advertised": 39,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KPgJdx3rwqYisTGsIGu2Fm",
+      "title": "longevity community",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KPgJdx3rwqYisTGsIGu2Fm",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JSyiCzFPQLp5OZa5Ln67Eq",
+      "title": "medicine",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JSyiCzFPQLp5OZa5Ln67Eq",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KTliojFyfLaH9_lTvd6WwG",
+      "title": "nutrition",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KTliojFyfLaH9_lTvd6WwG",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63J80RRtxxOo2g7hRUHyV1Sq",
+      "title": "psychedelic",
+      "category": "Aging & health science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J80RRtxxOo2g7hRUHyV1Sq",
+      "advertised": 33,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KvtBVpJMBktCSVptVnESEk",
+      "title": "best math/physics/technical/etc",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KvtBVpJMBktCSVptVnESEk",
+      "advertised": 220,
+      "guide": "technical-video-guide.html",
+      "state": "existing",
+      "coverage": "213 recovered entries annotated",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63ILMJC7WZ2l-Meyj66snDoh",
+      "title": "Casual modeling",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ILMJC7WZ2l-Meyj66snDoh",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLED5C073C07378C90",
+      "title": "complexsystems",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLED5C073C07378C90",
+      "advertised": 2,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "UqzVSvqXJYg",
+          "title": "Will Wright and Brian Eno - Generative Systems",
+          "channel": "FORA.tv",
+          "duration_seconds": 639,
+          "position": 1,
+          "annotation": {
+            "topic": "Generative systems",
+            "explanation": "Wright and Eno discuss creating systems of rules rather than prescribing finished artifacts. A cellular automaton makes this distinction concrete: local updates can create large-scale patterns that are not explicitly specified. This connects to Alex’s interest in designing substrates that enable varied, transferable emergent behavior.",
+            "caveat": "Novelty does not itself establish usefulness; compare rule sets using independently measurable diversity, reproducibility and task performance.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "OwZN9ewfkJc",
+          "title": "Henry Jenkins interviews Will Wright, Education Arcade 2004",
+          "channel": "straylor",
+          "duration_seconds": 4353,
+          "position": 2,
+          "annotation": {
+            "topic": "Games and learning",
+            "explanation": "The interview situates game design in educational settings. Simulations allow players to infer causal models by acting on a system and observing consequences; open-ended play can reveal misconceptions more richly than a single test score.",
+            "caveat": "Transfer outside the game must be tested separately; engagement and time spent are not evidence of learning.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 2,
+      "public_count": 2,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63K_u7tkBxgY2BZL1Srizv7B",
+      "title": "computation",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K_u7tkBxgY2BZL1Srizv7B",
+      "advertised": 23,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L6AMiPKIf7Gi22q4JiKzL7",
+      "title": "DSP",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L6AMiPKIf7Gi22q4JiKzL7",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LbY87-Ye1_jIxg5OcN_xoW",
+      "title": "ENTROPY",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbY87-Ye1_jIxg5OcN_xoW",
+      "advertised": 3,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "G8KsRBWb1PE",
+          "title": "\"Optimal Transport for Statistics and Machine Learning\" Prof. Philippe Rigollet, MIT",
+          "channel": "Center for Intelligent Systems CIS EPFL",
+          "duration_seconds": 3488,
+          "position": 1,
+          "annotation": {
+            "topic": "Optimal transport and inference",
+            "explanation": "Optimal transport compares distributions by minimizing the cost of moving probability mass; the underlying geometry defines which differences matter. Rigollet's abstract emphasizes integrating heterogeneous sources, which is particularly useful when comparing distributions of material modes or cell states rather than individual matched points.",
+            "caveat": "Transport requires a defensible ground cost and careful sample-size controls; a low transport cost cannot establish shared causal mechanisms.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "o6Q0WzWm_XQ",
+          "title": "AI Seminar Series - Dr. Gabriel Peyré",
+          "channel": "ATRC",
+          "duration_seconds": 4371,
+          "position": 2,
+          "annotation": {
+            "topic": "Entropic optimal transport",
+            "explanation": "Peyré discusses entropic regularization as a computational and statistical response to high-dimensional transport. The regularizer turns the hard coupling optimization into a smoother problem amenable to iterative scaling; tuning its strength changes the balance between fidelity and smoothing.",
+            "caveat": "Compare unregularized references, debiased Sinkhorn divergences and held-out samples. Strong regularization can hide the very geometric distinctions one wants to preserve.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "CZRdULKPG2M",
+          "title": "Diversity metrics easily explained: Shannon, Simpson, Gini, Chao1 and Hill numbers!",
+          "channel": "Biostatsquid",
+          "duration_seconds": 1338,
+          "position": 3,
+          "annotation": {
+            "topic": "Diversity indices",
+            "explanation": "Richness counts categories, Shannon entropy weights logarithmic frequencies and Simpson emphasizes dominant categories. Hill numbers express diversity as the effective number of equally common categories, with order controlling sensitivity to rare events. Chao1 estimates missing richness from rare observations.",
+            "caveat": "Sample depth, singleton errors and compositional normalization can change rankings; compare diversity profiles across orders instead of treating one index as definitive.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 3,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63IXbnWgQ0S7jDudYExWjT7H",
+      "title": "Entropy",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IXbnWgQ0S7jDudYExWjT7H",
+      "advertised": 4,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "khwPf-JFjFc",
+          "title": "Evaluating Psilocybin Effects on Multiple Entropy Metrics by Drummond McCulloch at ALPS 2023",
+          "channel": "ALPS Awareness Lectures on Psychedelic Science",
+          "duration_seconds": 3947,
+          "position": 1,
+          "annotation": {
+            "topic": "Neuroimaging entropy",
+            "explanation": "The conference abstract reports 12 candidate entropy metrics evaluated in 28 healthy participants after a single psilocybin exposure. Seven lacked statistically significant effects, and metrics were weakly correlated; increased entropy is not a single well-defined biological phenotype. The distinction matters for independently estimating repertoire diversity, structured task information and noise.",
+            "caveat": "The findings concern acute BOLD fMRI, not EEG, long-term clinical benefit or cognition. Repeated scans are not independent subjects; test sensitivity to sampling scale and processing.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "szKTY3ksPvE",
+          "title": "TVB Node 10: Multiscale entropy: an abstract measure with clinical application by Jil Meier",
+          "channel": "BrainModes",
+          "duration_seconds": 2346,
+          "position": 2,
+          "annotation": {
+            "topic": "Multiscale entropy",
+            "explanation": "Multiscale entropy measures irregularity after coarse-graining a signal at different time scales. It can distinguish systems that look similarly irregular at one resolution but have different long-range organization. The workshop places this metric in the context of whole-brain simulation.",
+            "caveat": "Entropy estimates depend on record length, coarse-graining, tolerance and autocorrelation; white noise may score highly at short scales without implying adaptive complexity.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "3ySrZFkNsU8",
+          "title": "Beta Diversity in R",
+          "channel": "Ecological Applications in R",
+          "duration_seconds": 2789,
+          "position": 4,
+          "annotation": {
+            "topic": "Beta diversity",
+            "explanation": "Beta diversity quantifies differences between communities rather than richness within a single sample. Jaccard-like measures emphasize presence and absence, whereas abundance-sensitive measures such as Bray–Curtis can distinguish redistribution among common taxa.",
+            "caveat": "Choose distance based on the biological question and normalize sequencing effort; dispersion differences can confound tests of group separation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 4,
+      "public_count": 3,
+      "excluded": 1
+    },
+    {
+      "id": "PLS0Z3q_IH63KDB1hTcIAO-GTkZHTQE03x",
+      "title": "FINE GRAINED CONTROL/ACTUATORS/SIGNALS AND SYSTEMS",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KDB1hTcIAO-GTkZHTQE03x",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
+      "title": "fractals",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
+      "advertised": 2,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "PYR9worLEGo",
+          "title": "Hopf Fibration Explained Better than Eric Weinstein on Joe Rogan",
+          "channel": "Carlos Farias",
+          "duration_seconds": 582,
+          "position": 2,
+          "annotation": {
+            "topic": "Hopf fibration",
+            "explanation": "The Hopf map S³→S² organizes points on the three-sphere into circle fibers; stereographic projection can make these linked fibers visible in 3D. It illustrates how apparently tangled geometry can be a clean structured representation in higher dimensions, relevant to visualizing phase and orientation.",
+            "caveat": "It is a smooth fiber bundle, not a fractal, and its visual projection is not a faithful isometric representation of S³. Distinguish geometrical illustration from a physical theory.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 2,
+      "public_count": 1,
+      "excluded": 1
+    },
+    {
+      "id": "PLS0Z3q_IH63KEWfpxG8GZ40RBzwKMqasR",
+      "title": "game theory",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KEWfpxG8GZ40RBzwKMqasR",
+      "advertised": 1,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "jWivz6KidkI",
+          "title": "S-process funding - Andrew Critch",
+          "channel": "Protocol Labs",
+          "duration_seconds": 1872,
+          "position": 1,
+          "annotation": {
+            "topic": "Distributed funding decisions",
+            "explanation": "The described S-process allocates funding through overlapping sets of trusted advisors. Instead of each funder independently duplicating assessment, participants can coordinate marginal allocations across projects. This is an example of decision topology and delegated evaluation.",
+            "caveat": "Coordination can also amplify correlated errors or conflicts; evaluate incentive compatibility, independent judgments and actual allocation outcomes.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
+      "title": "graph theory and networks",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
+      "advertised": 37,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
+      "title": "high-dimensional math",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
+      "advertised": 19,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLDDFA2662CEB5E015",
+      "title": "Math/Technical Science",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLDDFA2662CEB5E015",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L9oFokZBT2dpk3WPGXPqH8",
+      "title": "Physics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9oFokZBT2dpk3WPGXPqH8",
+      "advertised": 54,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K55At8SsmZXMQAU6Ozffd6",
+      "title": "physics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K55At8SsmZXMQAU6Ozffd6",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LiiEu4kIq9PlauDkZDMPbQ",
+      "title": "quantum computing",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LiiEu4kIq9PlauDkZDMPbQ",
+      "advertised": 6,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L0tCZUlx0TZJ63R6bFwqhG",
+      "title": "Signals and systems",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L0tCZUlx0TZJ63R6bFwqhG",
+      "advertised": 23,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K2uaaEy-6aK-F9CH4nBJE9",
+      "title": "Statistics",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K2uaaEy-6aK-F9CH4nBJE9",
+      "advertised": 23,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
+      "title": "theory for later",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
+      "advertised": 3,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63J7mvOdUoSgzSeXOPCdVbpI",
+      "title": "Time series",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J7mvOdUoSgzSeXOPCdVbpI",
+      "advertised": 1,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "DMZ9ARAl_Bs",
+          "title": "Taming Local Effects in Graph-based Spatiotemporal Forecasting",
+          "channel": "Temporal Graph Learning",
+          "duration_seconds": 2309,
+          "position": 1,
+          "annotation": {
+            "topic": "Spatiotemporal graphs",
+            "explanation": "Graph forecasting combines spatial interactions with time-dependent observations. The title’s focus on local effects suggests separating node-specific heterogeneity from shared propagation dynamics, a useful framing for different local constitutive laws in a network.",
+            "caveat": "Check the actual paper for the model, original baselines and leakage-safe time splits; tests should also hold out spatial nodes or graphs when claiming transfer.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63JB6NLCFhFtYxcrsqglJE8h",
+      "title": "units of computation",
+      "category": "Physics, mathematics & systems",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JB6NLCFhFtYxcrsqglJE8h",
+      "advertised": 2,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "3l10o0DYJXg",
+          "title": "How GPU Computing Works | GTC 2021",
+          "channel": "Dan the Man",
+          "duration_seconds": 2376,
+          "position": 1,
+          "annotation": {
+            "topic": "GPU execution",
+            "explanation": "GPU kernels exploit large-scale parallel execution, combining many operations into groups whose scheduling and memory accesses matter. High arithmetic throughput benefits dense operations, whereas irregular memory access, host transfers and serial work can dominate scientific workflows.",
+            "caveat": "The description only links a conference session; this is title-grounded context. Benchmark actual memory traffic, occupancy and precision before choosing GPU over CPU.",
+            "basis": "Public title and linked session metadata; not a transcript summary"
+          }
+        },
+        {
+          "id": "7J7X7aZvMXQ",
+          "title": "How does Computer Memory Work? 💻🛠",
+          "channel": "Branch Education",
+          "duration_seconds": 2132,
+          "position": 2,
+          "annotation": {
+            "topic": "DRAM architecture",
+            "explanation": "A DRAM cell stores a bit as charge, requiring readout via sense amplifiers, restoration and periodic refresh. Rows, banks, bursts and memory channels provide parallelism and exploit locality. Persistent SSDs and volatile DRAM occupy different levels of the memory hierarchy.",
+            "caveat": "Effective throughput depends on access pattern, refresh, controller and channel configuration; nominal data rate is not random-access latency.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 2,
+      "public_count": 2,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63L1DQLTp4fwzAKnnPwmlyPr",
+      "title": "AI",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L1DQLTp4fwzAKnnPwmlyPr",
+      "advertised": 94,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IyvDvd0moI1Lc7Kvr5Fvi-",
+      "title": "AI in coding/agents",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IyvDvd0moI1Lc7Kvr5Fvi-",
+      "advertised": 6,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JPjyMeFv7d5uYmHfmvE9uz",
+      "title": "AI tools/prompting",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JPjyMeFv7d5uYmHfmvE9uz",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Lv-NwCWObTlC8RbKotuC-A",
+      "title": "alternative computing architectures",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lv-NwCWObTlC8RbKotuC-A",
+      "advertised": 27,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LPqooyhZ0cfIQk7pFoxDEX",
+      "title": "AR/VR",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LPqooyhZ0cfIQk7pFoxDEX",
+      "advertised": 4,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KAIhuoKQ0pUhxod99Yh_Zd",
+      "title": "chatgpt",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KAIhuoKQ0pUhxod99Yh_Zd",
+      "advertised": 14,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LVIUvXb3K1MD8mx7pghlSh",
+      "title": "Computer systems",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LVIUvXb3K1MD8mx7pghlSh",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JYFP_-NxUvCjuzotXDyUaH",
+      "title": "CS",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JYFP_-NxUvCjuzotXDyUaH",
+      "advertised": 5,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63INxHvugzp0XmcvfaTy557k",
+      "title": "engineers",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INxHvugzp0XmcvfaTy557k",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IjyidORT4_yBEGnUeJbfxt",
+      "title": "GPS",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IjyidORT4_yBEGnUeJbfxt",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KzV0ex4nUX1ErQBrp87-HC",
+      "title": "hard drives",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KzV0ex4nUX1ErQBrp87-HC",
+      "advertised": 12,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JBC64xRbW4rApOr2droNaG",
+      "title": "Hardware",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JBC64xRbW4rApOr2droNaG",
+      "advertised": 33,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63J4o5BBupNa3cg4spVw55fB",
+      "title": "instrumentation",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J4o5BBupNa3cg4spVw55fB",
+      "advertised": 3,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PL52B1423D0F42F6A9",
+      "title": "kinect",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PL52B1423D0F42F6A9",
+      "advertised": 5,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63I9PO-Ca33lhOkZAwU4bYcy",
+      "title": "L1 cache",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I9PO-Ca33lhOkZAwU4bYcy",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
+      "title": "lab automation",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
+      "title": "Makers",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
+      "advertised": 13,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LbWQNGpNu0JApdT25vuU3S",
+      "title": "materials science",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbWQNGpNu0JApdT25vuU3S",
+      "advertised": 9,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LX7z28qtrLimFxcG9Ccqhy",
+      "title": "materials science",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LX7z28qtrLimFxcG9Ccqhy",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L3t7G6yyriWGV1kQNbOY5c",
+      "title": "nanotech",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L3t7G6yyriWGV1kQNbOY5c",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LWF2Y3GI0J8mYIRBWUDwhT",
+      "title": "programming",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LWF2Y3GI0J8mYIRBWUDwhT",
+      "advertised": 21,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LrsQzv3MmXCa02FQsQ-XOV",
+      "title": "Programs/AI tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LrsQzv3MmXCa02FQsQ-XOV",
+      "advertised": 6,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L9DQLTKO0GsW3MEyjm8Kmd",
+      "title": "Representation learning",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9DQLTKO0GsW3MEyjm8Kmd",
+      "advertised": 3,
+      "state": "complete",
+      "rows": [
+        {
+          "id": "HKJB0Bjo6tQ",
+          "title": "Interpretable Deep Learning for New Physics Discovery",
+          "channel": "Steve Brunton",
+          "duration_seconds": 1447,
+          "position": 1,
+          "annotation": {
+            "topic": "Symbolic regression and interpretable learning",
+            "explanation": "Cranmer's discussion combines learned sparse latent representations with symbolic regression to recover compact equations. A graph model can learn local interactions and then expose candidate laws, directly relevant to finding transferable representations of material mechanics. The description links the paper and implementation.",
+            "caveat": "Small symbolic expressions need not be true mechanisms; test counterfactual perturbations, units, conservation laws and extrapolation on held-out topologies.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "jU7KyZn_hBc",
+          "title": "Categories for AI 2: Essential building blocks: Categories and Functors - Petar Veličković",
+          "channel": "Pim de Haan",
+          "duration_seconds": 7205,
+          "position": 2,
+          "annotation": {
+            "topic": "Category theory for AI",
+            "explanation": "Objects and morphisms describe entities and their structure-preserving maps; functors map categories while preserving identity and composition. For graph learning this offers a precise language for relating data representations and the operations that commute with them.",
+            "caveat": "Category-theoretic elegance does not guarantee better prediction or generalization; identify the concrete maps, invariants and computational tests.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "GOSdahsCUjs",
+          "title": "Topological Graph Neural Networks",
+          "channel": "Bastian Grossenbacher-Rieck",
+          "duration_seconds": 4000,
+          "position": 3,
+          "annotation": {
+            "topic": "Topological graph learning",
+            "explanation": "The lecturer describes combining graph neural networks with topological summaries such as persistent homology to capture features not recognized by ordinary message passing. Cycles and connectivity across filtration scales can add complementary structure to graph representations.",
+            "caveat": "Expressivity comparisons depend on the specific graph tests, features and filtrations; verify topology genuinely predicts held-out outcomes rather than encoding size or degree.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 3,
+      "excluded": 0
+    },
+    {
+      "id": "PLS0Z3q_IH63LO2XcdigTaKBPQJdY22eAR",
+      "title": "SEMs & other tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LO2XcdigTaKBPQJdY22eAR",
+      "advertised": 1,
+      "guide": "sem-video-guide.html",
+      "state": "existing",
+      "coverage": "54 visible entries annotated in main collection; one earlier duplicate; two unavailable.",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JJRfEDEfq3NBUM6mPVGebA",
+      "title": "SEMs and other tools",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJRfEDEfq3NBUM6mPVGebA",
+      "advertised": 56,
+      "guide": "sem-video-guide.html",
+      "state": "existing",
+      "coverage": "54 visible entries annotated in main collection; one earlier duplicate; two unavailable.",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LkFAcbmssyF-ZQ-85AqYUB",
+      "title": "Software",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LkFAcbmssyF-ZQ-85AqYUB",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IQiy1lCY4Xfhs_O8WltcaY",
+      "title": "Tech",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IQiy1lCY4Xfhs_O8WltcaY",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IqIdG8bLJwyBYZIyL7ptuQ",
+      "title": "vibe coding",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IqIdG8bLJwyBYZIyL7ptuQ",
+      "advertised": 5,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IcWflqXGqXQbmhf5YBu2EJ",
+      "title": "visualizations",
+      "category": "AI, computing & engineering",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IcWflqXGqXQbmhf5YBu2EJ",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JId6Msv5Csr1dIYc2t3ysg",
+      "title": "air pollution",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JId6Msv5Csr1dIYc2t3ysg",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PL4C6D416D749E271C",
+      "title": "Alex K. Chen's Astronomy Collection",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PL4C6D416D749E271C",
+      "advertised": 13,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jng0IA7XvGKXybjdbz8yw4",
+      "title": "astronomy",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jng0IA7XvGKXybjdbz8yw4",
+      "advertised": 20,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLF3A29D7F23DD61D3",
+      "title": "Atmospheric Science and Fluid Dynamics",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLF3A29D7F23DD61D3",
+      "advertised": 45,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IW_kdOJSwtCM2wDAN5tvQp",
+      "title": "CERES dataset anomalies",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IW_kdOJSwtCM2wDAN5tvQp",
+      "advertised": 6,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K-CWzaNBA2_4VnOCKrDhsU",
+      "title": "climatology",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K-CWzaNBA2_4VnOCKrDhsU",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Kf6Rxo_NYvhq5qEMceRE6X",
+      "title": "Earth, environmental, planetary science",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Kf6Rxo_NYvhq5qEMceRE6X",
+      "advertised": 28,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63IM46juSeNQheshDAQMYR_e",
+      "title": "environmental health (+microplastics)",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IM46juSeNQheshDAQMYR_e",
+      "advertised": 49,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KBtl5JzTLjW1J8EkgD1l5K",
+      "title": "Food and farming",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KBtl5JzTLjW1J8EkgD1l5K",
+      "advertised": 4,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K53LaF3oDPA6_y0znslc3B",
+      "title": "geo",
+      "category": "Environmental, earth & space science",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K53LaF3oDPA6_y0znslc3B",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jcd5QJNrRMVeZkBzQW4EmB",
+      "title": "ANIMALS",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jcd5QJNrRMVeZkBzQW4EmB",
+      "advertised": 107,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63JBKN0ZMQzCHJVO52s4susg",
+      "title": "animals",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JBKN0ZMQzCHJVO52s4susg",
+      "advertised": 5,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLDE906F607CB50BEB",
+      "title": "Animals - Unusual Behavior",
+      "category": "Animal behavior",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLDE906F607CB50BEB",
+      "advertised": 211,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63KaCN6434eMZfKSkEytlgrC",
+      "title": "!GENERALIZATIONS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KaCN6434eMZfKSkEytlgrC",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63K1Uew2be_8Pt9vVMI-Hgyu",
+      "title": "!how things work",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K1Uew2be_8Pt9vVMI-Hgyu",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PL3F881C62210FB004",
+      "title": "!popularization",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PL3F881C62210FB004",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PL1FF7802382984A83",
+      "title": "Alex K. Chen's Science Video Collection",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PL1FF7802382984A83",
+      "advertised": 47,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLAC01C6EAA1A339C3",
+      "title": "educational",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLAC01C6EAA1A339C3",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63InE4udtTEiQ9I54d6jYLR_",
+      "title": "ExCITING SCIENCE TO NEW PEOPLE",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63InE4udtTEiQ9I54d6jYLR_",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LjLEz45GzBe2L9Zli78HlU",
+      "title": "Future of science",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LjLEz45GzBe2L9Zli78HlU",
+      "advertised": 2,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63Jh2YLu8BUubK5lUHhC_iUs",
+      "title": "Makes hard concepts simple",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jh2YLu8BUubK5lUHhC_iUs",
+      "advertised": 3,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63I7NUp5F-tRN9zhlXHEhqE-",
+      "title": "SCIENCE TUTORIALS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I7NUp5F-tRN9zhlXHEhqE-",
+      "advertised": 1,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63L5F93TuiddhGIJzAcZWGVt",
+      "title": "technical tutorials",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L5F93TuiddhGIJzAcZWGVt",
+      "advertised": 4,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLS0Z3q_IH63LbpIu19vk0MDocGMZtWheD",
+      "title": "TUTORIALS",
+      "category": "Science education & collections",
+      "source": "My public playlists",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LbpIu19vk0MDocGMZtWheD",
+      "advertised": 93,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "title": "CCN 2026",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLNWftEg2R4s7X_rPE8bthcaxtsCfWepsJ",
+      "advertised": 24,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "title": "Introduction to M/EEG",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL",
+      "advertised": 10,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "title": "CNS5 - Variability of spikes trains",
+      "category": "Neuroscience & cognition",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PL7SYVykTNxXbLkFcY3DQ1dAuROIfDC9j5",
+      "advertised": 8,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "title": "Rethinking Computational Approaches to the Mind",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLoIPNxWj9puhD9kCjnvOEWdY_jVPhcWJu",
+      "advertised": 7,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "title": "FENS-SfN Summer School 2018 on Neural stem cells, brain organoids and brain repair",
+      "category": "Neuroscience & cognition",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLy1BsVH1-Cg_UjXOkeaqe8fojUl8RKibA",
+      "advertised": 7,
+      "guide": "neuroscience-video-guide.html",
+      "state": "existing",
+      "coverage": "Existing neuroscience guide (public videos; unavailable entries excluded)",
+      "rows": []
+    },
+    {
+      "id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "title": "Biochemistry",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "advertised": 513,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "title": "Mechanobiology beginner",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "advertised": 23,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "advertised": 22,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "advertised": 26,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "title": "Models, Inference and Algorithms Meeting",
+      "category": "Cell & molecular biology",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "advertised": 233,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PLImjfwuJZC7U",
+      "title": "SCP2026 | The 9th single-cell proteomics conference",
+      "category": "Cell & molecular biology",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "advertised": 8,
+      "guide": "cell-biology-video-guide.html",
+      "state": "pending",
+      "coverage": "Existing sample-level guide; full inventory still needed",
+      "rows": []
+    },
+    {
+      "id": "PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "title": "Foundations of Topological Data Analysis",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PL8erL0pXF3JaR4no7ivppQ5zwhq2QnzzQ",
+      "advertised": 8,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "title": "MIT 2.57 Nano-to-Micro Transport Processes, Spring 2012",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLIikyLirDMs5agzOGmvynMS737kUBDTZa",
+      "advertised": 25,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "title": "Tensor Calculus",
+      "category": "Physics, mathematics & systems",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx",
+      "advertised": 29,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "title": "\"Designing Machine Learning Systems\" book club",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLLm69KFEX6JD4fJ7ge8-WEDw3G4c_nzHs",
+      "advertised": 12,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "title": "V1.0 Dexhand assembly details #dexhand #v1.0 #robot #hand #diy #lowcost #buildarobot",
+      "category": "AI, computing & engineering",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLy7gxZH9jzfQB2YJvAl5Y0FLJvxzb_83F",
+      "advertised": 12,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "title": "2024 ESE 161",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLtHrXQsUhv81wlsKfqa9KYPWAMkkQsD5Y",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLcxdlFQZp06k",
+      "title": "AI in Plastic Research - An ASN Focused Event",
+      "category": "Environmental, earth & space science",
+      "source": "Saved from other creators",
+      "url": "https://www.youtube.com/playlist?list=PLcxdlFQZp06k",
+      "advertised": 7,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PL0EC6527BE871ABA3",
+      "title": "NSF Fluid Mechanics Series",
+      "category": "Environmental, earth & space science",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PL0EC6527BE871ABA3",
+      "advertised": 25,
+      "state": "pending",
+      "rows": []
+    },
+    {
+      "id": "PLD0444BD542B4D7D9",
+      "title": "Biomedical Animation by wehi.tv",
+      "category": "Science education & collections",
+      "source": "Earlier saved video links",
+      "url": "https://www.youtube.com/playlist?list=PLD0444BD542B4D7D9",
+      "advertised": 87,
+      "state": "pending",
+      "rows": []
+    }
+  ]
+}
