@@ -1,5 +1,7 @@
 # Historical Favorite Books — Google Books
 
+[Browse the visual bookshelf: all 156 cover-led volume records](https://thealexkchen.github.io/favorite-books-bookshelf.html)
+
 ### Thematic reading atlas
 
 A question-centered map of the 156 historical volume records below. Categories are interpretive, not a ranking of personal favorites or an assertion that every book has been read. Editions remain separate; the original export and all other shelves are preserved.

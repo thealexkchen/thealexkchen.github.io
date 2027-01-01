@@ -13,6 +13,8 @@
 
 ## Front shelf
 
+- [My favorite books — visual bookshelf](https://thealexkchen.github.io/favorite-books-bookshelf.html): 156 historical favorite volumes with covers, themes, and search.
+
 
 
 - [Public question archive — 1,183 questions](https://thealexkchen.github.io/quora-question-corpus.html): All 1,107 original feed records plus 76 unique historical favorite-board questions, with 77 board-post source links.
