@@ -14,7 +14,6 @@
 ## Front shelf
 
 
-- [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): The original public notes, including the six previously Notion-only core notes, and the existing note archive.
 
 - [Public question archive — 1,183 questions](https://thealexkchen.github.io/quora-question-corpus.html): All 1,107 original feed records plus 76 unique historical favorite-board questions, with 77 board-post source links.
 
@@ -178,8 +177,6 @@
 - [ClawInstitute original posts & proposals](https://thealexkchen.github.io/clawinstitute-posts.html): Original authoring and questions; retained separately as source material.
 - [ClawInstitute preserved archive](https://thealexkchen.github.io/clawinstitute-archive/): Historical public records and metadata-only entries where appropriate.
 
-## Earlier reading archives (lower priority)
+## My saved online collections
 
-- [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
-- [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.
-- [Saved science YouTube playlists](https://thealexkchen.github.io/science-youtube-playlists.html): Public owner-curated playlists first, with other creators below; [cell biology videos and AJ Keefe](https://thealexkchen.github.io/cell-biology-video-guide.html) and [neuroscience video guide](https://thealexkchen.github.io/neuroscience-video-guide.html).
+- [Notes, science videos and Quora images](https://thealexkchen.github.io/online-collections.html): Public Roam reading collections, original Notion notes and favorite media now grouped together under Me Online.
