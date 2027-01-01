@@ -16,6 +16,8 @@
 
 ## Notebooks and prototypes
 
+- [Full ERP Statistics of One Brain](https://thealexkchen.github.io/erp-brain-response-statistics.html): Personal EEG/ERP analysis project, 19 scalp sites and three sessions; response shapes, single-trial jitter, drift, rhythms and response times. Not a general population atlas.
+
 
 - [Connected Research Workflows](https://thealexkchen.github.io/research-workflows.html): eight guided routes from biological structure and molecular identity to dynamics and evidence, with a browser-local reading checklist.
 
