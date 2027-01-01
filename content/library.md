@@ -180,3 +180,8 @@
 ## My saved online collections
 
 - [Notes, science videos and Quora images](https://thealexkchen.github.io/online-collections.html): Public Roam reading collections, original Notion notes and favorite media now grouped together under Me Online.
+
+
+## Paper explainers
+
+- [Visual paper explainers](https://thealexkchen.github.io/paper-explainers.html): Source-specific visual reading guides, figures and study explainers; separate from independent atlas projects.
