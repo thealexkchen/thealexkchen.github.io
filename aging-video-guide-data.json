@@ -1526,7 +1526,12 @@
     "channel": "Healthy Talk Show",
     "duration": "2:12:21",
     "position": 118,
-    "annotation": null
+    "annotation": {
+      "topic": "Anti-aging intervention claims",
+      "explanation": "The title presents a bioengineer's proposed anti-aging methods in an interview format. A rigorous assessment separates molecular target engagement, changes in biomarkers, and demonstrated long-term improvements in human function or survival.",
+      "caveat": "Specific methods and claims are not verified from the title. Interview anecdotes are not clinical evidence; no self-experimentation or treatment recommendations.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "4-9S8M78iRY",
@@ -1534,7 +1539,12 @@
     "channel": "AncestryFoundation",
     "duration": "35:10",
     "position": 119,
-    "annotation": null
+    "annotation": {
+      "topic": "Evolutionary aging and dietary mismatch",
+      "explanation": "Evolutionary theories distinguish declining selection on late-life traits from energetic tradeoffs and environmental mismatch. Diet can involve interactions between genetic background, life stage and metabolism; experiments in model organisms can test these interactions under defined conditions.",
+      "caveat": "Do not translate lifespan effects or adaptation claims in organisms directly into universal human diets. Compare controlled survival, healthspan, diet composition and genotype-by-environment effects.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Dqf-2hHVw4E",
@@ -1542,7 +1552,12 @@
     "channel": "Kiet",
     "duration": "3:06",
     "position": 120,
-    "annotation": null
+    "annotation": {
+      "topic": "Laptop maintenance (out-of-topic archival item)",
+      "explanation": "The original playlist contains a device-disassembly video unrelated to aging biology. It represents a practical hardware-maintenance item about an Asus convertible laptop, rather than evidence or a study guide in geroscience.",
+      "caveat": "Model variants, battery safety and service requirements differ. Consult the manufacturer's documentation and qualified repair assistance; retained to preserve playlist completeness.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "cvHiA3J1AVE",
@@ -1550,7 +1565,12 @@
     "channel": "SENS Research Foundation",
     "duration": "26:23",
     "position": 121,
-    "annotation": null
+    "annotation": {
+      "topic": "Neocortical neuron regeneration",
+      "explanation": "Jean Hébert's research program investigates restoring neurons in adult neocortex, a region with major constraints on neuronal replacement. Generating a neuron of the appropriate identity is only an early step; successful replacement requires integration, projection specificity, synaptic plasticity and preservation of existing circuit function.",
+      "caveat": "Developmental or preclinical progress is not evidence that adult human cortical replacement is clinically safe or can preserve memories. Require lineage, electrophysiological and durable behavioral evidence.",
+      "basis": "Title plus related lab research description https://einsteinmed.edu/uploadedFiles/education/phd/Events/Faculty_Poster_Session/Genetics-Booklet.pdf; not transcript-reviewed"
+    }
   },
   {
     "id": "BN5SLeN9Mvs",
@@ -1558,7 +1578,12 @@
     "channel": "SENS Research Foundation",
     "duration": "24:39",
     "position": 122,
-    "annotation": null
+    "annotation": {
+      "topic": "Historical cortical cell-replacement proposal",
+      "explanation": "This historical SENS conference item concerns replacing neocortical neurons. A central difficulty is restoring both cellular identity and circuit-level computation without disrupting information already present in existing neurons and synapses.",
+      "caveat": "Conference proposal and experimental progress must be dated; do not infer validated human rejuvenation, memory preservation or widespread cortical repair. Seek longitudinal circuit and functional measurements.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "g3I3b3WpCwU",
@@ -1566,7 +1591,12 @@
     "channel": "Spooky2 Rife",
     "duration": "1:19:44",
     "position": 123,
-    "annotation": null
+    "annotation": {
+      "topic": "Sulfate metabolism and unsupported deficiency framing",
+      "explanation": "Sulfate is relevant to sulfation reactions, extracellular matrix chemistry and metabolism of endogenous and foreign compounds. Physiological sulfate availability depends on dietary sources, sulfur amino acid metabolism and renal regulation.",
+      "caveat": "The video's title frames a widespread nutritional deficiency without establishing diagnostic criteria or prevalence. Channel context and title are not clinical evidence; no supplement or device recommendation.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "yxLV0bVysnk",
@@ -1574,7 +1604,12 @@
     "channel": "scalespa9",
     "duration": "3:46",
     "position": 124,
-    "annotation": null
+    "annotation": {
+      "topic": "Historical political speech (out-of-topic archival item)",
+      "explanation": "This item concerns Senator Robert Byrd discussing Timbuktu, a historical and political topic rather than geroscience. It is retained because the collection contains heterogeneous interests; the title suggests a discussion of historical knowledge or cultural institutions.",
+      "caveat": "Specific speech contents and quotations are unverified. No biological or anti-aging claim is attributed to it.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "5u4D46ZiJl8",
@@ -1582,7 +1617,12 @@
     "channel": "SENS Research Foundation",
     "duration": "34:44",
     "position": 125,
-    "annotation": null
+    "annotation": {
+      "topic": "Pathological tau and immunotherapy",
+      "explanation": "Tau contributes to microtubule-related cellular functions; altered tau species and aggregation are implicated in tauopathies. The historical conference description reports mouse experiments testing immune recognition and clearance of pathological aggregates and assessing functional outcomes.",
+      "caveat": "Mouse aggregate clearance does not demonstrate cognitive recovery or clinical efficacy in humans. Distinguish tau species, epitope selectivity, brain exposure, safety and independent controlled outcomes.",
+      "basis": "Creator's conference abstract https://www.youtube.com/watch?v=5u4D46ZiJl8; not transcript-reviewed"
+    }
   },
   {
     "id": "Lrnc6q0MVyI",
@@ -1590,7 +1630,12 @@
     "channel": "Biochemical Society",
     "duration": "6:26",
     "position": 126,
-    "annotation": null
+    "annotation": {
+      "topic": "NRF2 regulation of glyoxalase 1",
+      "explanation": "Glyoxalase 1 helps metabolize reactive methylglyoxal through a glutathione-dependent pathway. Xue and colleagues identified a functional antioxidant-response element governing GLO1 transcription; Nrf2-deficient mice had reduced Glo1 levels in multiple tissues and higher excretion of methylglyoxal-derived adducts.",
+      "caveat": "Distinguish transcriptional regulation, enzyme activity, substrate flux and measured adduct burden; animal and cellular effects do not establish a human intervention.",
+      "basis": "Related primary study https://pubmed.ncbi.nlm.nih.gov/22188542/ (2012); not transcript-reviewed"
+    }
   },
   {
     "id": "lnGK0auyj1Y",
@@ -1598,6 +1643,11 @@
     "channel": "SENS Research Foundation",
     "duration": "27:58",
     "position": 127,
-    "annotation": null
+    "annotation": {
+      "topic": "Protein damage flux and proteostasis in aging",
+      "explanation": "The SENS5 conference description separates increased generation of damaging agents from reduced molecular repair and protein degradation, all of which can raise steady-state damage burden. Protective stress responses, modification occupancy, protein lifetime and turnover are key quantities for distinguishing these mechanisms.",
+      "caveat": "Age-associated correlation is not enough to assign cause. Test measured modification-specific formation and removal rates, tissue context and functional consequences; suggested historical interventions are not clinical evidence.",
+      "basis": "Creator's conference abstract https://www.youtube.com/watch?v=lnGK0auyj1Y; not transcript-reviewed"
+    }
   }
 ]

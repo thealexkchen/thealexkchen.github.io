@@ -2592,7 +2592,12 @@
     "channel": "Mind Foundry",
     "duration": "31:50",
     "position": 200,
-    "annotation": null
+    "annotation": {
+      "topic": "Optimization dynamics and instability",
+      "explanation": "Stephen Roberts's lecture examines counterintuitive instabilities in deep learning and how their dynamics might inform robustness and efficiency. Gradient descent can operate near changes in dynamical stability, where curvature and step size affect whether perturbations shrink, grow or oscillate; useful behavior may depend on which direction becomes unstable.",
+      "caveat": "Instability is not universally desirable. Measure training loss, held-out robustness, compute and local curvature; distinguish a bounded useful regime from divergent optimization.",
+      "basis": "Creator description and lecture slides https://www.jade.ac.uk/img/sr_jade_2024.pdf; not transcript-reviewed"
+    }
   },
   {
     "id": "1sDBruay100",
@@ -2600,7 +2605,12 @@
     "channel": "Brain Station Advanced",
     "duration": "8:49",
     "position": 201,
-    "annotation": null
+    "annotation": {
+      "topic": "Eigenvalues and eigenvectors",
+      "explanation": "An eigenvector is a nonzero direction that a linear operator maps to itself times a scalar; a real eigenvalue may encode stretching or direction reversal, while complex eigenvalues can encode rotation in appropriate real subspaces. In a mechanical normal-mode problem, mass-weighting and boundary conditions matter.",
+      "caveat": "Repeated eigenvalues make individual eigenvector directions nonunique; non-normal matrices may display transient growth despite stable eigenvalues. Compare invariant subspaces rather than arbitrary eigenvector order.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Evua529dAgc",
@@ -2608,7 +2618,12 @@
     "channel": "26K",
     "duration": "16:26",
     "position": 202,
-    "annotation": null
+    "annotation": {
+      "topic": "Sampling and experimental design",
+      "explanation": "Grids systematically cover coordinate increments but grow exponentially with dimensionality. Random points, low-discrepancy Sobol sequences and Latin hypercube designs trade independent randomness for more balanced finite-sample spatial coverage; each can fail to adequately resolve rare events.",
+      "caveat": "Compare matched sample budgets and actual estimation errors; dependent dimensions, constraints and nonlinear transformations can destroy nominal space filling. Scramble and replicate designs if uncertainty estimates are needed.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "kDW3Iw-Oe4s",
@@ -2616,7 +2631,12 @@
     "channel": "27K",
     "duration": "9:52",
     "position": 203,
-    "annotation": null
+    "annotation": {
+      "topic": "Elasticity and deformation",
+      "explanation": "A stress–strain curve maps normalized load to deformation; the initial slope can give Young's modulus under an appropriate uniaxial test. Yielding, strain hardening, hysteresis and fracture are distinct from small-strain elastic stiffness; energy absorption is an area under a suitable curve.",
+      "caveat": "Specify engineering versus true stress/strain, rate, loading direction, temperature and specimen geometry. A single slope cannot measure toughness, recovery or anisotropy.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "72-lcTwM2II",
@@ -2624,7 +2644,12 @@
     "channel": "566",
     "duration": "41:30",
     "position": 204,
-    "annotation": null
+    "annotation": {
+      "topic": "Group actions",
+      "explanation": "A group action assigns transformations of a set or space to group elements while respecting composition and identity. Orbits describe reachable points under the symmetry, stabilizers fix a point, and invariant quantities are unchanged across an orbit.",
+      "caveat": "Check whether the action is faithful, transitive or free rather than assuming all symmetries act identically. In applications, verify that the symmetry actually holds for the measured data.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "zquAOOjG2iI",
@@ -2632,7 +2657,12 @@
     "channel": "Taylor Sparks",
     "duration": "20:29",
     "position": 205,
-    "annotation": null
+    "annotation": {
+      "topic": "Gaussian process regression",
+      "explanation": "A Gaussian process places a probability distribution over functions by specifying a mean and covariance kernel; conditioning on observations yields a posterior mean and uncertainty. Kernel smoothness, length scale and noise parameters encode assumptions about the latent function.",
+      "caveat": "Posterior uncertainty is conditional on the selected kernel and likelihood; test calibration and extrapolation, not just interpolation. Dense inference can scale poorly with sample count.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Zjo1ACFm5WI",
@@ -2640,7 +2670,12 @@
     "channel": "Abide By Reason",
     "duration": "13:35",
     "position": 206,
-    "annotation": null
+    "annotation": {
+      "topic": "Non-Euclidean distance and π",
+      "explanation": "The title illustrates how familiar geometric quantities depend on a metric. In a taxicab (L1) metric, a unit 'circle' is a diamond whose perimeter in that metric is eight and diameter two, giving a ratio four. Euclidean π remains unchanged as a mathematical constant.",
+      "caveat": "Do not mix Euclidean and L1 perimeter/diameter or equate this observation with curvature of a physical space. Exact geometry of the video example unverified.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Dn0ZZRVuJcU",
@@ -2648,7 +2683,12 @@
     "channel": "Dialect",
     "duration": "19:22",
     "position": 207,
-    "annotation": null
+    "annotation": {
+      "topic": "Metric tensor",
+      "explanation": "A metric tensor assigns inner products to tangent vectors and allows local distances, angles and volumes to be calculated in curvilinear coordinates. Components change with basis while the corresponding geometric quantity remains invariant; a varying metric can affect geodesics.",
+      "caveat": "Coordinates that look distorted do not necessarily imply intrinsic curvature. Distinguish the metric from connection coefficients and curvature, and check signature in spacetime examples.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "tCsl6ZcY9ag",
@@ -2656,7 +2696,12 @@
     "channel": "minutephysics",
     "duration": "27:58",
     "position": 208,
-    "annotation": null
+    "annotation": {
+      "topic": "Acoustics and perceptual dissonance",
+      "explanation": "Dissonance can reflect interactions among partials, auditory frequency resolution and temporal fluctuations, but cultural learning and musical context also matter. Physical acoustic interference and subjective pleasantness are not synonymous.",
+      "caveat": "A frequency-ratio rule cannot fully predict a person's perceptual experience. General acoustics and perception context only; no reconstruction of music or audio.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "hCQCP-5g5bo",
@@ -2664,7 +2709,12 @@
     "channel": "Benn Jordan",
     "duration": "30:53",
     "position": 209,
-    "annotation": null
+    "annotation": {
+      "topic": "Bird vocal learning and information representation",
+      "explanation": "The striking premise presents avian mimicry as a possible way to represent information in a vocal signal. Spectrograms expose the relationship between spectral and temporal patterns, while a biological learner can reproduce some patterns with its own vocal anatomy and memory.",
+      "caveat": "An image-like spectrogram is not necessarily a lossless PNG recovery or a benchmark of total storage capacity. Assess distortion, repeated trials, robust decoding and animal welfare.",
+      "basis": "Creator's video title and public description https://www.youtube.com/watch?v=hCQCP-5g5bo; explanatory study context, not transcript-reviewed"
+    }
   },
   {
     "id": "qpyRz5lkRjE",
@@ -2672,7 +2722,12 @@
     "channel": "Low Level",
     "duration": "8:25",
     "position": 210,
-    "annotation": null
+    "annotation": {
+      "topic": "Memory safety",
+      "explanation": "Buffers are finite storage regions; software that fails to enforce their bounds can cause memory corruption, disclosure or crashes. Defensive engineering uses safe abstractions, validation, isolation and compiler/runtime protections to reduce such failures.",
+      "caveat": "A conceptual security overview, not exploitation instructions. A defect's impact depends on environment and mitigations; test only in authorized environments.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "ihtAijebU-M",
@@ -2680,7 +2735,12 @@
     "channel": "Low Level",
     "duration": "8:01",
     "position": 211,
-    "annotation": null
+    "annotation": {
+      "topic": "Hardware side-channel risk",
+      "explanation": "Computer hardware may emit or otherwise expose unintended signals correlated with processing activity, creating a side-channel security concern. Protecting information requires considering physical leakage in addition to software permissions and encryption.",
+      "caveat": "The specific report requires independent confirmation and a defined threat model. This annotation does not identify exploitation steps or receiver configuration.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "R0uMcXsfo2o",
@@ -2688,7 +2748,12 @@
     "channel": "151K",
     "duration": "20:28",
     "position": 212,
-    "annotation": null
+    "annotation": {
+      "topic": "Diffusion and generative probability flows",
+      "explanation": "Diffusion-based generative models learn how to reverse a progression from structured data to noise, often through an estimated score or equivalent denoising target. The stochastic dynamics and corresponding probability-flow descriptions connect to transport, Langevin systems and evolving probability density.",
+      "caveat": "Mathematical analogy to thermal diffusion does not mean a model simulates molecular trajectories or physical time. Distinguish generative sampling quality from physical fidelity.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "LxuNC3I7Fxg",
@@ -2696,6 +2761,11 @@
     "channel": "LoG Meetup NYC",
     "duration": "42:18",
     "position": 213,
-    "annotation": null
+    "annotation": {
+      "topic": "Soft symmetry biases and equivariance",
+      "explanation": "Wilson's talk contrasts strict architectural restrictions with inductive biases that favor useful structure without excluding every nonconforming solution. Explicit equivariance can improve efficiency under exact symmetries; approximate symmetries or incomplete observations may favor softer constraints.",
+      "caveat": "Compare fixed and flexible models under equal data and compute, including distribution shifts and symmetry violations. Soft constraints are not automatically superior to exact ones in a genuinely symmetric problem.",
+      "basis": "Speaker's talk list https://courant.nyu.edu/~andrewgw/talks/; not transcript-reviewed"
+    }
   }
 ]

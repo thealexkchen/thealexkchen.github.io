@@ -1396,7 +1396,12 @@
     "channel": "Time For Truth",
     "duration": "3:20:02",
     "position": 108,
-    "annotation": null
+    "annotation": {
+      "topic": "Nanoplastic exposure and evidence quality",
+      "explanation": "Nanoplastics raise questions about particle size distributions, transport, persistence and interactions with biological material. Distinguish the detection of particles in samples from quantified exposure and from demonstrated causal injury; a documentary may combine evidence and advocacy.",
+      "caveat": "Require validated polymer identification, procedural blanks, recovery controls, size-sensitive detection and realistic concentrations. The title's risk framing is not an independently established population-level health conclusion.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "4BRQsrh4oGw",
@@ -1404,7 +1409,12 @@
     "channel": "Professor Nano",
     "duration": "13:26",
     "position": 109,
-    "annotation": null
+    "annotation": {
+      "topic": "Two-qubit states and entanglement",
+      "explanation": "A pure two-qubit state is separable when its amplitude tensor factors into single-qubit states; a nonfactorable joint state is entangled. Bell states are canonical maximally entangled pairs, while mixed states require care because classical correlations may also be present.",
+      "caveat": "Correlation or a particular measurement outcome is not alone an entanglement witness. Check the density matrix and a suitable witness or criterion.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "MbzmAE6s7SI",
@@ -1412,7 +1422,12 @@
     "channel": "TheSiGuy",
     "duration": "15:35",
     "position": 110,
-    "annotation": null
+    "annotation": {
+      "topic": "Transmission-line electromagnetic waves",
+      "explanation": "Voltage and current disturbances propagate as coupled electromagnetic fields along a transmission line, rather than individual electrons traversing the whole cable at wave speed. Distributed inductance and capacitance determine propagation and characteristic impedance; mismatch can produce reflections.",
+      "caveat": "Ideal lossless-line equations omit resistance, dielectric loss, dispersion and discontinuities. Separate local field propagation from signal delay and steady-state circuit approximations.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "-O9tG60MK6g",
@@ -1420,7 +1435,12 @@
     "channel": "CompuFlair",
     "duration": "19:16",
     "position": 111,
-    "annotation": null
+    "annotation": {
+      "topic": "Optimal transport across disciplines",
+      "explanation": "Optimal transport measures the cost of coupling distributions and can formulate geometric paths between them, enabling comparisons of spatial fields, learning distributions and physical rearrangements. Related dynamic formulations connect continuity equations and mass flow.",
+      "caveat": "An optimal transport path optimizes a declared cost, not necessarily a real physical law. Check units, boundary conditions, uncertainty and alternative costs.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "Kxam-j7lHbg",
@@ -1428,7 +1448,12 @@
     "channel": "BassForge",
     "duration": "32:00",
     "position": 112,
-    "annotation": null
+    "annotation": {
+      "topic": "Cymatics and resonant modes",
+      "explanation": "Cymatics visualizes patterns from vibrating media, such as standing-wave nodes in a plate or surface. Changing boundary conditions, frequency, forcing or damping alters which modes dominate; a striking pattern is an illustration of spatial response.",
+      "caveat": "Patterns do not establish claims about healing, consciousness or universal meanings of frequencies. Distinguish measured modal responses from artistic arrangements; no musical audio reproduced.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "xKxHQ19sxkk",
@@ -1436,7 +1461,12 @@
     "channel": "The Efficient Engineer",
     "duration": "20:45",
     "position": 113,
-    "annotation": null
+    "annotation": {
+      "topic": "Engineering safety lessons from a pipeline failure",
+      "explanation": "The title frames an incident as a catalyst for pipeline industry safety practices. Useful study context includes the distinction among design assumptions, material integrity, inspection, independent oversight and organizational responses.",
+      "caveat": "The title alone does not identify a verified incident or its specific causal chain. Consult the original independent investigation before attributing failure to a particular mechanism; no operational failure instructions.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "ftCHo33NIg0",
@@ -1444,7 +1474,12 @@
     "channel": "HuGeAMP Knowledge Portals",
     "duration": "47:53",
     "position": 114,
-    "annotation": null
+    "annotation": {
+      "topic": "Human Reference Atlas and spatial cell environments",
+      "explanation": "The CFDE session concerns mapping endothelial-cell neighborhoods across tissues and using reference atlas data to inform spatial-omics marker panel design. A spatial reference connects anatomical location, cell identities and measured molecular features instead of representing bulk expression alone.",
+      "caveat": "Inspect tissue sampling, donor variability, coordinate registration and marker specificity. A pooled cross-organ distance distribution is not an individual cell's longitudinal trajectory.",
+      "basis": "Official CFDE seminar listing https://cfde.cloud/info/training_and_outreach/cfde-webinar-series and atlas https://humanatlas.io/; not transcript-reviewed"
+    }
   },
   {
     "id": "yTXHZxXXjPI",
@@ -1452,7 +1487,12 @@
     "channel": "Julia Turc",
     "duration": "29:48",
     "position": 115,
-    "annotation": null
+    "annotation": {
+      "topic": "Hardware architectures and memory bottlenecks",
+      "explanation": "Von Neumann-style architectures separate processing and memory, so moving data can dominate performance and energy. GPUs emphasize parallel execution, TPUs accelerate tensor operations, and specialized language-processing designs target workloads with different memory and latency demands.",
+      "caveat": "Product labels alone are insufficient: compare memory capacity/bandwidth, numerical precision, utilization, software compatibility, batching, cost and measured end-to-end throughput.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "uYepcMoqvKQ",
@@ -1460,7 +1500,12 @@
     "channel": "ServeTheHome",
     "duration": "25:52",
     "position": 116,
-    "annotation": null
+    "annotation": {
+      "topic": "Multi-node local AI infrastructure",
+      "explanation": "A multi-device cluster can distribute model weights, inference requests or computation, potentially expanding capacity beyond one computer. The speed and practicality of a local system depend on interconnect, topology, memory placement and parallelization overhead.",
+      "caveat": "Capacity does not add in a simple way for every workload, and eight devices are not automatically eight times faster. Check benchmarks for the actual model, software, power and cost.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   },
   {
     "id": "5RCtj8znRlw",
@@ -1468,6 +1513,11 @@
     "channel": "Ina Yu",
     "duration": "21:04",
     "position": 117,
-    "annotation": null
+    "annotation": {
+      "topic": "Gaming hotel business models",
+      "explanation": "The video concerns unusually inexpensive gaming hotels in China, combining accommodation with access to gaming hardware and networks. Pricing can reflect utilization, local labor and property costs, service level, market competition and demand segmentation.",
+      "caveat": "One visit or promotional price is not a market average. Compare city, date, room occupancy, included equipment, fees and service conditions before interpreting cost differences.",
+      "basis": "Public title and general study context; not a transcript summary or medical advice"
+    }
   }
 ]
