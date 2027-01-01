@@ -103,6 +103,9 @@
 
 ## Cortical function, neurons & brain preservation
 
+- [Dendritic research collection — geometry, molecular localization, plasticity and computation](https://thealexkchen.github.io/dendritic-research-path.html): A coherent path connecting 13 complementary explorers, including source-specific evidence and the three-paper computation guide.
+
+
 - [Mixed Selectivity Explained](https://thealexkchen.github.io/mixed-selectivity-explainer.html): Pure, linear and nonlinear neuronal selectivity.
 - [ASHG Quantile & Variance QTL Explorer](https://thealexkchen.github.io/quantile-variance-qtl-explorer.html): Percentile-dependent regulation and differential susceptibility.
 - [Dendritic Computation: Three Paper Explainers](https://thealexkchen.github.io/dendritic-computation-explainers.html): Shaft constrictions, compartment-specific plasticity, and functional complexity.
