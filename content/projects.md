@@ -22,7 +22,6 @@
 
 
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
-- [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)
 
 - [Entropy Atlas (exploratory prototype)](https://thealexkchen.github.io/entropy-atlas/): early interactive conceptual map spanning eight fields and eight illustrative experiments. Still in development; not a flagship research result. [Code](https://github.com/thealexkchen/thealexkchen.github.io/tree/main/entropy-atlas)
