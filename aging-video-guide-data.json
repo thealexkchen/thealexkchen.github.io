@@ -785,7 +785,12 @@
     "channel": "Lifespan Research Institute",
     "duration": "1:46",
     "position": 61,
-    "annotation": null
+    "annotation": {
+      "topic": "Transcriptomic aging clocks",
+      "explanation": "Expression-based aging clocks use multigene signatures to predict chronological age or age-related states. Deviations may reflect tissue composition, disease, inflammation or technical covariates rather than a single biological age.",
+      "caveat": "Assess independent cohorts, tissue specificity, calibration, cell composition, prospective outcome prediction and intervention response.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "t3e24vYjiks",
@@ -793,7 +798,12 @@
     "channel": "Dr Brad Stanfield",
     "duration": "1:01:30",
     "position": 62,
-    "annotation": null
+    "annotation": {
+      "topic": "Healthy aging",
+      "explanation": "A discussion with Brian Kennedy provides a framework for comparing healthspan, functional decline and lifespan, and distinguishing biomarkers from clinically meaningful endpoints. Interventions can affect different aging mechanisms and outcomes unequally.",
+      "caveat": "The video is an interview, not a randomized trial or individualized medical recommendation; evaluate cited studies by species, design and endpoint.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "sDPnGT005Kk",
@@ -801,7 +811,12 @@
     "channel": "BioInnoMED IG",
     "duration": "27:15",
     "position": 63,
-    "annotation": null
+    "annotation": {
+      "topic": "Germline reset & pharmacology",
+      "explanation": "The title juxtaposes germline-associated age resetting and scalable screening. Developmental transitions can reset some molecular age markers, while comparative and high-throughput assays can identify candidate pathways.",
+      "caveat": "Germline or embryonic age resetting does not establish safe adult rejuvenation; screen hits require mechanism, exposure, toxicity and functional validation.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "nSfGAF5iZB4",
@@ -809,7 +824,12 @@
     "channel": "HealesMovies",
     "duration": "19:13",
     "position": 64,
-    "annotation": null
+    "annotation": {
+      "topic": "Genome stability & longevity",
+      "explanation": "Genome stability encompasses detecting damage, repairing lesions accurately, maintaining chromosomes, and controlling mutation accumulation. Long-lived species may use different solutions to these interacting constraints.",
+      "caveat": "Distinguish comparative correlations, repair assays and causal longevity interventions; increasing one repair activity may have tradeoffs.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "fJrK-zD-gus",
@@ -817,7 +837,12 @@
     "channel": "NIH VideoCast",
     "duration": "1:32:40",
     "position": 65,
-    "annotation": null
+    "annotation": {
+      "topic": "iPSCs & regenerative medicine",
+      "explanation": "Induced pluripotent stem cells can be redifferentiated into specialized cell types for disease models or replacement research. Reprogramming changes cell state and epigenetic identity, making fidelity of subsequent differentiation critical.",
+      "caveat": "Cell replacement assays must address lineage identity, genomic integrity, engraftment, maturation, immune compatibility and tumor risk.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "4dsZEZcjr1c",
@@ -825,7 +850,12 @@
     "channel": "Brent Nally",
     "duration": "2:06:26",
     "position": 66,
-    "annotation": null
+    "annotation": {
+      "topic": "Biomarkers & translation",
+      "explanation": "The title identifies two biotechnology founders but does not specify the scientific results discussed. A useful evaluation compares analytical validity of biomarkers, reproducibility, clinical relevance and whether they support intervention decisions.",
+      "caveat": "Treat founder statements as claims requiring independent validation; company affiliation and measurement panels alone do not establish health benefits.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "zAmzg2ZaaHE",
@@ -833,7 +863,12 @@
     "channel": "NIH VideoCast",
     "duration": "59:41",
     "position": 67,
-    "annotation": null
+    "annotation": {
+      "topic": "Blood factors & neural aging",
+      "explanation": "Young-blood research investigates how circulating factors influence aged neural tissues and plasticity, including animal heterochronic pairing or plasma-transfer studies. Such designs can distinguish systemic environment from intrinsic cell age.",
+      "caveat": "Animal findings and changes in surrogate markers do not establish human rejuvenation; distinguish additive factors from dilution or surgical effects.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "wCZ1VEmVjVo",
@@ -841,7 +876,12 @@
     "channel": "Mathemaniac",
     "duration": "27:14",
     "position": 68,
-    "annotation": null
+    "annotation": {
+      "topic": "Jacobian",
+      "explanation": "The Jacobian is the local linear map of a differentiable vector function. Its entries are partial derivatives; its determinant in equal dimensions scales oriented volume locally and enters change-of-variable integration.",
+      "caveat": "Distinguish a Jacobian matrix from its determinant and from the Hessian; a first-order approximation can fail far from the evaluation point.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "ePgjaszVcXY",
@@ -849,7 +889,12 @@
     "channel": "Foresight Institute",
     "duration": "1:29:26",
     "position": 69,
-    "annotation": null
+    "annotation": {
+      "topic": "Longevity industry & bottlenecks",
+      "explanation": "The panel title invites comparison of capital allocation, trial design, commercialization and areas that may be under-investigated. A useful framework separates feasibility, efficacy evidence and the incentive to fund long-horizon work.",
+      "caveat": "Panelists' opinions are not proof of biological efficacy or market size; distinguish opportunity from verified outcomes.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "3s31WctpHSM",
@@ -857,7 +902,12 @@
     "channel": "Foresight Institute",
     "duration": "1:02:28",
     "position": 70,
-    "annotation": null
+    "annotation": {
+      "topic": "Brain tissue replacement",
+      "explanation": "Hebert's Foresight session proposes progressive neural tissue replacement for damage or degeneration and discusses preclinical work on cortical-cell replacement. The goal is to integrate functional tissue without losing existing information.",
+      "caveat": "Neuronal survival is not sufficient: connectivity, vascularization, activity, cognition and preservation of individual function must be measured; it is not proven age reversal.",
+      "basis": "Organizer's session summary: https://events.foresight.org/summary/brain-cell-replacement-to-beat-aging-jean-m-hebert-albert-einstein-school-of-medicine/ (description checked, not transcript)"
+    }
   },
   {
     "id": "i4tfE-8IBoA",
@@ -865,7 +915,12 @@
     "channel": "Lifespan Research Institute",
     "duration": "27:38",
     "position": 71,
-    "annotation": null
+    "annotation": {
+      "topic": "Collagen crosslinks & aging",
+      "explanation": "Tendon mechanical changes depend on enzymatic and nonenzymatic crosslink chemistry, fibril organization, tissue hydration and loading conditions. A proposed interpretation should separate maturation from later-life aging and chemical abundance from effective load-bearing constraints.",
+      "caveat": "Compare matched mature/aged tissues, direct crosslink quantitation and cyclic mechanical tests; more crosslinks do not automatically imply uniformly greater stiffness.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "8tqYVpC4I1M",
@@ -873,7 +928,12 @@
     "channel": "Society for Scientific Exploration",
     "duration": "45:38",
     "position": 72,
-    "annotation": null
+    "annotation": {
+      "topic": "Electromagnetic fields & health claims",
+      "explanation": "The presentation title concerns a proposed biological mechanism for electromagnetic-field exposure effects. Evaluating such hypotheses requires distinguishing field type, intensity, frequency, exposure geometry and established thermal versus proposed nonthermal mechanisms.",
+      "caveat": "A mechanism claim is not evidence of health risk at ordinary exposure levels; prioritize blinded replication, dosimetry, sham controls and established public-health evidence.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "X9w6yacig_0",
@@ -881,7 +941,12 @@
     "channel": "Lifespan Research Institute",
     "duration": "34:28",
     "position": 73,
-    "annotation": null
+    "annotation": {
+      "topic": "Glycosylation & aging",
+      "explanation": "Glycans decorate proteins and lipids and can modulate immune signaling, clearance and tissue interactions. Age-associated glycomic patterns may be biomarkers or contributors to physiology, depending on molecule and context.",
+      "caveat": "Differentiate glycosylation changes from glycation damage; observational blood glycan signatures do not establish a preventive therapeutic effect.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "VFVd_J3CFI4",
@@ -889,7 +954,12 @@
     "channel": "Foresight Institute",
     "duration": "1:00:03",
     "position": 74,
-    "annotation": null
+    "annotation": {
+      "topic": "TAME & biomarkers",
+      "explanation": "The TAME concept tests whether a compound affects a composite of age-associated clinical outcomes, with biomarkers potentially helping to quantify biological responses. A useful endpoint hierarchy separates pharmacodynamic markers from validated surrogates and patient outcomes.",
+      "caveat": "Trial design, eligibility, statistical power and prospective results determine evidence; do not infer human lifespan extension from trial rationale alone.",
+      "basis": "Public title and general study context; not a transcript summary; not medical advice"
+    }
   },
   {
     "id": "0NM7cSc26bA",

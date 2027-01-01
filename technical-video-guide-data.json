@@ -1396,7 +1396,12 @@
     "channel": "347K",
     "duration": "18:59",
     "position": 108,
-    "annotation": null
+    "annotation": {
+      "topic": "Spinors",
+      "explanation": "A spinor transforms under the double cover of the rotation group: a 2π rotation changes the sign of a spin-½ spinor, while 4π restores it. This is a representation-theoretic distinction from an ordinary three-vector, not a tiny object literally spinning.",
+      "caveat": "Work through SU(2) rotation matrices and distinguish a global phase from relative phase observable in interference.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "nR4uE1fdmD0",
@@ -1404,7 +1409,12 @@
     "channel": "5.7K",
     "duration": "8:35",
     "position": 109,
-    "annotation": null
+    "annotation": {
+      "topic": "Coarse graining",
+      "explanation": "Clustering can compress microscopic degrees of freedom into effective variables, preserving some statistics while discarding others. Renormalization asks how interactions and parameters transform with scale, beyond merely grouping similar points.",
+      "caveat": "Compare clustering metrics, scale dependence and whether coarse variables reproduce observables on held-out configurations.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "w-81YkbVazc",
@@ -1412,7 +1422,12 @@
     "channel": "CLEA, Free University of Brussels (VUB)",
     "duration": "3:17:03",
     "position": 110,
-    "annotation": null
+    "annotation": {
+      "topic": "Sense-making",
+      "explanation": "The title invites a study of how two perspectives can jointly constrain interpretation when neither alone determines a scene. Consider complementary observations, discrepant assumptions, and ambiguity that remains after integration.",
+      "caveat": "The event title does not identify the exact theory or empirical results; verify those in the talk.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "b_UvVjWydfo",
@@ -1420,7 +1435,12 @@
     "channel": "allen institute",
     "duration": "58:06",
     "position": 111,
-    "annotation": null
+    "annotation": {
+      "topic": "Allen Brain Map",
+      "explanation": "Allen Brain Map provides reference atlases, expression and cell-type resources that let researchers relate measurements to anatomical locations. A useful exercise is to trace a selected gene across species, tissue regions and assay modalities.",
+      "caveat": "Check exact dataset generation, anatomical registration, donor count, species and measurement units; database expression is not causality.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "6tHs6_l2hSY",
@@ -1428,7 +1448,12 @@
     "channel": "Broad Institute",
     "duration": "1:09:47",
     "position": 112,
-    "annotation": null
+    "annotation": {
+      "topic": "Genome editing",
+      "explanation": "Liu's announced seminar concerns base and prime editing without deliberate double-strand breaks. Base editors perform targeted chemical base conversion; prime editing uses a reverse-transcribed sequence template to encode selected changes.",
+      "caveat": "Editing efficiency, byproducts and off-target effects vary by locus and system; no assumption of uniform precision.",
+      "basis": "Official seminar listing: https://www.broadinstitute.org/chembio-therapeutics/broad-mit-seminars-chemical-biology (title/date verified; not transcript)"
+    }
   },
   {
     "id": "hBgEaTFxAJg",
@@ -1436,7 +1461,12 @@
     "channel": "Broad Institute",
     "duration": "1:12:49",
     "position": 113,
-    "annotation": null
+    "annotation": {
+      "topic": "Chemical biology probes",
+      "explanation": "Schreiber's announced talk connects chemical probes and variation across individuals or populations. Chemical perturbations can reveal conditional genotype–phenotype or pathway dependencies when their target engagement and response are measured independently.",
+      "caveat": "Probe selectivity, dose, cell background and population structure complicate causal interpretation.",
+      "basis": "Official seminar listing: https://www.broadinstitute.org/chembio-therapeutics/broad-mit-seminars-chemical-biology (title/date verified; not transcript)"
+    }
   },
   {
     "id": "ytbYRIN0N4g",
@@ -1444,7 +1474,12 @@
     "channel": "63K",
     "duration": "17:39",
     "position": 114,
-    "annotation": null
+    "annotation": {
+      "topic": "Softmax",
+      "explanation": "Softmax maps a logit vector to a probability simplex through exponentiation and normalization. Its Jacobian has coupled entries p_i(δ_ij−p_j), so increasing one logit reallocates mass across competing classes.",
+      "caveat": "Use stable log-sum-exp and compare temperature scaling; output confidence is not automatically calibrated.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "WIlLlKoTU9o",
@@ -1452,7 +1487,12 @@
     "channel": "Applied Algebraic Topology Network",
     "duration": "46:29",
     "position": 115,
-    "annotation": null
+    "annotation": {
+      "topic": "Topological deep learning",
+      "explanation": "Cell complexes generalize edge-based graphs with higher-dimensional cells and incidence relations. Neural layers can propagate across boundary and coboundary incidence, distinguishing interactions involving faces or volumes from pairwise edges.",
+      "caveat": "Test orientation handling, equivariance and comparison with graph-only baselines under matched parameters.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "lKdPKxJeJVM",
@@ -1460,7 +1500,12 @@
     "channel": "Mathematical AI for Molecular Sciences",
     "duration": "51:58",
     "position": 116,
-    "annotation": null
+    "annotation": {
+      "topic": "Higher-order attention",
+      "explanation": "Higher-order attention can learn which incidences or neighboring cells matter across a combinatorial complex. This makes attention operate on structured relations beyond simple pairwise edges.",
+      "caveat": "Attention weights are not causal attribution; test computational scaling, symmetry constraints and ablations of higher-dimensional cells.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "zpDdvI95igc",
@@ -1468,7 +1513,12 @@
     "channel": "Aleksa Gordić - The AI Epiphany",
     "duration": "52:38",
     "position": 117,
-    "annotation": null
+    "annotation": {
+      "topic": "Over-squashing",
+      "explanation": "Over-squashing describes exponentially many distant signals being compressed into limited-width messages across bottlenecks. Graph curvature can diagnose certain bottleneck configurations, and Ricci-flow-like rewiring may redistribute connectivity.",
+      "caveat": "Compare against degree-, edge-count- and compute-matched rewiring; curvature is not a universal predictor of task accuracy.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "SIHirU11jqI",
@@ -1476,7 +1526,12 @@
     "channel": "Applied Algebraic Topology Network",
     "duration": "59:31",
     "position": 118,
-    "annotation": null
+    "annotation": {
+      "topic": "Persistent Laplacians",
+      "explanation": "A persistent topological Laplacian extends boundary-based Laplacians across filtration scales. Its nullity captures persistent homological information while nonzero spectra can distinguish geometric changes invisible to Betti numbers alone.",
+      "caveat": "Report filtration construction, coefficient field, scale discretization and spectral stability; equal spectra do not imply identical geometry.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "C7yW6brH7h0",
@@ -1484,7 +1539,12 @@
     "channel": "Patrick Shamberger",
     "duration": "26:56",
     "position": 119,
-    "annotation": null
+    "annotation": {
+      "topic": "Liquid crystals",
+      "explanation": "Liquid crystals retain orientational and sometimes positional order while flowing. Nematic phases share a director without long-range positional order; smectic phases also organize in layers.",
+      "caveat": "Different mesophases have distinct symmetry, defects and constitutive responses; a single director field does not describe every material.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "grAiuM6tZuA",
@@ -1492,7 +1552,12 @@
     "channel": "30K",
     "duration": "9:36",
     "position": 120,
-    "annotation": null
+    "annotation": {
+      "topic": "Graph connectivity",
+      "explanation": "An edge cut partitions a graph by removing cross-partition edges; edge connectivity is the smallest cut that disconnects a connected graph. Menger's theorem connects edge-disjoint paths with minimum cuts.",
+      "caveat": "Distinguish bridge count, average degree, minimum cut and weighted conductance; they capture different bottlenecks.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "hjesn5pCEYc",
@@ -1500,7 +1565,12 @@
     "channel": "Umar Jamil",
     "duration": "49:57",
     "position": 121,
-    "annotation": null
+    "annotation": {
+      "topic": "Transformer",
+      "explanation": "A transformer mixes token representations with learned query/key/value projections and normalized attention. Position information and causal masking specify the permissible dependencies; training and autoregressive inference use the same architecture differently.",
+      "caveat": "Inspect dimensions, masking, normalization and residuals; computational complexity depends on sequence length and implementation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "bb_JKLS8h4A",
@@ -1508,7 +1578,12 @@
     "channel": "Applied Algebraic Topology Network",
     "duration": "1:02:00",
     "position": 122,
-    "annotation": null
+    "annotation": {
+      "topic": "Physics-inspired GNNs",
+      "explanation": "Physical structure can guide graph message passing through symmetries, conserved quantities, local interactions and continuous geometry. Equivariant models preserve predictable transformations under rotations or translations.",
+      "caveat": "Test extrapolation across structures, conservation residuals and whether inductive biases actually match the target physics.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "yEmuc4Pmf0M",
@@ -1516,7 +1591,12 @@
     "channel": "3.6K",
     "duration": "48:05",
     "position": 123,
-    "annotation": null
+    "annotation": {
+      "topic": "Cellular sheaves",
+      "explanation": "A network sheaf attaches local vector spaces to nodes/edges and linear maps that encode compatibility. Its Laplacian measures disagreements under these restriction maps; global sections are locally consistent assignments.",
+      "caveat": "A sheaf Laplacian is not simply the standard scalar graph Laplacian; distinguish inferred restrictions from physical relations.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "MyFrMFab6bo",
@@ -1524,7 +1604,12 @@
     "channel": "The Full Stack",
     "duration": "47:48",
     "position": 124,
-    "annotation": null
+    "annotation": {
+      "topic": "Language model foundations",
+      "explanation": "Autoregressive language models learn a conditional distribution over next tokens, with pretraining followed by adaptation or instruction tuning in common workflows. Context, tokenization and evaluation strongly affect performance.",
+      "caveat": "Separate factual reliability from next-token likelihood and distinguish training, fine-tuning, retrieval and inference.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "mii-xFaPCrA",
@@ -1532,7 +1617,12 @@
     "channel": "AemonAlgiz",
     "duration": "11:03",
     "position": 125,
-    "annotation": null
+    "annotation": {
+      "topic": "Quantization",
+      "explanation": "GPTQ-style post-training quantization approximates weights at lower bit width while trying to preserve layer outputs on calibration inputs. Approximate second-order information can help compensate for rounding errors.",
+      "caveat": "Compare task accuracy, latency, memory, hardware kernels and calibration representativeness; 4-bit weight storage is not necessarily 4-bit arithmetic throughout.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "_zuAg9oNifw",
@@ -1540,7 +1630,12 @@
     "channel": "Wolfram",
     "duration": "1:46:06",
     "position": 126,
-    "annotation": null
+    "annotation": {
+      "topic": "Computational relativity",
+      "explanation": "Numerical relativity approximates spacetime geometry through discretized Einstein equations and suitable gauge and constraint formulations. Computational frameworks must track both evolution and constraint preservation.",
+      "caveat": "Validate against known analytic solutions, coordinate choices, refinement convergence and conservation/constraint residuals; a visually plausible spacetime is not verification.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "VB9uV-x0gtg",
@@ -1548,7 +1643,12 @@
     "channel": "KIE",
     "duration": "11:52",
     "position": 127,
-    "annotation": null
+    "annotation": {
+      "topic": "SHAP",
+      "explanation": "SHAP applies cooperative-game Shapley attribution to model feature contributions under a specified background distribution or missing-feature rule. Contributions sum to an explanation relative to a chosen baseline under its assumptions.",
+      "caveat": "Correlated features, baseline selection and dependence assumptions can strongly alter attributions; these are not automatically causal effects.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "HCd-leV8OkU",
@@ -1556,7 +1656,12 @@
     "channel": "206K",
     "duration": "49:10",
     "position": 128,
-    "annotation": null
+    "annotation": {
+      "topic": "Kalman filtering",
+      "explanation": "The linear Gaussian Kalman filter alternates a predicted state/covariance with a measurement update weighted by uncertainty. The gain balances process dynamics against noisy observations.",
+      "caveat": "Compare process and measurement noise assumptions, check innovation residuals, and distinguish filtering from smoothing; nonlinear and non-Gaussian systems need extensions.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "w6Pw4MOzMuo",
@@ -1564,7 +1669,12 @@
     "channel": "Michael Bronstein",
     "duration": "38:27",
     "position": 129,
-    "annotation": null
+    "annotation": {
+      "topic": "Geometric deep learning",
+      "explanation": "The Erlangen-program perspective organizes architectures by transformations under which inputs and outputs should be invariant or equivariant. Convolutions, graph operations and geometric models are instances of structured inductive biases.",
+      "caveat": "Symmetry must match the domain; invariance can erase useful orientation information and equivariance is not evidence of generalization.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "N67GABKImZA",
@@ -1572,7 +1682,12 @@
     "channel": "Mathilde Papillon",
     "duration": "45:45",
     "position": 130,
-    "annotation": null
+    "annotation": {
+      "topic": "Topological deep learning",
+      "explanation": "Topological learning uses structures such as simplicial and cell complexes to encode relations among sets of elements, not only pairs. Boundary operators expose gradient, curl-like and harmonic components that can guide message passing.",
+      "caveat": "Check whether the chosen complex reflects actual higher-order relations or a heuristic construction; compare graph baselines.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "IPQaJbWlUAo",

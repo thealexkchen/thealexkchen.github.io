@@ -694,7 +694,12 @@
     "channel": "Improbable Matter",
     "duration": "23:55",
     "position": 54,
-    "annotation": null
+    "annotation": {
+      "topic": "Magnetic confinement fusion",
+      "explanation": "Tokamaks and stellarators use strong magnetic fields to confine hot charged plasma and limit transport to walls. Tokamaks commonly combine toroidal fields and plasma current; stellarators shape external coils to generate twisted magnetic surfaces.",
+      "caveat": "Fusion conditions require simultaneous temperature, density and confinement, plus materials and engineering constraints; plasma confinement is not net electrical power.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "tv3UrO2gHxQ",
@@ -702,7 +707,12 @@
     "channel": "Astrum",
     "duration": "12:13",
     "position": 55,
-    "annotation": null
+    "annotation": {
+      "topic": "Cosmological infinity",
+      "explanation": "The title points toward distinctions among spatial extent, observable volume and different notions of infinite size. A finite observable horizon does not settle whether the entire universe is finite, infinite or topologically compact.",
+      "caveat": "Check which specific model the video discusses: cardinality, topology and cosmological expansion are not interchangeable.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "0x09KBDAE9A",
@@ -710,7 +720,12 @@
     "channel": "Johnathan Bi",
     "duration": "1:07:23",
     "position": 56,
-    "annotation": null
+    "annotation": {
+      "topic": "Mimetic theory & religion",
+      "explanation": "Girard's apologetic framework interprets desire as socially mediated and collective scapegoating as a recurrent source of violence. His Christian reading treats the exposure of the victim mechanism as a distinctive interpretive move.",
+      "caveat": "This is a philosophical/theological interpretation; distinguish historical and textual evidence from the claim that the framework uniquely validates a religion.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "w-81YkbVazc",
@@ -718,7 +733,12 @@
     "channel": "CLEA, Free University of Brussels (VUB)",
     "duration": "3:17:03",
     "position": 57,
-    "annotation": null
+    "annotation": {
+      "topic": "Sense-making",
+      "explanation": "A fruitful angle on the title is that distinct interpretive perspectives may reduce ambiguity by constraining each other. The CLEA seminar format emphasizes cross-disciplinary research and discussion rather than a single measurement protocol.",
+      "caveat": "The exact framework and findings require the talk itself; do not infer neuroscience or stereoscopic vision experiments from the metaphor.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "yqUv2JO2BCs",
@@ -726,7 +746,12 @@
     "channel": "ZenoRogue",
     "duration": "8:32",
     "position": 58,
-    "annotation": null
+    "annotation": {
+      "topic": "Non-Euclidean geometry",
+      "explanation": "Interactive portals can reveal how local navigation behaves in spaces with different global curvature or topology. A useful contrast is Euclidean, spherical and hyperbolic triangles and how geodesics and parallel lines differ.",
+      "caveat": "The renderer's projection can distort distances and visual angles; distinguish intrinsic metric from screen representation.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "lc3q1TK57wE",
@@ -734,7 +759,12 @@
     "channel": "GeoNomad",
     "duration": "17:53",
     "position": 59,
-    "annotation": null
+    "annotation": {
+      "topic": "Y chromosome & migration",
+      "explanation": "R1b is a Y-chromosomal lineage with multiple branches distributed across populations. Ancient DNA and phylogenetic dates can help reconstruct paternal-line changes associated with migrations and demographic turnover.",
+      "caveat": "A single paternal lineage is not an individual's whole ancestry or an ethnic identity; sample coverage, subclades, dates and population models matter.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "E_sMa3N44u4",
@@ -742,7 +772,12 @@
     "channel": "David Shapiro",
     "duration": "33:46",
     "position": 60,
-    "annotation": null
+    "annotation": {
+      "topic": "Language models & knowledge graphs",
+      "explanation": "The title combines corpus adaptation with structured relations extracted from legal text. A graph can support entity linking and retrieval, whereas language-model training changes parameters; these are distinct ways to incorporate information.",
+      "caveat": "Verify whether the workflow actually trains, fine-tunes or retrieves. Legal opinions have context and changes over time; hallucinations and citation accuracy require review.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "p5Ac7ap_MAY",
@@ -750,7 +785,12 @@
     "channel": "Independent POV",
     "duration": "1:32:40",
     "position": 61,
-    "annotation": null
+    "annotation": {
+      "topic": "Central banking documentary",
+      "explanation": "The documentary's theme is monetary institutions and the role of credit allocation in Japan's economy. It provides an opportunity to compare institutional authority, policy transmission and incentives.",
+      "caveat": "A documentary presents a particular narrative. Contrast with historical records, central-bank policy documents, and alternative economic interpretations.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "5aGdfS3y69o",
@@ -758,7 +798,12 @@
     "channel": "KeepingFishSimple",
     "duration": "15:39",
     "position": 62,
-    "annotation": null
+    "annotation": {
+      "topic": "Aquarium ecology",
+      "explanation": "Freshwater shrimp survival depends on stable water chemistry, oxygenation, temperature, nutrition and avoidance of toxic contaminants. Sudden changes can be more damaging than stable but imperfect conditions.",
+      "caveat": "Requirements differ by species; diagnose from water tests and husbandry history rather than assigning cause from deaths alone.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "FBkFu1g5PlE",
@@ -766,7 +811,12 @@
     "channel": "Complexity Explorer",
     "duration": "33:51",
     "position": 63,
-    "annotation": null
+    "annotation": {
+      "topic": "Complexity science",
+      "explanation": "Complexity science studies patterns arising from interactions among diverse components, often with feedback, adaptation and nonlinear collective behavior. An informative model separates simple local rules from emergent organization.",
+      "caveat": "Complicated is not synonymous with complex; quantify predictive structure and compare against null models rather than assuming emergence.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "dtcq5b0R65w",
@@ -774,7 +824,12 @@
     "channel": "Huygens Optics",
     "duration": "27:27",
     "position": 64,
-    "annotation": null
+    "annotation": {
+      "topic": "Temporal coherence",
+      "explanation": "Temporal coherence describes how long the phase of a wave field remains correlated with itself. Spectral bandwidth and temporal correlation are linked by Fourier relationships; narrower spectra often support longer coherence times.",
+      "caveat": "Distinguish temporal from spatial coherence, optical coherence from biological coordination, and instrumental resolution from the physical bandwidth.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "gFJydLOY8hg",
@@ -782,7 +837,12 @@
     "channel": "Huberman Lab Clips",
     "duration": "19:38",
     "position": 65,
-    "annotation": null
+    "annotation": {
+      "topic": "Psychedelics & neuroscience",
+      "explanation": "This interview's topic concerns potential psychological and neurobiological effects of psychedelic compounds. Research distinguishes subjective experiences, pharmacology, and outcomes in carefully selected trial populations.",
+      "caveat": "An interview is not clinical evidence or guidance; benefits, risks, expectancy and selection vary, and supervised trial results do not generalize automatically.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "bFBVLyZck5U",
@@ -790,7 +850,12 @@
     "channel": "Earl Miller",
     "duration": "54:56",
     "position": 66,
-    "annotation": null
+    "annotation": {
+      "topic": "Working memory",
+      "explanation": "Earl Miller's research context distinguishes maintaining selected information from dynamically routing, transforming and accessing it. Neural activity may vary across time and tasks even when information is behaviorally maintained.",
+      "caveat": "Distinguish decoded content from persistent firing and causal necessity; measure gating and interference separately from capacity.",
+      "basis": "Public title and general study context; not a transcript summary"
+    }
   },
   {
     "id": "hmtQPrH-gC4",
