@@ -29,6 +29,14 @@
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
 
+## Saved notes, science videos and images
+
+- [Saved notes, science videos & Quora images](https://thealexkchen.github.io/online-collections.html): All public collections in one place, including 78 Roam topics and prior Notion notes.
+- [Roam notes: 78 public scientific topics](https://thealexkchen.github.io/online-collections.html#roam): Biochemistry, molecular damage, DNA repair, neuroscience and more.
+- [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): Public older notes and migrated archive.
+- [Favorite science YouTube videos & playlists](https://thealexkchen.github.io/science-youtube-playlists.html): My saved videos and playlists by topic.
+- [Quora science picture favorites](https://thealexkchen.github.io/science-picture-board.html): A Picture Can Explain a Thousand Words (Science).
+
 ## Conference and community history
 
 I often attend meetings in quite different fields, sometimes only once. My earlier lists: [CR Society conference thread](https://crsociety2-archive.pages.dev/topic/18477-what-is-a-list-of-all-the-conferences-youve-attended-and-a-list-of-all-you-want-to-attend/) and [bioscience conferences on Quora](https://www.quora.com/What-bioscience-conferences-have-Quora-members-attended/answer/Alex-K-Chen). This is a selected attendance history, not a wish list.
