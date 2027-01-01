@@ -1110,7 +1110,12 @@
     "channel": "Ashley Hodgson",
     "duration": "13:14",
     "position": 86,
-    "annotation": null
+    "annotation": {
+      "topic": "Behavioral decision theory",
+      "explanation": "Prospect theory models choices relative to a reference point, rather than final wealth, with nonlinear probability weighting and asymmetric gains and losses. Compare equivalent gambles framed as gains or losses.",
+      "caveat": "Reference points and parameter estimates depend on context and population.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "mgXSevZmjPc",
@@ -1118,7 +1123,12 @@
     "channel": "Up and Atom",
     "duration": "14:48",
     "position": 87,
-    "annotation": null
+    "annotation": {
+      "topic": "Fourier representations",
+      "explanation": "Fourier series express periodic signals in harmonically related sinusoids; Fourier transforms extend this to continuous frequencies. Amplitude and phase jointly encode the signal.",
+      "caveat": "Windowing and sampling introduce leakage and aliasing; magnitude alone loses phase.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "jnxqHcObNK4",
@@ -1126,7 +1136,12 @@
     "channel": "Artem Kirsanov",
     "duration": "34:29",
     "position": 88,
-    "annotation": null
+    "annotation": {
+      "topic": "Multiresolution analysis",
+      "explanation": "Wavelets use shifted and dilated localized functions to characterize transient structure at different scales. This retains location information that a global Fourier spectrum averages away.",
+      "caveat": "Time–scale resolution, basis choice and boundary handling affect the result.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "OVsZJLtzNsw",
@@ -1134,7 +1149,12 @@
     "channel": "Prerau Lab",
     "duration": "16:33",
     "position": 89,
-    "annotation": null
+    "annotation": {
+      "topic": "Sleep EEG spectra",
+      "explanation": "Spectral decomposition reveals how power is distributed over frequency; spectrograms follow how this changes with time. This can reveal characteristic sleep oscillations otherwise obscured in the raw trace.",
+      "caveat": "Power does not identify a specific neural source; muscle and movement artifacts can dominate.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "6qTD7qtHius",
@@ -1142,7 +1162,12 @@
     "channel": "Prerau Lab",
     "duration": "16:17",
     "position": 90,
-    "annotation": null
+    "annotation": {
+      "topic": "Multitaper estimation",
+      "explanation": "Orthogonal tapers applied to the same time window generate complementary spectral estimates, whose aggregation reduces variance. DPSS tapers concentrate spectral energy within a chosen bandwidth.",
+      "caveat": "Bandwidth and duration trade resolution against variance; averaging cannot remove nonstationarity.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Wu4cB9qbrBk",
@@ -1150,7 +1175,12 @@
     "channel": "24K",
     "duration": "39:45",
     "position": 91,
-    "annotation": null
+    "annotation": {
+      "topic": "Electronic noise mechanisms",
+      "explanation": "Shot noise reflects discrete charge transfer; burst noise intermittent switching; flicker noise often an inverse-frequency spectrum. Avalanche processes introduce stochastic carrier multiplication.",
+      "caveat": "A spectral slope alone is not proof of origin; compare bias, temperature and bandwidth.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "focIC0v5Rds",
@@ -1158,7 +1188,12 @@
     "channel": "Rami Khushaba",
     "duration": "50:28",
     "position": 92,
-    "annotation": null
+    "annotation": {
+      "topic": "Directional statistical dependence",
+      "explanation": "Granger causality asks whether lagged information improves prediction beyond a baseline history. Transfer entropy estimates conditional mutual information, permitting nonlinear dependencies.",
+      "caveat": "Hidden drivers, feedback, nonstationarity and sampling can create apparent directionality without physical causation.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "dYvgbgEjwLs",
@@ -1166,7 +1201,12 @@
     "channel": "OmicsLogic",
     "duration": "22:20",
     "position": 93,
-    "annotation": null
+    "annotation": {
+      "topic": "RNA-seq processing",
+      "explanation": "FASTQ encodes reads and base-quality scores; downstream pipelines handle QC, adapters, alignment or quantification and normalization. Distinguish reads, fragments and transcripts before comparing expression.",
+      "caveat": "Counts depend on sequencing depth and library composition; RNA abundance is not protein abundance.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "yGwy2WyQCQE",
@@ -1174,7 +1214,12 @@
     "channel": "Desdenova",
     "duration": "24:42",
     "position": 94,
-    "annotation": null
+    "annotation": {
+      "topic": "Lyapunov fractals",
+      "explanation": "Parameter-dependent Lyapunov exponents map growth or decay of small perturbations in iterated systems. Alternating parameters may generate intricate boundaries between stable and unstable regimes.",
+      "caveat": "Finite iteration and initial conditions influence estimates near boundaries.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "0OQ7BhlfAJY",
@@ -1182,7 +1227,12 @@
     "channel": "ZAP Physics",
     "duration": "20:55",
     "position": 95,
-    "annotation": null
+    "annotation": {
+      "topic": "Renormalization",
+      "explanation": "Across scales, integrating out degrees of freedom changes effective parameters, while some large-scale dynamics remain similar. Fixed points and relevant perturbations provide a language for universality.",
+      "caveat": "Not all divergences are removable by the same procedure; distinguish regularization from physical predictions.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Rm11UeGwGgk",
@@ -1190,7 +1240,12 @@
     "channel": "7.5K",
     "duration": "1:00:02",
     "position": 96,
-    "annotation": null
+    "annotation": {
+      "topic": "Foundation models",
+      "explanation": "Large pretrained models act as reusable representations for downstream tasks through prompting or adaptation. Pretraining objective, fine-tuning and evaluation distribution determine transfer.",
+      "caveat": "Breadth does not establish reliability on a specific held-out task; check contamination.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "XP20N8ZwvM0",
@@ -1198,7 +1253,12 @@
     "channel": "ICTP-EAIFR",
     "duration": "1:07:46",
     "position": 97,
-    "annotation": null
+    "annotation": {
+      "topic": "First-principles molecular dynamics",
+      "explanation": "Electronic-structure energies and forces can train interatomic potentials that amortize expensive calculations over long trajectories. Large-scale atomistic studies become feasible without solving the electronic problem at each step.",
+      "caveat": "Validate held-out configurations and chemical states; extrapolation can fail.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "HSZPMU1KaOo",
@@ -1206,7 +1266,12 @@
     "channel": "MIT CCSE",
     "duration": "1:03:15",
     "position": 98,
-    "annotation": null
+    "annotation": {
+      "topic": "Machine-learned interatomic potentials",
+      "explanation": "The official MIT abstract describes atomistic force fields fitted to electronic-structure data, using kernels and neural networks to make first-principles-quality large-scale simulations feasible. The gain comes from amortizing electronic calculations across many configurations.",
+      "caveat": "Validate energy and force errors out of sample, especially unusual chemical environments.",
+      "basis": "Official MIT seminar abstract checked (https://cse.mit.edu/seminars-and-events/csanyi-31mar22/); recording not reviewed."
+    }
   },
   {
     "id": "k63qGsH1jLo",
@@ -1214,7 +1279,12 @@
     "channel": "Kapil Sachdeva",
     "duration": "19:05",
     "position": 99,
-    "annotation": null
+    "annotation": {
+      "topic": "Knowledge distillation",
+      "explanation": "A student model learns teacher soft probabilities or representations rather than merely hard labels. Temperature smoothing reveals information about relative plausibility of alternatives.",
+      "caveat": "Student models may inherit teacher biases and failure modes; verify out-of-distribution performance.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "9_eZHt2qJs4",
@@ -1222,7 +1292,12 @@
     "channel": "39K",
     "duration": "11:35",
     "position": 100,
-    "annotation": null
+    "annotation": {
+      "topic": "KL divergence",
+      "explanation": "The expected log probability ratio under one distribution quantifies mismatch to another distribution. KL divergence is nonnegative but asymmetric and can be infinite when the second assigns zero probability to an event in the first.",
+      "caveat": "Not a metric; support mismatch and estimation matter.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "erVacDY441U",
@@ -1230,7 +1305,12 @@
     "channel": "Artem Kirsanov",
     "duration": "17:27",
     "position": 101,
-    "annotation": null
+    "annotation": {
+      "topic": "Compressive neural coding",
+      "explanation": "Logarithmic or compressive mappings can represent large stimulus ranges with constrained internal response ranges. Weber-like discrimination and response normalization provide distinct models.",
+      "caveat": "Not a universal law for every neural or sensory system.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "ScduwntrMzc",
@@ -1238,7 +1318,12 @@
     "channel": "zedstatistics",
     "duration": "28:24",
     "position": 102,
-    "annotation": null
+    "annotation": {
+      "topic": "Likelihood and sufficiency",
+      "explanation": "Likelihood holds data fixed and varies model parameters; logarithms simplify products into sums. A sufficient statistic retains all parameter-relevant information under a specified model.",
+      "caveat": "Sufficiency is model-dependent; maximum likelihood need not be well identified or unbiased.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "ipb2MhSRGdw",
@@ -1246,7 +1331,12 @@
     "channel": "Derek Kane",
     "duration": "1:04:53",
     "position": 103,
-    "annotation": null
+    "annotation": {
+      "topic": "Regularized regression",
+      "explanation": "Ridge penalizes squared coefficients; LASSO penalizes absolute coefficients; elastic net combines both. These trade training fit for stability and possibly sparse predictions.",
+      "caveat": "Feature scaling, collinearity and leakage affect selection; coefficients are not causal.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Y66Y6ksLP6Y",
@@ -1254,7 +1344,12 @@
     "channel": "Zach Star",
     "duration": "14:45",
     "position": 104,
-    "annotation": null
+    "annotation": {
+      "topic": "Hyperbolic functions",
+      "explanation": "Sinh and cosh arise from exponentials and parameterize the unit hyperbola. They appear in catenaries and solutions of differential equations, and relate to circular trigonometry via imaginary arguments.",
+      "caveat": "Ideal catenaries require a particular load distribution; not every curved cable obeys them.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "lveOu7jLNh0",
@@ -1262,7 +1357,12 @@
     "channel": "42K",
     "duration": "45:53",
     "position": 105,
-    "annotation": null
+    "annotation": {
+      "topic": "Lagrangian coherent structures",
+      "explanation": "Finite-time Lyapunov exponents quantify separation of nearby trajectories across a fixed interval. Ridges can guide investigation of transport organizers in time-dependent flows.",
+      "caveat": "FTLE ridges alone need not be material barriers; duration, direction and resolution matter.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "GaXfqoLR_yI",
@@ -1270,7 +1370,12 @@
     "channel": "55K",
     "duration": "27:58",
     "position": 106,
-    "annotation": null
+    "annotation": {
+      "topic": "Sparse regression",
+      "explanation": "LASSO imposes an L1 penalty to select a subset of predictors while fitting observations. A compact predictive model can make competing relationships more legible.",
+      "caveat": "Correlated variables can substitute for one another; statistical sparsity is not mechanistic sparsity.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "_f8zeEI0oys",
@@ -1278,7 +1383,12 @@
     "channel": "Physics Explained",
     "duration": "40:06",
     "position": 107,
-    "annotation": null
+    "annotation": {
+      "topic": "Quantum tunneling",
+      "explanation": "A wavefunction penetrates classically forbidden regions and may transmit through finite barriers. Width, barrier height and particle mass strongly affect transmission probability.",
+      "caveat": "Tunneling does not violate conservation of energy; environmental coupling can change rates.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "j5soqexrwqY",

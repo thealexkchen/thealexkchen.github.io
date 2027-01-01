@@ -590,7 +590,12 @@
     "channel": "Yuri Deigin",
     "duration": "34:24",
     "position": 46,
-    "annotation": null
+    "annotation": {
+      "topic": "Partial cellular reprogramming",
+      "explanation": "Partial reprogramming aims to change age-associated cell states without fully erasing differentiated identity. Distinguish transient molecular remodeling from sustained restoration of function.",
+      "caveat": "Biomarker shifts and animal outcomes do not prove safe human rejuvenation; cell identity and tumor risk matter.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "1Y74pN7rWbg",
@@ -598,7 +603,12 @@
     "channel": "Modern Healthspan",
     "duration": "7:34",
     "position": 47,
-    "annotation": null
+    "annotation": {
+      "topic": "Long-term partial reprogramming",
+      "explanation": "Long-term studies ask whether repeated or sustained partial reprogramming alters age-associated traits and whether improvements endure after inducing factors are withdrawn. Functional outcomes and identity preservation should be tracked separately.",
+      "caveat": "Review video is secondary; examine animal models, intervention schedules, survival and controls.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "JV1bVT9IdhQ",
@@ -606,7 +616,12 @@
     "channel": "Columbia BME",
     "duration": "1:02:11",
     "position": 48,
-    "annotation": null
+    "annotation": {
+      "topic": "Cellular aging and mechanobiology",
+      "explanation": "The Columbia seminar abstract describes studying aging through cellular biophysical properties, heterogeneity and emergent patterns of single-cell motility. These measurements link molecular states to behavior and distinguish average changes from shifts among cellular subpopulations.",
+      "caveat": "Morphology and motility are candidate biomarkers, not proof of age reversal.",
+      "basis": "Official Columbia BME seminar description checked (https://intranet.sps.columbia.edu/events/bme-seminar-jude-phillip-phd-johns-hopkins-university); recording not reviewed."
+    }
   },
   {
     "id": "yWx77ARQ9lo",
@@ -614,7 +629,12 @@
     "channel": "Modern Healthspan",
     "duration": "13:41",
     "position": 49,
-    "annotation": null
+    "annotation": {
+      "topic": "Interpreting supplement trials",
+      "explanation": "A six-month NMN/resveratrol trial warrants scrutiny of randomized allocation, baseline balance, attrition and between-group effects. Changes in NAD-related measures or biomarkers do not equal reversal of aging.",
+      "caveat": "Title alone does not identify trial or results; no treatment or dosing conclusions.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "sSalzECNfuA",
@@ -622,7 +642,12 @@
     "channel": "The Irish Longitudinal Study on Ageing - TILDA",
     "duration": "1:01:12",
     "position": 50,
-    "annotation": null
+    "annotation": {
+      "topic": "Comparative methylation clocks",
+      "explanation": "Conserved methylation sites can support comparisons of age trajectories across mammalian species. These designs distinguish lifespan-associated patterns from within-species age changes.",
+      "caveat": "Species and tissue calibration matters; a predictive clock does not necessarily quantify causal damage.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "9w_IULVdu4Y",
@@ -630,7 +655,12 @@
     "channel": "ARDD",
     "duration": "16:55",
     "position": 51,
-    "annotation": null
+    "annotation": {
+      "topic": "Hormesis and cellular stress",
+      "explanation": "Rattan's ARDD speaker bio identifies mild stress responses and aging of human cells as research interests. Hormesis considers nonmonotonic responses where limited stress may recruit protective and repair pathways while greater stresses cause damage.",
+      "caveat": "Speaker background is verified; specific talk conclusions are not. Responses depend on stressor, dose, tissue and timing.",
+      "basis": "ARDD 2021 speaker biography checked (https://agingpharma.org/speakers2021); recording not reviewed."
+    }
   },
   {
     "id": "1UuxYYYjoFg",
@@ -638,7 +668,12 @@
     "channel": "American Aging Association",
     "duration": "19:22",
     "position": 52,
-    "annotation": null
+    "annotation": {
+      "topic": "Comparative bioenergetics",
+      "explanation": "Comparative aging studies examine respiratory capacity, substrate use, coupling and mitochondrial stress across species. These measurements can illuminate how distinct organisms maintain function over time.",
+      "caveat": "Metabolic rate alone does not determine lifespan; account for phylogeny, tissue and assay conditions.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "dVnH7wKV3G4",
@@ -646,7 +681,12 @@
     "channel": "ARDD",
     "duration": "21:38",
     "position": 53,
-    "annotation": null
+    "annotation": {
+      "topic": "Extracellular matrix and aging",
+      "explanation": "Ewald's research area includes extracellular matrix and tissue maintenance across aging pathways. Expression, turnover, architecture and mechanical properties of matrix are separable measurements.",
+      "caveat": "Specific talk findings cannot be inferred; animal outcomes need separate human validation.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "49A0CUY-If8",
@@ -654,7 +694,12 @@
     "channel": "ARDD",
     "duration": "23:22",
     "position": 54,
-    "annotation": null
+    "annotation": {
+      "topic": "Somatic mutations and aging",
+      "explanation": "Vijg's research investigates genome instability and somatic mutations accumulating with age. Mutation burden and clonality are distinct from transient DNA lesions and epigenetic drift.",
+      "caveat": "Speaker title does not establish the specific results; mutations may be causes or consequences.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "qyJpXw6PK3I",
@@ -662,7 +707,12 @@
     "channel": "HALO Institute",
     "duration": "3:35:51",
     "position": 55,
-    "annotation": null
+    "annotation": {
+      "topic": "Geroscience symposium",
+      "explanation": "The October 2021 public meeting program includes independent presentations addressing biological aging. Identify each speaker's model, intervention and endpoint rather than treating the meeting as one cohesive experimental result.",
+      "caveat": "Exact boundaries of the recording's part 1 and speaker-level results were not established.",
+      "basis": "Official UW program checked (https://halo.dlmp.uw.edu/wp-content/uploads/2021/08/UW_Nathan_Shock_Center_Geroscience_Symposium.pdf); recording not reviewed."
+    }
   },
   {
     "id": "rQmqVVmMB3k",
@@ -670,7 +720,12 @@
     "channel": "Joseph Everett - WIL",
     "duration": "28:21",
     "position": 56,
-    "annotation": null
+    "annotation": {
+      "topic": "Food safety and exposure claims",
+      "explanation": "The title makes a strong toxicity claim about an ingredient without naming it. Evaluation requires distinguishing hazard from exposure, evaluating relevant doses, and accounting for confounding in observational nutrition studies.",
+      "caveat": "Ingredient and evidence are not established by the title; no dietary advice follows.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "T1ACcAwn18Q",
@@ -678,7 +733,12 @@
     "channel": "Peter Attia MD",
     "duration": "16:38",
     "position": 57,
-    "annotation": null
+    "annotation": {
+      "topic": "NAD metabolism and evidence",
+      "explanation": "NAD participates in cellular redox chemistry and is a substrate for enzymes including sirtuins and PARPs. Precursors may affect NAD pools, but biochemical change need not improve functional aging outcomes.",
+      "caveat": "Human clinical outcomes, tissue exposure and long-term safety require controlled trials.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "_EgfN8b1PhA",
@@ -686,7 +746,12 @@
     "channel": "NUS Medicine",
     "duration": "1:07:30",
     "position": 58,
-    "annotation": null
+    "annotation": {
+      "topic": "C. elegans aging models",
+      "explanation": "Worms enable relatively rapid lifespan studies and genetic manipulations, helping identify conserved nutrient sensing and cellular stress pathways. Distinguish longevity from preservation of functional traits.",
+      "caveat": "Worm lifespan changes cannot quantitatively predict human healthspan; developmental and laboratory conditions matter.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "tHO8BlVN8rw",
@@ -694,7 +759,12 @@
     "channel": "NUS Medicine",
     "duration": "1:03:23",
     "position": 59,
-    "annotation": null
+    "annotation": {
+      "topic": "Epigenetic clock decomposition",
+      "explanation": "Methylation clocks predict age-related quantities based on CpGs. Decomposition can distinguish biological patterns, technical variation, blood-cell composition and features associated with different prediction targets.",
+      "caveat": "Prediction is distinct from mechanism; clock reversal alone does not establish restored function.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "_Rg7WlJlxUE",
@@ -702,7 +772,12 @@
     "channel": "American Aging Association",
     "duration": "45:52",
     "position": 60,
-    "annotation": null
+    "annotation": {
+      "topic": "Mitochondrial oxidative stress",
+      "explanation": "Electron transport can generate reactive oxygen species, whose effects depend on antioxidant defenses and repair. Oxidative signaling can be adaptive while excessive damage may impair function.",
+      "caveat": "Avoid treating all ROS as harmful or assuming antioxidant treatment is beneficial; tissue and context matter.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Dgj8JHOO4Uc",

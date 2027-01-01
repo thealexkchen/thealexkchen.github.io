@@ -525,7 +525,12 @@
     "channel": "TheThielFellowship",
     "duration": "7:31",
     "position": 41,
-    "annotation": null
+    "annotation": {
+      "topic": "Alternative educational pathways",
+      "explanation": "The introductory episode concerns the early Thiel Fellowship's alternative route for young entrepreneurs. It raises the distinction between credentialing and learning through open-ended practical experimentation.",
+      "caveat": "Selected promotional stories cannot estimate comparative career outcomes.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "fv5wSqOh4kw",
@@ -533,7 +538,12 @@
     "channel": "Adam Safron",
     "duration": "7:50",
     "position": 42,
-    "annotation": null
+    "annotation": {
+      "topic": "Belief modulation",
+      "explanation": "REBUS proposes altered weighting of high-level beliefs under psychedelic states; the title compares possible variants of belief modulation. Key questions are precision weighting, context, priors and persistence beyond acute effects.",
+      "caveat": "These hypotheses are not established mechanisms, clinical guidance or proof of safety.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "d8nzFqoEOvE",
@@ -541,7 +551,12 @@
     "channel": "SingularityNET",
     "duration": "35:52",
     "position": 43,
-    "annotation": null
+    "annotation": {
+      "topic": "General intelligence and patternism",
+      "explanation": "A patternist theory treats intelligence as discovery, transformation and reuse of structured patterns. Generalization depends on selecting useful representations in unfamiliar environments.",
+      "caveat": "Conceptual framework needs measurable predictions against competing theories.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "OrrkuUlFfOQ",
@@ -549,7 +564,12 @@
     "channel": "ETHGlobal",
     "duration": "59:28",
     "position": 44,
-    "annotation": null
+    "annotation": {
+      "topic": "Retroactive public goods funding",
+      "explanation": "Retroactive funding rewards contributions after observable outcomes rather than only predicting future promise. This targets social benefits that contributors cannot necessarily capture privately.",
+      "caveat": "Attribution, visibility and strategically optimized metrics confound impact.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "_6A-Rg6TRgs",
@@ -557,7 +577,12 @@
     "channel": "The Sound Library",
     "duration": "1:00:01",
     "position": 45,
-    "annotation": null
+    "annotation": {
+      "topic": "Sensory entrainment claims",
+      "explanation": "40 Hz auditory stimuli are motivated by gamma-band entrainment research and neurodegeneration models. A nominal auditory stimulation frequency is distinct from demonstrated neural entrainment.",
+      "caveat": "A recording or stimulus frequency is not proof of Alzheimer's treatment efficacy; controlled clinical evidence is required.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "6WBdUU_WnBo",
@@ -565,7 +590,12 @@
     "channel": "Oxford Society of Ageing and Longevity",
     "duration": "1:47:59",
     "position": 46,
-    "annotation": null
+    "annotation": {
+      "topic": "Geroscience investment",
+      "explanation": "Biotech investors assess whether biological mechanisms can become reproducible interventions with tractable development and manufacturing. Geroscience adds uncertainties about long-term functional endpoints.",
+      "caveat": "Investor thesis and early platform claims are not evidence of clinical benefit.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "lKIjXJZASCg",
@@ -573,7 +603,12 @@
     "channel": "FQxI",
     "duration": "10:43",
     "position": 47,
-    "annotation": null
+    "annotation": {
+      "topic": "The nature of time",
+      "explanation": "Barbour and Maudlin's debate presents alternative views of time's role in physical theory, including relational configuration descriptions versus fundamental temporal structure. The question is how models imply observations.",
+      "caveat": "A mock debate does not empirically settle the ontology of time.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Xno587Yma0k",
@@ -581,7 +616,12 @@
     "channel": "Anton Petrov",
     "duration": "13:58",
     "position": 48,
-    "annotation": null
+    "annotation": {
+      "topic": "Planetary architecture",
+      "explanation": "Planetary systems reflect disk formation, accretion, orbital migration, scattering and resonance. Multiple formation histories may lead to similar final configurations.",
+      "caveat": "The title does not identify the specific paper; no particular finding is attributed.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "KkR24ieh5Ow",
@@ -589,7 +629,12 @@
     "channel": "Machine Learning Street Talk",
     "duration": "1:51:25",
     "position": 49,
-    "annotation": null
+    "annotation": {
+      "topic": "Free energy principle",
+      "explanation": "Friston links variational inference to models of self-organizing systems; active inference includes actions that influence observations and expected states. The framework needs a specified generative model.",
+      "caveat": "A variational identity alone does not validate a neural mechanism; compare falsifiable alternatives.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "5Qu6vBebwwg",
@@ -597,7 +642,12 @@
     "channel": "Johnathan Bi",
     "duration": "1:43:06",
     "position": 50,
-    "annotation": null
+    "annotation": {
+      "topic": "Mimetic theory",
+      "explanation": "Girard considers how observing other people's desires can shape an individual's valuation and produce rivalry or exclusion. Distinguish socially learned desire from coincident independent preferences.",
+      "caveat": "Imitation is not the sole cause of disagreement or social conflict.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "lX5eCfRSCKY",
@@ -605,7 +655,12 @@
     "channel": "Center of Math",
     "duration": "20:10",
     "position": 51,
-    "annotation": null
+    "annotation": {
+      "topic": "Hyperbolic game geometry",
+      "explanation": "HyperRogue illustrates negative curvature through geodesic divergence and rapid growth of available area with radius. Different neighborhood and navigation structures generate unusual strategies.",
+      "caveat": "Projection distorts measurements depending on the model.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "lFEIUcXCEvI",
@@ -613,7 +668,12 @@
     "channel": "DigiDigger",
     "duration": "14:19",
     "position": 52,
-    "annotation": null
+    "annotation": {
+      "topic": "Non-Euclidean game spaces",
+      "explanation": "Game worlds can employ curved metrics, topology, portal identifications or intentionally inconsistent global layouts. Local navigation may remain predictable even when global reachability departs from Euclidean intuition.",
+      "caveat": "Visually impossible scenes do not necessarily implement intrinsic non-Euclidean curvature.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "Y66Y6ksLP6Y",
@@ -621,7 +681,12 @@
     "channel": "Zach Star",
     "duration": "14:45",
     "position": 53,
-    "annotation": null
+    "annotation": {
+      "topic": "Hyperbolic functions",
+      "explanation": "Sinh and cosh arise from exponentials and parameterize the unit hyperbola. They appear in catenaries and differential equations, and relate to circular trigonometry via imaginary arguments.",
+      "caveat": "Ideal catenaries require a particular load distribution.",
+      "basis": "Title-based conceptual study note; recording/transcript not reviewed."
+    }
   },
   {
     "id": "gwOrbr8KWDs",
