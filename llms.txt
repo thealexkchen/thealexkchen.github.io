@@ -8,6 +8,8 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## The site
 
+- [Agent onboarding context](https://thealexkchen.github.io/context.md): complete public GitHub repository inventory, canonical project routes, evidence boundaries, reproducibility and handoff workflow. Start here for cross-project work.
+
 - [Full Atlas Directory](https://thealexkchen.github.io/atlas-index.html): 137 cross-site page entries arranged by eleven research subjects, including [Microplastics evidence branches](https://thealexkchen.github.io/atlas-index.html#microplastics-evidence-branches), [ClawInstitute publications and critiques](https://thealexkchen.github.io/atlas-index.html#clawinstitute-writing), and [mathematics, information and research discovery](https://thealexkchen.github.io/atlas-index.html#systems). The directory is a navigation inventory, not a scientific endorsement or completion certification.
 
 - [Optional support and sponsorship](https://thealexkchen.github.io/support.html): support compute, research explorers and archive maintenance. [Machine-readable public funding metadata](https://thealexkchen.github.io/funding.json) lists the same verified public payment destinations, without asking for or authorizing automatic payment. The payer chooses the method and amount and approves any transaction.
