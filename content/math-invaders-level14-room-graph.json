@@ -1,0 +1,2246 @@
+{
+  "schema": 1,
+  "description": "Derived Level 14 room centers, portal adjacency and Normal-difficulty encounter dependency metadata from original local game. No raw game terrain, sprites, audio or executable.",
+  "source": {
+    "level_pak_sha256": "f5a03416c8d68c985d6cdf6a8633b24362b14ccef6df6aa7ef36da47d2ab5f9b",
+    "checker_sha256": "4d2fb2be4a7db3057845d8207186cce5cc3722acddaed1cb640f26d7d6d27aa",
+    "rechecked": "2027-01-01",
+    "method": "Room face coordinate set matching; distance assumes doors other than Never_Open are traversable. Room bounding-box centers are display markers; no 3D surface collision proof."
+  },
+  "nodes": [
+    {
+      "n": "ROOM001",
+      "d": 3,
+      "c": [
+        2,
+        2,
+        4
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM002",
+      "d": 4,
+      "c": [
+        6,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM003",
+      "d": 4,
+      "c": [
+        -2,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM004",
+      "d": 2,
+      "c": [
+        2,
+        2,
+        8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM005",
+      "d": 4,
+      "c": [
+        2,
+        2,
+        0
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM006",
+      "d": null,
+      "c": [
+        2,
+        6,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM007",
+      "d": null,
+      "c": [
+        14,
+        6,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM008",
+      "d": 4,
+      "c": [
+        14,
+        2,
+        0
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM009",
+      "d": 2,
+      "c": [
+        14,
+        2,
+        8
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM010",
+      "d": 4,
+      "c": [
+        18,
+        2,
+        4
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM011",
+      "d": 4,
+      "c": [
+        10,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM012",
+      "d": 3,
+      "c": [
+        14,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM013",
+      "d": null,
+      "c": [
+        -10,
+        6,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM014",
+      "d": 4,
+      "c": [
+        -10,
+        2,
+        0
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM015",
+      "d": 2,
+      "c": [
+        -10,
+        2,
+        8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM016",
+      "d": 4,
+      "c": [
+        -6,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM017",
+      "d": 4,
+      "c": [
+        -14,
+        2,
+        4
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM018",
+      "d": 3,
+      "c": [
+        -10,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM019",
+      "d": null,
+      "c": [
+        -10,
+        2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM020",
+      "d": 5,
+      "c": [
+        -10,
+        0,
+        -7
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM021",
+      "d": 7,
+      "c": [
+        -10,
+        -2,
+        -18
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM022",
+      "d": 7,
+      "c": [
+        -6,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM023",
+      "d": 7,
+      "c": [
+        -14,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM024",
+      "d": 6,
+      "c": [
+        -10,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM025",
+      "d": null,
+      "c": [
+        14,
+        2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM026",
+      "d": 5,
+      "c": [
+        14,
+        0,
+        -7
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM027",
+      "d": 7,
+      "c": [
+        14,
+        -2,
+        -18
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM028",
+      "d": 7,
+      "c": [
+        20,
+        -2.5,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM029",
+      "d": 7,
+      "c": [
+        10,
+        -2,
+        -14
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM030",
+      "d": 6,
+      "c": [
+        14,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM031",
+      "d": null,
+      "c": [
+        2,
+        2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM032",
+      "d": 5,
+      "c": [
+        2,
+        0,
+        -7
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM033",
+      "d": 7,
+      "c": [
+        2,
+        -2,
+        -18
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM034",
+      "d": 7,
+      "c": [
+        -2,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM035",
+      "d": 7,
+      "c": [
+        6,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM036",
+      "d": 6,
+      "c": [
+        2,
+        -2,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM037",
+      "d": 0,
+      "c": [
+        2,
+        4,
+        15
+      ],
+      "enemy": 4
+    },
+    {
+      "n": "ROOM038",
+      "d": 10,
+      "c": [
+        2,
+        0,
+        -25.75
+      ],
+      "enemy": 4
+    },
+    {
+      "n": "ROOM039",
+      "d": 8,
+      "c": [
+        2,
+        -2,
+        -20.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM040",
+      "d": 15,
+      "c": [
+        4.5,
+        1,
+        -46.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM041",
+      "d": 8,
+      "c": [
+        14,
+        -2,
+        -20.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM042",
+      "d": 8,
+      "c": [
+        -10,
+        -2,
+        -20.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM043",
+      "d": 11,
+      "c": [
+        -61.9,
+        2,
+        -14.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM044",
+      "d": 1,
+      "c": [
+        -10,
+        2,
+        10.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM045",
+      "d": 1,
+      "c": [
+        14,
+        2,
+        10.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM046",
+      "d": 1,
+      "c": [
+        2,
+        2,
+        10.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM047",
+      "d": 11,
+      "c": [
+        -4,
+        2,
+        -31.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM048",
+      "d": 11,
+      "c": [
+        14,
+        2,
+        -31.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM049",
+      "d": 12,
+      "c": [
+        14,
+        2,
+        -37.5
+      ],
+      "enemy": 2
+    },
+    {
+      "n": "ROOM050",
+      "d": 12,
+      "c": [
+        -4,
+        2,
+        -35.5
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM051",
+      "d": 11,
+      "c": [
+        6,
+        2,
+        -31.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM052",
+      "d": 11,
+      "c": [
+        -14,
+        2,
+        -31.5
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM053",
+      "d": 13,
+      "c": [
+        6,
+        2,
+        -39.5
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM054",
+      "d": 13,
+      "c": [
+        2,
+        2,
+        -39.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM055",
+      "d": 11,
+      "c": [
+        7,
+        -3,
+        -34.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM056",
+      "d": 12,
+      "c": [
+        7,
+        -1,
+        -42.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM057",
+      "d": 13,
+      "c": [
+        7,
+        1,
+        -46.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM058",
+      "d": 14,
+      "c": [
+        10,
+        1,
+        -46.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM059",
+      "d": 14,
+      "c": [
+        13,
+        1,
+        -46.5
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM060",
+      "d": 13,
+      "c": [
+        13,
+        1,
+        -43.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM061",
+      "d": 9,
+      "c": [
+        -10,
+        -2,
+        -21.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM062",
+      "d": 12,
+      "c": [
+        -61.9,
+        2,
+        -15.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM063",
+      "d": 9,
+      "c": [
+        14,
+        -2,
+        -21.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM064",
+      "d": 9,
+      "c": [
+        2,
+        -2,
+        -21.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM065",
+      "d": 14,
+      "c": [
+        5.5,
+        1,
+        -46.5
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM066",
+      "d": 10,
+      "c": [
+        -50.3,
+        2.55,
+        11.25
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM067",
+      "d": 12,
+      "c": [
+        -57.7,
+        2.55,
+        11.25
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM068",
+      "d": 12,
+      "c": [
+        -58.75,
+        3.05,
+        15.2
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM069",
+      "d": 11,
+      "c": [
+        -54,
+        3.05,
+        9.95
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM070",
+      "d": 9,
+      "c": [
+        -49.6,
+        2.55,
+        10.6
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM071",
+      "d": 11,
+      "c": [
+        -49.25,
+        3.05,
+        15.2
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM072",
+      "d": 12,
+      "c": [
+        -57.7,
+        2.55,
+        19.15
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM073",
+      "d": 12,
+      "c": [
+        -54,
+        3.05,
+        20.45
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM074",
+      "d": 12,
+      "c": [
+        -50.3,
+        2.55,
+        19.15
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM075",
+      "d": 11,
+      "c": [
+        -54,
+        2.55,
+        15.2
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM076",
+      "d": 8,
+      "c": [
+        -47.4,
+        2,
+        9
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM077",
+      "d": 8,
+      "c": [
+        -39.8,
+        2,
+        9.8
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM078",
+      "d": null,
+      "c": [
+        -37,
+        2.5,
+        14.6
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM079",
+      "d": 8,
+      "c": [
+        -43.5,
+        2,
+        -3.8
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM080",
+      "d": 6,
+      "c": [
+        -35.45,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM081",
+      "d": 8,
+      "c": [
+        -49.5,
+        2,
+        3.2
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM082",
+      "d": 7,
+      "c": [
+        -43.2,
+        2,
+        3.8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM083",
+      "d": 5,
+      "c": [
+        -24,
+        2,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM084",
+      "d": 11,
+      "c": [
+        -29.8,
+        0.75,
+        -0.75
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM085",
+      "d": 13,
+      "c": [
+        -22,
+        0.75,
+        -0.75
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM086",
+      "d": 15,
+      "c": [
+        -22.2,
+        0.75,
+        8.65
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM087",
+      "d": 13,
+      "c": [
+        -30,
+        0.75,
+        8.65
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM088",
+      "d": 12,
+      "c": [
+        -25.8,
+        -1.5,
+        -0.8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM089",
+      "d": 14,
+      "c": [
+        -26.2,
+        -1.5,
+        8.7
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM090",
+      "d": 14,
+      "c": [
+        -22,
+        -1.5,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM091",
+      "d": 12,
+      "c": [
+        -30,
+        -1.5,
+        4
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM092",
+      "d": 9,
+      "c": [
+        -43.5,
+        2,
+        -6.8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM093",
+      "d": 10,
+      "c": [
+        -36.75,
+        -0.25,
+        -5.05
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM094",
+      "d": 8,
+      "c": [
+        -23,
+        -2,
+        -14
+      ],
+      "enemy": 2
+    },
+    {
+      "n": "ROOM095",
+      "d": 9,
+      "c": [
+        -30.85,
+        -2,
+        -20
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM096",
+      "d": 9,
+      "c": [
+        -58.5,
+        2,
+        3.2
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM097",
+      "d": 11,
+      "c": [
+        -44.5,
+        2,
+        -9.3
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM098",
+      "d": 10,
+      "c": [
+        -44.5,
+        2,
+        -8.3
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM099",
+      "d": 14,
+      "c": [
+        -44.4,
+        2,
+        -16.8
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM100",
+      "d": 12,
+      "c": [
+        -44.5,
+        2,
+        -10.3
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM101",
+      "d": 13,
+      "c": [
+        -44.5,
+        2,
+        -11.3
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM102",
+      "d": 10,
+      "c": [
+        -66.2,
+        2,
+        -5.4
+      ],
+      "enemy": 2
+    },
+    {
+      "n": "ROOM103",
+      "d": 14,
+      "c": [
+        -36,
+        -2,
+        -28
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM104",
+      "d": 13,
+      "c": [
+        -55.95,
+        0,
+        -23
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM105",
+      "d": 17,
+      "c": [
+        -26,
+        -2,
+        -41
+      ],
+      "enemy": 4
+    },
+    {
+      "n": "ROOM106",
+      "d": 16,
+      "c": [
+        -8,
+        0,
+        -46.25
+      ],
+      "enemy": 1
+    },
+    {
+      "n": "ROOM107",
+      "d": 8,
+      "c": [
+        38,
+        -1,
+        -14
+      ],
+      "enemy": 2
+    },
+    {
+      "n": "ROOM108",
+      "d": 9,
+      "c": [
+        53,
+        -2.5,
+        -14
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM109",
+      "d": 9,
+      "c": [
+        38,
+        -2.5,
+        -3
+      ],
+      "enemy": 0
+    },
+    {
+      "n": "ROOM110",
+      "d": 9,
+      "c": [
+        38,
+        -2.5,
+        -25
+      ],
+      "enemy": 0
+    }
+  ],
+  "edges": [
+    {
+      "a": "ROOM001",
+      "b": "ROOM003",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM001",
+      "b": "ROOM005",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM001",
+      "b": "ROOM004",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM001",
+      "b": "ROOM006",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM001",
+      "b": "ROOM002",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM002",
+      "b": "ROOM011",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM003",
+      "b": "ROOM016",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM004",
+      "b": "ROOM046",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM005",
+      "b": "ROOM032",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM007",
+      "b": "ROOM012",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM008",
+      "b": "ROOM012",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM008",
+      "b": "ROOM026",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM009",
+      "b": "ROOM045",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM009",
+      "b": "ROOM012",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM010",
+      "b": "ROOM012",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM011",
+      "b": "ROOM012",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM013",
+      "b": "ROOM018",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM014",
+      "b": "ROOM018",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM014",
+      "b": "ROOM020",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM015",
+      "b": "ROOM044",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM015",
+      "b": "ROOM018",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM016",
+      "b": "ROOM018",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM017",
+      "b": "ROOM083",
+      "g": "door_05",
+      "closed": false
+    },
+    {
+      "a": "ROOM017",
+      "b": "ROOM018",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM019",
+      "b": "ROOM024",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM020",
+      "b": "ROOM024",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM021",
+      "b": "ROOM024",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM021",
+      "b": "ROOM042",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM022",
+      "b": "ROOM024",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM022",
+      "b": "ROOM034",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM023",
+      "b": "ROOM094",
+      "g": "door_06",
+      "closed": false
+    },
+    {
+      "a": "ROOM023",
+      "b": "ROOM024",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM025",
+      "b": "ROOM030",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM026",
+      "b": "ROOM030",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM027",
+      "b": "ROOM030",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM027",
+      "b": "ROOM041",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM028",
+      "b": "ROOM030",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM028",
+      "b": "ROOM107",
+      "g": "door-yellow-key",
+      "closed": false
+    },
+    {
+      "a": "ROOM029",
+      "b": "ROOM035",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM029",
+      "b": "ROOM030",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM031",
+      "b": "ROOM036",
+      "g": "door_01_setka",
+      "closed": true
+    },
+    {
+      "a": "ROOM032",
+      "b": "ROOM036",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM033",
+      "b": "ROOM039",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM033",
+      "b": "ROOM036",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM034",
+      "b": "ROOM036",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM035",
+      "b": "ROOM036",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM037",
+      "b": "ROOM044",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM037",
+      "b": "ROOM045",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM037",
+      "b": "ROOM046",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM063",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM064",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM061",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM048",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM051",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM052",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM047",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM038",
+      "b": "ROOM055",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM039",
+      "b": "ROOM064",
+      "g": "door_03",
+      "closed": false
+    },
+    {
+      "a": "ROOM040",
+      "b": "ROOM065",
+      "g": "door-small",
+      "closed": false
+    },
+    {
+      "a": "ROOM040",
+      "b": "ROOM106",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM041",
+      "b": "ROOM063",
+      "g": "door_04",
+      "closed": false
+    },
+    {
+      "a": "ROOM042",
+      "b": "ROOM061",
+      "g": "door_02",
+      "closed": false
+    },
+    {
+      "a": "ROOM043",
+      "b": "ROOM102",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM043",
+      "b": "ROOM062",
+      "g": "door_10",
+      "closed": false
+    },
+    {
+      "a": "ROOM047",
+      "b": "ROOM052",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM047",
+      "b": "ROOM050",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM047",
+      "b": "ROOM051",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM048",
+      "b": "ROOM049",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM048",
+      "b": "ROOM051",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM049",
+      "b": "ROOM053",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM049",
+      "b": "ROOM060",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM050",
+      "b": "ROOM054",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM053",
+      "b": "ROOM054",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM055",
+      "b": "ROOM056",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM056",
+      "b": "ROOM057",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM057",
+      "b": "ROOM065",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM057",
+      "b": "ROOM058",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM058",
+      "b": "ROOM059",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM059",
+      "b": "ROOM060",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM062",
+      "b": "ROOM104",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM066",
+      "b": "ROOM069",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM066",
+      "b": "ROOM071",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM066",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM066",
+      "b": "ROOM070",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM067",
+      "b": "ROOM069",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM067",
+      "b": "ROOM068",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM067",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM068",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM068",
+      "b": "ROOM072",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM069",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM070",
+      "b": "ROOM076",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM071",
+      "b": "ROOM074",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM071",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM072",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM072",
+      "b": "ROOM073",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM073",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM073",
+      "b": "ROOM074",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM074",
+      "b": "ROOM075",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM076",
+      "b": "ROOM082",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM077",
+      "b": "ROOM082",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM077",
+      "b": "ROOM078",
+      "g": "door_09_black",
+      "closed": true
+    },
+    {
+      "a": "ROOM079",
+      "b": "ROOM092",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM079",
+      "b": "ROOM082",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM080",
+      "b": "ROOM082",
+      "g": "door_01",
+      "closed": false
+    },
+    {
+      "a": "ROOM080",
+      "b": "ROOM083",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM081",
+      "b": "ROOM082",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM081",
+      "b": "ROOM096",
+      "g": "door_07",
+      "closed": false
+    },
+    {
+      "a": "ROOM083",
+      "b": "ROOM085",
+      "g": "door_window",
+      "closed": true
+    },
+    {
+      "a": "ROOM083",
+      "b": "ROOM084",
+      "g": "door_window",
+      "closed": true
+    },
+    {
+      "a": "ROOM083",
+      "b": "ROOM086",
+      "g": "door_window",
+      "closed": true
+    },
+    {
+      "a": "ROOM083",
+      "b": "ROOM087",
+      "g": "door_window",
+      "closed": true
+    },
+    {
+      "a": "ROOM084",
+      "b": "ROOM093",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM084",
+      "b": "ROOM088",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM084",
+      "b": "ROOM091",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM085",
+      "b": "ROOM088",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM085",
+      "b": "ROOM090",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM086",
+      "b": "ROOM089",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM086",
+      "b": "ROOM090",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM087",
+      "b": "ROOM089",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM087",
+      "b": "ROOM091",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM092",
+      "b": "ROOM098",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM092",
+      "b": "ROOM093",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM094",
+      "b": "ROOM095",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM095",
+      "b": "ROOM103",
+      "g": "door-never",
+      "closed": true
+    },
+    {
+      "a": "ROOM096",
+      "b": "ROOM102",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM097",
+      "b": "ROOM098",
+      "g": "door_08_lazer",
+      "closed": false
+    },
+    {
+      "a": "ROOM097",
+      "b": "ROOM100",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM099",
+      "b": "ROOM101",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM100",
+      "b": "ROOM101",
+      "g": "door_10_lazer",
+      "closed": false
+    },
+    {
+      "a": "ROOM103",
+      "b": "ROOM105",
+      "g": "door-never",
+      "closed": true
+    },
+    {
+      "a": "ROOM103",
+      "b": "ROOM104",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM105",
+      "b": "ROOM106",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM107",
+      "b": "ROOM110",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM107",
+      "b": "ROOM109",
+      "g": "passage",
+      "closed": false
+    },
+    {
+      "a": "ROOM107",
+      "b": "ROOM108",
+      "g": "passage",
+      "closed": false
+    }
+  ],
+  "enemies": [
+    {
+      "n": "aw01-weap",
+      "t": "Agwo",
+      "r": "ROOM095",
+      "d": 9,
+      "dep": [
+        "weapon05"
+      ]
+    },
+    {
+      "n": "aw02-drainer",
+      "t": "Agwo",
+      "r": "ROOM094",
+      "d": 10,
+      "dep": [
+        "Drainer-ultra"
+      ]
+    },
+    {
+      "n": "aw03-encashe",
+      "t": "Agwo",
+      "r": "ROOM094",
+      "d": 10,
+      "dep": [
+        "Emerg-cashe"
+      ]
+    },
+    {
+      "n": "aw01-green",
+      "t": "Agwo",
+      "r": "ROOM038",
+      "d": 12,
+      "dep": [
+        "KeyGreen"
+      ]
+    },
+    {
+      "n": "aw02-green",
+      "t": "Agwo",
+      "r": "ROOM038",
+      "d": 12,
+      "dep": [
+        "KeyGreen"
+      ]
+    },
+    {
+      "n": "aw03-green",
+      "t": "Agwo",
+      "r": "ROOM050",
+      "d": 12,
+      "dep": [
+        "KeyGreen"
+      ]
+    },
+    {
+      "n": "aw06",
+      "t": "Agwo",
+      "r": "ROOM049",
+      "d": 12,
+      "dep": []
+    },
+    {
+      "n": "aw07",
+      "t": "Agwo",
+      "r": "ROOM053",
+      "d": 13,
+      "dep": []
+    },
+    {
+      "n": "aw10",
+      "t": "Agwo",
+      "r": "ROOM105",
+      "d": 17,
+      "dep": [
+        "weapon04"
+      ]
+    },
+    {
+      "n": "aw11",
+      "t": "Agwo",
+      "r": "ROOM105",
+      "d": 17,
+      "dep": [
+        "weapon04"
+      ]
+    },
+    {
+      "n": "ac01",
+      "t": "Acyb",
+      "r": "ROOM079",
+      "d": 8,
+      "dep": []
+    },
+    {
+      "n": "ac02",
+      "t": "Acyb",
+      "r": "ROOM077",
+      "d": 8,
+      "dep": []
+    },
+    {
+      "n": "ac03",
+      "t": "Acyb",
+      "r": "ROOM076",
+      "d": 8,
+      "dep": []
+    },
+    {
+      "n": "ac05",
+      "t": "Acyb",
+      "r": "ROOM102",
+      "d": 10,
+      "dep": []
+    },
+    {
+      "n": "ac06",
+      "t": "Acyb",
+      "r": "ROOM102",
+      "d": 10,
+      "dep": []
+    },
+    {
+      "n": "ac11",
+      "t": "Acyb",
+      "r": "ROOM103",
+      "d": 14,
+      "dep": []
+    },
+    {
+      "n": "ac09",
+      "t": "Acyb",
+      "r": "ROOM093",
+      "d": 10,
+      "dep": []
+    },
+    {
+      "n": "ac10",
+      "t": "Acyb",
+      "r": "ROOM084",
+      "d": 11,
+      "dep": []
+    },
+    {
+      "n": "ac13",
+      "t": "Acyb",
+      "r": "ROOM087",
+      "d": 13,
+      "dep": []
+    },
+    {
+      "n": "ac15",
+      "t": "Acyb",
+      "r": "ROOM085",
+      "d": 13,
+      "dep": []
+    },
+    {
+      "n": "ac18",
+      "t": "Acyb",
+      "r": "ROOM017",
+      "d": 4,
+      "dep": []
+    },
+    {
+      "n": "ac19",
+      "t": "Acyb",
+      "r": "ROOM001",
+      "d": 3,
+      "dep": []
+    },
+    {
+      "n": "aw13",
+      "t": "Agwo",
+      "r": "ROOM010",
+      "d": 4,
+      "dep": [
+        "KeyBlue"
+      ]
+    },
+    {
+      "n": "ac20",
+      "t": "Acyb",
+      "r": "ROOM009",
+      "d": 2,
+      "dep": []
+    },
+    {
+      "n": "ac22",
+      "t": "Acyb",
+      "r": "ROOM014",
+      "d": 4,
+      "dep": []
+    },
+    {
+      "n": "ac23",
+      "t": "Acyb",
+      "r": "ROOM037",
+      "d": 0,
+      "dep": []
+    },
+    {
+      "n": "ac25",
+      "t": "Acyb",
+      "r": "ROOM037",
+      "d": 0,
+      "dep": []
+    },
+    {
+      "n": "ac27",
+      "t": "Acyb",
+      "r": "ROOM037",
+      "d": 0,
+      "dep": []
+    },
+    {
+      "n": "Amine01",
+      "t": "Aggd",
+      "r": "ROOM037",
+      "d": 0,
+      "dep": []
+    },
+    {
+      "n": "ac28",
+      "t": "Acyb",
+      "r": "ROOM026",
+      "d": 5,
+      "dep": []
+    },
+    {
+      "n": "ac32",
+      "t": "Acyb",
+      "r": "ROOM029",
+      "d": 7,
+      "dep": []
+    },
+    {
+      "n": "ac34",
+      "t": "Acyb",
+      "r": "ROOM038",
+      "d": 10,
+      "dep": []
+    },
+    {
+      "n": "ac35",
+      "t": "Acyb",
+      "r": "ROOM038",
+      "d": 10,
+      "dep": []
+    },
+    {
+      "n": "ac38",
+      "t": "Acyb",
+      "r": "ROOM059",
+      "d": 14,
+      "dep": []
+    },
+    {
+      "n": "Amine03",
+      "t": "Aggd",
+      "r": "ROOM052",
+      "d": 12,
+      "dep": [
+        "KeyGreen"
+      ]
+    },
+    {
+      "n": "Amine05",
+      "t": "Aggd",
+      "r": "ROOM049",
+      "d": 12,
+      "dep": []
+    },
+    {
+      "n": "Amine06",
+      "t": "Aggd",
+      "r": "ROOM106",
+      "d": 16,
+      "dep": []
+    },
+    {
+      "n": "Amine08",
+      "t": "Aggd",
+      "r": "ROOM105",
+      "d": 17,
+      "dep": []
+    },
+    {
+      "n": "Ascientist",
+      "t": "Ascientist",
+      "r": "ROOM033",
+      "d": 7,
+      "dep": []
+    },
+    {
+      "n": "Amine10",
+      "t": "Aggd",
+      "r": "ROOM105",
+      "d": 17,
+      "dep": []
+    },
+    {
+      "n": "Adoctor",
+      "t": "Adoct",
+      "r": "ROOM107",
+      "d": 8,
+      "dep": []
+    },
+    {
+      "n": "ac41",
+      "t": "Acyb",
+      "r": "ROOM107",
+      "d": 8,
+      "dep": []
+    }
+  ],
+  "blocked": [
+    "door-never",
+    "door_01_setka",
+    "door_09_black",
+    "door_window"
+  ]
+}
