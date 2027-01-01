@@ -595,8 +595,25 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L6AMiPKIf7Gi22q4JiKzL7",
       "advertised": 1,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "_T-W0H8HpBU",
+          "title": "Using Tensor Decomposition to Analyse Human EEG | Zuzana Rošťáková",
+          "channel": "Epsilon Science",
+          "duration_seconds": 5053,
+          "position": 1,
+          "annotation": {
+            "topic": "Tensor decompositions for EEG",
+            "explanation": "Rather than collapse EEG into a matrix, organize channels, time, frequency and trials as separate modes. CP or Tucker-style factorization can separate recurring multichannel patterns and trial-specific weights, which is useful for exploring brain signals without flattening every axis.",
+            "caveat": "Components need not be uniquely identifiable or neural; compare with artifact channels, alternative ranks and held-out trials.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63LbY87-Ye1_jIxg5OcN_xoW",
@@ -711,8 +728,25 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KDB1hTcIAO-GTkZHTQE03x",
       "advertised": 1,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "MgQbPdiuUTw",
+          "title": "An Open Source Motorized XYZ Micro-Manipulator - Affordable sub µm Motion Control",
+          "channel": "Diffraction Limited",
+          "duration_seconds": 1529,
+          "position": 1,
+          "annotation": {
+            "topic": "Precision motion instrumentation",
+            "explanation": "The project couples three-axis mechanical motion with stepper drives, magnetic feedback and a G-code interface. The advertised 50-nm step size is an instructive distinction between command granularity and practically achievable positioning precision for microscopy.",
+            "caveat": "Measure backlash, hysteresis, thermal drift, cross-axis motion and repeatability against an independent reference; step size is not absolute accuracy.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63IFvCzoInZ4czZ3VODZ0EVh",
@@ -776,7 +810,155 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
       "advertised": 37,
       "state": "pending",
-      "rows": []
+      "rows": [
+        {
+          "id": "57y2U1u2vxU",
+          "title": "Rob Peach/Alexis Arnaudon: Learning the structure and investigating the geometry of complex networks",
+          "channel": "snac",
+          "duration_seconds": 3201,
+          "position": 1,
+          "annotation": {
+            "topic": "Comparative graph geometry",
+            "explanation": "Peach and Arnaudon use a large battery of graph features to characterize networks and examine geometry and dimensionality. Instead of picking one statistic, compare how spectral, combinatorial and metric properties discriminate between network families.",
+            "caveat": "Remove redundant features, use degree- and size-matched nulls, and prevent leakage between related graphs when assessing classification.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "IdJUORgOHIk",
+          "title": "Dallas Symposium 2017: 10 - Robert Hazen",
+          "channel": "bluecapproductions",
+          "duration_seconds": 2664,
+          "position": 2,
+          "annotation": {
+            "topic": "Mineral occurrence networks",
+            "explanation": "Hazen applies network analysis to mineral co-occurrence and collecting localities. Projection of locality–mineral relations into a network can reveal associations and communities that are hard to see in a conventional mineral list.",
+            "caveat": "Control for uneven sampling, locality size and shared geological context; co-occurrence does not prove direct mineral formation dependencies.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "w6Pw4MOzMuo",
+          "title": "ICLR 2021 Keynote - \"Geometric Deep Learning: The Erlangen Programme of ML\" - M Bronstein",
+          "channel": "Michael Bronstein",
+          "duration_seconds": 2306,
+          "position": 3,
+          "annotation": {
+            "topic": "Geometric deep learning",
+            "explanation": "Bronstein connects machine learning architecture to Klein’s Erlangen program: choose transformations under which outputs should be invariant or equivariant. Graphs, manifolds and grids can then be viewed through their shared symmetry constraints rather than as unrelated architectures.",
+            "caveat": "An imposed symmetry may be wrong for the actual data; test symmetry-breaking signals and compare models at equal compute.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "TDc4YakqUZs",
+          "title": "Graph Theory Blink 3.3 (Graph percolation, perturbation and robustness)",
+          "channel": "BASIRA Lab",
+          "duration_seconds": 586,
+          "position": 4,
+          "annotation": {
+            "topic": "Network percolation and robustness",
+            "explanation": "Deleting nodes or edges can fragment a graph once connectivity crosses a threshold. Comparing random perturbation, targeted removal and component size illustrates why robustness is a property of both topology and failure process.",
+            "caveat": "Use matched network density and size, multiple removal orders and function-based metrics; giant-component survival alone does not imply preserved dynamics.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "khwPf-JFjFc",
+          "title": "Evaluating Psilocybin Effects on Multiple Entropy Metrics by Drummond McCulloch at ALPS 2023",
+          "channel": "ALPS Awareness Lectures on Psychedelic Science",
+          "duration_seconds": 3947,
+          "position": 5,
+          "annotation": {
+            "topic": "Entropy metrics in neuroimaging",
+            "explanation": "McCulloch compares twelve previously used brain-entropy measurements in an independent cohort of 28 participants. This directly illustrates that 'entropy' is not one interchangeable quantity: different metrics quantify different temporal, spatial or statistical structure.",
+            "caveat": "Preprocessing, motion, vascular effects, signal-to-noise, multiplicity and sample size all affect interpretation. Acute entropy changes are not evidence of cognitive enhancement or treatment efficacy.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "L6CqqlILBCI",
+          "title": "A gentle introduction to network science: Dr Renaud Lambiotte, University of Oxford",
+          "channel": "The Alan Turing Institute",
+          "duration_seconds": 6042,
+          "position": 6,
+          "annotation": {
+            "topic": "Network science foundations",
+            "explanation": "Lambiotte’s overview covers adjacency matrices, degree distributions, random and configuration models, growth mechanisms, communities and multiscale descriptions. Use the progression to distinguish a graph representation, a summary statistic and a hypothesis about how the graph came to be.",
+            "caveat": "A community partition is model- and resolution-dependent; compare with appropriate null networks rather than interpreting every cluster as meaningful.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "lXNbJxoSb7o",
+          "title": "Network Science - Properties of Random Networks",
+          "channel": "Katherine Carl, PhD",
+          "duration_seconds": 817,
+          "position": 7,
+          "annotation": {
+            "topic": "Random network baselines",
+            "explanation": "Random graph models give expected connectivity patterns under specified edge probabilities. They are an important baseline when judging whether a degree distribution, path length or clustering coefficient is exceptional.",
+            "caveat": "An Erdős–Rényi null does not control the empirical degree sequence; a configuration model can answer a different question.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Q7M79w1ZAy8",
+          "title": "Lecture 2. Power law and scale-free networks.",
+          "channel": "Leonid Zhukov",
+          "duration_seconds": 3999,
+          "position": 8,
+          "annotation": {
+            "topic": "Power laws and scale-free graphs",
+            "explanation": "A scale-free degree distribution is often modeled by a power-law tail, and may arise from preferential attachment or other processes. The exponent and lower cutoff influence the abundance of hubs and statistical moments.",
+            "caveat": "A straight line on log-log axes is insufficient; compare likelihood-based fits with lognormal and truncated alternatives, and identify sampling effects.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "vwLb3XlPCB4",
+          "title": "Brain Criticality - Optimizing Neural Computations",
+          "channel": "Artem Kirsanov",
+          "duration_seconds": 2225,
+          "position": 26,
+          "annotation": {
+            "topic": "Neural criticality",
+            "explanation": "Near phase transitions, some models have long-range correlations, large susceptibility and broad distributions of collective events. Criticality is a useful hypothesis for neural computation because propagation and flexibility may compete with runaway activation.",
+            "caveat": "Power-law avalanches or high variance alone are not decisive; test alternative models, finite-size scaling, subsampling and physiological measurement artifacts.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "0l-UwTLiIX4",
+          "title": "Steven Strogatz: Global Synchronization: New Theorems, New Puzzles",
+          "channel": "PCS Institute for Basic Science",
+          "duration_seconds": 3176,
+          "position": 27,
+          "annotation": {
+            "topic": "Global synchronization",
+            "explanation": "Strogatz examines when identical, bidirectionally coupled Kuramoto oscillators must synchronize on sufficiently connected graphs. A bound on minimum degree is an interesting way of linking global collective guarantees to local connectivity.",
+            "caveat": "The guarantee concerns a specified idealized oscillator model; heterogeneous frequencies, delays, directed coupling and noise can alter stability.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "ufCbRlTCk0w",
+          "title": "Oversmoothing, “Oversquashing”, Heterophily, Long-Range, and more",
+          "channel": "GLOW",
+          "duration_seconds": 2241,
+          "position": 33,
+          "annotation": {
+            "topic": "Graph learning bottlenecks",
+            "explanation": "Oversmoothing makes embeddings increasingly alike with depth, whereas oversquashing compresses many distant signals through limited message-passing capacity. Heterophily changes which neighbors convey useful information, and these mechanisms need not coincide.",
+            "caveat": "Measure each failure separately under graph and feature controls; depth alone is not a diagnostic of oversquashing.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 37,
+      "public_count": 11,
+      "excluded": 1,
+      "coverage": "11 verified public notes; 25 observed positions await metadata; 1 excluded."
     },
     {
       "id": "PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
@@ -785,8 +967,246 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
       "advertised": 19,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "9unKtBoO5Hw",
+          "title": "Anna Seigal: \"From Linear Algebra to Multi-Linear Algebra\"",
+          "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+          "duration_seconds": 4345,
+          "position": 1,
+          "annotation": {
+            "topic": "Multilinear algebra",
+            "explanation": "Seigal extends the familiar matrix notions of singular vectors, rank and low-rank approximation to multiway arrays. Tensors retain distinct experimental or physical axes rather than forcing a single flattened matrix representation. Unlike matrix SVD, competing tensor rank definitions can disagree.",
+            "caveat": "Do not assume tensor rank, decomposition uniqueness or optimal low-rank approximability behaves like the matrix case.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "DGQIS3jhLlw",
+          "title": "Conformal Mapping",
+          "channel": "Math Girl",
+          "duration_seconds": 406,
+          "position": 2,
+          "annotation": {
+            "topic": "Conformal geometry",
+            "explanation": "A Möbius transform such as (z−i)/(z+i) carries the upper half-plane to the unit disk. Holomorphicity and nonzero derivative preserve local angles, so a boundary problem can be reformulated in a convenient domain.",
+            "caveat": "Conformality does not preserve Euclidean distances or areas; the induced metric matters.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "bwSNWIuhpBY",
+          "title": "Nearest-neighbour network in hyperbolic space - Mike Tamm",
+          "channel": "Interaction Data Lab",
+          "duration_seconds": 3618,
+          "position": 3,
+          "annotation": {
+            "topic": "Directed hyperbolic networks",
+            "explanation": "The seminar models asymmetric reference and recommendation graphs with geometric nearest-neighbor relations. Bounded outgoing choices coexist with highly variable incoming popularity; hyperbolic distance provides room for hierarchical neighborhoods to grow rapidly.",
+            "caveat": "Compare with directed degree-matched nulls, preferential attachment and temporal information; geometric fit alone is not evidence of a generating mechanism.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "PYR9worLEGo",
+          "title": "Hopf Fibration Explained Better than Eric Weinstein on Joe Rogan",
+          "channel": "Carlos Farias",
+          "duration_seconds": 582,
+          "position": 4,
+          "annotation": {
+            "topic": "Hopf fibration",
+            "explanation": "The Hopf map sends the unit three-sphere in four-dimensional space to a two-sphere, with each base point corresponding to a circle. Stereographic projection makes the linked circles visually accessible, revealing nontrivial bundle structure.",
+            "caveat": "The familiar nested circles are a projection; the Hopf fibration is not a product S²×S¹ and analogy alone does not explain a physical system.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "4xvBRoTMSuA",
+          "title": "Topology shapes dynamics of higher-order networks by Ginestra Bianconi",
+          "channel": "Dutch Institute for Emergent Phenomena",
+          "duration_seconds": 5286,
+          "position": 5,
+          "annotation": {
+            "topic": "Higher-order network dynamics",
+            "explanation": "Bianconi’s topic motivates treating triangles, faces and higher-order interactions as dynamical objects, not merely collections of pairwise links. Two graphs with identical pairwise adjacency may have different higher-order dynamics.",
+            "caveat": "Test against pairwise models with matched graph structure and control the interaction strengths.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "UyAfmAZU_WI",
+          "title": "Lecture 48 — Dimensionality Reduction with SVD | Stanford University",
+          "channel": "Artificial Intelligence - All in One",
+          "duration_seconds": 544,
+          "position": 6,
+          "annotation": {
+            "topic": "Singular value decomposition",
+            "explanation": "SVD decomposes a matrix into orthonormal input and output directions with ordered singular values. Truncating the representation to leading directions gives the optimal rank-k approximation in Frobenius norm, an important baseline for information compression.",
+            "caveat": "A large singular value indicates variance/energy under the chosen scaling, not necessarily task relevance; assess held-out predictive performance.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "K38wVcdNuFc",
+          "title": "Lecture 50 — SVD Example and Conclusion | Stanford University",
+          "channel": "Artificial Intelligence - All in One",
+          "duration_seconds": 719,
+          "position": 7,
+          "annotation": {
+            "topic": "Applying SVD",
+            "explanation": "Work through a numerical SVD by reconstructing an input from rank-one terms σᵢuᵢvᵢᵀ. Compare the approximation error as modes are removed, and inspect how near-degenerate singular values permit rotations.",
+            "caveat": "A basis within a nearly degenerate singular subspace can be unstable despite stable reconstruction; compare subspaces rather than individual axes.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "-VENSFxJstU",
+          "title": "Nathan Kutz - The Dynamic Mode Decomposition - A Data-Driven Algorithm",
+          "channel": "The Alan Turing Institute",
+          "duration_seconds": 5325,
+          "position": 8,
+          "annotation": {
+            "topic": "Dynamic mode decomposition",
+            "explanation": "DMD fits an approximate linear evolution operator to time-shifted snapshots and decomposes it into modes with temporal growth, decay and oscillation. It is a useful bridge from high-dimensional measurements to interpretable evolution models and future predictions.",
+            "caveat": "Mode frequencies and amplitudes depend on sampling, noise, observables and model rank; verify out-of-sample horizons and compare against simple persistence baselines.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "PMkns6aCUro",
+          "title": "Physics Club April 1, 2024",
+          "channel": "Yale Physics",
+          "duration_seconds": 3915,
+          "position": 10,
+          "annotation": {
+            "topic": "Hyperbolic biological geometry",
+            "explanation": "Sharpee explores hyperbolic geometry as a representation of hierarchical biological networks and information acquisition. Exponentially growing neighborhoods can represent branching more compactly, while measurement noise can make small-scale observations appear Euclidean.",
+            "caveat": "Compare Euclidean and hyperbolic embeddings on matched dimension and held-out data; hierarchy or curvature inferred from a fit need not be mechanistic.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "o4TWDTgqQKY",
+          "title": "GEOTOP-A | Ginestra Bianconi |  Topology shapes dynamics of higher-order networks and more",
+          "channel": "CIMAT",
+          "duration_seconds": 2661,
+          "position": 11,
+          "annotation": {
+            "topic": "Topological signals and synchronization",
+            "explanation": "This Bianconi seminar emphasizes signals living on edges, triangles and higher-dimensional cells. Incidence operators and higher-order interactions provide a language for synchronization, pattern formation and percolation that node-only dynamics cannot capture.",
+            "caveat": "Preserve orientation conventions and distinguish genuine multibody interactions from pairwise cliques; topology alone doesn't determine timescales.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "ufCbRlTCk0w",
+          "title": "Oversmoothing, “Oversquashing”, Heterophily, Long-Range, and more",
+          "channel": "GLOW",
+          "duration_seconds": 2241,
+          "position": 12,
+          "annotation": {
+            "topic": "Graph learning bottlenecks",
+            "explanation": "Oversmoothing makes embeddings increasingly alike with depth, whereas oversquashing compresses many distant signals through limited message-passing capacity. Heterophily changes which neighbors convey useful information, and these mechanisms need not coincide.",
+            "caveat": "Measure each failure separately under graph and feature controls; depth alone is not a diagnostic of oversquashing.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "_OsqhURf3wQ",
+          "title": "Maxwells Equations in Differential Forms",
+          "channel": "Unreasonably Effective",
+          "duration_seconds": 1532,
+          "position": 13,
+          "annotation": {
+            "topic": "Electromagnetism in differential forms",
+            "explanation": "Represent the electromagnetic field as a two-form F, differentiate with the exterior derivative and use the metric-dependent Hodge star for the sourced equation. The exterior-form notation connects local equations to generalized Stokes identities.",
+            "caveat": "Track signature, units, orientation and source-form conventions; the Hodge star is not independent of the spacetime metric.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "e4Upa7sf7gM",
+          "title": "GNN Architectures Explained | GCN, GIN, EGConv, PNA, GAT and GATv2",
+          "channel": "LatentShift",
+          "duration_seconds": 1048,
+          "position": 14,
+          "annotation": {
+            "topic": "Graph neural network aggregation",
+            "explanation": "GCN, GIN, EGConv, PNA and attention-based GAT/GATv2 implement different transformations of neighborhood information. Mean, sum, degree-sensitive statistics and learned attention offer distinct inductive biases for representing local relational patterns.",
+            "caveat": "Compare under the same features, depth, parameter budget, graph splits and training protocol; more expressive aggregation does not guarantee generalization.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "gwUd_tVEiI4",
+          "title": "Learning on graphs expressivity challenges from graph pooling",
+          "channel": "Erlangen AI Hub",
+          "duration_seconds": 3018,
+          "position": 15,
+          "annotation": {
+            "topic": "Graph pooling and expressivity",
+            "explanation": "Pooling reduces a graph to a task-relevant coarser representation, but nonuniform neighborhoods make this unlike ordinary image downsampling. The seminar asks whether different coarsening families preserve distinctions needed by downstream predictions.",
+            "caveat": "Evaluate disconnected structures, nonisomorphic graphs, boundary information and held-out tasks rather than just pooling compression ratio.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Ze_41C_V7_s",
+          "title": "Physics-informed dynamic mode decomposition",
+          "channel": "Peter J. Baddoo",
+          "duration_seconds": 1394,
+          "position": 16,
+          "annotation": {
+            "topic": "Physics-informed DMD",
+            "explanation": "piDMD imposes physical structure on the fitted evolution map, for example conservation, symmetry or locality. Constraining the operator search can reduce variance and improve extrapolation when the physical prior is appropriate.",
+            "caveat": "A misspecified prior may suppress real dissipation or nonlocal couplings; compare constrained and unconstrained fits on identical held-out trajectories.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "u6sVUzIHuIg",
+          "title": "Different strain tensors explained: Cauchy-Green vs. Green-Lagrange vs. Euler-Almansi",
+          "channel": "Dr. Simulate",
+          "duration_seconds": 1320,
+          "position": 17,
+          "annotation": {
+            "topic": "Finite-strain tensors",
+            "explanation": "Different strain tensors encode deformation in reference or current coordinates. Cauchy–Green tensors derive from the deformation gradient, while Green–Lagrange and Euler–Almansi subtract the undeformed metric in the appropriate configuration. They agree to first order for infinitesimal strain but can differ substantially for large motion.",
+            "caveat": "Use the strain measure conjugate to the stress and constitutive law; distinguish rigid rotation from deformation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "P7yXAPFrXX4",
+          "title": "Tensor invariants visualized",
+          "channel": "Dr. Simulate",
+          "duration_seconds": 1241,
+          "position": 18,
+          "annotation": {
+            "topic": "Tensor invariants",
+            "explanation": "Invariants such as trace, determinant and eigenvalue combinations describe tensor properties that survive permitted basis transformations. They separate physical quantities from arbitrary choices of display axes and are useful when comparing different orientations of a material.",
+            "caveat": "An invariant can remove directional information that is essential for anisotropic response; retain eigenvectors and full tensor when needed.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Kxam-j7lHbg",
+          "title": "Sonic Architecture | Cymatics Decoded",
+          "channel": "BassForge",
+          "duration_seconds": 1920,
+          "position": 19,
+          "annotation": {
+            "topic": "Cymatics and standing waves",
+            "explanation": "Sound can excite vibrational patterns whose nodes and antinodes reflect boundaries, forcing, dispersion and damping; particles or fluid surfaces make those patterns visible. This is a visual route into modal physics.",
+            "caveat": "Claims about specific sound frequencies repairing tissue, altering DNA or providing therapeutic benefits are not established by these pattern demonstrations.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 19,
+      "public_count": 18,
+      "excluded": 1
     },
     {
       "id": "PLDDFA2662CEB5E015",
@@ -855,8 +1275,38 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JL1rP8ibiwLR_k1vq2gYIm",
       "advertised": 3,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "5Qny8YmLUzk",
+          "title": "Jules Hedges - compositional game theory - part I",
+          "channel": "mpiMathSci",
+          "duration_seconds": 5163,
+          "position": 1,
+          "annotation": {
+            "topic": "Compositional game theory",
+            "explanation": "Hedges introduces open games as composable modules with information and payoff connections. Diagrammatic composition can make strategic dependencies legible without enumerating every path in a massive extensive-form tree.",
+            "caveat": "Check equilibrium semantics and information available to each player; composition doesn't automatically make equilibrium computation easy.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "VjBUCZMZ1qI",
+          "title": "L22, Santiago Rigamonti, Cluster expansion",
+          "channel": "fhitheory",
+          "duration_seconds": 2684,
+          "position": 2,
+          "annotation": {
+            "topic": "Cluster expansion",
+            "explanation": "Cluster expansion represents configurational energies as sums over site, pair and higher-order occupancy terms on a lattice. Fit coefficients to selected first-principles structures, then use the compact representation to explore thermodynamic configurations.",
+            "caveat": "Validate held-out arrangements and cluster truncation; the expansion assumes the chosen underlying lattice is an adequate description.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 2,
+      "excluded": 1
     },
     {
       "id": "PLS0Z3q_IH63J7mvOdUoSgzSeXOPCdVbpI",
