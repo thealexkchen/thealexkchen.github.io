@@ -1,0 +1,191 @@
+recording,condition,site,slope_2_to_30_hz,low95,high95,first_half,second_half,fit_r2
+September,"rest, eyes closed",Fp1,1.31,1.11,1.37,1.31,1.31,0.987
+September,"rest, eyes closed",Fp2,1.34,1.2,1.41,1.24,1.33,0.99
+September,"rest, eyes closed",F3,0.89,0.62,0.93,0.93,0.84,0.934
+September,"rest, eyes closed",F4,0.84,0.62,0.89,0.87,0.81,0.96
+September,"rest, eyes closed",C3,0.87,0.71,0.93,0.89,0.83,0.962
+September,"rest, eyes closed",C4,0.82,0.61,0.88,0.64,0.81,0.958
+September,"rest, eyes closed",P3,0.93,0.88,1.1,1.06,1.03,0.87
+September,"rest, eyes closed",P4,0.88,0.83,1.13,1.08,1.06,0.857
+September,"rest, eyes closed",O1,1.01,0.97,1.22,1.04,0.98,0.886
+September,"rest, eyes closed",O2,1.01,0.97,1.21,1.2,1.02,0.891
+September,"rest, eyes closed",F7,1.29,1.03,1.39,1.32,1.29,0.96
+September,"rest, eyes closed",F8,1.26,1.18,1.32,1.23,1.28,0.977
+September,"rest, eyes closed",T3,1.26,1.01,1.32,1.31,1.22,0.975
+September,"rest, eyes closed",T4,1.18,0.96,1.26,0.99,1.21,0.986
+September,"rest, eyes closed",T5,1.17,1.02,1.25,1.23,1.09,0.974
+September,"rest, eyes closed",T6,1.19,1.04,1.28,1.2,1.22,0.979
+September,"rest, eyes closed",Fz,0.75,0.7,0.83,0.76,0.79,0.924
+September,"rest, eyes closed",Cz,0.78,0.71,0.87,0.76,0.79,0.962
+September,"rest, eyes closed",Pz,1.14,1.07,1.19,1.15,1.12,0.973
+Session 1,"rest, eyes closed",Fp1,1.61,1.41,1.68,1.56,1.66,0.989
+Session 1,"rest, eyes closed",Fp2,1.43,1.36,1.65,1.53,1.62,0.945
+Session 1,"rest, eyes closed",F3,0.81,0.75,1.14,0.86,0.77,0.839
+Session 1,"rest, eyes closed",F4,0.75,0.69,1.06,1.02,0.99,0.837
+Session 1,"rest, eyes closed",C3,0.81,0.76,0.98,0.8,0.83,0.893
+Session 1,"rest, eyes closed",C4,0.97,0.9,1.09,1.0,0.97,0.964
+Session 1,"rest, eyes closed",P3,1.1,0.97,1.27,1.17,1.23,0.92
+Session 1,"rest, eyes closed",P4,1.33,1.16,1.45,1.27,1.39,0.972
+Session 1,"rest, eyes closed",O1,1.19,1.14,1.24,1.2,1.18,0.976
+Session 1,"rest, eyes closed",O2,1.19,1.13,1.26,1.2,1.19,0.976
+Session 1,"rest, eyes closed",F7,1.41,1.11,1.5,1.39,1.43,0.974
+Session 1,"rest, eyes closed",F8,1.13,1.04,1.4,1.43,1.28,0.897
+Session 1,"rest, eyes closed",T3,1.31,1.15,1.38,1.25,1.38,0.983
+Session 1,"rest, eyes closed",T4,1.13,0.98,1.22,1.18,1.03,0.981
+Session 1,"rest, eyes closed",T5,1.4,1.36,1.43,1.43,1.38,0.98
+Session 1,"rest, eyes closed",T6,1.31,1.2,1.39,1.35,1.27,0.979
+Session 1,"rest, eyes closed",Fz,1.1,0.85,1.15,1.13,1.08,0.971
+Session 1,"rest, eyes closed",Cz,1.06,1.01,1.14,1.06,1.07,0.981
+Session 1,"rest, eyes closed",Pz,1.28,1.11,1.37,1.2,1.35,0.976
+Session 2,"rest, eyes closed",Fp1,2.33,2.21,2.4,2.16,2.47,0.994
+Session 2,"rest, eyes closed",Fp2,2.19,2.1,2.27,2.16,2.22,0.995
+Session 2,"rest, eyes closed",F3,1.27,1.21,1.5,1.29,1.54,0.933
+Session 2,"rest, eyes closed",F4,0.97,0.94,1.17,0.92,1.01,0.916
+Session 2,"rest, eyes closed",C3,1.32,1.26,1.38,1.32,1.29,0.98
+Session 2,"rest, eyes closed",C4,1.33,1.27,1.42,1.32,1.34,0.99
+Session 2,"rest, eyes closed",P3,1.44,1.39,1.5,1.38,1.51,0.99
+Session 2,"rest, eyes closed",P4,1.55,1.48,1.62,1.53,1.58,0.987
+Session 2,"rest, eyes closed",O1,1.43,1.39,1.46,1.37,1.45,0.983
+Session 2,"rest, eyes closed",O2,1.48,1.43,1.53,1.47,1.49,0.98
+Session 2,"rest, eyes closed",F7,1.87,1.8,1.94,1.71,1.97,0.994
+Session 2,"rest, eyes closed",F8,1.53,1.48,1.59,1.5,1.56,0.99
+Session 2,"rest, eyes closed",T3,1.48,1.42,1.53,1.44,1.49,0.99
+Session 2,"rest, eyes closed",T4,1.57,1.51,1.64,1.49,1.61,0.991
+Session 2,"rest, eyes closed",T5,1.51,1.48,1.56,1.49,1.53,0.989
+Session 2,"rest, eyes closed",T6,1.55,1.47,1.6,1.5,1.56,0.991
+Session 2,"rest, eyes closed",Fz,1.27,1.11,1.3,1.23,1.33,0.987
+Session 2,"rest, eyes closed",Cz,1.41,1.36,1.45,1.4,1.43,0.989
+Session 2,"rest, eyes closed",Pz,1.53,1.47,1.58,1.49,1.58,0.99
+Session 3,"rest, eyes closed",Fp1,1.76,1.61,1.85,1.71,1.81,0.991
+Session 3,"rest, eyes closed",Fp2,1.56,1.41,1.65,1.41,1.6,0.99
+Session 3,"rest, eyes closed",F3,1.09,1.05,1.12,1.1,1.07,0.969
+Session 3,"rest, eyes closed",F4,0.85,0.81,1.06,0.88,0.82,0.895
+Session 3,"rest, eyes closed",C3,0.99,0.94,1.04,0.97,1.01,0.972
+Session 3,"rest, eyes closed",C4,1.05,1.0,1.09,1.04,1.06,0.981
+Session 3,"rest, eyes closed",P3,1.14,1.08,1.18,1.11,1.16,0.98
+Session 3,"rest, eyes closed",P4,1.21,0.93,1.26,1.2,1.23,0.976
+Session 3,"rest, eyes closed",O1,1.26,1.22,1.3,1.27,1.27,0.969
+Session 3,"rest, eyes closed",O2,1.32,1.27,1.37,1.31,1.32,0.971
+Session 3,"rest, eyes closed",F7,1.4,1.35,1.49,1.37,1.44,0.988
+Session 3,"rest, eyes closed",F8,1.52,1.27,1.6,1.31,1.51,0.987
+Session 3,"rest, eyes closed",T3,1.37,1.19,1.42,1.42,1.34,0.984
+Session 3,"rest, eyes closed",T4,1.2,1.02,1.24,1.07,1.17,0.97
+Session 3,"rest, eyes closed",T5,1.39,1.35,1.42,1.38,1.41,0.985
+Session 3,"rest, eyes closed",T6,1.05,0.99,1.3,1.07,1.03,0.9
+Session 3,"rest, eyes closed",Fz,1.14,0.95,1.18,1.14,1.14,0.981
+Session 3,"rest, eyes closed",Cz,1.09,1.04,1.15,1.07,1.12,0.988
+Session 3,"rest, eyes closed",Pz,1.21,1.16,1.26,1.17,1.24,0.981
+Session 1,"rest, eyes open",Fp1,2.46,2.33,3.04,3.18,2.17,0.923
+Session 1,"rest, eyes open",Fp2,2.87,2.7,2.98,2.91,2.75,0.984
+Session 1,"rest, eyes open",F3,1.5,1.38,1.61,1.74,1.29,0.985
+Session 1,"rest, eyes open",F4,1.37,1.27,1.45,1.36,1.38,0.988
+Session 1,"rest, eyes open",C3,1.63,1.49,1.72,1.56,1.62,0.959
+Session 1,"rest, eyes open",C4,1.64,1.64,1.84,1.77,1.79,0.959
+Session 1,"rest, eyes open",P3,1.98,1.89,2.05,1.98,1.94,0.986
+Session 1,"rest, eyes open",P4,2.09,2.01,2.16,2.14,2.02,0.991
+Session 1,"rest, eyes open",O1,1.78,1.82,2.02,2.02,1.91,0.937
+Session 1,"rest, eyes open",O2,2.01,1.85,2.08,2.08,1.94,0.993
+Session 1,"rest, eyes open",F7,2.41,2.31,2.48,2.39,2.32,0.994
+Session 1,"rest, eyes open",F8,2.29,2.19,2.39,2.18,2.42,0.99
+Session 1,"rest, eyes open",T3,1.61,1.48,1.76,1.62,1.75,0.976
+Session 1,"rest, eyes open",T4,2.03,1.93,2.1,2.02,2.04,0.986
+Session 1,"rest, eyes open",T5,1.91,1.86,1.97,1.96,1.87,0.993
+Session 1,"rest, eyes open",T6,1.94,1.9,2.13,2.14,1.98,0.965
+Session 1,"rest, eyes open",Fz,1.36,1.18,1.44,1.5,1.19,0.99
+Session 1,"rest, eyes open",Cz,1.72,1.6,1.78,1.72,1.71,0.989
+Session 1,"rest, eyes open",Pz,2.05,1.99,2.12,2.06,1.99,0.991
+Session 2,"rest, eyes open",Fp1,2.97,2.78,3.32,3.28,3.16,0.984
+Session 2,"rest, eyes open",Fp2,2.71,2.62,2.85,2.78,2.64,0.981
+Session 2,"rest, eyes open",F3,2.0,1.9,2.19,1.96,2.06,0.994
+Session 2,"rest, eyes open",F4,1.26,1.21,1.37,1.27,1.33,0.934
+Session 2,"rest, eyes open",C3,2.17,2.03,2.28,2.06,2.21,0.989
+Session 2,"rest, eyes open",C4,2.15,1.95,2.23,2.12,2.22,0.985
+Session 2,"rest, eyes open",P3,2.27,2.18,2.37,2.2,2.35,0.997
+Session 2,"rest, eyes open",P4,2.32,2.19,2.4,2.21,2.34,0.996
+Session 2,"rest, eyes open",O1,2.19,2.12,2.27,2.13,2.25,0.997
+Session 2,"rest, eyes open",O2,2.27,2.2,2.34,2.24,2.3,0.998
+Session 2,"rest, eyes open",F7,2.84,2.77,3.02,2.8,2.85,0.995
+Session 2,"rest, eyes open",F8,2.81,2.59,2.89,2.71,2.9,0.991
+Session 2,"rest, eyes open",T3,2.11,1.95,2.18,1.94,2.11,0.995
+Session 2,"rest, eyes open",T4,2.24,1.97,2.34,2.3,2.18,0.989
+Session 2,"rest, eyes open",T5,2.13,2.07,2.19,2.12,2.15,0.997
+Session 2,"rest, eyes open",T6,1.99,1.85,2.09,2.01,1.95,0.985
+Session 2,"rest, eyes open",Fz,1.66,1.59,1.74,1.68,1.64,0.995
+Session 2,"rest, eyes open",Cz,1.88,1.78,1.96,1.86,1.91,0.99
+Session 2,"rest, eyes open",Pz,2.36,2.25,2.43,2.3,2.4,0.997
+Session 3,"rest, eyes open",Fp1,3.2,3.07,3.33,3.22,3.11,0.988
+Session 3,"rest, eyes open",Fp2,3.15,3.01,3.31,3.22,3.05,0.989
+Session 3,"rest, eyes open",F3,1.87,1.8,1.95,1.99,1.78,0.984
+Session 3,"rest, eyes open",F4,1.78,1.7,1.85,1.84,1.71,0.991
+Session 3,"rest, eyes open",C3,1.95,1.8,2.06,2.04,1.89,0.976
+Session 3,"rest, eyes open",C4,1.97,1.76,2.04,1.96,1.98,0.98
+Session 3,"rest, eyes open",P3,2.1,2.03,2.17,2.06,2.11,0.99
+Session 3,"rest, eyes open",P4,2.14,2.08,2.19,2.11,2.14,0.99
+Session 3,"rest, eyes open",O1,2.07,2.0,2.12,2.05,2.07,0.992
+Session 3,"rest, eyes open",O2,2.22,2.09,2.3,2.26,2.14,0.991
+Session 3,"rest, eyes open",F7,2.61,2.41,2.71,2.72,2.39,0.991
+Session 3,"rest, eyes open",F8,2.62,2.43,2.7,2.71,2.54,0.989
+Session 3,"rest, eyes open",T3,1.99,1.91,2.05,2.06,1.93,0.992
+Session 3,"rest, eyes open",T4,2.14,2.04,2.23,2.22,2.03,0.987
+Session 3,"rest, eyes open",T5,2.13,2.07,2.19,2.14,2.13,0.996
+Session 3,"rest, eyes open",T6,1.96,1.88,2.11,2.1,2.03,0.978
+Session 3,"rest, eyes open",Fz,1.58,1.48,1.63,1.61,1.4,0.992
+Session 3,"rest, eyes open",Cz,1.87,1.69,1.94,1.83,1.75,0.983
+Session 3,"rest, eyes open",Pz,2.16,2.09,2.23,2.13,2.16,0.993
+Session 1,target task,Fp1,1.25,1.2,1.31,1.24,1.26,0.988
+Session 1,target task,Fp2,0.7,0.66,0.73,0.65,0.73,0.9
+Session 1,target task,F3,0.85,0.81,0.89,0.86,0.87,0.945
+Session 1,target task,F4,0.74,0.7,0.77,0.73,0.76,0.969
+Session 1,target task,C3,0.94,0.91,0.98,0.96,0.92,0.98
+Session 1,target task,C4,1.17,1.14,1.21,1.14,1.19,0.977
+Session 1,target task,P3,1.08,0.89,1.11,1.09,1.07,0.984
+Session 1,target task,P4,1.21,1.08,1.27,1.18,1.27,0.964
+Session 1,target task,O1,1.25,1.19,1.3,1.2,1.28,0.983
+Session 1,target task,O2,1.23,1.2,1.28,1.21,1.24,0.979
+Session 1,target task,F7,1.28,1.24,1.31,1.26,1.28,0.987
+Session 1,target task,F8,1.3,1.27,1.35,1.29,1.32,0.974
+Session 1,target task,T3,0.63,0.56,0.67,0.88,0.48,0.986
+Session 1,target task,T4,0.67,0.61,0.76,0.81,0.6,0.962
+Session 1,target task,T5,0.72,0.71,0.82,0.82,0.7,0.911
+Session 1,target task,T6,0.82,0.74,0.87,0.87,0.8,0.965
+Session 1,target task,Fz,1.01,0.91,1.14,0.94,0.99,0.923
+Session 1,target task,Cz,1.54,1.49,1.57,1.53,1.54,0.994
+Session 1,target task,Pz,1.33,1.28,1.36,1.32,1.34,0.968
+Session 2,target task,Fp1,1.17,1.13,1.21,1.27,1.16,0.956
+Session 2,target task,Fp2,0.61,0.54,0.72,0.74,0.62,0.922
+Session 2,target task,F3,0.76,0.72,0.79,0.79,0.73,0.985
+Session 2,target task,F4,0.63,0.58,0.67,0.58,0.66,0.98
+Session 2,target task,C3,1.07,1.03,1.11,1.03,1.1,0.993
+Session 2,target task,C4,1.13,1.08,1.17,1.04,1.19,0.984
+Session 2,target task,P3,1.23,1.2,1.28,1.23,1.24,0.982
+Session 2,target task,P4,1.29,1.15,1.32,1.12,1.32,0.972
+Session 2,target task,O1,1.25,1.22,1.33,1.27,1.25,0.974
+Session 2,target task,O2,1.37,1.29,1.4,1.35,1.33,0.96
+Session 2,target task,F7,1.34,1.3,1.39,1.22,1.43,0.993
+Session 2,target task,F8,1.27,1.23,1.32,1.22,1.32,0.991
+Session 2,target task,T3,0.62,0.56,0.67,0.42,0.82,0.967
+Session 2,target task,T4,0.62,0.58,0.68,0.55,0.72,0.965
+Session 2,target task,T5,0.9,0.88,1.04,0.88,1.0,0.917
+Session 2,target task,T6,0.97,0.93,1.02,0.93,1.01,0.981
+Session 2,target task,Fz,1.1,0.94,1.13,1.09,1.1,0.977
+Session 2,target task,Cz,1.5,1.46,1.56,1.41,1.58,0.996
+Session 2,target task,Pz,1.41,1.37,1.44,1.35,1.45,0.993
+Session 3,target task,Fp1,1.14,0.88,1.21,1.28,0.8,0.937
+Session 3,target task,Fp2,0.58,0.48,0.92,1.08,0.38,0.951
+Session 3,target task,F3,0.65,0.59,0.72,0.87,0.5,0.973
+Session 3,target task,F4,0.63,0.58,0.69,0.81,0.47,0.978
+Session 3,target task,C3,0.89,0.8,1.0,1.01,0.79,0.982
+Session 3,target task,C4,1.16,1.12,1.2,1.22,1.11,0.994
+Session 3,target task,P3,1.29,1.24,1.32,1.26,1.29,0.977
+Session 3,target task,P4,1.34,1.3,1.38,1.33,1.24,0.981
+Session 3,target task,O1,1.44,1.37,1.47,1.44,1.41,0.978
+Session 3,target task,O2,1.43,1.39,1.46,1.43,1.42,0.977
+Session 3,target task,F7,1.31,1.2,1.38,1.36,1.31,0.985
+Session 3,target task,F8,1.17,1.1,1.34,1.23,1.1,0.991
+Session 3,target task,T3,0.72,0.68,0.77,0.83,0.64,0.972
+Session 3,target task,T4,0.87,0.81,0.93,0.95,0.78,0.985
+Session 3,target task,T5,1.09,1.02,1.16,1.12,1.06,0.982
+Session 3,target task,T6,1.09,0.99,1.14,1.12,1.07,0.986
+Session 3,target task,Fz,1.07,0.97,1.11,1.13,0.99,0.981
+Session 3,target task,Cz,1.48,1.41,1.52,1.5,1.48,0.993
+Session 3,target task,Pz,1.45,1.41,1.48,1.42,1.48,0.991

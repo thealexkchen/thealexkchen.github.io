@@ -1,0 +1,29 @@
+recording,condition,map,share_of_time,average_ms,times_per_second,share_first_half,share_second_half
+September,"rest, eyes closed",1,0.414,105.0,3.9,0.411,0.417
+September,"rest, eyes closed",2,0.253,74.0,3.36,0.247,0.259
+September,"rest, eyes closed",3,0.175,67.0,2.58,0.169,0.181
+September,"rest, eyes closed",4,0.158,69.0,2.32,0.173,0.144
+Session 1,"rest, eyes closed",1,0.432,110.0,3.83,0.427,0.438
+Session 1,"rest, eyes closed",2,0.259,81.0,3.15,0.256,0.263
+Session 1,"rest, eyes closed",3,0.173,67.0,2.52,0.181,0.165
+Session 1,"rest, eyes closed",4,0.136,63.0,2.13,0.136,0.135
+Session 2,"rest, eyes closed",1,0.327,91.0,3.54,0.337,0.317
+Session 2,"rest, eyes closed",2,0.294,85.0,3.42,0.275,0.312
+Session 2,"rest, eyes closed",3,0.251,80.0,3.11,0.26,0.243
+Session 2,"rest, eyes closed",4,0.128,62.0,2.06,0.128,0.128
+Session 3,"rest, eyes closed",1,0.464,115.0,3.94,0.456,0.472
+Session 3,"rest, eyes closed",2,0.259,77.0,3.29,0.272,0.245
+Session 3,"rest, eyes closed",3,0.171,66.0,2.55,0.163,0.178
+Session 3,"rest, eyes closed",4,0.107,61.0,1.74,0.109,0.104
+Session 1,"rest, eyes open",1,0.214,83.0,2.54,0.19,0.238
+Session 1,"rest, eyes open",2,0.231,79.0,2.86,0.226,0.236
+Session 1,"rest, eyes open",3,0.357,108.0,3.09,0.39,0.325
+Session 1,"rest, eyes open",4,0.198,82.0,2.38,0.194,0.201
+Session 2,"rest, eyes open",1,0.112,72.0,1.56,0.126,0.099
+Session 2,"rest, eyes open",2,0.219,87.0,2.45,0.237,0.201
+Session 2,"rest, eyes open",3,0.371,123.0,2.72,0.377,0.366
+Session 2,"rest, eyes open",4,0.297,116.0,2.46,0.26,0.334
+Session 3,"rest, eyes open",1,0.205,84.0,2.42,0.193,0.218
+Session 3,"rest, eyes open",2,0.209,79.0,2.58,0.201,0.217
+Session 3,"rest, eyes open",3,0.412,134.0,2.93,0.428,0.397
+Session 3,"rest, eyes open",4,0.173,79.0,2.11,0.178,0.168
