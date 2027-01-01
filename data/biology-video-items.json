@@ -1,0 +1,1128 @@
+{
+  "snapshot_date": "2026-12-31",
+  "built_at_utc": "2027-01-01T01:10:53Z",
+  "scope": "One-at-a-time biology playlist inventory. Every recovered position is retained; public item details require independently verified public and playable watch metadata. Original annotations are creator-description-informed or explicitly title-derived; no transcripts watched or downloaded. The prior cached guide is separate.",
+  "counts": {
+    "playlists": 31,
+    "snapshot_advertised_slots": 1494,
+    "completed_inventories": 1,
+    "recovered_slots_completed_inventories": 18,
+    "unique_verified_public_video_ids": 17,
+    "annotated_memberships": 17,
+    "description_informed_memberships": 14,
+    "cached_guide_sample_titles": 132,
+    "inventory_states": {
+      "complete": 1,
+      "not_started": 30
+    },
+    "membership_status_counts": {
+      "not_public": 1,
+      "verified_public": 17
+    }
+  },
+  "playlists": [
+    {
+      "order": 1,
+      "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "title": "Mitochondria",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 18,
+      "inventory_state": "complete",
+      "current_advertised_slots": 18,
+      "recovered_slots": 18,
+      "unresolved_advertised_slots": 0,
+      "memberships": [
+        {
+          "position": 1,
+          "status": "not_public",
+          "label": "Nonpublic or unconfirmed visibility — details withheld"
+        },
+        {
+          "position": 2,
+          "status": "verified_public",
+          "video_id": "raKBjBs-2jI",
+          "title": "Protein Transport in Mitochondria",
+          "channel": "Easy Peasy",
+          "duration_seconds": 1680,
+          "publish_date": "2021-02-03T09:30:14-08:00",
+          "source_url": "https://www.youtube.com/watch?v=raKBjBs-2jI",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "A tutorial on mitochondrial protein routing in the context of cellular compartmentation. It provides an entry point into the distinction between protein targeting, transport across membranes and final localization, concepts necessary for understanding mitochondrial maintenance.",
+          "tags": [
+            "protein import",
+            "sorting",
+            "compartmentation"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 3,
+          "status": "verified_public",
+          "video_id": "IHUgIA_eYbw",
+          "title": "Mitophagy, mtUPR, & Translocation",
+          "channel": "AJ Keefe",
+          "duration_seconds": 2211,
+          "publish_date": "2018-02-21T18:36:10-08:00",
+          "source_url": "https://www.youtube.com/watch?v=IHUgIA_eYbw",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "AJ Keefe connects mitochondrial protein entry, the unfolded-protein stress response and selective removal of damaged mitochondria. The chapter sequence is particularly useful for seeing how organelle maintenance coordinates import, quality control and disposal rather than treating them as isolated mechanisms.",
+          "tags": [
+            "mitophagy",
+            "mtUPR",
+            "protein import"
+          ],
+          "summary_basis": "Creator-description-informed original brief",
+          "saved_AJ_Keefe_membership_verified": true
+        },
+        {
+          "position": 4,
+          "status": "verified_public",
+          "video_id": "Gr1q5c4c2gQ",
+          "title": "2024 methods for improving mitochondria | Scientifically validated",
+          "channel": "Theriome",
+          "duration_seconds": 7451,
+          "publish_date": "2024-01-04T16:14:19-08:00",
+          "source_url": "https://www.youtube.com/watch?v=Gr1q5c4c2gQ",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "This commercial webinar discusses cellular energy generation, possible links between fatigue and disease, and practical lifestyle measures. It advertises an at-home test; the description alone does not establish the accuracy of the test or efficacy of any recommendations.",
+          "tags": [
+            "energy metabolism",
+            "fatigue",
+            "commercial webinar"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 5,
+          "status": "verified_public",
+          "video_id": "svQS0JJGsqk",
+          "title": "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD",
+          "channel": "UW Dept. of Laboratory Medicine & Pathology",
+          "duration_seconds": 3601,
+          "publish_date": "2024-03-07T11:18:48-08:00",
+          "source_url": "https://www.youtube.com/watch?v=svQS0JJGsqk",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "manual_or_unspecified"
+            },
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "David Marcinek discusses how mitochondrial changes might contribute to functional decline during aging, and how clinical intervention studies have prompted new mechanistic hypotheses. The seminar is a useful example of cycling between bench experiments and human observations without assuming they answer identical questions.",
+          "tags": [
+            "aging",
+            "clinical translation",
+            "mitochondrial interventions"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 6,
+          "status": "verified_public",
+          "video_id": "gzStQ_KTP2w",
+          "title": "Long-lived proteins as pillars of lifelong mitochondrial function in mammalian neurons",
+          "channel": "HHMI's Janelia Research Campus",
+          "duration_seconds": 1259,
+          "publish_date": "2023-10-24T07:18:32-07:00",
+          "source_url": "https://www.youtube.com/watch?v=gzStQ_KTP2w",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Title-based orientation: Ewa Bomba-Warczak’s talk concerns mitochondrial proteins that persist over long intervals in mammalian neurons. This raises questions about how long-lived molecular components support organelle function and are protected or renewed; the description supplies only the speaker name.",
+          "tags": [
+            "long-lived proteins",
+            "neurons",
+            "proteostasis"
+          ],
+          "summary_basis": "Original title-based orientation"
+        },
+        {
+          "position": 7,
+          "status": "verified_public",
+          "video_id": "sjwjvEJ1nwI",
+          "title": "MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis | VIS 2023",
+          "channel": "IEEE Visualization Conference",
+          "duration_seconds": 432,
+          "publish_date": "2023-12-12T10:26:07-08:00",
+          "source_url": "https://www.youtube.com/watch?v=sjwjvEJ1nwI",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            },
+            {
+              "language_code": "en-US",
+              "kind": "manual_or_unspecified"
+            }
+          ],
+          "summary": "Title-based orientation: MitoVis is presented as an integrated visual analytics system for studying neuronal mitochondria. It is relevant to linking image-derived features, organelle location and morphology; the listed presentation metadata does not specify performance or validation outcomes.",
+          "tags": [
+            "visual analytics",
+            "neuronal mitochondria",
+            "microscopy"
+          ],
+          "summary_basis": "Original title-based orientation"
+        },
+        {
+          "position": 8,
+          "status": "verified_public",
+          "video_id": "3aeJK7m2ptw",
+          "title": "When Mitochondrial Fusion And Fission Go Awry: The Balancing Act",
+          "channel": "Dr. Casey Peavler - The Functional Medicine Doc",
+          "duration_seconds": 717,
+          "publish_date": "2024-07-22T04:00:03-07:00",
+          "source_url": "https://www.youtube.com/watch?v=3aeJK7m2ptw",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "This discussion focuses on the balance of mitochondrial joining and division, including how excessive bias toward either process may accompany disease. The description includes commercial recommendations; use the lecture as an orientation to the mechanisms, not validation of promoted interventions.",
+          "tags": [
+            "fusion",
+            "fission",
+            "dynamics"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 9,
+          "status": "verified_public",
+          "video_id": "IfSCUOVnfs4",
+          "title": "Aging, Mitochondria, and the Heart - Dr. Antentor Hinton, Jr.",
+          "channel": "Vincere Bio",
+          "duration_seconds": 2925,
+          "publish_date": "2023-11-30T13:08:26-08:00",
+          "source_url": "https://www.youtube.com/watch?v=IfSCUOVnfs4",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "manual_or_unspecified"
+            },
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Antentor Hinton discusses age-related changes in mitochondrial shape, cristae and volume in mouse muscle using three-dimensional reconstruction. The listed results include candidate MICOS-related mechanisms and human biobank modeling; mouse morphology and human associations are distinct evidence layers.",
+          "tags": [
+            "cristae",
+            "aging",
+            "3D microscopy",
+            "MICOS"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 10,
+          "status": "verified_public",
+          "video_id": "RSjRaIE4sMM",
+          "title": "Navdeep Chandel, Ph.D - \"Mitochondrial control of physiology and disease\" (Missing 1st 10 mins)",
+          "channel": "Pharmacology Department UC San Diego",
+          "duration_seconds": 3042,
+          "publish_date": "2022-05-02T12:54:32-07:00",
+          "source_url": "https://www.youtube.com/watch?v=RSjRaIE4sMM",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Title-based orientation: Navdeep Chandel’s seminar considers mitochondria as regulators of physiology and disease rather than merely ATP factories. The indexed program notes that the first ten minutes are missing; it does not describe the specific experiments or conclusions.",
+          "tags": [
+            "physiology",
+            "mitochondria",
+            "disease"
+          ],
+          "summary_basis": "Original title-based orientation"
+        },
+        {
+          "position": 11,
+          "status": "verified_public",
+          "video_id": "zhNtqp2gP84",
+          "title": "Genetics Centre of Excellence Webinar - 06 June 2025",
+          "channel": "Action For ME",
+          "duration_seconds": 3585,
+          "publish_date": "2025-06-27T05:14:44-07:00",
+          "source_url": "https://www.youtube.com/watch?v=zhNtqp2gP84",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            },
+            {
+              "language_code": "en-GB",
+              "kind": "manual_or_unspecified"
+            }
+          ],
+          "summary": "The webinar includes presentations from a University of Edinburgh researcher and the PrecisionLife partner in LOCOME, followed by a discussion involving scientists and patient representatives. The description identifies the genetics research program, but does not report particular genetic findings.",
+          "tags": [
+            "genetics",
+            "ME/CFS",
+            "patient involvement"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 12,
+          "status": "verified_public",
+          "video_id": "AcnGpdyiplI",
+          "title": "How the Extracellular Flux Analyzer XF-96 Seahorse is used for Immunometabolism research at LJI",
+          "channel": "La Jolla Institute for Immunology",
+          "duration_seconds": 1389,
+          "publish_date": "2023-06-15T11:34:01-07:00",
+          "source_url": "https://www.youtube.com/watch?v=AcnGpdyiplI",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "manual_or_unspecified"
+            },
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "A tour of how an extracellular flux instrument tracks metabolic activity of living immune cells. Relating oxygen consumption and extracellular acidification to immune state is useful, but the sensors measure ensemble metabolic flux rather than individual mitochondria.",
+          "tags": [
+            "Seahorse",
+            "immunometabolism",
+            "extracellular flux"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 13,
+          "status": "verified_public",
+          "video_id": "DnwTKykjeLM",
+          "title": "Biochemical and Technical Concepts in the Seahorse XFp Mito Stress Test and ATP Rate Assay",
+          "channel": "MitoLab1",
+          "duration_seconds": 1444,
+          "publish_date": "2023-12-06T09:00:12-08:00",
+          "source_url": "https://www.youtube.com/watch?v=DnwTKykjeLM",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Explains mitochondrial stress testing and ATP-rate estimation using oxygen consumption, medium acidification and pharmacological perturbations. These readouts can help separate respiratory performance from glycolytic contribution under assay-specific assumptions; they are not direct molecular counts of ATP production.",
+          "tags": [
+            "Seahorse",
+            "ATP",
+            "respiration"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 14,
+          "status": "verified_public",
+          "video_id": "2GyLXusxhk4",
+          "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 3",
+          "channel": "Alicia Kowaltowski",
+          "duration_seconds": 1106,
+          "publish_date": "2020-09-23T12:00:29-07:00",
+          "source_url": "https://www.youtube.com/watch?v=2GyLXusxhk4",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "A methods orientation to measuring mitochondrial membrane potential in isolated organelles or permeabilized samples. The distinction matters because the electrical gradient is one component of the proton-motive force; assay readouts depend on preparation and measurement context.",
+          "tags": [
+            "membrane potential",
+            "assays",
+            "mitochondria"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 15,
+          "status": "verified_public",
+          "video_id": "9tPngYK6EG4",
+          "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 1",
+          "channel": "Alicia Kowaltowski",
+          "duration_seconds": 870,
+          "publish_date": "2020-09-23T12:00:14-07:00",
+          "source_url": "https://www.youtube.com/watch?v=9tPngYK6EG4",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "An introduction to choosing between isolated mitochondria and permeabilized cells or tissues. These preparations trade preservation of cellular architecture for accessibility of the organelles and experimental control of their surrounding substrate environment.",
+          "tags": [
+            "sample preparation",
+            "permeabilization",
+            "respiration"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 16,
+          "status": "verified_public",
+          "video_id": "mED1_L3wZbc",
+          "title": "Mitochondria: Why They Control Everything in Human Health",
+          "channel": "Chris Masterjohn, PhD",
+          "duration_seconds": 6177,
+          "publish_date": "2025-11-24T17:40:23-08:00",
+          "source_url": "https://www.youtube.com/watch?v=mED1_L3wZbc",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "nl-NL",
+              "kind": "asr"
+            },
+            {
+              "language_code": "en",
+              "kind": "asr"
+            },
+            {
+              "language_code": "fr-FR",
+              "kind": "asr"
+            },
+            {
+              "language_code": "de-DE",
+              "kind": "asr"
+            },
+            {
+              "language_code": "hi",
+              "kind": "asr"
+            },
+            {
+              "language_code": "id",
+              "kind": "asr"
+            },
+            {
+              "language_code": "pt-BR",
+              "kind": "asr"
+            },
+            {
+              "language_code": "ru",
+              "kind": "asr"
+            },
+            {
+              "language_code": "es-US",
+              "kind": "asr"
+            },
+            {
+              "language_code": "uk",
+              "kind": "asr"
+            }
+          ],
+          "summary": "The speaker presents a broad mitochondria-centered view of aging and health, discusses mitochondrial testing and proposes individualized interventions. Treat the disease and medication assertions as the presenter’s claims, not established conclusions; the description also promotes a commercial testing service.",
+          "tags": [
+            "ATP",
+            "health claims",
+            "commercial testing"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 17,
+          "status": "verified_public",
+          "video_id": "qtb03T3F3hs",
+          "title": "How Mitochondria Shape Your Mind, Mood, & Mental Health with Dr. Martin Picard",
+          "channel": "Metabolic Mind",
+          "duration_seconds": 2208,
+          "publish_date": "2025-04-21T12:26:14-07:00",
+          "source_url": "https://www.youtube.com/watch?v=qtb03T3F3hs",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            },
+            {
+              "language_code": "en-US",
+              "kind": "manual_or_unspecified"
+            }
+          ],
+          "summary": "Martin Picard discusses a human brain mitochondrial mapping study and how respiratory capacity and mitochondrial specialization vary across anatomy. The interview connects this diversity to future biomarker and psychiatric research; the mapping itself does not establish causes of individual psychiatric disorders.",
+          "tags": [
+            "brain metabolism",
+            "regional diversity",
+            "mental health"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 18,
+          "status": "verified_public",
+          "video_id": "54D9U3db8CI",
+          "title": "2026 Harvard Chinese Life Science Annual Symposium Part III Metabolism & Human Diseases",
+          "channel": "HMS-CSSA",
+          "duration_seconds": 4744,
+          "publish_date": "2026-07-13T12:44:23-07:00",
+          "source_url": "https://www.youtube.com/watch?v=54D9U3db8CI",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Two symposium talks connect fuel selection to mitochondrial biology: Shingo Kajimura discusses molecular regulation of substrate use, and Vamsi Mootha addresses how mitochondrial function intersects with genes, oxygen availability and disease. The program description does not specify individual experimental findings.",
+          "tags": [
+            "fuel selection",
+            "oxygen",
+            "genetics"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ],
+      "expanded_unavailable_view": false
+    },
+    {
+      "order": 2,
+      "playlist_id": "PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "title": "autophagy",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 2,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 3,
+      "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "title": "DNA damage and repair",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 3,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 4,
+      "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "title": "exosomes/EVs",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 6,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 5,
+      "playlist_id": "PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "title": "bioinformatics/BROAD BIOLOGY",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jk3QLP6h_GIWqNFBrd4D2-",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 1,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 6,
+      "playlist_id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "title": "biotech methods",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 1,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 7,
+      "playlist_id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "title": "extracellular matrix (ECM)",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 1,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 8,
+      "playlist_id": "PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "title": "Biophysics",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 2,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 9,
+      "playlist_id": "PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "title": "comp bio",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 3,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 10,
+      "playlist_id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "title": "Dev bio",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 4,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 11,
+      "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "title": "Genomics",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 6,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 12,
+      "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "title": "plants",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 6,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 13,
+      "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "title": "stem cells",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 12,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 14,
+      "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "title": "organoids/iPSCs",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 13,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 15,
+      "playlist_id": "PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "title": "tissue engineering",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K7zGurzcp776ahrFm8p9Ee",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 13,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 16,
+      "playlist_id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "title": "gene/drug delivery",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 14,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 17,
+      "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "title": "Computational chemistry",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 19,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 18,
+      "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "title": "protein engineering",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 22,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 19,
+      "playlist_id": "PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "title": "biological techniques",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ID48vFyl3phaZUcKlSQc_Q",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 30,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 20,
+      "playlist_id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "title": "Molecular Biology",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 32,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 21,
+      "playlist_id": "PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "title": "biophysics",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IOEtZrhBx_IO_MCM0XSaJb",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 33,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 22,
+      "playlist_id": "PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "title": "Bioinformatics",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRM0Kxg3o3k71KiRVrfeQB",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 44,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 23,
+      "playlist_id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "title": "chemistry",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 44,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 24,
+      "playlist_id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "title": "biochem",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 153,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 25,
+      "playlist_id": "PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "title": "Biology",
+      "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IkOvOxD_vyei6UMkCitkR2",
+      "source": "My public playlists",
+      "advertised_slots_snapshot": 187,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 26,
+      "playlist_id": "PLImjfwuJZC7U",
+      "title": "SCP2026 | The 9th single-cell proteomics conference",
+      "url": "https://www.youtube.com/playlist?list=PLImjfwuJZC7U",
+      "source": "Saved from other creators",
+      "advertised_slots_snapshot": 8,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 27,
+      "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "title": "MIT 7.91J Foundations of Computational and Systems Biology",
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
+      "source": "Saved from other creators",
+      "advertised_slots_snapshot": 22,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 28,
+      "playlist_id": "PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "title": "Mechanobiology beginner",
+      "url": "https://www.youtube.com/playlist?list=PLEFc6kqVhswzF5mPJwPdAxxxbreYN3i2T",
+      "source": "Saved from other creators",
+      "advertised_slots_snapshot": 23,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 29,
+      "playlist_id": "PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "title": "MIT Computational Biology: Genomes, Networks, Evolution, Health - Fall 2018 - 6.047/6.878/HST.507",
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+      "source": "Saved from other creators",
+      "advertised_slots_snapshot": 26,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 30,
+      "playlist_id": "PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "title": "Models, Inference and Algorithms Meeting",
+      "url": "https://www.youtube.com/playlist?list=PLlMMtlgw6qNjROoMNTBQjAcdx53kV50cS",
+      "source": "Earlier saved video links",
+      "advertised_slots_snapshot": 233,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    },
+    {
+      "order": 31,
+      "playlist_id": "PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "title": "Biochemistry",
+      "url": "https://www.youtube.com/playlist?list=PLAvgI3H-gclb2Qpi938Gj_vd9yXWj0_VH",
+      "source": "Earlier saved video links",
+      "advertised_slots_snapshot": 513,
+      "inventory_state": "not_started",
+      "current_advertised_slots": null,
+      "recovered_slots": 0,
+      "unresolved_advertised_slots": null,
+      "memberships": []
+    }
+  ],
+  "unique_public_videos": [
+    {
+      "video_id": "raKBjBs-2jI",
+      "title": "Protein Transport in Mitochondria",
+      "source_url": "https://www.youtube.com/watch?v=raKBjBs-2jI",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 2,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "IHUgIA_eYbw",
+      "title": "Mitophagy, mtUPR, & Translocation",
+      "source_url": "https://www.youtube.com/watch?v=IHUgIA_eYbw",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 3,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "Gr1q5c4c2gQ",
+      "title": "2024 methods for improving mitochondria | Scientifically validated",
+      "source_url": "https://www.youtube.com/watch?v=Gr1q5c4c2gQ",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 4,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "svQS0JJGsqk",
+      "title": "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD",
+      "source_url": "https://www.youtube.com/watch?v=svQS0JJGsqk",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 5,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "gzStQ_KTP2w",
+      "title": "Long-lived proteins as pillars of lifelong mitochondrial function in mammalian neurons",
+      "source_url": "https://www.youtube.com/watch?v=gzStQ_KTP2w",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 6,
+          "summary_basis": "Original title-based orientation"
+        }
+      ]
+    },
+    {
+      "video_id": "sjwjvEJ1nwI",
+      "title": "MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis | VIS 2023",
+      "source_url": "https://www.youtube.com/watch?v=sjwjvEJ1nwI",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 7,
+          "summary_basis": "Original title-based orientation"
+        }
+      ]
+    },
+    {
+      "video_id": "3aeJK7m2ptw",
+      "title": "When Mitochondrial Fusion And Fission Go Awry: The Balancing Act",
+      "source_url": "https://www.youtube.com/watch?v=3aeJK7m2ptw",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 8,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "IfSCUOVnfs4",
+      "title": "Aging, Mitochondria, and the Heart - Dr. Antentor Hinton, Jr.",
+      "source_url": "https://www.youtube.com/watch?v=IfSCUOVnfs4",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 9,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "RSjRaIE4sMM",
+      "title": "Navdeep Chandel, Ph.D - \"Mitochondrial control of physiology and disease\" (Missing 1st 10 mins)",
+      "source_url": "https://www.youtube.com/watch?v=RSjRaIE4sMM",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 10,
+          "summary_basis": "Original title-based orientation"
+        }
+      ]
+    },
+    {
+      "video_id": "zhNtqp2gP84",
+      "title": "Genetics Centre of Excellence Webinar - 06 June 2025",
+      "source_url": "https://www.youtube.com/watch?v=zhNtqp2gP84",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 11,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "AcnGpdyiplI",
+      "title": "How the Extracellular Flux Analyzer XF-96 Seahorse is used for Immunometabolism research at LJI",
+      "source_url": "https://www.youtube.com/watch?v=AcnGpdyiplI",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 12,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "DnwTKykjeLM",
+      "title": "Biochemical and Technical Concepts in the Seahorse XFp Mito Stress Test and ATP Rate Assay",
+      "source_url": "https://www.youtube.com/watch?v=DnwTKykjeLM",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 13,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "2GyLXusxhk4",
+      "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 3",
+      "source_url": "https://www.youtube.com/watch?v=2GyLXusxhk4",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 14,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "9tPngYK6EG4",
+      "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 1",
+      "source_url": "https://www.youtube.com/watch?v=9tPngYK6EG4",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 15,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "mED1_L3wZbc",
+      "title": "Mitochondria: Why They Control Everything in Human Health",
+      "source_url": "https://www.youtube.com/watch?v=mED1_L3wZbc",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 16,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "qtb03T3F3hs",
+      "title": "How Mitochondria Shape Your Mind, Mood, & Mental Health with Dr. Martin Picard",
+      "source_url": "https://www.youtube.com/watch?v=qtb03T3F3hs",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 17,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "54D9U3db8CI",
+      "title": "2026 Harvard Chinese Life Science Annual Symposium Part III Metabolism & Human Diseases",
+      "source_url": "https://www.youtube.com/watch?v=54D9U3db8CI",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
+          "playlist_title": "Mitochondria",
+          "position": 18,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    }
+  ]
+}
