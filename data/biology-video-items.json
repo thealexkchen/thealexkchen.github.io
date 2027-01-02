@@ -1,23 +1,23 @@
 {
   "snapshot_date": "2026-12-31",
-  "built_at_utc": "2027-01-01T13:09:44Z",
+  "built_at_utc": "2027-01-02T01:21:19Z",
   "scope": "One-at-a-time biology playlist inventory. Every recovered position is retained; public item details require independently verified public and playable watch metadata. Original annotations are creator-description-informed or explicitly title-derived; no transcripts watched or downloaded. The prior cached guide is separate.",
   "counts": {
     "playlists": 31,
     "snapshot_advertised_slots": 1494,
-    "completed_inventories": 2,
-    "recovered_slots_completed_inventories": 20,
-    "unique_verified_public_video_ids": 19,
-    "annotated_memberships": 19,
-    "description_informed_memberships": 16,
+    "completed_inventories": 3,
+    "recovered_slots_completed_inventories": 23,
+    "unique_verified_public_video_ids": 22,
+    "annotated_memberships": 22,
+    "description_informed_memberships": 18,
     "cached_guide_sample_titles": 132,
     "inventory_states": {
-      "complete": 2,
-      "not_started": 29
+      "complete": 3,
+      "not_started": 28
     },
     "membership_status_counts": {
       "not_public": 1,
-      "verified_public": 19
+      "verified_public": 22
     }
   },
   "playlists": [
@@ -664,11 +664,85 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
       "source": "My public playlists",
       "advertised_slots_snapshot": 3,
-      "inventory_state": "not_started",
-      "current_advertised_slots": null,
-      "recovered_slots": 0,
-      "unresolved_advertised_slots": null,
-      "memberships": []
+      "inventory_state": "complete",
+      "current_advertised_slots": 3,
+      "recovered_slots": 3,
+      "unresolved_advertised_slots": 0,
+      "memberships": [
+        {
+          "position": 1,
+          "status": "verified_public",
+          "video_id": "kNkbG34oDnQ",
+          "title": "K. Caldecott - Chromosomal single-strand break repair and human genetic disease",
+          "channel": "Int'l Centre for Genetic Eng. and Biotechnology",
+          "duration_seconds": 3191,
+          "publish_date": "2016-01-11T02:28:56-08:00",
+          "source_url": "https://www.youtube.com/watch?v=kNkbG34oDnQ",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Single-strand DNA break repair restores the continuity of one strand and prevents accumulation of endogenous damage. Caldecott’s seminar relates failures of this pathway to inherited human disease; distinguish lesions from downstream cellular and neurological phenotypes.",
+          "tags": [
+            "DNA repair",
+            "Single-strand breaks",
+            "Genome stability"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 2,
+          "status": "verified_public",
+          "video_id": "HYxs_tmj0WY",
+          "title": "CBHI Annual Meeting 2021/Walsh",
+          "channel": "Case Western Reserve University",
+          "duration_seconds": 4039,
+          "publish_date": "2021-11-18T08:10:17-08:00",
+          "source_url": "https://www.youtube.com/watch?v=HYxs_tmj0WY",
+          "source_description_available": true,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Walsh discusses somatic mutation and genetic diversity in human brain development, aging and disease. An important question is how mutations acquired during life differ from inherited variation and how sequencing single cells can separate lineage history from technical artifacts.",
+          "tags": [
+            "Somatic mutation",
+            "Brain aging",
+            "Mosaicism"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
+        },
+        {
+          "position": 3,
+          "status": "verified_public",
+          "video_id": "E03xvq2l4RA",
+          "title": "Christopher Walsh Kavli Prize Laureate Lecture",
+          "channel": "The Kavli Prize",
+          "duration_seconds": 2160,
+          "publish_date": "2022-11-03T15:43:41-07:00",
+          "source_url": "https://www.youtube.com/watch?v=E03xvq2l4RA",
+          "source_description_available": false,
+          "caption_track_metadata": [
+            {
+              "language_code": "en",
+              "kind": "asr"
+            }
+          ],
+          "summary": "Title-only orientation: Christopher Walsh’s laureate lecture is a starting point for exploring human brain genetics and neurodevelopment. The public listing gives no substantive description, so specific experiments, conclusions and their relevance to DNA repair remain unverified.",
+          "tags": [
+            "Neurogenetics",
+            "Neurodevelopment",
+            "Lecture"
+          ],
+          "summary_basis": "Original title-based orientation"
+        }
+      ],
+      "expanded_unavailable_view": false
     },
     {
       "order": 4,
@@ -1280,6 +1354,45 @@
           "playlist_title": "autophagy",
           "position": 2,
           "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "kNkbG34oDnQ",
+      "title": "K. Caldecott - Chromosomal single-strand break repair and human genetic disease",
+      "source_url": "https://www.youtube.com/watch?v=kNkbG34oDnQ",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+          "playlist_title": "DNA damage and repair",
+          "position": 1,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "HYxs_tmj0WY",
+      "title": "CBHI Annual Meeting 2021/Walsh",
+      "source_url": "https://www.youtube.com/watch?v=HYxs_tmj0WY",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+          "playlist_title": "DNA damage and repair",
+          "position": 2,
+          "summary_basis": "Creator-description-informed original brief"
+        }
+      ]
+    },
+    {
+      "video_id": "E03xvq2l4RA",
+      "title": "Christopher Walsh Kavli Prize Laureate Lecture",
+      "source_url": "https://www.youtube.com/watch?v=E03xvq2l4RA",
+      "memberships": [
+        {
+          "playlist_id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
+          "playlist_title": "DNA damage and repair",
+          "position": 3,
+          "summary_basis": "Original title-based orientation"
         }
       ]
     }
