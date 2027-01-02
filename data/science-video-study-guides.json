@@ -246,9 +246,39 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63I23D7l8WwUhH16HYGC6VC5",
       "advertised": 2,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "2 verified public notes from 2 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "rot4BfJoFOQ",
+          "title": "2014 Buhl Lecture: Biophysics and Biochemistry One Molecule at a Time",
+          "channel": "CMU Mellon College of Science",
+          "duration_seconds": 4524,
+          "position": 1,
+          "annotation": {
+            "topic": "Single-molecule mechanochemistry",
+            "explanation": "Bustamante explains why molecular machines must be studied as force-generating systems, not only as static structures. Optical tweezers, magnetic-bead assays and AFM can probe forces and conformational transitions directly at the molecular scale.",
+            "caveat": "A force–extension trace depends on loading rate, tethering geometry and calibration; it is not by itself an equilibrium free-energy landscape.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "g3I3b3WpCwU",
+          "title": "[SAMA] Episode 33: Sulfate: The Most Common Nutritional Deficiency That You Never Heard Of",
+          "channel": "Spooky2 Rife",
+          "duration_seconds": 4784,
+          "position": 2,
+          "annotation": {
+            "topic": "Sulfate metabolism and nutrition claims",
+            "explanation": "The title frames sulfate as an overlooked nutrient. A useful study route is the biochemistry of sulfur-containing amino acids, sulfation and sulfur metabolism, with dietary requirements and measured clinical endpoints treated independently.",
+            "caveat": "The interview's claim of widespread deficiency is not established by its description; do not treat it as nutrition or supplementation guidance.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 2,
+      "public_count": 2,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
@@ -258,9 +288,26 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KRLMDPP4xklDX9nRYBHzDE",
       "advertised": 1,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "1 verified public notes from 1 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "zmwCidsdlxk",
+          "title": "Advancing Biology with Spatial Genomics (Speaker: Brian R. Fritz, Spatial Genomics)",
+          "channel": "CoskunLabGT",
+          "duration_seconds": 3635,
+          "position": 1,
+          "annotation": {
+            "topic": "Spatial genomics",
+            "explanation": "This Spatial Omics seminar introduces the problem of preserving cellular position while measuring genomic or gene-expression features. Compare sequencing-based spatial barcodes, multiplexed imaging and the statistical distinction between cellular adjacency and communication.",
+            "caveat": "The listing does not describe specific assays, tissue resolution or performance; this is a title-based study route.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63JiczFViW8HbHawD3XuT-N2",
@@ -282,9 +329,52 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LTSlvooXPvv9r7C6w019N_",
       "advertised": 3,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "3 verified public notes from 3 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "SLRbGHXKkTw",
+          "title": "Machine Learning-based Design of Proteins and Small Molecules",
+          "channel": "Simons Institute for the Theory of Computing",
+          "duration_seconds": 2748,
+          "position": 1,
+          "annotation": {
+            "topic": "Learning-guided molecular design",
+            "explanation": "Listgarten's talk provides a starting point for studying how machine learning maps molecular representations to candidate properties and guides design. Contrast prediction accuracy with acquisition strategies that choose new experiments under uncertainty.",
+            "caveat": "Predicted protein or small-molecule properties need prospective, chemically diverse tests and appropriate experimental validation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Jl24zfX0DpQ",
+          "title": "Danielle Bassett - Network architectures supporting learnability",
+          "channel": "NAS Colloquia",
+          "duration_seconds": 2255,
+          "position": 2,
+          "annotation": {
+            "topic": "Network topology and learnability",
+            "explanation": "Bassett's presentation connects a representation's relational structure to how efficiently a learner can acquire it. A useful comparison is equally sized networks with different community structure, traversal statistics and task-dependent transitions.",
+            "caveat": "A topology effect in a specific behavioral or computational task does not identify a universal optimal neural network.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "KWLIbfLoE8c",
+          "title": "Danielle Bassett - \"Networks Thinking Themselves\" (SFI Community Lecture)",
+          "channel": "Santa Fe Institute",
+          "duration_seconds": 3757,
+          "position": 3,
+          "annotation": {
+            "topic": "Relational learning and network organization",
+            "explanation": "Bassett connects the architecture of knowledge and the architecture of the brain that acquires it. The key question is how dependencies among concepts and the learner's network dynamics jointly shape which relationships can be discovered.",
+            "caveat": "The network analogy spans scales, but structural edges, behavior and neural interactions are different observables.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 3,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
@@ -294,9 +384,247 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
       "advertised": 19,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "18 verified public notes from 19 observed positions; 1 excluded (unavailable or unverified position).",
+      "rows": [
+        {
+          "id": "lLFEqKl3sm4",
+          "title": "An Introduction to Molecular Dynamics",
+          "channel": "science4all",
+          "duration_seconds": 251,
+          "position": 1,
+          "annotation": {
+            "topic": "Molecular dynamics foundations",
+            "explanation": "Molecular dynamics integrates atomic motion under a chosen potential and exposes time-dependent structural behavior. This is a route into distinguishing force-field parameters, integration steps, ensemble conditions and sampling.",
+            "caveat": "A short trajectory is not a proof of equilibrium or a chemical reaction; classical fixed-bond MD cannot generally model bond changes.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "2ewpDYW081Y",
+          "title": "AutoDock Tutorial - The best free software for molecular docking |Free Tutorial|",
+          "channel": "Gate Chemistry",
+          "duration_seconds": 2965,
+          "position": 2,
+          "annotation": {
+            "topic": "AutoDock docking workflow",
+            "explanation": "The tutorial introduces the input preparation and search/scoring workflow for ligand docking. The useful mental model is a ranking of candidate poses under a simplified receptor and ligand model rather than a measured binding reaction.",
+            "caveat": "Docking scores are not experimental binding free energies; check protonation, cavity choice, cofactors and redocking controls.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "pu4uL7deCNw",
+          "title": "CompChem.02.01 The Potential Energy Surface — Preamble to the Basic Force Field Part I",
+          "channel": "Chris Cramer",
+          "duration_seconds": 1208,
+          "position": 3,
+          "annotation": {
+            "topic": "Potential energy surfaces and force fields",
+            "explanation": "Cramer's lecture begins with the energy landscape over atomic coordinates, the object a molecular force field attempts to approximate. Gradients determine forces and local curvature determines harmonic vibrational behavior.",
+            "caveat": "Empirical force fields represent a chosen approximation and training regime; an energy minimum alone does not imply a correct protein ensemble.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "np81k16E4I0",
+          "title": "CompChem.04.03 Post Hartree-Fock Theory: Perturbation and Coupled Cluster Theories",
+          "channel": "Chris Cramer",
+          "duration_seconds": 1240,
+          "position": 4,
+          "annotation": {
+            "topic": "Post-Hartree–Fock correlation methods",
+            "explanation": "The lecture compares perturbative treatments of electron correlation and coupled-cluster approaches. These methods seek improvements over a single mean-field determinant with different accuracy and scaling tradeoffs.",
+            "caveat": "A truncated coupled-cluster method may fail for substantial multireference character; basis completeness and electronic state must also be checked.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "6VGYo1pRRZ8",
+          "title": "UCSF Chimera",
+          "channel": "SBGrid Consortium",
+          "duration_seconds": 2203,
+          "position": 5,
+          "annotation": {
+            "topic": "Molecular assemblies in Chimera",
+            "explanation": "Goddard describes using Chimera to inspect and analyze macromolecular assemblies. Relevant operations include structure alignment, interfaces, coordinate-based measurements and visualizing higher-order stoichiometry.",
+            "caveat": "A displayed biological assembly may be model- or annotation-dependent; measure contacts on the intended assembly rather than arbitrary crystal neighbors.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "ip7lmmD7Z2k",
+          "title": "VMD Image making tutorial",
+          "channel": "TCBG UIUC",
+          "duration_seconds": 330,
+          "position": 6,
+          "annotation": {
+            "topic": "Structure figure preparation in VMD",
+            "explanation": "This tutorial introduces VMD rendering techniques for producing clear molecular views. Design choices such as representation, coloring, labeling and view orientation should communicate the measured feature rather than obscure it.",
+            "caveat": "A polished molecular rendering is not evidence of an accurately modeled conformation; preserve atomic coordinate provenance.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "2hEur0xMbiw",
+          "title": "Simulating Protein Using the VMD Graphical Interface to NAMD",
+          "channel": "Troy Messina",
+          "duration_seconds": 1220,
+          "position": 7,
+          "annotation": {
+            "topic": "Protein MD with VMD and NAMD",
+            "explanation": "A teaching workflow prepares a structure, minimizes its energy and runs dynamics through a graphical interface. It highlights the need for compatible topology and parameter files for nonstandard groups such as ATP or phosphoserine.",
+            "caveat": "Do not assume an arbitrary cofactor or adduct is parameterized; inspect atom types, protonation, force-field compatibility and equilibration.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "DTeyHb7JcMs",
+          "title": "Protein-Ligand Interaction Tutorial",
+          "channel": "Sanket Bapat",
+          "duration_seconds": 358,
+          "position": 8,
+          "annotation": {
+            "topic": "Interpreting docking contacts",
+            "explanation": "This tutorial focuses on identifying molecular contacts in predicted protein–ligand complexes after docking. Compare geometry, orientation and interaction types across poses and replicates rather than counting contacts alone.",
+            "caveat": "A predicted hydrogen bond or contact is not direct evidence of affinity, selectivity, or catalytic competence.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "GqvT9UvCr6I",
+          "title": "An Introduction to Molecular Dynamics Simulation",
+          "channel": "Narogen",
+          "duration_seconds": 707,
+          "position": 10,
+          "annotation": {
+            "topic": "MD simulation concepts",
+            "explanation": "The title introduces molecular dynamics as a method to examine how atomistic systems evolve under modeled forces. A study route is comparing integration, thermostats, periodic boundaries, energy drift and sampling length.",
+            "caveat": "No substantive description establishes the video's exact method or claims; this is a title-grounded orientation.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "yft_qhErStg",
+          "title": "CryoDRGN",
+          "channel": "SBGrid Consortium",
+          "duration_seconds": 2401,
+          "position": 11,
+          "annotation": {
+            "topic": "Heterogeneous structures from cryo-EM with cryoDRGN",
+            "explanation": "Zhong introduces deep generative analysis of conformational heterogeneity in single-particle cryo-EM. Rather than forcing all particles into one static reconstruction, a latent space can describe structure-dependent variation in the image collection.",
+            "caveat": "A latent coordinate need not be a physical reaction coordinate or time trajectory; validate against particle evidence and reconstruction controls.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "NyeJsKzzxak",
+          "title": "Maestro - Quick Start Guide [outdated]",
+          "channel": "SchrödingerTV",
+          "duration_seconds": 936,
+          "position": 12,
+          "annotation": {
+            "topic": "Maestro interface orientation",
+            "explanation": "Schrödinger's quick-start guide reviews a legacy software interface for molecular modeling. It is a starting point for separating structure editing, project organization and computational workflow setup.",
+            "caveat": "The creator explicitly marks this tutorial outdated; use current official documentation for exact menus, defaults and supported methods.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "7Ila18g8zSY",
+          "title": "The LAMMPS Input Script - Part 1",
+          "channel": "EnCodeVentor",
+          "duration_seconds": 802,
+          "position": 13,
+          "annotation": {
+            "topic": "LAMMPS input scripts",
+            "explanation": "This class tutorial introduces the commands that configure an MD calculation in LAMMPS. Reading an input file as an experimental contract helps distinguish initialization, interaction model, integration and output.",
+            "caveat": "Default values, units and boundary conditions can change results; verify the specific input and version rather than copying example commands uncritically.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Bk1wGhANz4U",
+          "title": "BayLearn 2020 | ChemBERTa: Large-Scale Self-Supervised Pretraining for Molecular Property Prediction",
+          "channel": "Seyone Chithrananda",
+          "duration_seconds": 461,
+          "position": 14,
+          "annotation": {
+            "topic": "ChemBERTa and molecular representation learning",
+            "explanation": "The poster introduces transformer-based self-supervised learning for chemical representations, motivated by transfer to property prediction. Compare tokenized molecular strings with fingerprints and graph models on held-out chemical families.",
+            "caveat": "Data leakage and scaffold overlap can inflate benchmark performance; a property predictor does not establish reaction kinetics or binding.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "ISX-mHnQhaw",
+          "title": "Tommi Jaakkola (MIT) -- Representation and generation of molecular graphs",
+          "channel": "FODSI",
+          "duration_seconds": 2391,
+          "position": 15,
+          "annotation": {
+            "topic": "Molecular graph representation and generation",
+            "explanation": "Jaakkola's title identifies a central problem in molecular ML: how to encode graph connectivity and generate chemically coherent candidates. Distinguish invariance to atom ordering, stereochemistry, validity and downstream properties.",
+            "caveat": "The event listing does not identify a particular architecture; graph generation needs chemical and experimental validation.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "O3ZIgJBFJdo",
+          "title": "PharmitBoston2018",
+          "channel": "David Koes",
+          "duration_seconds": 1479,
+          "position": 16,
+          "annotation": {
+            "topic": "Pharmit screening",
+            "explanation": "The ACS presentation is an orientation to Pharmit for interactive chemical search using pharmacophore and shape-based constraints. A useful comparison is how candidate hits change when a pocket's geometric features or excluded volumes change.",
+            "caveat": "Virtual-screening hits must be checked for chemistry, relevant binding mode and prospective performance; not proof of a drug lead.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "3vOSD7hA2nk",
+          "title": "How to Design Plasmids: Benchling Tutorial",
+          "channel": "Stanford BIOME",
+          "duration_seconds": 3402,
+          "position": 17,
+          "annotation": {
+            "topic": "Plasmid design software",
+            "explanation": "The Benchling tutorial introduces graphical organization of plasmid sequence features, annotations and design records. It is useful for understanding how sequence maps connect an intended construct to a documented representation.",
+            "caveat": "The listing describes software use, not biological validation; construct function and safety require independent appropriate checks.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "90UhGlzLcdc",
+          "title": "Active Learning with 3Dmol.js (Spring 2020)",
+          "channel": "David Koes",
+          "duration_seconds": 479,
+          "position": 18,
+          "annotation": {
+            "topic": "3Dmol.js in molecular education",
+            "explanation": "The presenter describes teaching chemistry through interactive molecular visualization and questions in real time. Rendering atom-level geometry can help learners compare conformations, distances and spatial constraints.",
+            "caveat": "Student engagement and visual intuition do not substitute for measured educational outcomes or verified structural data.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "iPdY5wE-0Bc",
+          "title": "How We Can Do Better Drug Discovery | Jack Scannell",
+          "channel": "Molecule",
+          "duration_seconds": 5582,
+          "position": 19,
+          "annotation": {
+            "topic": "Drug discovery efficiency and assay quality",
+            "explanation": "Scannell discusses Eroom's Law and frameworks for deciding which discovery model merits investment. The theme is that prediction quantity matters less than whether an assay has the right biological relationship to the intended outcome.",
+            "caveat": "The productivity framing and model choice are hypotheses to evaluate with outcomes; a favorable computational ranking is not a validated clinical lead.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 19,
+      "public_count": 18,
+      "excluded": 1
     },
     {
       "id": "PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
@@ -306,9 +634,65 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L9e1kJC6bHlpJIPYH7Tbzk",
       "advertised": 4,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "4 verified public notes from 4 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "8h656t1DlVU",
+          "title": "Katherine Thompson-Peer (UCSF): Neuronal Regeneration After Dendrite Injury",
+          "channel": "Science Communication Lab",
+          "duration_seconds": 2171,
+          "position": 1,
+          "annotation": {
+            "topic": "Dendrite repair and regeneration",
+            "explanation": "Thompson-Peer examines how injured dendrites regrow, a process distinct from axon regeneration or generating new neurons. This offers mechanistic questions about the way damaged neurites reestablish geometry and interactions.",
+            "caveat": "Dendrite regrowth in a studied model does not establish comparable recovery in adult human brains or restoration of previous synaptic circuits.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "WmqvOUBh2cc",
+          "title": "Embryology/Neurology - Neurogenesis [Animation]",
+          "channel": "medXclusive Learning",
+          "duration_seconds": 351,
+          "position": 2,
+          "annotation": {
+            "topic": "Developmental neurogenesis",
+            "explanation": "The title presents an educational animation of how neurons arise during development. Distinguish progenitor proliferation, cell fate, migration, differentiation and circuit integration as separate stages.",
+            "caveat": "The description consists mainly of promotional links; this is title-grounded and does not establish a particular model organism or stage.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "_Lun2RCvp5k",
+          "title": "DNA Binding motifs overview",
+          "channel": "Animated biology With arpan",
+          "duration_seconds": 417,
+          "position": 3,
+          "annotation": {
+            "topic": "DNA-binding motifs",
+            "explanation": "This lecture introduces recurring structural motifs in transcription factors that recognize DNA. Compare the protein domain architecture, the sequence it binds, cooperative assembly and the chromatin environment.",
+            "caveat": "A sequence motif does not guarantee binding or productive transcription in a cell; use occupancy, accessibility and perturbation evidence.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "0o9Cf0mpigw",
+          "title": "NEURON Conference 2014 - \"Adult Hippocampal Neurogenesis...\" - Amelia Eisch",
+          "channel": "Quinnipiac University",
+          "duration_seconds": 5002,
+          "position": 4,
+          "annotation": {
+            "topic": "Adult hippocampal neurogenesis",
+            "explanation": "Eisch's lecture asks how newly generated hippocampal neurons affect function and what conditions influence them. A useful reading path separates cell birth, survival, maturation, circuit recruitment and behavioral relevance.",
+            "caveat": "Evidence from animal models, markers and human tissue is not interchangeable; identify species and developmental stage.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 4,
+      "public_count": 4,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
@@ -467,9 +851,26 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
       "advertised": 1,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "1 verified public notes from 1 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "PU9-_3RUVrY",
+          "title": "USMLE Step 1 - Lesson 24 - Elastin and Marfan Syndrome",
+          "channel": "Step1Studdybuddy",
+          "duration_seconds": 241,
+          "position": 1,
+          "annotation": {
+            "topic": "Elastic fibers and Marfan syndrome",
+            "explanation": "This medical education lesson introduces elastin and its contribution to tissue recoil. A necessary correction to the description is that classic Marfan syndrome is primarily due to pathogenic FBN1 variants disrupting fibrillin-1 microfibrils rather than simply an elastin deficiency.",
+            "caveat": "Elastin, fibrillin and microfibrillar organization are related but distinct; the video metadata oversimplifies disease biology and is not clinical guidance.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63INALCQ0-gimNO4v8YMC6M-",
