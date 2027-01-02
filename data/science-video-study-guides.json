@@ -132,9 +132,39 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63KrkcYCpV78EVpFhQUYxv8N",
       "advertised": 2,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "2 verified public notes from 2 observed positions; 0 excluded. Cross-checked against the biology video guide.",
+      "rows": [
+        {
+          "id": "eDf3tU9e7uI",
+          "title": "Broad-MIT Seminars in Chemical Biology: Jeff Kelly (2023)",
+          "channel": "Broad Institute",
+          "duration_seconds": 3472,
+          "position": 1,
+          "annotation": {
+            "topic": "proteostasis · lysosomal flux · amyloid",
+            "explanation": "Kelly contrasts kinetic stabilization of transthyretin with approaches to increase lysosomal degradation capacity independent of mTOR inhibition. Clinical evidence for a specific transthyretin stabilizer is distinct from exploratory worm and neuronal models of degrading protein aggregates; evaluate flux, substrate identity and translational endpoints separately.",
+            "caveat": "Do not generalize a clinically validated transthyretin stabilizer to unrelated aggregation substrates.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "nX3jbXF4nMY",
+          "title": "How to Maximize Autophagy",
+          "channel": "Long Story Short",
+          "duration_seconds": 1824,
+          "position": 2,
+          "annotation": {
+            "topic": "autophagy · lysosomes · nutrient sensing",
+            "explanation": "The presenter discusses nutrient-responsive macroautophagy and chaperone-mediated autophagy, highlighting distinct mechanisms of lysosomal degradation. Fasting timing claims should not be treated as universal human thresholds; tissue-specific autophagic flux requires validated measurement, not inference from elapsed time or symptoms.",
+            "caveat": "Timing of fasting is not a validated universal measure of autophagic flux.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 2,
+      "public_count": 2,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63IKNhxLiY7J7Y_VdtnACaCq",
@@ -288,9 +318,52 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63K60bu5lQVb9gXnvX1tuoqD",
       "advertised": 3,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "3 verified public notes from 3 observed positions; 0 excluded. Cross-checked against the biology video guide.",
+      "rows": [
+        {
+          "id": "kNkbG34oDnQ",
+          "title": "K. Caldecott - Chromosomal single-strand break repair and human genetic disease",
+          "channel": "Int'l Centre for Genetic Eng. and Biotechnology",
+          "duration_seconds": 3191,
+          "position": 1,
+          "annotation": {
+            "topic": "DNA repair · Single-strand breaks · Genome stability",
+            "explanation": "Single-strand DNA break repair restores the continuity of one strand and prevents accumulation of endogenous damage. Caldecott’s seminar relates failures of this pathway to inherited human disease; distinguish lesions from downstream cellular and neurological phenotypes.",
+            "caveat": "A seminar about repair-deficiency syndromes does not establish a general rate of activity-induced DNA damage.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "HYxs_tmj0WY",
+          "title": "CBHI Annual Meeting 2021/Walsh",
+          "channel": "Case Western Reserve University",
+          "duration_seconds": 4039,
+          "position": 2,
+          "annotation": {
+            "topic": "Somatic mutation · Brain aging · Mosaicism",
+            "explanation": "Walsh discusses somatic mutation and genetic diversity in human brain development, aging and disease. An important question is how mutations acquired during life differ from inherited variation and how sequencing single cells can separate lineage history from technical artifacts.",
+            "caveat": "Single-cell sequencing error and sampling bias need controls before interpreting somatic mutations.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "E03xvq2l4RA",
+          "title": "Christopher Walsh Kavli Prize Laureate Lecture",
+          "channel": "The Kavli Prize",
+          "duration_seconds": 2160,
+          "position": 3,
+          "annotation": {
+            "topic": "Neurogenetics · Neurodevelopment · Lecture",
+            "explanation": "Title-only orientation: Christopher Walsh’s laureate lecture is a starting point for exploring human brain genetics and neurodevelopment. The public listing gives no substantive description, so specific experiments, conclusions and their relevance to DNA repair remain unverified.",
+            "caveat": "No specific paper or conclusion is attributed to the speaker without the talk content.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 3,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
@@ -348,9 +421,234 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63Jr4NLsMXAJ8kiKrlLIZBCZ",
       "advertised": 18,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "17 verified public notes from 18 observed positions; 1 excluded. Cross-checked against the biology video guide.",
+      "rows": [
+        {
+          "id": "raKBjBs-2jI",
+          "title": "Protein Transport in Mitochondria",
+          "channel": "Easy Peasy",
+          "duration_seconds": 1680,
+          "position": 2,
+          "annotation": {
+            "topic": "protein import · sorting · compartmentation",
+            "explanation": "A tutorial on mitochondrial protein routing in the context of cellular compartmentation. It provides an entry point into the distinction between protein targeting, transport across membranes and final localization, concepts necessary for understanding mitochondrial maintenance.",
+            "caveat": "Targeting sequences and import mechanisms vary by precursor and destination compartment.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "IHUgIA_eYbw",
+          "title": "Mitophagy, mtUPR, & Translocation",
+          "channel": "AJ Keefe",
+          "duration_seconds": 2211,
+          "position": 3,
+          "annotation": {
+            "topic": "mitophagy · mtUPR · protein import",
+            "explanation": "AJ Keefe connects mitochondrial protein entry, the unfolded-protein stress response and selective removal of damaged mitochondria. The chapter sequence is particularly useful for seeing how organelle maintenance coordinates import, quality control and disposal rather than treating them as isolated mechanisms.",
+            "caveat": "A mitochondrial stress response marker alone is not evidence of productive mitophagic flux.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Gr1q5c4c2gQ",
+          "title": "2024 methods for improving mitochondria | Scientifically validated",
+          "channel": "Theriome",
+          "duration_seconds": 7451,
+          "position": 4,
+          "annotation": {
+            "topic": "energy metabolism · fatigue · commercial webinar",
+            "explanation": "This commercial webinar discusses cellular energy generation, possible links between fatigue and disease, and practical lifestyle measures. It advertises an at-home test; the description alone does not establish the accuracy of the test or efficacy of any recommendations.",
+            "caveat": "Commercial tests and lifestyle claims require independent validation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "svQS0JJGsqk",
+          "title": "Lab Med and Pathology Research & Discovery Seminar | David Marcinek, PhD",
+          "channel": "UW Dept. of Laboratory Medicine & Pathology",
+          "duration_seconds": 3601,
+          "position": 5,
+          "annotation": {
+            "topic": "aging · clinical translation · mitochondrial interventions",
+            "explanation": "David Marcinek discusses how mitochondrial changes might contribute to functional decline during aging, and how clinical intervention studies have prompted new mechanistic hypotheses. The seminar is a useful example of cycling between bench experiments and human observations without assuming they answer identical questions.",
+            "caveat": "Associations during aging do not establish mitochondria as the sole cause of functional decline.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "gzStQ_KTP2w",
+          "title": "Long-lived proteins as pillars of lifelong mitochondrial function in mammalian neurons",
+          "channel": "HHMI's Janelia Research Campus",
+          "duration_seconds": 1259,
+          "position": 6,
+          "annotation": {
+            "topic": "long-lived proteins · neurons · proteostasis",
+            "explanation": "Title-based orientation: Ewa Bomba-Warczak’s talk concerns mitochondrial proteins that persist over long intervals in mammalian neurons. This raises questions about how long-lived molecular components support organelle function and are protected or renewed; the description supplies only the speaker name.",
+            "caveat": "Protein longevity is not identical to organelle lifetime or functional preservation.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "sjwjvEJ1nwI",
+          "title": "MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis | VIS 2023",
+          "channel": "IEEE Visualization Conference",
+          "duration_seconds": 432,
+          "position": 7,
+          "annotation": {
+            "topic": "visual analytics · neuronal mitochondria · microscopy",
+            "explanation": "Title-based orientation: MitoVis is presented as an integrated visual analytics system for studying neuronal mitochondria. It is relevant to linking image-derived features, organelle location and morphology; the listed presentation metadata does not specify performance or validation outcomes.",
+            "caveat": "Validate segmentation and reconstruction against ground truth before interpreting morphology.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "3aeJK7m2ptw",
+          "title": "When Mitochondrial Fusion And Fission Go Awry: The Balancing Act",
+          "channel": "Dr. Casey Peavler - The Functional Medicine Doc",
+          "duration_seconds": 717,
+          "position": 8,
+          "annotation": {
+            "topic": "fusion · fission · dynamics",
+            "explanation": "This discussion focuses on the balance of mitochondrial joining and division, including how excessive bias toward either process may accompany disease. The description includes commercial recommendations; use the lecture as an orientation to the mechanisms, not validation of promoted interventions.",
+            "caveat": "Fusion/fission rates require dynamic measurement; static morphology is insufficient.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "IfSCUOVnfs4",
+          "title": "Aging, Mitochondria, and the Heart - Dr. Antentor Hinton, Jr.",
+          "channel": "Vincere Bio",
+          "duration_seconds": 2925,
+          "position": 9,
+          "annotation": {
+            "topic": "cristae · aging · 3D microscopy",
+            "explanation": "Antentor Hinton discusses age-related changes in mitochondrial shape, cristae and volume in mouse muscle using three-dimensional reconstruction. The listed results include candidate MICOS-related mechanisms and human biobank modeling; mouse morphology and human associations are distinct evidence layers.",
+            "caveat": "Mouse 3D reconstructions and human biobank associations should not be merged as a single causal dataset.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "RSjRaIE4sMM",
+          "title": "Navdeep Chandel, Ph.D - \"Mitochondrial control of physiology and disease\" (Missing 1st 10 mins)",
+          "channel": "Pharmacology Department UC San Diego",
+          "duration_seconds": 3042,
+          "position": 10,
+          "annotation": {
+            "topic": "physiology · mitochondria · disease",
+            "explanation": "Title-based orientation: Navdeep Chandel’s seminar considers mitochondria as regulators of physiology and disease rather than merely ATP factories. The indexed program notes that the first ten minutes are missing; it does not describe the specific experiments or conclusions.",
+            "caveat": "The missing opening and absent substantive description limit the scope of this annotation.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "zhNtqp2gP84",
+          "title": "Genetics Centre of Excellence Webinar - 06 June 2025",
+          "channel": "Action For ME",
+          "duration_seconds": 3585,
+          "position": 11,
+          "annotation": {
+            "topic": "genetics · ME/CFS · patient involvement",
+            "explanation": "The webinar includes presentations from a University of Edinburgh researcher and the PrecisionLife partner in LOCOME, followed by a discussion involving scientists and patient representatives. The description identifies the genetics research program, but does not report particular genetic findings.",
+            "caveat": "The webinar program does not establish causal variants or treatment effects.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "AcnGpdyiplI",
+          "title": "How the Extracellular Flux Analyzer XF-96 Seahorse is used for Immunometabolism research at LJI",
+          "channel": "La Jolla Institute for Immunology",
+          "duration_seconds": 1389,
+          "position": 12,
+          "annotation": {
+            "topic": "Seahorse · immunometabolism · extracellular flux",
+            "explanation": "A tour of how an extracellular flux instrument tracks metabolic activity of living immune cells. Relating oxygen consumption and extracellular acidification to immune state is useful, but the sensors measure ensemble metabolic flux rather than individual mitochondria.",
+            "caveat": "Oxygen consumption and extracellular acidification require assay-specific normalization and controls.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "DnwTKykjeLM",
+          "title": "Biochemical and Technical Concepts in the Seahorse XFp Mito Stress Test and ATP Rate Assay",
+          "channel": "MitoLab1",
+          "duration_seconds": 1444,
+          "position": 13,
+          "annotation": {
+            "topic": "Seahorse · ATP · respiration",
+            "explanation": "Explains mitochondrial stress testing and ATP-rate estimation using oxygen consumption, medium acidification and pharmacological perturbations. These readouts can help separate respiratory performance from glycolytic contribution under assay-specific assumptions; they are not direct molecular counts of ATP production.",
+            "caveat": "ATP estimates depend on calibration and coupling assumptions.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "2GyLXusxhk4",
+          "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 3",
+          "channel": "Alicia Kowaltowski",
+          "duration_seconds": 1106,
+          "position": 14,
+          "annotation": {
+            "topic": "membrane potential · assays · mitochondria",
+            "explanation": "A methods orientation to measuring mitochondrial membrane potential in isolated organelles or permeabilized samples. The distinction matters because the electrical gradient is one component of the proton-motive force; assay readouts depend on preparation and measurement context.",
+            "caveat": "Dyes and preparation conditions can alter membrane-potential interpretation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "9tPngYK6EG4",
+          "title": "Isolated Mitochondria and Permeabilized Cells/Tissues 1",
+          "channel": "Alicia Kowaltowski",
+          "duration_seconds": 870,
+          "position": 15,
+          "annotation": {
+            "topic": "sample preparation · permeabilization · respiration",
+            "explanation": "An introduction to choosing between isolated mitochondria and permeabilized cells or tissues. These preparations trade preservation of cellular architecture for accessibility of the organelles and experimental control of their surrounding substrate environment.",
+            "caveat": "Isolation can select for surviving organelles and alter physiology.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "mED1_L3wZbc",
+          "title": "Mitochondria: Why They Control Everything in Human Health",
+          "channel": "Chris Masterjohn, PhD",
+          "duration_seconds": 6177,
+          "position": 16,
+          "annotation": {
+            "topic": "ATP · health claims · commercial testing",
+            "explanation": "The speaker presents a broad mitochondria-centered view of aging and health, discusses mitochondrial testing and proposes individualized interventions. Treat the disease and medication assertions as the presenter’s claims, not established conclusions; the description also promotes a commercial testing service.",
+            "caveat": "Promotional clinical claims are not independently validated here.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "qtb03T3F3hs",
+          "title": "How Mitochondria Shape Your Mind, Mood, & Mental Health with Dr. Martin Picard",
+          "channel": "Metabolic Mind",
+          "duration_seconds": 2208,
+          "position": 17,
+          "annotation": {
+            "topic": "brain metabolism · regional diversity · mental health",
+            "explanation": "Martin Picard discusses a human brain mitochondrial mapping study and how respiratory capacity and mitochondrial specialization vary across anatomy. The interview connects this diversity to future biomarker and psychiatric research; the mapping itself does not establish causes of individual psychiatric disorders.",
+            "caveat": "Regional bioenergetic differences are not direct evidence of individual mood causation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "54D9U3db8CI",
+          "title": "2026 Harvard Chinese Life Science Annual Symposium Part III Metabolism & Human Diseases",
+          "channel": "HMS-CSSA",
+          "duration_seconds": 4744,
+          "position": 18,
+          "annotation": {
+            "topic": "fuel selection · oxygen · genetics",
+            "explanation": "Two symposium talks connect fuel selection to mitochondrial biology: Shingo Kajimura discusses molecular regulation of substrate use, and Vamsi Mootha addresses how mitochondrial function intersects with genes, oxygen availability and disease. The program description does not specify individual experimental findings.",
+            "caveat": "Talk titles and program descriptions do not establish a clinical intervention.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 18,
+      "public_count": 17,
+      "excluded": 1
     },
     {
       "id": "PLS0Z3q_IH63Iv2s3EaA3ED52bYIucZ26z",
