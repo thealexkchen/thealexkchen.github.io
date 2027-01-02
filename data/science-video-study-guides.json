@@ -373,9 +373,91 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
       "advertised": 6,
       "guide": "cell-biology-video-guide.html",
-      "state": "pending",
-      "coverage": "Existing sample-level guide; full inventory still needed",
-      "rows": []
+      "state": "complete",
+      "coverage": "6 verified public notes from 6 observed positions; 0 excluded.",
+      "rows": [
+        {
+          "id": "jQPW2DvS1qs",
+          "title": "Scaling-Up Exosomes and Other Extracellular Vesicles",
+          "channel": "Labroots",
+          "duration_seconds": 3561,
+          "position": 1,
+          "annotation": {
+            "topic": "EV biomanufacturing and scale-up",
+            "explanation": "Lenz frames extracellular-vesicle manufacturing as a biologics scale-up problem: process growth must preserve the identity, quantity and quality of the product, not simply increase volume. Study differences between production scale, purification recovery and potency testing.",
+            "caveat": "The vendor-affiliated webinar description does not establish a validated protocol or clinical performance.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "FwAyAOADRqE",
+          "title": "Biogenesis and Intercellular Transfer of exRNA via Extracellular Vesicles - Alissa Weaver",
+          "channel": "Extracellular RNA Communication Consortium",
+          "duration_seconds": 1719,
+          "position": 2,
+          "annotation": {
+            "topic": "RNA cargo selection and delivery",
+            "explanation": "Weaver distinguishes plasma-membrane-derived microvesicles from endosomal exosomes and describes how RNA-binding proteins, LC3, regulatory modifications and membrane-contact sites influence cargo sorting. Uptake must be distinguished from cytosolic release and actual regulation in recipient cells.",
+            "caveat": "Observed RNA in isolated EVs does not establish that enough RNA reaches recipient-cell targets to change phenotype.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "7wVyeY4ndlk",
+          "title": "Aging affects extracellular RNA and extracellular vesicles",
+          "channel": "Extracellular RNA Communication Consortium",
+          "duration_seconds": 2543,
+          "position": 3,
+          "annotation": {
+            "topic": "Aging-associated extracellular RNA and vesicles",
+            "explanation": "Noren Hooten discusses age-associated variation in circulating noncoding RNAs and extracellular vesicles in the context of the HANDLS cohort. This frames a way to ask which extracellular signals track biological aging or disease risk.",
+            "caveat": "Circulating EV and RNA associations can reflect cell composition, comorbidities or preparation; they do not alone establish causal aging mechanisms.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "i7_FBsb6H_U",
+          "title": "Education Session 101  Introducing Therapeutic Exosome",
+          "channel": "ASGCT",
+          "duration_seconds": 6512,
+          "position": 4,
+          "annotation": {
+            "topic": "Therapeutic exosome introduction",
+            "explanation": "A title-grounded introduction to extracellular vesicles as potential therapeutic carriers or biologically active products. Useful questions include whether cargo, surface targeting, biodistribution, and dose are reproducible.",
+            "caveat": "The listing supplies no description, so no particular mechanism, data, or efficacy is attributed to this session.",
+            "basis": "Title-grounded orientation; no transcript reviewed"
+          }
+        },
+        {
+          "id": "DaSha2IW6cU",
+          "title": "The Power of Exosomes  Diagnostic Applications and Beyond",
+          "channel": "Exo mdx",
+          "duration_seconds": 3186,
+          "position": 5,
+          "annotation": {
+            "topic": "Exosomes in diagnosis and therapeutic research",
+            "explanation": "Skog's webinar surveys exosome physiology and applications in infectious disease, therapy and diagnosis. Diagnostic studies should distinguish vesicle-associated cargo as a biomarker from vesicles acting as regulators.",
+            "caveat": "The source is commercially affiliated; analytical performance and clinical utility require separate independently evaluated evidence.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "HUooI74dhEM",
+          "title": "Tristan Robert's AMA on minicircle DNA for gene therapy in mammals",
+          "channel": "ResearchHub",
+          "duration_seconds": 3788,
+          "position": 6,
+          "annotation": {
+            "topic": "Minicircle DNA and nonviral delivery",
+            "explanation": "The discussion presents minicircle DNA as a potential mammalian gene-therapy vector. Compare the persistence and delivery of a circular DNA payload to vesicle-based delivery systems without assuming that they use the same mechanisms.",
+            "caveat": "A biohacker or company presentation does not establish safety, expression durability, or efficacy; this is adjacent to, not necessarily an example of, EV therapy.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 6,
+      "public_count": 6,
+      "excluded": 0
     },
     {
       "id": "PLS0Z3q_IH63IoxhLCEkBQ-kXhiqc0reZn",
