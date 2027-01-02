@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-31",
-  "built_at_utc": "2027-01-02T13:10:06Z",
+  "built_at_utc": "2027-01-02T13:10:30Z",
   "scope": "One-at-a-time biology playlist inventory. Every recovered position is retained; public item details require independently verified public and playable watch metadata. Original annotations are creator-description-informed or explicitly title-derived; no transcripts watched or downloaded. The prior cached guide is separate.",
   "counts": {
     "playlists": 31,
@@ -8,8 +8,8 @@
     "completed_inventories": 19,
     "recovered_slots_completed_inventories": 162,
     "unique_verified_public_video_ids": 157,
-    "annotated_memberships": 90,
-    "description_informed_memberships": 28,
+    "annotated_memberships": 157,
+    "description_informed_memberships": 71,
     "cached_guide_sample_titles": 132,
     "inventory_states": {
       "complete": 19,
@@ -897,9 +897,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The discussion presents minicircle DNA as a potential mammalian gene-therapy vector. Compare the persistence and delivery of a circular DNA payload to vesicle-based delivery systems without assuming that they use the same mechanisms. A biohacker or company presentation does not establish safety, expression durability, or efficacy; this is adjacent to, not necessarily an example of, EV therapy.",
+          "tags": [
+            "Minicircle DNA and nonviral delivery"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": false
@@ -1794,9 +1796,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Karen Miga introduces telomere-to-telomere chromosome assembly in the context of the Genome Generation conference. Completed repeat-rich sequence offers a basis for asking how centromeres and chromosome architecture vary. Sequence assembly does not directly measure spatial chromatin contacts or epigenetic occupancy.",
+          "tags": [
+            "Chromosome structure and long-read genomics"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": false
@@ -2248,9 +2252,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "White presents the proposed rhizophagy cycle, in which root-associated microbes participate in nutrient transfer and interact with plant-produced reactive oxygen. This is a mechanistic hypothesis linking root exudates, microbial uptake and nutrient acquisition. Distinguish observations of microbial internalization from direct quantitative evidence of nutrient flux and generality across plant species.",
+          "tags": [
+            "Root–microbe nutrient exchange and rhizophagy"
+          ],
+          "summary_basis": "Original title-based orientation"
         }
       ],
       "expanded_unavailable_view": false
@@ -2478,9 +2484,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The journal club discusses the PLOS Biology study of neural stem-cell-associated transfer of functional mitochondrial material through extracellular vesicles. Separate vesicle association and uptake from a demonstrated recipient-cell metabolic effect. Control for free mitochondria, contaminants and vesicle-independent transfer.",
+          "tags": [
+            "extracellular vesicles",
+            "mitochondria"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 7,
@@ -2503,9 +2512,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Signer links protein homeostasis to maintaining stem-cell function over time. Translation, chaperoning and degradation can jointly influence damage load and renewal capacity. A change in translation rate is not equivalent to improved protein quality; direct function assays matter.",
+          "tags": [
+            "proteostasis",
+            "stem-cell fitness"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 9,
@@ -2523,9 +2535,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Gur-Cohen's summit talk examines vascular proximity and niche communication as determinants of stem-cell behavior in aging and regeneration. Local niche geometry and systemic changes may influence quiescence versus activation. Title-grounded study context: exact tissue-specific results require the original research.",
+          "tags": [
+            "vascular niches",
+            "tissue regeneration"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 10,
@@ -2583,9 +2598,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Loring discusses molecular checks for cells intended for translational use, especially pluripotent-cell derivatives. Identity, purity, genetic stability and functional potency are distinct evaluation axes. QC markers are not substitutes for validated product safety and clinical outcomes.",
+          "tags": [
+            "cell-therapy quality control",
+            "molecular identity"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 11,
@@ -2603,9 +2621,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Barker reviews historical and contemporary dopamine-cell replacement approaches in Parkinson's disease as of 2023. Graft identity, survival, integration, disease heterogeneity and long-term outcomes must be evaluated separately. A cell replacement trial is not proof of neuroprotection or general treatment efficacy; clinical status may have changed.",
+          "tags": [
+            "dopaminergic grafts",
+            "clinical trials"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 12,
@@ -2623,9 +2644,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Sikkema discusses graphene nanoribbons in the context of damaged spinal-cord connectivity and speculative transplantation. Conductive materials may offer a model for tissue repair, but restoring tract reconnection requires far more than conductivity. The headline's head-transplant framing is speculative; no clinically established restoration is demonstrated by this metadata.",
+          "tags": [
+            "neural repair materials",
+            "graphene"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": false
@@ -2847,9 +2871,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Knoblich explains cerebral organoid models for developmental conditions, including epilepsy and autism-related mechanisms. Isogenic comparisons can separate genetic effects from other donor-specific differences. A developmental defect in vitro is a mechanistic clue, not a diagnostic or treatment outcome.",
+          "tags": [
+            "disease models",
+            "patient-derived cells"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 7,
@@ -2867,9 +2894,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Cortical Labs connects cultured neurons to an electrode array and a simplified Pong environment. Closed-loop feedback links neural activity to an external task, making adaptation experimentally measurable. Compare matched open-loop and random-feedback controls; task performance alone does not establish sentience.",
+          "tags": [
+            "biological computing",
+            "closed-loop stimulation"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 8,
@@ -2971,9 +3001,13 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "This symposium juxtaposes developing neural tissues with information-theoretic and machine-learning approaches. It asks what biological complexity might contribute to sensing, learning and computation beyond a fixed engineered model. A shared term such as learning does not imply equivalent algorithms or mechanisms across substrates.",
+          "tags": [
+            "organoids",
+            "information theory",
+            "AI"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 9,
@@ -2991,9 +3025,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Kagan presents cultured neural networks as an experimental information-processing substrate coupled to electronics. The important questions concern reproducibility, encoding, feedback-dependent adaptation and persistence across sessions. Distinguish measured task adaptation from general intelligence and conscious experience.",
+          "tags": [
+            "neurons on chips",
+            "information processing"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 10,
@@ -3015,9 +3052,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "This laboratory overview discusses obtaining stem cells from blood-derived cell populations. Reprogramming changes cell-state identity; the resulting culture must be assessed for pluripotency and genomic integrity. This informal demonstration is not a validated clinical or manufacturing procedure.",
+          "tags": [
+            "iPSC derivation",
+            "source-cell identity"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 11,
@@ -3035,9 +3075,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The video describes introducing rat-derived cells into a mouse developmental context to study cross-species neural growth. Chimeras provide a way to distinguish cell-intrinsic developmental programs from host environment. Rodent chimerism does not establish safety or feasibility of human organ transplantation.",
+          "tags": [
+            "cross-species developmental chimeras"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 12,
@@ -3055,9 +3097,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The lecture introduces the idea of restoring a differentiated cell to a pluripotent state, allowing derivatives of multiple lineages to be investigated. Distinguish reprogramming from direct lineage conversion. Title-grounded study context only; specific lecture content was not verified.",
+          "tags": [
+            "induced pluripotency",
+            "reprogramming"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 13,
@@ -3075,9 +3120,12 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Stevens presents computational microscopy of a minimal cell at the JCVI workshop. Integrating molecular positions and simulation can make constraints on cell organization and reactions visible. A minimal bacterial cell is not an organoid; simulation resolutions and model assumptions must be stated.",
+          "tags": [
+            "minimal cell",
+            "computational representation"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": false
@@ -3976,9 +4024,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "This tutorial introduces VMD rendering techniques for producing clear molecular views. Design choices such as representation, coloring, labeling and view orientation should communicate the measured feature rather than obscure it. A polished molecular rendering is not evidence of an accurately modeled conformation; preserve atomic coordinate provenance.",
+          "tags": [
+            "Structure figure preparation in VMD"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 7,
@@ -3996,9 +4046,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "A teaching workflow prepares a structure, minimizes its energy and runs dynamics through a graphical interface. It highlights the need for compatible topology and parameter files for nonstandard groups such as ATP or phosphoserine. Do not assume an arbitrary cofactor or adduct is parameterized; inspect atom types, protonation, force-field compatibility and equilibration.",
+          "tags": [
+            "Protein MD with VMD and NAMD"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 8,
@@ -4016,9 +4068,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "This tutorial focuses on identifying molecular contacts in predicted protein–ligand complexes after docking. Compare geometry, orientation and interaction types across poses and replicates rather than counting contacts alone. A predicted hydrogen bond or contact is not direct evidence of affinity, selectivity, or catalytic competence.",
+          "tags": [
+            "Interpreting docking contacts"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 9,
@@ -4041,9 +4095,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The title introduces molecular dynamics as a method to examine how atomistic systems evolve under modeled forces. A study route is comparing integration, thermostats, periodic boundaries, energy drift and sampling length. No substantive description establishes the video's exact method or claims; this is a title-grounded orientation.",
+          "tags": [
+            "MD simulation concepts"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 11,
@@ -4061,9 +4117,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Zhong introduces deep generative analysis of conformational heterogeneity in single-particle cryo-EM. Rather than forcing all particles into one static reconstruction, a latent space can describe structure-dependent variation in the image collection. A latent coordinate need not be a physical reaction coordinate or time trajectory; validate against particle evidence and reconstruction controls.",
+          "tags": [
+            "Heterogeneous structures from cryo-EM with cryoDRGN"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 12,
@@ -4149,9 +4207,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Schrödinger's quick-start guide reviews a legacy software interface for molecular modeling. It is a starting point for separating structure editing, project organization and computational workflow setup. The creator explicitly marks this tutorial outdated; use current official documentation for exact menus, defaults and supported methods.",
+          "tags": [
+            "Maestro interface orientation"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 13,
@@ -4169,9 +4229,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "This class tutorial introduces the commands that configure an MD calculation in LAMMPS. Reading an input file as an experimental contract helps distinguish initialization, interaction model, integration and output. Default values, units and boundary conditions can change results; verify the specific input and version rather than copying example commands uncritically.",
+          "tags": [
+            "LAMMPS input scripts"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 14,
@@ -4189,9 +4251,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The poster introduces transformer-based self-supervised learning for chemical representations, motivated by transfer to property prediction. Compare tokenized molecular strings with fingerprints and graph models on held-out chemical families. Data leakage and scaffold overlap can inflate benchmark performance; a property predictor does not establish reaction kinetics or binding.",
+          "tags": [
+            "ChemBERTa and molecular representation learning"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 15,
@@ -4213,9 +4277,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Jaakkola's title identifies a central problem in molecular ML: how to encode graph connectivity and generate chemically coherent candidates. Distinguish invariance to atom ordering, stereochemistry, validity and downstream properties. The event listing does not identify a particular architecture; graph generation needs chemical and experimental validation.",
+          "tags": [
+            "Molecular graph representation and generation"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 16,
@@ -4233,9 +4299,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The ACS presentation is an orientation to Pharmit for interactive chemical search using pharmacophore and shape-based constraints. A useful comparison is how candidate hits change when a pocket's geometric features or excluded volumes change. Virtual-screening hits must be checked for chemistry, relevant binding mode and prospective performance; not proof of a drug lead.",
+          "tags": [
+            "Pharmit screening"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 17,
@@ -4253,9 +4321,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The Benchling tutorial introduces graphical organization of plasmid sequence features, annotations and design records. It is useful for understanding how sequence maps connect an intended construct to a documented representation. The listing describes software use, not biological validation; construct function and safety require independent appropriate checks.",
+          "tags": [
+            "Plasmid design software"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 18,
@@ -4273,9 +4343,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The presenter describes teaching chemistry through interactive molecular visualization and questions in real time. Rendering atom-level geometry can help learners compare conformations, distances and spatial constraints. Student engagement and visual intuition do not substitute for measured educational outcomes or verified structural data.",
+          "tags": [
+            "3Dmol.js in molecular education"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 19,
@@ -4293,9 +4365,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Scannell discusses Eroom's Law and frameworks for deciding which discovery model merits investment. The theme is that prediction quantity matters less than whether an assay has the right biological relationship to the intended outcome. The productivity framing and model choice are hypotheses to evaluate with outcomes; a favorable computational ranking is not a validated clinical lead.",
+          "tags": [
+            "Drug discovery efficiency and assay quality"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": true
@@ -4457,9 +4531,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "David Baker's biomedical lecture introduces artificial intelligence in protein design. The key inversion is designing sequences for a desired structure or interaction rather than only predicting structures from sequences. Design scores need orthogonal expression, folding and biochemical validation; avoid extrapolating general successes to any specific target.",
+          "tags": [
+            "AI-enabled protein design"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 7,
@@ -4477,9 +4553,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Baker's 2022 keynote addresses the use of deep learning to generate and evaluate protein designs. The field combines sequence–structure representations and physical/experimental constraints to search a much larger design space. The date matters: compare methods and available evidence as of 2022 rather than attributing later tools to this talk.",
+          "tags": [
+            "Deep learning for protein design"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 8,
@@ -4497,9 +4575,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The tutorial shows how an optimized AlphaFold workflow can be reached from a structure viewer. Faster MSA generation and inference can make exploratory structure prediction more accessible. Runtime depends on sequence length, MSA, GPU and settings; low confidence regions remain uncertain.",
+          "tags": [
+            "ColabFold in ChimeraX"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 9,
@@ -4517,9 +4597,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Ovchinnikov and Steinegger present ColabFold and a practical tutorial on using hosted notebooks. The workflow makes it easier to build a consistent input/output record for many protein predictions. A hosted notebook and predicted coordinates do not replace experimental conformer populations; preserve MSA and model versions.",
+          "tags": [
+            "Accessible protein structure prediction"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 10,
@@ -4537,9 +4619,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Clinton Lau explains model inputs, output confidence and applications to dynein structure/function. The study focus is how confidence metrics distinguish uncertainty about local structure from relative domain placement. A high-confidence domain does not certify an interface, ligand pocket or mutation-induced dynamical shift.",
+          "tags": [
+            "Using AlphaFold2 outputs"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 11,
@@ -4557,9 +4641,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Mohammed AlQuraishi discusses OpenFold, including independent retraining and the effect of training-set diversity and size. A trainable implementation makes it possible to ask which aspects of a structure predictor account for performance. Reproducing benchmark accuracy is not proof that alternate conformations or novel sequence families are reliable.",
+          "tags": [
+            "Trainable AlphaFold reimplementation"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 12,
@@ -4577,9 +4663,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "A live coding session introduces a Kaggle enzyme-stability task, linking molecular data to supervised prediction. Focus on how training targets, features and held-out proteins define the prediction problem. Random split performance may leak homologous proteins; use family-level holdouts and distinguish melting temperature from activity.",
+          "tags": [
+            "Enzyme stability prediction competition"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 13,
@@ -4597,9 +4685,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Emanuele Penocchio discusses supramolecular interactions in models of molecular machinery. Non-equilibrium thermodynamics distinguishes energy-driven cycling from transient fluctuations at equilibrium. A simulated chemical network's cycle flux is not proof of mechanical work; track energy input and output independently.",
+          "tags": [
+            "Driven molecular machinery"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 14,
@@ -4617,9 +4707,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Sam Rodriques' seminar introduces FutureHouse in the context of his biotechnology work. AI-assisted hypothesis generation is valuable when it connects evidence, an explicit experimental test and uncertainty. A scientific agent's plausible answer or cited hypothesis is not an independently replicated finding.",
+          "tags": [
+            "AI for scientific discovery"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 15,
@@ -4637,9 +4729,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Tristan Bereau discusses coarse-grained simulations and data-driven structure–property relationships for small molecules and soft matter. Reduced representations can reveal useful axes for screening while avoiding full-resolution simulation of every candidate. Coarse-graining sacrifices atomistic distinctions; check transferability across chemical families and calibrate selected predictions against higher resolution.",
+          "tags": [
+            "Multiscale molecular screening"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 16,
@@ -4657,9 +4751,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Paulo Bartolo discusses emerging approaches to printing cells directly at tissue sites. The conceptual challenge is combining material mechanics, cell survival and spatial organization in a living environment. Printing viable cells does not establish vascularization, tissue integration or durable clinical function.",
+          "tags": [
+            "Cell printing and tissue engineering"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 17,
@@ -4677,9 +4773,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Yunha Hwang presents a genomic language model learning statistical relationships from metagenomic sequence context. Neighboring genes can provide functional clues about poorly annotated proteins. Sequence context predicts associations, not necessarily biochemical interactions or causal regulation; test out-of-family and experimentally.",
+          "tags": [
+            "Genomic language modeling"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 18,
@@ -4761,9 +4859,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Rubul Mout connects designed oligomeric proteins and larger assemblies to material properties and receptor signaling in stem-cell engineering. Protein organization can alter how signals are presented in space without changing the binding motif alone. Cell fate depends on signaling history and cell context; a designed assembly does not prove reliable lineage specification.",
+          "tags": [
+            "Designed assemblies and cell signaling"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 19,
@@ -4781,9 +4881,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Joshua Leonard discusses modifying EV composition and encoded functionality to study delivery. The challenge is distinguishing cargo loading, vesicle heterogeneity, uptake and downstream functional delivery. Fluorescent uptake alone cannot establish cytosolic delivery or functional cargo transfer; distinguish vesicles from free cargo.",
+          "tags": [
+            "Bioengineering extracellular vesicles"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 20,
@@ -4869,9 +4971,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "InterPLM applies sparse autoencoders to ESM-2 embeddings to extract features associated with motifs, domains and binding sites. Sparse features may be more interpretable than individual model neurons because representations can be superposed. Feature correlations and steering results require validation on held-out proteins; sparse dictionaries can split or merge biological concepts.",
+          "tags": [
+            "Interpretability of protein language models"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 21,
@@ -4893,9 +4997,11 @@
               "kind": "manual_or_unspecified"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Rama Ranganathan discusses statistical relationships in aligned protein families as clues to cooperative networks. Conserved and co-varying residues can suggest modules that distribute function across a structure. Phylogenetic relatedness and alignment bias can create correlations; test candidate sectors with controlled mutational experiments.",
+          "tags": [
+            "Evolutionary protein sectors"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         },
         {
           "position": 22,
@@ -4913,9 +5019,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Albert Musaelian presents Allegro's locally equivariant approach for large-scale atomistic dynamics. Enforcing rotation symmetry and local interactions can improve efficiency while learning physically consistent forces. Scaling and benchmark accuracy do not guarantee transfer to new chemical states, reactive systems or long-range electrostatics.",
+          "tags": [
+            "Equivariant atomistic potentials"
+          ],
+          "summary_basis": "Creator-description-informed original brief"
         }
       ],
       "expanded_unavailable_view": false
@@ -5475,9 +5583,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Subcellular mapping links protein localization to cell morphology and state. High-throughput imaging offers positional and single-cell variation information that whole-cell abundance cannot capture. Fluorescent tags, segmentation and spatial resolution can change apparent localization; biochemical and imaging validation address different errors.",
+          "tags": [
+            "Subcellular proteomics and high-throughput imaging"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 7,
@@ -5519,9 +5629,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The presentation describes label-free single-cell proteome profiling and a stated throughput of up to 500 samples per day. Shorter acquisition workflows can expand cell counts and enable comparisons of heterogeneous populations. The stated throughput is from conference metadata, not independently verified; compare proteins per cell, missingness, precision and sample preparation at that throughput.",
+          "tags": [
+            "High-throughput label-free proteomics"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 8,
@@ -5615,9 +5727,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The opening remarks place the conference in an ongoing collaboration around technologies for single-cell protein measurement. A useful organizing question is which biological patterns emerge only when molecular abundance can be measured across many individual cells. An introductory talk sets direction rather than reporting a validated technical result.",
+          "tags": [
+            "Single-cell proteomics community and benchmarking"
+          ],
+          "summary_basis": "Original title-based orientation"
         }
       ],
       "expanded_unavailable_view": false
@@ -5870,9 +5984,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Overlap-layout-consensus methods represent reads and their overlaps; de Bruijn graph methods instead represent sequence substrings and their adjacency. Both reconstruct long sequences by finding consistent paths through incomplete and noisy evidence. Repeats, sequencing errors and uneven coverage create graph ambiguity; contiguity is not equivalent to correctness.",
+          "tags": [
+            "Genome assembly graph algorithms"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 7,
@@ -5894,9 +6010,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "ChIP-seq enriches DNA associated with a chosen protein and sequences the recovered fragments. Peak calling compares signal against controls to infer candidate genomic occupancy and regulatory interactions. Enrichment is not proof of direct binding or enhancer function; antibody specificity, background and chromatin accessibility matter.",
+          "tags": [
+            "ChIP-seq and regulation"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 8,
@@ -5946,9 +6064,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Reads are mapped or assigned to genomic and transcript references to estimate abundance and splice structure. Shared exons and junction evidence make the distinction between gene-level expression and isoform-level regulation important. Short reads cannot always disambiguate transcripts; compositional bias and biological replicates affect differential-expression conclusions.",
+          "tags": [
+            "RNA-seq expression and isoform inference"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 9,
@@ -5970,9 +6090,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "A motif model expresses recurring sequence patterns probabilistically, with information content measured relative to a background sequence distribution. Gibbs sampling can infer both motif locations and model parameters when binding sites are not known in advance. Enrichment can reflect GC content or sequence repeats rather than regulation; validate motifs in independent data.",
+          "tags": [
+            "Sequence motif discovery"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 10,
@@ -5990,9 +6112,11 @@
               "kind": "manual_or_unspecified"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Hidden states represent genomic or protein features that are not directly observed, while emissions are measured sequence symbols. Transition and emission probabilities let algorithms such as Viterbi infer a likely sequence of latent states. The highest-probability path is not a certainty measure, and first-order Markov assumptions may miss long-range interactions.",
+          "tags": [
+            "Hidden Markov models"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 11,
@@ -6014,9 +6138,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "RNA molecules can form base-paired stems and loops that influence recognition and regulation. Covariation across homologs provides evolutionary evidence for pairing; energy minimization predicts compatible structures under a thermodynamic model. Pseudoknots, noncanonical contacts, binding proteins and multiple conformers may make one minimum-energy prediction misleading.",
+          "tags": [
+            "RNA secondary structure"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 12,
@@ -6106,9 +6232,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Protein geometry links local secondary structure to domains and molecular functions. Structural alignments compare spatial arrangements even when sequence identities are low, supporting classification of folds and recurring motifs. Structural fold similarity does not determine catalytic specificity, dynamics or biological interaction state.",
+          "tags": [
+            "Protein structural classification"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 13,
@@ -6126,9 +6254,11 @@
               "kind": "manual_or_unspecified"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Energy minimization, molecular dynamics and simulated annealing explore conformations from an initial structural hypothesis. Sequence information narrows possible folds, but refinement depends on the energy model and starting configuration. A numerically minimized structure may remain trapped in a local basin; compare to known structures and independent trajectories.",
+          "tags": [
+            "Protein structure prediction and refinement"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 14,
@@ -6150,9 +6280,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Structural compatibility, measured physical interactions and Bayesian evidence integration offer complementary ways to predict protein interactions. Network models can combine heterogeneous assays rather than interpreting a single score as definitive. Protein proximity, coexpression and a stable predicted pose are not direct evidence of specific binding affinity.",
+          "tags": [
+            "Protein interaction prediction"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 15,
@@ -6174,9 +6306,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Directed regulatory graphs encode influences of transcription factors and other regulators on genes. Inference from expression and binding measurements can identify candidate modules and potential causal links. Correlation cannot resolve direction or indirect regulation; perturbation experiments and cell context are essential.",
+          "tags": [
+            "Gene regulatory networks"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 16,
@@ -6278,9 +6412,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "A graph of proteins and candidate interactions makes hubs, modules and connectivity patterns visible. Integrating multiple data types may improve protein function prediction by looking for relationships among connected nodes. High-degree proteins may be heavily studied rather than biologically dominant; interaction databases blend multiple cell states and assay types.",
+          "tags": [
+            "Protein interaction networks"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 17,
@@ -6302,9 +6438,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Boolean or multivalued logic rules can represent pathway activation without knowing every kinetic rate. The hepatocyte example connects network topology and candidate signaling rules to responses under different inputs. Different kinetic mechanisms may produce the same Boolean outputs; test rule identifiability, timing and held-out perturbations.",
+          "tags": [
+            "Logic models of signaling"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 18,
@@ -6322,9 +6460,11 @@
               "kind": "manual_or_unspecified"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Chromatin configuration and protein occupancy constrain access to DNA and potential enhancer–promoter interactions. Combining genomic occupancy and chromatin information helps infer regulatory targets across long genomic distances. Spatial proximity and epigenetic marks alone do not prove an enhancer changes transcription; matched perturbation evidence is important.",
+          "tags": [
+            "Chromatin and regulatory target mapping"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 19,
@@ -6426,9 +6566,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Quantitative trait loci associate genetic variants with variation in a measurable phenotype. Statistical models help compare effect sizes, explain observed variance and evaluate where genome-wide association data leave unexplained variation. Distinguish predictive association from causal variant effects; linkage, population structure, environment and nonadditive interactions can confound interpretation.",
+          "tags": [
+            "QTL mapping and missing heritability"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 20,
@@ -6450,9 +6592,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Genome-wide association studies compare variant frequencies or genotypes with traits across individuals. Fine mapping, functional annotation and experimental evidence help distinguish candidate causal variants from linked markers. Population stratification, multiple testing and ancestry-specific linkage disequilibrium affect results, and a risk association is not an individual diagnosis.",
+          "tags": [
+            "GWAS and causal variant prioritization"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 21,
@@ -6550,9 +6694,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "The lecture frames biological components, modules and engineered systems as a hierarchy of design abstractions. A key conceptual challenge is making component behavior predictable when molecular networks interact with a cellular environment. Module composition is rarely perfectly independent; burden, context and feedback can alter performance. Therapeutic examples require separate safety and validation evidence.",
+          "tags": [
+            "Synthetic biology and modular circuits"
+          ],
+          "summary_basis": "Original title-based orientation"
         },
         {
           "position": 22,
@@ -6574,9 +6720,11 @@
               "kind": "asr"
             }
           ],
-          "summary": null,
-          "tags": [],
-          "summary_basis": "Source-guided brief pending"
+          "summary": "Church's guest lecture examines why genomic and molecular data can uncover correlations but need independent evidence to support causal claims. Natural computing offers a framework for reasoning about the processing and organization of biological information. A mechanistic narrative is not a causal demonstration; alternative explanations and controlled perturbations remain crucial.",
+          "tags": [
+            "Genomic causality and natural computation"
+          ],
+          "summary_basis": "Original title-based orientation"
         }
       ],
       "expanded_unavailable_view": false
@@ -6995,7 +7143,7 @@
           "playlist_id": "PLS0Z3q_IH63IZeOunLrr1uHvyO3r-hsU8",
           "playlist_title": "exosomes/EVs",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7216,7 +7364,7 @@
           "playlist_id": "PLS0Z3q_IH63JdGoHn97kN5aTiiSuRbQJ7",
           "playlist_title": "Genomics",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7294,7 +7442,7 @@
           "playlist_id": "PLS0Z3q_IH63Lb4gYz6Gt5BM4V2jwR62c-",
           "playlist_title": "plants",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -7372,7 +7520,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7385,7 +7533,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7398,7 +7546,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 9,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7411,7 +7559,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 10,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7424,7 +7572,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 11,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7437,7 +7585,7 @@
           "playlist_id": "PLS0Z3q_IH63JUWFXFC2EWBvwS-5bov6jM",
           "playlist_title": "stem cells",
           "position": 12,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7515,7 +7663,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7528,7 +7676,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 7,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7541,7 +7689,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7554,7 +7702,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 9,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7567,7 +7715,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 10,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7580,7 +7728,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 11,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7593,7 +7741,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 12,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -7606,7 +7754,7 @@
           "playlist_id": "PLS0Z3q_IH63LHX_UvlEmyFY5e5eVIA8x8",
           "playlist_title": "organoids/iPSCs",
           "position": 13,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7840,7 +7988,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7853,7 +8001,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 7,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7866,7 +8014,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7879,7 +8027,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 10,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -7892,7 +8040,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 11,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7905,7 +8053,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 12,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7918,7 +8066,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 13,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7931,7 +8079,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 14,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7944,7 +8092,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 15,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -7957,7 +8105,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 16,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7970,7 +8118,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 17,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7983,7 +8131,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 18,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -7996,7 +8144,7 @@
           "playlist_id": "PLS0Z3q_IH63JJfEWFYDEFW9zPR7KydkS-",
           "playlist_title": "Computational chemistry",
           "position": 19,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8074,7 +8222,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8087,7 +8235,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 7,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8100,7 +8248,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8113,7 +8261,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 9,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8126,7 +8274,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 10,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8139,7 +8287,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 11,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8152,7 +8300,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 12,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8165,7 +8313,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 13,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8178,7 +8326,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 14,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8191,7 +8339,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 15,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8204,7 +8352,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 16,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8217,7 +8365,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 17,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8230,7 +8378,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 18,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8243,7 +8391,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 19,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8256,7 +8404,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 20,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8269,7 +8417,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 21,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8282,7 +8430,7 @@
           "playlist_id": "PLS0Z3q_IH63Jphe5kHvMJPUQKKq8s4lnI",
           "playlist_title": "protein engineering",
           "position": 22,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Creator-description-informed original brief"
         }
       ]
     },
@@ -8360,7 +8508,7 @@
           "playlist_id": "PLImjfwuJZC7U",
           "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8373,7 +8521,7 @@
           "playlist_id": "PLImjfwuJZC7U",
           "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
           "position": 7,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8386,7 +8534,7 @@
           "playlist_id": "PLImjfwuJZC7U",
           "playlist_title": "SCP2026 | The 9th single-cell proteomics conference",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8464,7 +8612,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 6,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8477,7 +8625,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 7,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8490,7 +8638,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 8,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8503,7 +8651,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 9,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8516,7 +8664,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 10,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8529,7 +8677,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 11,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8542,7 +8690,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 12,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8555,7 +8703,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 13,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8568,7 +8716,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 14,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8581,7 +8729,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 15,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8594,7 +8742,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 16,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8607,7 +8755,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 17,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8620,7 +8768,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 18,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8633,7 +8781,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 19,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8646,7 +8794,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 20,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8659,7 +8807,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 21,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     },
@@ -8672,7 +8820,7 @@
           "playlist_id": "PLUl4u3cNGP63uK-oWiLgO7LLJV6ZCWXac",
           "playlist_title": "MIT 7.91J Foundations of Computational and Systems Biology",
           "position": 22,
-          "summary_basis": "Source-guided brief pending"
+          "summary_basis": "Original title-based orientation"
         }
       ]
     }
