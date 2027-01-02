@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "source": "Public playlist directory snapshot 2026-12-31; public watch-page metadata and original study notes.",
   "scope": "138 catalog playlists; existing guides linked instead of duplicated. Count gaps and unavailable or nonpublic items excluded. No video/audio/transcript retrieved.",
   "playlists": [
@@ -535,8 +535,26 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63ILMJC7WZ2l-Meyj66snDoh",
       "advertised": 1,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "pCu1gKd3PDk",
+          "title": "Taco Cohen: \"Categorical Causality & Systems Theory\"",
+          "channel": "Topos Institute",
+          "duration_seconds": 3936,
+          "position": 1,
+          "annotation": {
+            "topic": "Categorical causality and systems theory",
+            "explanation": "Cohen connects compositional models of systems with formal causal diagrams. Inputs, states and outputs compose physical dynamics, whereas intervention semantics distinguish changing a variable from simply conditioning on it.",
+            "caveat": "A diagram alone does not identify causal effects; the structural assumptions, observability and available interventions determine what is testable.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0,
+      "coverage": "1 verified public notes from 1 observed positions; 0 excluded."
     },
     {
       "id": "PLED5C073C07378C90",
@@ -809,7 +827,7 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IsyGDwpunPchCxoLs6wcmk",
       "advertised": 37,
-      "state": "pending",
+      "state": "complete",
       "rows": [
         {
           "id": "57y2U1u2vxU",
@@ -916,6 +934,214 @@
           }
         },
         {
+          "id": "me3UsMm9QEs",
+          "title": "The ultimate intro to Graph Neural Networks. Maybe.",
+          "channel": "AI Coffee Break with Letitia",
+          "duration_seconds": 515,
+          "position": 9,
+          "annotation": {
+            "topic": "Graph neural network fundamentals",
+            "explanation": "A GNN updates each node using information aggregated from its neighbors, allowing relational structure to enter a learnable representation. The same update rule can operate on graphs of different sizes.",
+            "caveat": "Compare against feature-only and simple graph-statistic baselines, and check whether information propagation over depth erases distinctions.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "skaXrTtQyJA",
+          "title": "(Lecture 15) Spectral Clustering",
+          "channel": "Prof Won Math",
+          "duration_seconds": 2899,
+          "position": 10,
+          "annotation": {
+            "topic": "Spectral clustering",
+            "explanation": "Spectral clustering embeds nodes using selected eigenvectors of a graph Laplacian, then separates groups in the embedded space. The low-eigenvalue directions reveal cuts with comparatively weak connectivity.",
+            "caveat": "Results change with normalization, similarity graph construction and the chosen number of clusters; inspect the eigengap and sensitivity to sampling.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "jB6uVlQC9M4",
+          "title": "Steve Butler - A short course in Spectral Graph Theory",
+          "channel": "GSCC 2021",
+          "duration_seconds": 3999,
+          "position": 11,
+          "annotation": {
+            "topic": "Spectral graph theory",
+            "explanation": "Eigenvalues of adjacency and Laplacian matrices encode different aspects of connectivity. In particular, the Laplacian kernel detects connected components and its first positive eigenvalue relates to graph expansion.",
+            "caveat": "Cospectral graphs can have different structures; do not assume a spectrum uniquely determines topology or physical dynamics.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "fbRDfhNrCwo",
+          "title": "Graph Representation Learning: William L. Hamilton - 2021 McGill AI Learnathon",
+          "channel": "McGill Artificial Intelligence Society",
+          "duration_seconds": 3571,
+          "position": 12,
+          "annotation": {
+            "topic": "Graph representation learning",
+            "explanation": "Hamilton’s topic concerns learning node, edge or graph representations that preserve information useful for inference. Embedding objectives and message passing offer different ways of turning a combinatorial network into continuous features.",
+            "caveat": "Ensure held-out nodes or edges do not leak into training features; compare inductive and transductive evaluation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "O6k0JRpA2mg",
+          "title": "John Urschel | Tackling Graph Theory | The Cartesian Cafe with Timothy Nguyen",
+          "channel": "Timothy Nguyen",
+          "duration_seconds": 8005,
+          "position": 13,
+          "annotation": {
+            "topic": "Graph theory research intuition",
+            "explanation": "This conversation with John Urschel invites exploration of how combinatorial questions become linear-algebraic ones. Analyze a small graph using cuts, eigenvalues and paths to see which viewpoints reveal different features.",
+            "caveat": "The interview is not a proof reference; distinguish examples or conjectures from published theorems.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "lPX1H3jW8ZQ",
+          "title": "AI Hardware w/ Jim Keller",
+          "channel": "Tenstorrent",
+          "duration_seconds": 2009,
+          "position": 14,
+          "annotation": {
+            "topic": "AI computational hardware",
+            "explanation": "Keller’s hardware discussion is a route into why model throughput depends on memory movement, data reuse, bandwidth and compute utilization as well as arithmetic capacity. Graph workloads often make irregular accesses, a contrast with dense matrix multiplication.",
+            "caveat": "Vendor peak operations are not end-to-end throughput; use matched models, precision, memory budgets and system-level power.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "bf1BML64MSI",
+          "title": "Topological Message Passing on GNN  |  SIMPLICIAL COMPLEXES on CW Networks  #ai",
+          "channel": "Discover AI",
+          "duration_seconds": 1506,
+          "position": 15,
+          "annotation": {
+            "topic": "Topological message passing",
+            "explanation": "Represent higher-order entities such as edges and faces as cells, with incidence relations enabling messages across dimensions. Simplicial and CW complexes provide different generalizations of ordinary graph neighborhoods.",
+            "caveat": "Choose orientation and cell construction explicitly; a clique-derived complex is not automatically evidence for physical higher-order interactions.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "YroaIWr5RAI",
+          "title": "What can we learn from low-dimensions representations of networks? Jean-Gabriel Young",
+          "channel": "Interaction Data Lab",
+          "duration_seconds": 2712,
+          "position": 16,
+          "annotation": {
+            "topic": "Network embeddings and hidden structure",
+            "explanation": "Low-dimensional representations compress graph data into latent coordinates. Useful questions include which local relationships, communities or global distances survive compression, and which are sacrificed.",
+            "caveat": "Validate on held-out edges or structure, compare dimensionality and null models; visual proximity need not mean a real mechanism.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "jg3ivJFdAR4",
+          "title": "Inferring the 'Laws of Life' at a Planetary Scale, Sara Walker, Arizona State University",
+          "channel": "UChicago Physical Sciences Division",
+          "duration_seconds": 5425,
+          "position": 17,
+          "annotation": {
+            "topic": "Planetary-scale laws of life",
+            "explanation": "Walker’s seminar asks what statistical or organizational properties could distinguish living from nonliving planetary systems. Cross-scale organization and historical constraints are potential alternatives to defining life by one familiar terrestrial molecule.",
+            "caveat": "A candidate biosignature requires abiotic controls and a quantified false-positive rate; a pattern observed on Earth need not generalize to other chemistry.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "CarQkuErsB4",
+          "title": "Cross Roads #43: \"Biosignatures & Deciphering the Complexity of Living Systems\" Prof. Hector Zenil",
+          "channel": "Cross Labs AI",
+          "duration_seconds": 5324,
+          "position": 18,
+          "annotation": {
+            "topic": "Biosignatures and algorithmic complexity",
+            "explanation": "Zenil's topic connects biosignatures with ways of characterizing structural complexity and generative constraints. Ask which patterns would be unlikely under plausible abiotic mechanisms rather than treating all complexity as evidence of biology.",
+            "caveat": "Compression and algorithmic-complexity proxies are representation-dependent; compare against carefully constructed abiotic and instrumental nulls.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "uTUVhsxdGS8",
+          "title": "Spectral Graph Theory For Dummies",
+          "channel": "Fun of Thinking",
+          "duration_seconds": 1696,
+          "position": 19,
+          "annotation": {
+            "topic": "Spectra as graph descriptors",
+            "explanation": "Represent a graph by its adjacency or Laplacian matrix and examine eigenvalues and eigenvectors to connect local edges to global structure. A path, ring and star are useful examples with different spectra.",
+            "caveat": "Specify matrix normalization and size; high-degree hubs and weighted edges can change spectral summaries without an obvious change in a layout.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "N9P7J134vo0",
+          "title": "CU AI for Science Seminar - Dr. Michael Bronstein on A Physical Perspective on Graph Neural Networks",
+          "channel": "CUAISci",
+          "duration_seconds": 4118,
+          "position": 20,
+          "annotation": {
+            "topic": "Physical perspectives on GNNs",
+            "explanation": "A physical perspective considers graph learning through dynamical propagation and structural priors. Message passing can be interpreted as an evolution of node signals, enabling comparisons with diffusion, transport and wave-like dynamics.",
+            "caveat": "The analogy does not make a learned network a physical simulator; test conservation, stability and predictive performance on appropriate benchmarks.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "t7SNSvPvNYw",
+          "title": "\"Heterogeneity Extends Criticality\"",
+          "channel": "Michael Levin's Academic Content",
+          "duration_seconds": 2567,
+          "position": 21,
+          "annotation": {
+            "topic": "Heterogeneity and critical phenomena",
+            "explanation": "Spatial or parameter heterogeneity can broaden the region in which some local subsystems show slow relaxation and high variability. It motivates studying extended regimes rather than assuming one finely tuned global critical point.",
+            "caveat": "Distinguish genuine scaling regimes from mixtures of timescales, finite-size effects and sampling artifacts.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "a-767WnbaCQ",
+          "title": "Percolation: a Mathematical Phase Transition",
+          "channel": "Spectral Collective",
+          "duration_seconds": 1612,
+          "position": 22,
+          "annotation": {
+            "topic": "Percolation",
+            "explanation": "Percolation asks when occupied sites or bonds form a macroscopic connected cluster. A threshold separates regimes with mostly finite clusters from regimes with large-scale connectivity in suitable infinite-system limits.",
+            "caveat": "Finite networks have rounded transitions; threshold estimates depend on topology, correlations and boundary conditions.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "cjLXZH8d7uI",
+          "title": "What is...random graph theory?",
+          "channel": "VisualMath",
+          "duration_seconds": 684,
+          "position": 24,
+          "annotation": {
+            "topic": "Random graph theory",
+            "explanation": "Random graph models define a distribution over networks, making it possible to calculate connectivity, path lengths and component probabilities rather than reason from one fixed graph. Compare independent-edge models with degree-constrained ensembles.",
+            "caveat": "Match the null model to the question; a deviation from independent edges need not indicate a particular mechanism.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "cfeRxcnRVIw",
+          "title": "William Bialek: Finding evidence for scale invariance in animal behavior",
+          "channel": "BPPB Seminar",
+          "duration_seconds": 4274,
+          "position": 25,
+          "annotation": {
+            "topic": "Scale invariance in animal behavior",
+            "explanation": "Bialek’s topic examines whether behavioral patterns show statistical organization over multiple scales. Scale invariance can suggest a compact description of collective or temporal behavior rather than a single characteristic timescale.",
+            "caveat": "Fit competing distributions, control individual variation and recording duration, and examine whether the scaling survives resampling.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        },
+        {
           "id": "vwLb3XlPCB4",
           "title": "Brain Criticality - Optimizing Neural Computations",
           "channel": "Artem Kirsanov",
@@ -942,6 +1168,71 @@
           }
         },
         {
+          "id": "LnApSsurrZU",
+          "title": "Random Graphs and Coupling - A mathematical journey",
+          "channel": "Maths*",
+          "duration_seconds": 1170,
+          "position": 28,
+          "annotation": {
+            "topic": "Coupling random graphs",
+            "explanation": "Coupling constructs random graph models on a common probability space so relations between their outcomes can be compared directly. For example, a shared set of uniform edge variables can produce nested independent-edge graphs at different densities.",
+            "caveat": "A coupling is a mathematical construction, not evidence that two empirical networks share the same causal history.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "VC43S6Thwg0",
+          "title": "Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 14.2 - Erdos Renyi Random Graphs",
+          "channel": "Stanford Online",
+          "duration_seconds": 1199,
+          "position": 29,
+          "annotation": {
+            "topic": "Erdős–Rényi random graphs",
+            "explanation": "Independent-edge graphs offer transparent baselines for how expected degree, component size and connectivity change with edge probability. Their random structure lets researchers derive expectations and contrast observations quantitatively.",
+            "caveat": "This model generally does not reproduce clustering, spatial constraints or broad degree distributions of many real networks.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "J1YCdVogd14",
+          "title": "LLMs as Graph Neural Networks | Petar Veličković @ GLOW",
+          "channel": "GLOW",
+          "duration_seconds": 3837,
+          "position": 30,
+          "annotation": {
+            "topic": "Transformers and graph message passing",
+            "explanation": "Veličković considers connections between language-model attention and graph neural computation. Treat tokens as nodes and attention as data-dependent interactions; positional information and masking define constraints on the relational structure.",
+            "caveat": "The correspondence is a mathematical lens, not proof that every GNN and transformer has equivalent expressivity or computational cost.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "vcVMpTnTbK0",
+          "title": "Part 102: oversquashing in GNNs through the lens of information contraction and graph expansion.",
+          "channel": "Farshad Noravesh",
+          "duration_seconds": 838,
+          "position": 31,
+          "annotation": {
+            "topic": "Oversquashing and information contraction",
+            "explanation": "Long-range graph information can be compressed through a narrow communication bottleneck, reducing sensitivity to distant features. Expansion and contraction perspectives clarify why multiple local message-passing layers may still fail at long-range tasks.",
+            "caveat": "Measure distance-specific dependencies and compare rewiring or architecture choices on matched tasks; avoid confusing oversquashing with oversmoothing.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "cJy03P13b54",
+          "title": "Deniz Eroglu on \"Reconstructing Network Dynamics and Predicting Critical Transitions\"",
+          "channel": "Network Science Institute",
+          "duration_seconds": 4187,
+          "position": 32,
+          "annotation": {
+            "topic": "Reconstructing network dynamics",
+            "explanation": "Eroglu’s topic links inferred network interactions to dynamical forecasts and early warning of critical transitions. One can compare reconstructed coupling patterns and observed collective changes under perturbation.",
+            "caveat": "Observational inference suffers from common inputs, unobserved variables and nonstationarity; validate on interventions or held-out trajectories.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
           "id": "ufCbRlTCk0w",
           "title": "Oversmoothing, “Oversquashing”, Heterophily, Long-Range, and more",
           "channel": "GLOW",
@@ -953,12 +1244,64 @@
             "caveat": "Measure each failure separately under graph and feature controls; depth alone is not a diagnostic of oversquashing.",
             "basis": "Public creator description and study context; no transcript reviewed"
           }
+        },
+        {
+          "id": "RbXFqMCRFAU",
+          "title": "Brandeis Math Bio Seminar - Elena Koslover (UCSD)",
+          "channel": "Mathbio Brandeis",
+          "duration_seconds": 3143,
+          "position": 34,
+          "annotation": {
+            "topic": "Transport in intracellular networks",
+            "explanation": "Koslover models transport through interconnected tubular organelles such as the endoplasmic reticulum and mitochondria. Geometry, branch topology and diffusion can jointly set how long molecular cargo takes to reach targets even without a change in intrinsic molecular mobility.",
+            "caveat": "Compare network simulations with actual organelle geometry, diffusion estimates and time-resolved measurements; effective diffusivity need not be the same across compartments.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "c4G6wsaIcRI",
+          "title": "Sequence Generative Methods | EMSL Exchange Seminar Series",
+          "channel": "Environmental Molecular Sciences Laboratory (EMSL)",
+          "duration_seconds": 3198,
+          "position": 35,
+          "annotation": {
+            "topic": "Generative models of protein sequences",
+            "explanation": "Morcos Gonzalez discusses learning distributions over protein sequences to study functional diversity and evolutionary landscapes. The important insight is that statistical sequence constraints can reflect interactions among distant residues, not just independent position preferences.",
+            "caveat": "Generative likelihood is not proof of folding or function; use phylogenetic controls, held-out sequence families and experimentally characterized variants.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "kEyLUY8A5zo",
+          "title": "EPFL AI Center - A Physical perspective on Graph Neural Networks - Prof Michael Bronstein",
+          "channel": "EPFL School of Computer and Communication Sciences",
+          "duration_seconds": 3282,
+          "position": 36,
+          "annotation": {
+            "topic": "GNNs as dynamical systems",
+            "explanation": "Bronstein’s physical lens encourages examining the propagation operator of a GNN and the behavior of its layerwise dynamics. A model can then be designed to preserve or transform signals according to appropriate geometric priors.",
+            "caveat": "Compare actual stability and generalization with diffusion or wave baselines; a physics-inspired architecture need not obey physical conservation.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "hROSXAY2JBc",
+          "title": "Michael Bronstein - Geometric Deep Learning | MLSS Kraków 2023",
+          "channel": "ML in PL",
+          "duration_seconds": 12320,
+          "position": 37,
+          "annotation": {
+            "topic": "Geometric deep learning foundations",
+            "explanation": "The MLSS lecture develops the common principle behind learning on grids, graphs and other domains: use their symmetry structure to guide permissible transformations and aggregation. Invariance suits unchanged outputs, equivariance suits transformed outputs.",
+            "caveat": "Test whether the assumed transformation group respects the prediction target and data-generation process; wrong symmetries can discard important signals.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
         }
       ],
       "observed": 37,
-      "public_count": 11,
+      "public_count": 36,
       "excluded": 1,
-      "coverage": "11 verified public notes; 25 observed positions await metadata; 1 excluded."
+      "coverage": "36 verified public notes from 37 observed positions; 1 excluded."
     },
     {
       "id": "PLS0Z3q_IH63Iet6-xskWxz2p06ByxLv9s",
@@ -1442,8 +1785,26 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63LVIUvXb3K1MD8mx7pghlSh",
       "advertised": 1,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "W6tDBt0prAM",
+          "title": "Computer Architecture - Lecture 3: Memory Systems: Trends, Challenges, Opportunities (Fall 2021)",
+          "channel": "Onur Mutlu Lectures",
+          "duration_seconds": 9935,
+          "position": 1,
+          "annotation": {
+            "topic": "Computer memory systems",
+            "explanation": "Mutlu’s lecture surveys the challenges of memory latency, bandwidth, capacity and performance across architectural levels. The study question is why managing data movement often matters more for throughput than arithmetic alone.",
+            "caveat": "Benchmark with realistic access patterns, cache states and concurrency; vendor peak specifications do not capture workload behavior.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 1,
+      "public_count": 1,
+      "excluded": 0,
+      "coverage": "1 verified public notes from 1 observed positions; 0 excluded."
     },
     {
       "id": "PLS0Z3q_IH63JYFP_-NxUvCjuzotXDyUaH",
@@ -1502,8 +1863,52 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63J4o5BBupNa3cg4spVw55fB",
       "advertised": 3,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "CSj3TM57Vmo",
+          "title": "Choosing Your #Microscope with Matt Powers [FULL WEBINAR]",
+          "channel": "Matt Powers - Regenerative Soil & Permaculture",
+          "duration_seconds": 2738,
+          "position": 1,
+          "annotation": {
+            "topic": "Optical microscopy for soil samples",
+            "explanation": "The webinar concerns microscope choice for visualizing soil and compost. Objective numerical aperture, sample preparation, lighting and contrast determine what structures can actually be distinguished rather than just magnified.",
+            "caveat": "Morphology alone rarely identifies microbial taxa or establishes soil health; compare standardized preparations and independent assays.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "tl7k5EM27fI",
+          "title": "Visualizing Magnetic Fields in Ansys Maxwell",
+          "channel": "Ozen Engineering, Inc - A Member of SimuTech Group",
+          "duration_seconds": 578,
+          "position": 2,
+          "annotation": {
+            "topic": "Magnetic-field visualization",
+            "explanation": "The tutorial demonstrates point samples, line profiles, plane color maps and volumetric vector plots of magnetic fields. Together these reveal distinct scalar and directional properties rather than relying on a single aesthetically pleasing field image.",
+            "caveat": "Check units, mesh convergence, material parameters and boundary conditions; dense arrows or color scales can distort comparisons.",
+            "basis": "Public creator description and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "yO_FJms0Zgg",
+          "title": "Semiconductor Modeling with COMSOL",
+          "channel": "Samsud Moon",
+          "duration_seconds": 4002,
+          "position": 3,
+          "annotation": {
+            "topic": "Semiconductor device modeling",
+            "explanation": "Semiconductor simulations couple electrostatics with carrier transport and material properties. A useful study exercise is comparing computed potential and carrier density under different ordinary boundary conditions to understand a device's electrical behavior.",
+            "caveat": "Validate parameters and mesh resolution against measured current–voltage behavior; a numerically converged solution can still use an incorrect physical model.",
+            "basis": "Public title and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 3,
+      "public_count": 3,
+      "excluded": 0,
+      "coverage": "3 verified public notes from 3 observed positions; 0 excluded."
     },
     {
       "id": "PL52B1423D0F42F6A9",
@@ -1533,7 +1938,11 @@
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
       "advertised": 1,
       "state": "pending",
-      "rows": []
+      "rows": [],
+      "observed": 1,
+      "public_count": 0,
+      "excluded": 0,
+      "coverage": "0 verified public notes; 1 observed positions await metadata; 0 excluded."
     },
     {
       "id": "PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
