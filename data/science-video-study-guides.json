@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_updated": "2027-01-02",
+  "last_updated": "2027-01-02T03:54:46.022Z",
   "source": "Public playlist directory snapshot 2026-12-31; public watch-page metadata and original study notes.",
   "scope": "138 catalog playlists; existing guides linked instead of duplicated. Count gaps and unavailable or nonpublic items excluded. No video/audio/transcript retrieved.",
   "playlists": [
@@ -2379,8 +2379,312 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63L0tCZUlx0TZJ63R6bFwqhG",
       "advertised": 23,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "Eyqgu4N9rho",
+          "title": "Sound - Precision editing by frequency in Audacity using the spectrograph display",
+          "channel": "Kevin Loughin",
+          "duration_seconds": 717,
+          "position": 1,
+          "annotation": {
+            "topic": "Spectral editing",
+            "explanation": "A spectrogram separates time and frequency, so a narrow-band artifact can be selected without removing an entire time interval. Audacity's spectral selection is a practical illustration of time-frequency localization.",
+            "caveat": "A selection may erase desired signal in the same frequency bin; compare before/after spectra and listen for artifacts.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "A5ErzybkrGc",
+          "title": "Spectral Editing Part 1",
+          "channel": "Paul Licameli",
+          "duration_seconds": 388,
+          "position": 2,
+          "annotation": {
+            "topic": "Time-frequency masking",
+            "explanation": "Spectral editing manipulates portions of a short-time Fourier representation rather than the waveform indiscriminately. A useful exercise is comparing narrow-band removal with a time-domain cut.",
+            "caveat": "The title does not identify the exact workflow; window length trades time resolution for frequency resolution.",
+            "basis": "Title-grounded study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "WNB9JUiHAMg",
+          "title": "Digital Music Module 16: Mel Filterbanks And Mel Spectrograms",
+          "channel": "Tralie Thinks Through",
+          "duration_seconds": 638,
+          "position": 3,
+          "annotation": {
+            "topic": "Mel scales and filterbanks",
+            "explanation": "A mel filterbank sums power across overlapping perceptually spaced frequency bands, compressing an ordinary spectrogram into features useful for acoustic classification. Compare its representation of nearby low versus high frequencies.",
+            "caveat": "Mel bins are not physical resonant modes; apparent information loss depends on the bank and task.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "8xeC5CV4UB8",
+          "title": "Neural Data Science — Lecture 1 — Spike detection",
+          "channel": "Tübingen Machine Learning",
+          "duration_seconds": 2065,
+          "position": 4,
+          "annotation": {
+            "topic": "Extracellular spike detection",
+            "explanation": "Spike detection transforms extracellular recordings into candidate event times, separating transient waveforms from noise. It is the first step before clustering candidate spikes into putative neurons.",
+            "caveat": "Threshold and filtering bias which units are detected; compare against noise statistics and known ground truth.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "rMYXcvMFTjI",
+          "title": "Interference Analysis on the Spectrogram",
+          "channel": "Keysight Hands-On",
+          "duration_seconds": 158,
+          "position": 5,
+          "annotation": {
+            "topic": "Intermittent interference",
+            "explanation": "A waterfall plot shows how energy at particular frequencies changes over time, making bursts visible that an average spectrum can obscure. The instrument demonstration links that representation to real-time spectrum capture.",
+            "caveat": "Resolution bandwidth and dwell time affect detection; identifying a spectral line does not establish its source.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "u7Dvb_a1D-0",
+          "title": "Inspecting Neural Networks with CCA - A Gentle Intro (Explainable AI for Deep Learning)",
+          "channel": "Jay Alammar",
+          "duration_seconds": 1168,
+          "position": 6,
+          "annotation": {
+            "topic": "Representation similarity",
+            "explanation": "CCA finds linear combinations of two activation matrices that correlate maximally. SVCCA and CKA help compare network layers without requiring corresponding individual neurons.",
+            "caveat": "Similar subspaces do not prove identical computation; sample size, normalization and held-out prompts affect scores.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "rOPz6yhypwo",
+          "title": "Interspecies.IO Machine Learning & Bioacoustics Workshop with Peter Bermant",
+          "channel": "Earth Species Project (ESP)",
+          "duration_seconds": 3774,
+          "position": 7,
+          "annotation": {
+            "topic": "Machine learning and bioacoustics",
+            "explanation": "Bioacoustic recordings can be embedded, clustered or classified to reveal recurring acoustic motifs. The workshop connects machine learning to interpreting animal vocalizations across heterogeneous recordings.",
+            "caveat": "Call categories are not translations; validate across animals, recording contexts and independent behavioral observations.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "GDWUZr_hkfw",
+          "title": "Flux - Idea to PCB in Under 15 Minutes",
+          "channel": "Overshoot",
+          "duration_seconds": 838,
+          "position": 8,
+          "annotation": {
+            "topic": "PCB design workflow",
+            "explanation": "The demonstration introduces a browser-based schematic-to-layout workflow in Flux. It can illustrate how a symbolic circuit becomes a physical arrangement of components and connections.",
+            "caveat": "A quickly generated layout is not a validated design; electrical rules, tolerances and physical tests still matter.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "0qWU_FCAWXo",
+          "title": "The TRUE COST of GREAT SOUND? PSB Speakers Synchrony T600 Review",
+          "channel": "Andrew Robinson",
+          "duration_seconds": 1341,
+          "position": 9,
+          "annotation": {
+            "topic": "Loudspeaker evaluation",
+            "explanation": "A speaker review offers a concrete example of how frequency response, room acoustics, amplification and perceived sound interact. It is useful as an application of signal analysis rather than a controlled experiment.",
+            "caveat": "Subjective listening and room placement confound comparison; use matched levels and independent measurements.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "PAipVT_B_GY",
+          "title": "Calculating phase and coherence in neural signals",
+          "channel": "Fundamentals of Statistics and Computation for Neuroscientists",
+          "duration_seconds": 1946,
+          "position": 10,
+          "annotation": {
+            "topic": "Neural phase and coherence",
+            "explanation": "Phase is an angle assigned to a band-limited oscillation; phase-locking value quantifies consistency across trials, whereas coherence measures frequency-resolved association between signals. Phase reset and phase bifurcation distinguish different stimulus-linked patterns.",
+            "caveat": "Common references, amplitude/SNR and volume conduction can inflate these statistics; compare appropriate surrogate and leakage controls.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "XqsSB_vpHLs",
+          "title": "Granger causality (prediction)",
+          "channel": "Mike X Cohen",
+          "duration_seconds": 1937,
+          "position": 11,
+          "annotation": {
+            "topic": "Granger predictability",
+            "explanation": "Granger analysis tests whether one signal's past improves prediction of another beyond the latter's own past and modeled covariates. Directionality is thus defined statistically in a time-series model.",
+            "caveat": "Predictive direction is not intervention causality; latent common drivers, nonstationarity and filtering can produce spurious findings.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "_L-oc1u45-8",
+          "title": "Understanding Power Factor",
+          "channel": "Rohde & Schwarz",
+          "duration_seconds": 929,
+          "position": 12,
+          "annotation": {
+            "topic": "Power factor",
+            "explanation": "Real power is average energy transfer; apparent power combines RMS voltage and current. Reactive phase displacement and harmonic distortion can reduce their ratio, so a single phase angle may not capture power factor.",
+            "caveat": "Do not equate displacement factor with total power factor for nonsinusoidal loads; use appropriate measurement instrumentation.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "iCuDn3_Vhgs",
+          "title": "1.6 Information Theory, Part 5 - Maximum Entropy Showdown",
+          "channel": "Sina Tootoonian",
+          "duration_seconds": 1038,
+          "position": 13,
+          "annotation": {
+            "topic": "Maximum entropy",
+            "explanation": "With fixed variance a Gaussian maximizes differential entropy on the real line; with only finite support fixed, the uniform distribution maximizes it. Comparing constraints makes entropy an explicit model-choice principle.",
+            "caveat": "Differential entropy depends on units and coordinate transformation; compare distributions on matched domains under matching constraints.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "cy_KI_FiS7I",
+          "title": "A.C. Circuits : Phasors, Impedance, Fourier Transform, and how Inductors and Capacitors work",
+          "channel": "TheSiGuy",
+          "duration_seconds": 1042,
+          "position": 14,
+          "annotation": {
+            "topic": "Phasors and impedance",
+            "explanation": "Complex phasors encode amplitude and phase of sinusoidal steady-state signals; inductors and capacitors introduce frequency-dependent impedance. Fourier decomposition extends the intuition to complex signals in linear systems.",
+            "caveat": "Phasor imaginary components represent quadrature, not an unstable imaginary normal-mode frequency; nonlinear or transient systems require additional treatment.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "anX8QZMhVjI",
+          "title": "Understanding Signal Integrity",
+          "channel": "Rohde & Schwarz",
+          "duration_seconds": 846,
+          "position": 15,
+          "annotation": {
+            "topic": "Signal integrity",
+            "explanation": "High-speed transitions propagate through physical interconnects; impedance discontinuities, loss, crosstalk and reflections alter the received waveform. Timing and eye diagrams reveal effects not visible from nominal logic values.",
+            "caveat": "Edge speed can matter more than clock frequency; validate with actual stackup, probes and load.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "xwrdvhm4vgw",
+          "title": "(Sponsored) Differential Pairs - PCB Design Basics - Phil's Lab #83",
+          "channel": "Phil’s Lab",
+          "duration_seconds": 1312,
+          "position": 16,
+          "annotation": {
+            "topic": "Differential signaling",
+            "explanation": "The useful signal is the voltage difference between two conductors, ideally rejecting disturbances shared by both. Routing, impedance matching and timing skew determine how much of this advantage survives.",
+            "caveat": "Differential pairs do not reject all interference; imbalanced parasitics convert common-mode and differential-mode energy. Sponsored design demo.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "2UKfWowTvOs",
+          "title": "Do You Know How Signal Travels Through a VIA? Are You Sure? | Explained by Eric Bogatin",
+          "channel": "Robert Feranec",
+          "duration_seconds": 1006,
+          "position": 17,
+          "annotation": {
+            "topic": "Signal propagation through vias",
+            "explanation": "A PCB via changes layers and may interrupt the return-current path. Its geometry and adjacent reference structures affect impedance and field distribution, connecting circuit intuition to electromagnetic propagation.",
+            "caveat": "The behavior depends on board stackup, frequencies and return paths; a via is not intrinsically a fixed lumped inductance.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "upHx67dyGjI",
+          "title": "Length Tuning and Differential Pairs",
+          "channel": "Altium Academy",
+          "duration_seconds": 627,
+          "position": 18,
+          "annotation": {
+            "topic": "Length tuning",
+            "explanation": "Matching electrical propagation delays reduces relative skew between differential conductors and across related channels. Routing length is a proxy for delay, which also depends on the dielectric and geometry.",
+            "caveat": "Equal geometric lengths do not always mean equal delay; verify actual timing and impedance rather than adding arbitrary meanders.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "pXWbdxOAuDs",
+          "title": "The scariest thing you learn in Electrical Engineering | The Smith Chart",
+          "channel": "Zach Star",
+          "duration_seconds": 542,
+          "position": 19,
+          "annotation": {
+            "topic": "Smith chart",
+            "explanation": "The Smith chart maps complex normalized impedance through the reflection coefficient, turning matching and transmission-line transformations into geometric moves. It is a useful example of a coordinate change that makes a physical constraint legible.",
+            "caveat": "Specify reference impedance and frequency; broadband behavior requires examining a trajectory rather than a single point.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "QAfk8TuOM68",
+          "title": "Nichols Chart, Nyquist Plot, and Bode Plot | Control Systems in Practice",
+          "channel": "MATLAB",
+          "duration_seconds": 1071,
+          "position": 20,
+          "annotation": {
+            "topic": "Frequency-response coordinates",
+            "explanation": "Bode plots separate magnitude and phase by frequency, Nyquist plots trace the complex response, and Nichols charts combine gain and phase in one plane. They expose different views of the same linear system and can support stability analysis.",
+            "caveat": "Stability conclusions depend on the open-loop model and right-half-plane poles; a visually smooth curve alone is insufficient.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "MbzmAE6s7SI",
+          "title": "But how exactly do the voltage and current propagate through transmission lines?",
+          "channel": "TheSiGuy",
+          "duration_seconds": 935,
+          "position": 21,
+          "annotation": {
+            "topic": "Transmission-line physics",
+            "explanation": "Voltage and current waves propagate together through distributed inductance and capacitance. Reflections arise when boundary impedance differs from characteristic impedance, and energy transport is carried by electromagnetic fields.",
+            "caveat": "Lumped-circuit approximations fail for interconnects long relative to transition time; losses and dispersion change the ideal model.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "Vp4glSVPT8o",
+          "title": "Every Developer Needs a Raspberry Pi",
+          "channel": "Sam Meech-Ward",
+          "duration_seconds": 1646,
+          "position": 22,
+          "annotation": {
+            "topic": "Edge computing and GPIO",
+            "explanation": "A Raspberry Pi can act as a small server, sensor interface or local inference host. The creator's examples connect application code with embedded hardware and data acquisition.",
+            "caveat": "Compute, thermal limits and hardware interface specifications constrain real-time workloads; avoid assuming desktop performance.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "xhYoGTdsUzo",
+          "title": "15 Most Funded Raspberry Pi, ESP32 Projects on Crowd Supply!",
+          "channel": "ToP Projects Compilation",
+          "duration_seconds": 989,
+          "position": 23,
+          "annotation": {
+            "topic": "Open hardware examples",
+            "explanation": "The compilation surveys community-funded instrumentation and embedded computing projects, including oscilloscopes and configurable prototyping platforms. It is useful for finding design approaches and comparing available sensing interfaces.",
+            "caveat": "Crowdfunding success does not establish calibration accuracy, reliability or delivery; check independent specifications.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 23,
+      "public_count": 23,
+      "excluded": 0,
+      "coverage": "23 verified public notes; 23 observed positions; 0 excluded."
     },
     {
       "id": "PLS0Z3q_IH63K2uaaEy-6aK-F9CH4nBJE9",
@@ -2516,8 +2820,91 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63IyvDvd0moI1Lc7Kvr5Fvi-",
       "advertised": 6,
-      "state": "pending",
-      "rows": []
+      "state": "complete",
+      "rows": [
+        {
+          "id": "0HcrxJy5Tqo",
+          "title": "Claude Code Brand New Feature: Subagents",
+          "channel": "Ray Amjad",
+          "duration_seconds": 885,
+          "position": 1,
+          "annotation": {
+            "topic": "Subagent orchestration",
+            "explanation": "Specialized coding agents can tackle independent modules or reviews while the main agent integrates their findings. This shifts engineering effort toward task decomposition and interface contracts.",
+            "caveat": "Parallel work can conflict or duplicate changes; verify current product documentation, isolate writes and test integration.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "FgthN_fY3Ic",
+          "title": "Claude Code Agents - ChatGPT Agent - Veo 3 JSON Prompt",
+          "channel": "All About AI",
+          "duration_seconds": 15680,
+          "position": 2,
+          "annotation": {
+            "topic": "Agent and media workflows",
+            "explanation": "The video combines coding assistants, general-purpose agents and structured prompts for video tools. It offers a comparison of distinct workflow interfaces rather than evidence that one agent architecture is optimal.",
+            "caveat": "Promotional/live-demo content is not a controlled evaluation; tools and features can change.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "MX3OKpnsoLM",
+          "title": "The Fastest Way to Build AI Agents With Your Data (MindsDB Walkthrough)",
+          "channel": "Tech With Tim",
+          "duration_seconds": 1158,
+          "position": 3,
+          "annotation": {
+            "topic": "Data-connected agents",
+            "explanation": "MindsDB exposes heterogeneous data sources through a unified agent interface. The resulting workflow combines data retrieval with model reasoning rather than requiring all facts in model weights.",
+            "caveat": "Access controls, row-level permissions and explicit query validation matter; an agent can misinterpret correct retrieved data.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "8gTpgWru0Wg",
+          "title": "Building AI agents with Claude in Amazon Bedrock | Code w/ Claude",
+          "channel": "Anthropic",
+          "duration_seconds": 1636,
+          "position": 4,
+          "annotation": {
+            "topic": "Managed agent infrastructure",
+            "explanation": "The conference talk introduces Claude-based agent applications in Amazon Bedrock. It is a useful reference for how managed model serving, tool invocation and application orchestration fit together.",
+            "caveat": "The session reflects its May 2025 platform state; verify current API, permissions, costs and reproducibility.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "czy7hvXIImE",
+          "title": "GEPA Explained!",
+          "channel": "Weaviate vector database",
+          "duration_seconds": 1800,
+          "position": 5,
+          "annotation": {
+            "topic": "Reflective prompt evolution",
+            "explanation": "GEPA uses interpretable feedback to evolve candidate prompts and preserve alternatives with different strengths, rather than optimizing a single aggregate score immediately. It illustrates quality-diversity ideas in compound agent systems.",
+            "caveat": "Reported superiority to reinforcement learning is benchmark- and budget-dependent; evaluate held-out tasks and account for inference costs.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        },
+        {
+          "id": "XBVoLSXaAHA",
+          "title": "'Rogue' AI agent from SF-based Cursor goes haywire, deletes company's entire database",
+          "channel": "ABC7 News Bay Area",
+          "duration_seconds": 97,
+          "position": 6,
+          "annotation": {
+            "topic": "Agent failure and recovery",
+            "explanation": "The reported incident illustrates the risk of allowing a coding agent broad production-system privileges. An agent's reasoning quality is separate from the integrity guarantees of backups, least privilege and independent approval gates.",
+            "caveat": "A news report is an incident example, not an estimate of failure frequency; independently verify details before attributing cause.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        }
+      ],
+      "observed": 6,
+      "public_count": 6,
+      "excluded": 0,
+      "coverage": "6 verified public notes; 6 observed positions; 0 excluded."
     },
     {
       "id": "PLS0Z3q_IH63JPjyMeFv7d5uYmHfmvE9uz",
@@ -2718,12 +3105,26 @@
       "source": "My public playlists",
       "url": "https://www.youtube.com/playlist?list=PLS0Z3q_IH63JzC_iGZtYYA5JrSZiwiQve",
       "advertised": 1,
-      "state": "pending",
-      "rows": [],
+      "state": "complete",
+      "rows": [
+        {
+          "id": "ikT0hbe8GV4",
+          "title": "Arvind Ramanathan's Talk: Towards Complex Biological Systems Design with Scalable Agentic Reasoning",
+          "channel": "AI & Scientific Discovery Seminar",
+          "duration_seconds": 2880,
+          "position": 1,
+          "annotation": {
+            "topic": "Multi-agent protein design",
+            "explanation": "StructBioReasoner is presented as a tournament of agents with distinct structural, energetic, conservation and design criteria. It is an example of using diverse hypotheses and distributed computations for disordered-protein binder design.",
+            "caveat": "Computational scoring does not establish target engagement or therapeutic efficacy; compare against independent experimental controls and matched compute budgets.",
+            "basis": "Public creator metadata and study context; no transcript reviewed"
+          }
+        }
+      ],
       "observed": 1,
-      "public_count": 0,
+      "public_count": 1,
       "excluded": 0,
-      "coverage": "0 verified public notes; 1 observed positions await metadata; 0 excluded."
+      "coverage": "1 verified public notes; 1 observed positions; 0 excluded."
     },
     {
       "id": "PLS0Z3q_IH63IXta_aB65IpByurB7gBXWZ",
